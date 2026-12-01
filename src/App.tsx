@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import {
+  ArrowLeft,
   Check,
   ClipboardCopy,
   Component,
@@ -290,22 +291,26 @@ export default function App() {
         </p>
       </main>
 
-      {/* Detail panel */}
+      {/* Detail full-screen */}
       {selected && (
         <div
-          className="fixed inset-0 z-50 flex justify-end bg-black/40"
+          className="fixed inset-0 z-50 overflow-y-auto bg-white"
           role="dialog"
           aria-modal="true"
           aria-label={`Detail ${selected.name}`}
-          onClick={() => setSelectedId(null)}
         >
-          <div
-            className="flex h-full w-full max-w-2xl flex-col overflow-y-auto bg-white shadow-xl"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="flex items-start justify-between gap-4 border-b border-gray-200 px-6 py-5">
+          <div className="flex min-h-full w-full flex-col bg-white">
+            <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-gray-200 bg-white px-6 py-5">
               <div>
-                <p className="text-xs font-medium tracking-wide text-gray-500 uppercase">
+                <button
+                  type="button"
+                  onClick={() => setSelectedId(null)}
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-600 hover:text-gray-900"
+                >
+                  <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                  Kembali ke katalog
+                </button>
+                <p className="mt-2 text-xs font-medium tracking-wide text-gray-500 uppercase">
                   {selected.category} · Ditambahkan {selected.added}
                 </p>
                 <h2 className="mt-1 text-2xl font-semibold tracking-tight">
@@ -322,11 +327,9 @@ export default function App() {
               </button>
             </div>
 
-            <div className="border-b border-gray-200 bg-gray-50">
+            <div className="border-b border-gray-200">
               {SelectedPreview ? (
-                <div className="pointer-events-none select-none">
-                  <SelectedPreview />
-                </div>
+                <SelectedPreview />
               ) : (
                 <p className="px-6 py-10 text-sm text-gray-500">
                   Preview belum terdaftar untuk komponen ini.
@@ -334,7 +337,7 @@ export default function App() {
               )}
             </div>
 
-            <div className="space-y-6 px-6 py-6">
+            <div className="mx-auto w-full max-w-3xl space-y-6 px-6 py-6">
               <p className="text-sm leading-relaxed text-gray-700">
                 {selected.description}
               </p>
