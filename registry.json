@@ -1,1 +1,130 @@
-[{"added":"2026-12-01","category":"Hero","description":"Hero satu kolom dengan headline, sub-headline, dua CTA, dan baris bukti singkat. Contoh komponen — ganti teks dan tautan dengan konten asli.","font":"Inter / system-ui","id":"hero-simple","name":"Hero Simple","palette":["#111827","#ffffff","#4b5563","#2563eb"],"path":"components/hero/hero-simple.tsx"},{"added":"2026-12-01","category":"Navbar","description":"Navbar responsif dengan logo, tautan navigasi, CTA, dan menu mobile. Contoh komponen — ganti tautan dan label dengan navigasi asli.","font":"Inter / system-ui","id":"navbar-simple","name":"Navbar Simple","palette":["#111827","#ffffff","#6b7280","#2563eb"],"path":"components/navbar/navbar-simple.tsx"},{"added":"2026-12-01","category":"Catalog","description":"Katalog body care dengan filter format, scent, harga dan stok, sorting, dan kartu produk dengan tombol tambah ke tas. Data placeholder 24 produk.","font":"Inter / system-ui","id":"ecommerce-catalog","name":"Ecommerce Catalog","palette":["#E6E5E1","#090809","#C84A30","#8A8780"],"path":"components/catalog/ecommerce-catalog.tsx"}]
+[
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React and TypeScript hero section using Tailwind CSS and lucide-react icons, with no external images. The layout is a single centered column with a maximum width of 3xl on a white background and generous vertical padding. Start with a small uppercase eyebrow label in blue (#2563eb) with wide letter spacing, followed by a large semibold heading in dark slate (#111827) at text-3xl on mobile and text-5xl on desktop, with tight tracking and a tight line height. Below it add a one-sentence supporting subtitle in muted grey (#4b5563) at text-base or text-lg, constrained to about 60 characters of width. Add two call-to-action buttons side by side on desktop and stacked on mobile: a dark primary button (#111827 background, white text, ArrowRight icon) and a white secondary button with a light grey border. Finish with a row of three short trust items, each with a blue Check icon. Use Inter or system-ui with font weights 400, 500 and 600. Expose props for eyebrow, title, subtitle, primaryLabel and secondaryLabel, all with sensible defaults, and keep the component fully responsive.",
+    "category": "Hero",
+    "description": "Hero satu kolom dengan headline, sub-headline, dua CTA, dan baris bukti singkat. Contoh komponen \u2014 ganti teks dan tautan dengan konten asli.",
+    "font": "Inter / system-ui",
+    "id": "hero-simple",
+    "name": "Hero Simple",
+    "palette": [
+      "#111827",
+      "#ffffff",
+      "#4b5563",
+      "#2563eb"
+    ],
+    "path": "components/hero/hero-simple.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React and TypeScript responsive navbar using Tailwind CSS and lucide-react icons, with no external images. The bar is 64 pixels tall with a white background, a light grey bottom border, and a centered container with a maximum width of 7xl and horizontal padding. On the left place a semibold wordmark in dark slate (#111827). In the center show four text navigation links (Beranda, Fitur, Harga, Tentang) in muted grey (#4b5563) that darken to #111827 on hover, visible from the md breakpoint upward. On the right show a plain Masuk link and a dark pill button labeled Coba gratis with a #111827 background and white text. Below the md breakpoint hide the links and actions and show a hamburger button using the Menu icon that toggles a dropdown panel with the same links and a full-width dark call-to-action, swapping to an X icon when open. Use Inter or system-ui with font weights 400, 500 and 600, manage the mobile menu with useState, and keep all labels as editable constants.",
+    "category": "Navbar",
+    "description": "Navbar responsif dengan logo, tautan navigasi, CTA, dan menu mobile. Contoh komponen \u2014 ganti tautan dan label dengan navigasi asli.",
+    "font": "Inter / system-ui",
+    "id": "navbar-simple",
+    "name": "Navbar Simple",
+    "palette": [
+      "#111827",
+      "#ffffff",
+      "#6b7280",
+      "#2563eb"
+    ],
+    "path": "components/navbar/navbar-simple.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React + TypeScript e-commerce catalog page with Tailwind CSS and lucide-react, no external images. Background warm off-white (#E6E5E1), text near-black (#090809), accent orange-red (#C84A30). Header: bold Velora logo with orange-red dot, centered white pill nav (Shop, Body Care active black pill, Daily Essentials, Accessories), Bag pill with count. Hero: breadcrumb, huge bold Body Care title, grey subtitle, floating mini card, orange-red arrow button. Desktop: narrow filter sidebar left of grid; mobile: filters behind a Filters button. Sidebar: Format/Scent chips, counts, Price meter-bar rows, In stock toggle; OR within a group, AND across groups; active chips, Clear all. Toolbar: product count, Sort by dropdown (Featured, Price Low to High, Price High to Low, Name A-Z). Grid: 24 placeholder body-care products, 2/3/4 columns by breakpoint. Card: beige (#C5C1B7) image area with lucide icon in a white circle, bold name, small grey attribute line, bold price and stock status, black plus button (brief check, increments bag) or disabled outline circle if out of stock. Inter or system-ui, weights 400-700, state with useState and useMemo; no props required.",
+    "category": "Catalog",
+    "description": "Katalog body care dengan filter format, scent, harga dan stok, sorting, dan kartu produk dengan tombol tambah ke tas. Data placeholder 24 produk.",
+    "font": "Inter / system-ui",
+    "id": "ecommerce-catalog",
+    "name": "Ecommerce Catalog",
+    "palette": [
+      "#E6E5E1",
+      "#090809",
+      "#C84A30",
+      "#8A8780"
+    ],
+    "path": "components/catalog/ecommerce-catalog.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React and TypeScript e-commerce navbar using Tailwind CSS and lucide-react icons, with no external images. It sits on a warm off-white page (#E6E5E1) with near-black text (#090809) and an orange-red accent (#C84A30). Left: bold Velora logo with an orange-red dot, text-2xl, tight tracking. Center: white pill navigation with four links (Shop, Body Care, Daily Essentials, Accessories); the active link is a black pill with white text, the others dark brown-grey (#46383D) darkening on hover, no wrapping. Right: white Bag pill with a ShoppingBag icon, the word Bag, and a black circle showing the count in tabular numbers. Below the md breakpoint hide the center nav and show a round white hamburger button opening a white rounded dropdown with the same links, active one as a black pill. Use Inter or system-ui, weights 400, 500 and 700. Expose props bagCount (default 0) and activeItem (default Body Care); manage the mobile menu with useState.",
+    "category": "Catalog",
+    "description": "Navbar toko Velora: logo, nav pill tengah dengan item aktif hitam, tombol Bag dengan jumlah item. Responsif dengan menu mobile.",
+    "font": "Inter / system-ui",
+    "id": "ecommerce-navbar",
+    "name": "Ecommerce Navbar",
+    "palette": [
+      "#E6E5E1",
+      "#090809",
+      "#C84A30",
+      "#8A8780"
+    ],
+    "path": "components/catalog/ecommerce-navbar.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React and TypeScript e-commerce catalog hero using Tailwind CSS and lucide-react icons, with no external images. Section background warm off-white (#E6E5E1), text near-black (#090809), accent orange-red (#C84A30), with page padding. Left: small breadcrumb in muted grey (#8A8780) with a slash separator and the current page in darker brown-grey (#46383D), then a huge bold title with tight tracking and line height one, at text-5xl on mobile, text-6xl on tablet, text-7xl on desktop. Below it a subtitle in mid grey (#656363) with relaxed line height, max width about 28rem. Right, aligned to the bottom on desktop and stacked below on mobile: a floating white mini product card with very rounded corners and soft shadow, a beige (#C5C1B7) rounded square with a Droplets icon, semibold product name, small grey detail line, bold price, and a round orange-red (#C84A30) button with a diagonal ArrowUpRight icon. Use Inter or system-ui, weights 400, 500, 600 and 700. Expose props for title, subtitle, breadcrumb labels and featured product (name, detail, price), all defaulting to a Body Care collection, plus an optional onFeaturedClick callback.",
+    "category": "Catalog",
+    "description": "Hero katalog Body Care: breadcrumb, judul raksasa, subjudul, dan kartu produk unggulan mengambang dengan tombol panah oranye.",
+    "font": "Inter / system-ui",
+    "id": "ecommerce-hero",
+    "name": "Ecommerce Hero",
+    "palette": [
+      "#E6E5E1",
+      "#090809",
+      "#C84A30",
+      "#8A8780"
+    ],
+    "path": "components/catalog/ecommerce-hero.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React + TypeScript e-commerce filter sidebar with Tailwind CSS and lucide-react, no external images. Panel: white card, 24px corners, soft shadow, warm off-white (#E6E5E1), near-black text (#090809), accent orange-red (#C84A30). Title: Filters, plus a small grey line showing matches out of 24 products. Four sections, small uppercase grey labels: Format chips (Cream, Balm), Scent chips (Fragrance-free, Citrus), each pill shows its count, black with white text when selected; Price rows (Under $20, $20 to $30, $30 to $40, Over $40), full-width buttons with label, count, meter bar proportional to count, orange-red when active; Availability row: In stock label and toggle switch, dark when on, beige (#C5C1B7) when off. OR within a group, AND across groups. Removable black active chips with Clear all when any filter is active. Compute all counts from an in-file dataset of 24 placeholder products (Cream 14, Balm 10, Fragrance-free 13, Citrus 11, price buckets 2, 13, 8, 1, in stock 20) with useMemo, never hardcode totals; report via optional onChange prop. Inter or system-ui, weights 400, 500 and 600.",
+    "category": "Catalog",
+    "description": "Sidebar filter katalog: chips Format dan Scent dengan jumlah, bar harga dengan meter bar, toggle In stock, dan chip filter aktif.",
+    "font": "Inter / system-ui",
+    "id": "ecommerce-filter-sidebar",
+    "name": "Ecommerce Filter Sidebar",
+    "palette": [
+      "#E6E5E1",
+      "#090809",
+      "#C84A30",
+      "#8A8780"
+    ],
+    "path": "components/catalog/ecommerce-filter-sidebar.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React + TypeScript e-commerce product card with Tailwind CSS and lucide-react icons, no external images. Card: white rounded rectangle (24px radius), soft shadow, 12px padding, on warm off-white (#E6E5E1), near-black text (#090809), accent orange-red (#C84A30). Top: beige (#C5C1B7) landscape image area, 18px radius, 4:3 aspect, with a lucide icon centered in a white circle. Below: bold 15px product name with snug line height, then a small grey (#8A8780) attribute line: Format, Scent, size. Bottom: bold 15px tabular price left with small stock status below (In stock mid grey, Out of stock orange-red); right, a round 36px black plus button that briefly turns orange-red with a check icon when clicked and calls onAdd, or a disabled empty outline circle when out of stock. Use Inter or system-ui, weights 400, 500, 600 and 700. Props: name, format, scent, size, price (number), inStock (boolean), icon of droplet, shield, citrus or cloud (default droplet), optional onAdd; added feedback via useState and a short timeout.",
+    "category": "Catalog",
+    "description": "Satu kartu produk katalog: area gambar beige dengan ikon, nama, atribut, harga, status stok, dan tombol tambah ke tas.",
+    "font": "Inter / system-ui",
+    "id": "ecommerce-product-card",
+    "name": "Ecommerce Product Card",
+    "palette": [
+      "#E6E5E1",
+      "#090809",
+      "#C84A30",
+      "#8A8780"
+    ],
+    "path": "components/catalog/ecommerce-product-card.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React and TypeScript e-commerce sort toolbar using Tailwind CSS and lucide-react icons, with no external images. The toolbar is a single flexible row on a warm off-white page (#E6E5E1) with near-black text (#090809) and muted grey (#8A8780) for secondary labels. On the left show the product count in medium 14px type with tabular numbers, for example 24 products, updating live with an aria-live region. On the right place a white pill control with a soft shadow containing a grey Sort by label, a native select element with a custom appearance showing the current option in medium type, and a ChevronDown icon at the right edge. The dropdown offers four options: Featured, Price Low to High, Price High to Low, and Name A-Z. Manage the selected option with useState, defaulting to Featured, and notify the parent through an optional onSortChange callback whenever it changes. Use Inter or system-ui with font weights 400 and 500, keep the row wrapping gracefully on narrow screens, and expose props for total (default 24), defaultSort, and onSortChange.",
+    "category": "Catalog",
+    "description": "Toolbar sorting katalog: jumlah produk di kiri dan dropdown Sort by (Featured, harga, nama) di kanan.",
+    "font": "Inter / system-ui",
+    "id": "ecommerce-sort-toolbar",
+    "name": "Ecommerce Sort Toolbar",
+    "palette": [
+      "#E6E5E1",
+      "#090809",
+      "#C84A30",
+      "#8A8780"
+    ],
+    "path": "components/catalog/ecommerce-sort-toolbar.tsx"
+  }
+]

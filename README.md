@@ -36,7 +36,12 @@ ui-component-vault/
 │   ├── navbar/
 │   │   └── navbar-simple.tsx
 │   └── catalog/
-│       └── ecommerce-catalog.tsx
+│       ├── ecommerce-catalog.tsx
+│       ├── ecommerce-navbar.tsx
+│       ├── ecommerce-hero.tsx
+│       ├── ecommerce-filter-sidebar.tsx
+│       ├── ecommerce-product-card.tsx
+│       └── ecommerce-sort-toolbar.tsx
 ├── public/
 └── README.md
 ```
@@ -48,6 +53,11 @@ ui-component-vault/
 | Hero Simple | Hero | `components/hero/hero-simple.tsx` | `#111827`, `#ffffff`, `#4b5563`, `#2563eb` | Inter / system-ui | 2026-12-01 |
 | Navbar Simple | Navbar | `components/navbar/navbar-simple.tsx` | `#111827`, `#ffffff`, `#6b7280`, `#2563eb` | Inter / system-ui | 2026-12-01 |
 | Ecommerce Catalog | Catalog | `components/catalog/ecommerce-catalog.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
+| Ecommerce Navbar | Catalog | `components/catalog/ecommerce-navbar.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
+| Ecommerce Hero | Catalog | `components/catalog/ecommerce-hero.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
+| Ecommerce Filter Sidebar | Catalog | `components/catalog/ecommerce-filter-sidebar.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
+| Ecommerce Product Card | Catalog | `components/catalog/ecommerce-product-card.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
+| Ecommerce Sort Toolbar | Catalog | `components/catalog/ecommerce-sort-toolbar.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
 
 > Tabel ini mencerminkan `registry.json`. Saat menambah komponen, perbarui
 > tabel ini dengan satu baris yang sama dengan entri registry-nya.
@@ -61,6 +71,10 @@ ui-component-vault/
    contoh yang ada:
    `id`, `name`, `category`, `description`, `path`, `palette` (array hex),
    `font`, `added` (format `YYYY-MM-DD`).
+   Sertakan juga field `aiPrompt`: prompt siap tempel (Bahasa Inggris,
+   120–180 kata) untuk membuat ulang komponen ini lewat v0 / ChatGPT /
+   Claude / Cursor — panel detail menampilkannya di bagian "Prompt AI"
+   beserta tombol salin.
    Jika komponennya ingin tampil sebagai preview live di dashboard,
    daftarkan juga di peta preview dan sumber kode di `src/App.tsx`
    (bagian `PREVIEW` dan `SOURCE`).
@@ -74,3 +88,8 @@ ui-component-vault/
 Gaya dashboard mengikuti selera minimalis, modern, dan editorial:
 hierarki jelas, tipografi rapi, spacing konsisten, palet restrained,
 tanpa gradien, glow, atau dekorasi berlebihan.
+
+Preview kartu grid memakai bingkai scale-to-fit: komponen dirender pada
+lebar desain 1280px lalu diperkecil dengan transform agar muat di kartu,
+jadi tidak ada teks yang terpotong di tengah huruf. Preview di halaman
+detail tampil selebar layar tanpa skala dan tetap interaktif.

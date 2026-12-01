@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -13,9 +13,19 @@ import registry from "../registry.json";
 import HeroSimple from "../components/hero/hero-simple";
 import NavbarSimple from "../components/navbar/navbar-simple";
 import EcommerceCatalog from "../components/catalog/ecommerce-catalog";
+import EcommerceNavbar from "../components/catalog/ecommerce-navbar";
+import EcommerceHero from "../components/catalog/ecommerce-hero";
+import EcommerceFilterSidebar from "../components/catalog/ecommerce-filter-sidebar";
+import EcommerceProductCard from "../components/catalog/ecommerce-product-card";
+import EcommerceSortToolbar from "../components/catalog/ecommerce-sort-toolbar";
 import heroSource from "../components/hero/hero-simple.tsx?raw";
 import navbarSource from "../components/navbar/navbar-simple.tsx?raw";
 import catalogSource from "../components/catalog/ecommerce-catalog.tsx?raw";
+import ecommerceNavbarSource from "../components/catalog/ecommerce-navbar.tsx?raw";
+import ecommerceHeroSource from "../components/catalog/ecommerce-hero.tsx?raw";
+import ecommerceFilterSidebarSource from "../components/catalog/ecommerce-filter-sidebar.tsx?raw";
+import ecommerceProductCardSource from "../components/catalog/ecommerce-product-card.tsx?raw";
+import ecommerceSortToolbarSource from "../components/catalog/ecommerce-sort-toolbar.tsx?raw";
 
 type RegistryEntry = {
   id: string;
@@ -26,6 +36,7 @@ type RegistryEntry = {
   palette: string[];
   font: string;
   added: string;
+  aiPrompt?: string;
 };
 
 const ENTRIES = registry as RegistryEntry[];
@@ -34,12 +45,31 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "hero-simple": HeroSimple,
   "navbar-simple": NavbarSimple,
   "ecommerce-catalog": EcommerceCatalog,
+  "ecommerce-navbar": EcommerceNavbar,
+  "ecommerce-hero": EcommerceHero,
+  "ecommerce-filter-sidebar": EcommerceFilterSidebar,
+  "ecommerce-product-card": () => (
+    <EcommerceProductCard
+      name="Daily Body Cream"
+      format="Cream"
+      scent="Fragrance-free"
+      size="200 ml"
+      price={28}
+      inStock
+    />
+  ),
+  "ecommerce-sort-toolbar": EcommerceSortToolbar,
 };
 
 const SOURCE: Record<string, string> = {
   "hero-simple": heroSource,
   "navbar-simple": navbarSource,
   "ecommerce-catalog": catalogSource,
+  "ecommerce-navbar": ecommerceNavbarSource,
+  "ecommerce-hero": ecommerceHeroSource,
+  "ecommerce-filter-sidebar": ecommerceFilterSidebarSource,
+  "ecommerce-product-card": ecommerceProductCardSource,
+  "ecommerce-sort-toolbar": ecommerceSortToolbarSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -49,6 +79,16 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Bar horizontal h-16 · logo kiri · tautan tengah · CTA kanan · menu mobile di bawah 768px",
   "ecommerce-catalog":
     "Header + hero → sidebar filter kiri · grid produk 2/3/4 kolom · toolbar sort di atas grid · filter mobile di balik tombol",
+  "ecommerce-navbar":
+    "Bar horizontal · logo kiri · nav pill tengah · tombol Bag kanan · menu mobile di bawah 768px",
+  "ecommerce-hero":
+    "Breadcrumb → judul raksasa · subjudul · kartu produk unggulan mengambang di kanan",
+  "ecommerce-filter-sidebar":
+    "Kartu putih sudut membulat · chips Format/Scent · bar harga bermeter · toggle In stock",
+  "ecommerce-product-card":
+    "Area gambar 4:3 · nama → atribut → harga + status stok · tombol + bundar",
+  "ecommerce-sort-toolbar":
+    "Bar horizontal · jumlah produk kiri · dropdown Sort by kanan",
 };
 
 const ACCENT = "#D9F24F";
@@ -99,6 +139,63 @@ function Label({ children }: { children: React.ReactNode }) {
     <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
       {children}
     </p>
+  );
+}
+
+const PREVIEW_DESIGN_WIDTH = 1280;
+
+/**
+ * Bingkai preview kartu grid yang scale-to-fit: komponen dirender pada
+ * lebar desain tetap (1280px) lalu diperkecil dengan transform agar muat
+ * di kartu pada semua breakpoint. Tinggi bingkai mengikuti tinggi konten
+ * yang sudah diskalakan, jadi tidak ada teks yang terpotong di tengah huruf.
+ * Preview kartu tetap non-interaktif (pointer-events-none); preview
+ * full-screen di detail tidak memakai bingkai ini.
+ */
+function ScaledPreview({ children }: { children: React.ReactNode }) {
+  const frameRef = useRef<HTMLDivElement>(null);
+  const contentRef = useRef<HTMLDivElement>(null);
+  const [frameWidth, setFrameWidth] = useState(0);
+  const [contentHeight, setContentHeight] = useState(0);
+
+  useEffect(() => {
+    const frame = frameRef.current;
+    const content = contentRef.current;
+    if (!frame || !content) return;
+    const update = () => {
+      setFrameWidth(frame.clientWidth);
+      setContentHeight(content.offsetHeight);
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(frame);
+    observer.observe(content);
+    return () => observer.disconnect();
+  }, []);
+
+  const scale = frameWidth > 0 ? frameWidth / PREVIEW_DESIGN_WIDTH : 0;
+
+  return (
+    <div
+      ref={frameRef}
+      className="relative w-full overflow-hidden"
+      style={{
+        height:
+          contentHeight > 0 && scale > 0 ? contentHeight * scale : undefined,
+      }}
+    >
+      <div
+        ref={contentRef}
+        className="pointer-events-none absolute top-0 left-0 select-none"
+        style={{
+          width: PREVIEW_DESIGN_WIDTH,
+          transform: `scale(${scale})`,
+          transformOrigin: "top left",
+        }}
+      >
+        {children}
+      </div>
+    </div>
   );
 }
 
@@ -248,7 +345,7 @@ export default function App() {
       {/* Toolbar */}
       <div
         id="katalog"
-        className="sticky top-14 z-30 border-y border-hairline bg-paper/95 backdrop-blur"
+        className="sticky top-14 z-30 border-y border-hairline bg-paper"
       >
         <div className="mx-auto flex max-w-[1440px] flex-col gap-4 px-5 py-4 lg:flex-row lg:items-center lg:justify-between lg:px-10">
           <label className="flex min-w-[220px] flex-1 items-center gap-3 border-b border-ink/25 pb-2 focus-within:border-ink">
@@ -382,17 +479,17 @@ export default function App() {
                     onClick={() => setSelectedId(entry.id)}
                     className="group block w-full overflow-hidden border border-hairline bg-white text-left transition duration-200 hover:border-ink focus:outline-2 focus:outline-offset-2 focus:outline-ink"
                   >
-                    <div className="relative aspect-[4/3] overflow-hidden border-b border-hairline bg-[#ECEAE4]">
-                      <div className="pointer-events-none h-full w-full transition-transform duration-200 select-none group-hover:scale-[1.03]">
-                        {Preview ? (
+                    <div className="relative overflow-hidden border-b border-hairline bg-[#ECEAE4]">
+                      {Preview ? (
+                        <ScaledPreview>
                           <Preview />
-                        ) : (
-                          <div className="flex h-full items-center justify-center text-sm text-ink/40">
-                            Preview belum terdaftar
-                          </div>
-                        )}
-                      </div>
-                      <span className="absolute top-3 right-3 inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold opacity-0 transition duration-200 group-hover:opacity-100"
+                        </ScaledPreview>
+                      ) : (
+                        <div className="flex h-40 items-center justify-center text-sm text-ink/40">
+                          Preview belum terdaftar
+                        </div>
+                      )}
+                      <span className="absolute top-3 right-3 z-10 inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold opacity-0 transition duration-200 group-hover:opacity-100"
                         style={{ backgroundColor: ACCENT }}
                       >
                         Buka <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -418,7 +515,7 @@ export default function App() {
                           palette={entry.palette}
                           onCopied={(hex) => flashCopied(`Warna ${hex} disalin`)}
                         />
-                        <code className="truncate font-mono text-[11px] text-ink/50">
+                        <code className="min-w-0 font-mono text-[11px] break-all text-ink/50">
                           {entry.path}
                         </code>
                       </div>
@@ -601,6 +698,39 @@ export default function App() {
               <p className="text-[15px] leading-relaxed text-ink/70">
                 {selected.description}
               </p>
+
+              {selected.aiPrompt && (
+                <section>
+                  <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                    Prompt AI
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-ink/60">
+                    Tempel ke v0 / ChatGPT / Claude / Cursor untuk membuat
+                    ulang komponen ini.
+                  </p>
+                  <pre className="mt-3 max-h-64 overflow-auto rounded-lg border border-hairline bg-white p-4 font-mono text-xs leading-relaxed whitespace-pre-wrap text-ink/80">
+                    {selected.aiPrompt}
+                  </pre>
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      if (await copyText(selected.aiPrompt ?? ""))
+                        flashCopied("Prompt AI disalin");
+                    }}
+                    className="mt-3 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                    Salin prompt AI
+                  </button>
+                  {copied === "Prompt AI disalin" && (
+                    <span className="ml-3 inline-flex items-center gap-1.5 text-sm text-ink/70">
+                      <Check className="h-4 w-4" aria-hidden="true" />
+                      {copied}
+                    </span>
+                  )}
+                </section>
+              )}
 
               <section>
                 <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
