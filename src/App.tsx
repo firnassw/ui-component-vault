@@ -1,12 +1,11 @@
 import { useMemo, useState } from "react";
 import {
   ArrowLeft,
+  ArrowUpRight,
   Check,
   ClipboardCopy,
-  Component,
-  FileCode2,
-  FolderTree,
   LayoutGrid,
+  List,
   Search,
   X,
 } from "lucide-react";
@@ -52,6 +51,12 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Header + hero → sidebar filter kiri · grid produk 2/3/4 kolom · toolbar sort di atas grid · filter mobile di balik tombol",
 };
 
+const ACCENT = "#D9F24F";
+
+function indexOf(entry: RegistryEntry) {
+  return String(ENTRIES.indexOf(entry) + 1).padStart(2, "0");
+}
+
 async function copyText(text: string) {
   try {
     await navigator.clipboard.writeText(text);
@@ -84,21 +89,39 @@ function PaletteSwatches({
           }}
         />
       ))}
-      <span className="ml-1 font-mono text-[11px] text-gray-500">
-        {palette[0]}
-      </span>
+      <span className="ml-1 font-mono text-[11px] text-ink/50">{palette[0]}</span>
     </div>
+  );
+}
+
+function Label({ children }: { children: React.ReactNode }) {
+  return (
+    <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+      {children}
+    </p>
   );
 }
 
 export default function App() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Semua");
+  const [view, setView] = useState<"grid" | "index">("grid");
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
 
   const categories = useMemo(
     () => ["Semua", ...Array.from(new Set(ENTRIES.map((e) => e.category))).sort()],
+    [],
+  );
+
+  const categoryCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const e of ENTRIES) counts.set(e.category, (counts.get(e.category) ?? 0) + 1);
+    return counts;
+  }, []);
+
+  const lastAdded = useMemo(
+    () => ENTRIES.reduce((max, e) => (e.added > max ? e.added : max), ENTRIES[0]?.added ?? ""),
     [],
   );
 
@@ -114,6 +137,7 @@ export default function App() {
     });
   }, [query, category]);
 
+  const isFiltering = query.trim() !== "" || category !== "Semua";
   const selected = ENTRIES.find((e) => e.id === selectedId) ?? null;
   const SelectedPreview = selected ? PREVIEW[selected.id] : null;
 
@@ -122,97 +146,215 @@ export default function App() {
     window.setTimeout(() => setCopied((c) => (c === label ? null : c)), 1800);
   };
 
+  const resetFilters = () => {
+    setQuery("");
+    setCategory("Semua");
+  };
+
   return (
-    <div className="min-h-screen bg-white text-gray-900">
-      {/* Header */}
-      <header className="border-b border-gray-200">
-        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
-          <p className="text-xs font-semibold tracking-[0.18em] text-gray-500 uppercase">
-            Katalog komponen
+    <div className="min-h-screen bg-paper font-sans text-ink">
+      {/* Top bar */}
+      <header className="sticky top-0 z-40 border-b border-hairline bg-paper">
+        <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between gap-4 px-5 lg:px-10">
+          <a href="#" className="font-display text-lg font-black tracking-tight">
+            VAULT<sup className="text-[10px] font-bold">®</sup>
+          </a>
+          <nav
+            aria-label="Navigasi utama"
+            className="hidden items-center gap-6 md:flex"
+          >
+            <a
+              href="#katalog"
+              className="text-[11px] font-semibold tracking-[0.18em] uppercase hover:underline"
+            >
+              Katalog
+            </a>
+            <a
+              href="https://github.com/firnassw/ui-component-vault"
+              target="_blank"
+              rel="noreferrer"
+              className="text-[11px] font-semibold tracking-[0.18em] text-ink/60 uppercase hover:text-ink hover:underline"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href="https://ui-component-vault.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              className="text-[11px] font-semibold tracking-[0.18em] text-ink/60 uppercase hover:text-ink hover:underline"
+            >
+              Live ↗
+            </a>
+          </nav>
+          <p className="font-mono text-xs font-medium tabular-nums">
+            {String(ENTRIES.length).padStart(2, "0")} KOMPONEN
           </p>
-          <div className="mt-3 flex flex-wrap items-end justify-between gap-6">
-            <div>
-              <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-                UI Component Vault
-              </h1>
-              <p className="mt-2 max-w-xl text-base leading-relaxed text-gray-600">
-                Koleksi komponen React + TypeScript + Tailwind CSS hasil
-                bedah desain. Pilih kartu untuk melihat preview, spesifikasi,
-                dan menyalin kodenya.
-              </p>
-            </div>
-            <dl className="flex gap-8">
-              <div>
-                <dt className="flex items-center gap-1.5 text-xs font-medium tracking-wide text-gray-500 uppercase">
-                  <Component className="h-3.5 w-3.5" aria-hidden="true" />
-                  Komponen
-                </dt>
-                <dd className="mt-1 text-3xl font-semibold tabular-nums">
-                  {ENTRIES.length}
-                </dd>
-              </div>
-              <div>
-                <dt className="flex items-center gap-1.5 text-xs font-medium tracking-wide text-gray-500 uppercase">
-                  <FolderTree className="h-3.5 w-3.5" aria-hidden="true" />
-                  Kategori
-                </dt>
-                <dd className="mt-1 text-3xl font-semibold tabular-nums">
-                  {categories.length - 1}
-                </dd>
-              </div>
-            </dl>
-          </div>
         </div>
       </header>
 
-      <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-        {/* Search + filter */}
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-          <label className="relative block w-full max-w-md">
+      {/* Hero */}
+      <section className="mx-auto max-w-[1440px] px-5 pt-12 pb-10 sm:pt-16 lg:px-10">
+        <Label>Katalog Komponen — React · TypeScript · Tailwind</Label>
+        <h1 className="mt-5 font-display text-[clamp(3rem,9vw,7.5rem)] leading-[0.9] font-black tracking-tight uppercase">
+          UI Component
+          <br />
+          <span className="font-serif-accent font-normal normal-case italic">
+            Vault
+          </span>
+        </h1>
+        <p className="mt-6 max-w-[60ch] text-[15px] leading-relaxed text-ink/60">
+          Koleksi komponen React + TypeScript + Tailwind CSS hasil bedah
+          desain. Pilih kartu untuk melihat preview, spesifikasi, dan menyalin
+          kodenya.
+        </p>
+
+        {/* Scoreboard */}
+        <dl className="mt-12 grid grid-cols-2 gap-6 border-t border-hairline pt-6 md:grid-cols-4">
+          <div>
+            <dd className="font-display text-4xl font-extrabold tabular-nums">
+              {String(ENTRIES.length).padStart(2, "0")}
+            </dd>
+            <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+              Komponen
+            </dt>
+          </div>
+          <div>
+            <dd className="font-display text-4xl font-extrabold tabular-nums">
+              {String(categories.length - 1).padStart(2, "0")}
+            </dd>
+            <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+              Kategori
+            </dt>
+          </div>
+          <div>
+            <dd className="font-display text-4xl font-extrabold tabular-nums">
+              {lastAdded}
+            </dd>
+            <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+              Ditambahkan terakhir
+            </dt>
+          </div>
+          <div>
+            <dd className="font-display text-4xl font-extrabold tabular-nums">
+              100%
+            </dd>
+            <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+              Self-contained
+            </dt>
+          </div>
+        </dl>
+      </section>
+
+      {/* Toolbar */}
+      <div
+        id="katalog"
+        className="sticky top-14 z-30 border-y border-hairline bg-paper/95 backdrop-blur"
+      >
+        <div className="mx-auto flex max-w-[1440px] flex-col gap-4 px-5 py-4 lg:flex-row lg:items-center lg:justify-between lg:px-10">
+          <label className="flex min-w-[220px] flex-1 items-center gap-3 border-b border-ink/25 pb-2 focus-within:border-ink">
             <span className="sr-only">Cari komponen</span>
-            <Search
-              className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-gray-400"
-              aria-hidden="true"
-            />
+            <Search className="h-4 w-4 shrink-0 text-ink/40" aria-hidden="true" />
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Cari nama, kategori, atau path…"
-              className="w-full rounded-md border border-gray-300 bg-white py-2.5 pr-3 pl-9 text-sm outline-none placeholder:text-gray-400 focus:border-gray-900"
+              className="w-full bg-transparent text-[15px] outline-none placeholder:text-ink/40"
             />
-          </label>
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter kategori">
-            {categories.map((cat) => (
+            {query && (
               <button
-                key={cat}
                 type="button"
-                aria-pressed={category === cat}
-                onClick={() => setCategory(cat)}
-                className={`rounded-full border px-3.5 py-1.5 text-sm font-medium transition ${
-                  category === cat
-                    ? "border-gray-900 bg-gray-900 text-white"
-                    : "border-gray-300 bg-white text-gray-700 hover:border-gray-900"
-                }`}
+                aria-label="Bersihkan pencarian"
+                onClick={() => setQuery("")}
+                className="rounded-full p-1 hover:bg-ink/5"
               >
-                {cat}
+                <X className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
-            ))}
+            )}
+          </label>
+
+          <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter kategori">
+            {categories.map((cat) => {
+              const count =
+                cat === "Semua" ? ENTRIES.length : (categoryCounts.get(cat) ?? 0);
+              const active = category === cat;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => setCategory(cat)}
+                  className={`rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition duration-200 ${
+                    active
+                      ? "border-transparent font-bold"
+                      : "border-hairline bg-white text-ink/70 hover:border-ink"
+                  }`}
+                  style={active ? { backgroundColor: ACCENT } : undefined}
+                >
+                  {cat}{" "}
+                  <span className="font-mono text-[11px] tabular-nums opacity-70">
+                    {count}
+                  </span>
+                </button>
+              );
+            })}
+            {isFiltering && (
+              <button
+                type="button"
+                onClick={resetFilters}
+                className="inline-flex items-center gap-1 rounded-full border border-hairline bg-white px-3.5 py-1.5 text-[13px] font-medium hover:border-ink"
+              >
+                Reset <X className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
+            )}
+          </div>
+
+          <div
+            className="flex shrink-0 overflow-hidden rounded-full border border-hairline"
+            role="group"
+            aria-label="Tampilan katalog"
+          >
+            <button
+              type="button"
+              aria-pressed={view === "grid"}
+              aria-label="Tampilan grid"
+              onClick={() => setView("grid")}
+              className={`flex items-center gap-1.5 px-3.5 py-1.5 text-[13px] font-medium transition ${
+                view === "grid" ? "bg-ink text-white" : "bg-white text-ink/70 hover:text-ink"
+              }`}
+            >
+              <LayoutGrid className="h-4 w-4" aria-hidden="true" /> Grid
+            </button>
+            <button
+              type="button"
+              aria-pressed={view === "index"}
+              aria-label="Tampilan index"
+              onClick={() => setView("index")}
+              className={`flex items-center gap-1.5 border-l border-hairline px-3.5 py-1.5 text-[13px] font-medium transition ${
+                view === "index" ? "bg-ink text-white" : "bg-white text-ink/70 hover:text-ink"
+              }`}
+            >
+              <List className="h-4 w-4" aria-hidden="true" /> Index
+            </button>
           </div>
         </div>
+      </div>
 
-        <p className="mt-6 text-sm text-gray-500" aria-live="polite">
+      <main className="mx-auto max-w-[1440px] px-5 py-10 lg:px-10">
+        <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase" aria-live="polite">
           Menampilkan {filtered.length} dari {ENTRIES.length} komponen
-          {category !== "Semua" ? ` · kategori ${category}` : ""}
+          {category !== "Semua" ? ` · ${category}` : ""}
           {query.trim() ? ` · “${query.trim()}”` : ""}
         </p>
 
-        {/* Grid */}
+        {/* Empty state */}
         {filtered.length === 0 ? (
-          <div className="mt-6 rounded-lg border border-dashed border-gray-300 px-6 py-16 text-center">
-            <LayoutGrid className="mx-auto h-8 w-8 text-gray-300" aria-hidden="true" />
-            <h2 className="mt-4 text-lg font-semibold">Belum ada komponen yang cocok</h2>
-            <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-gray-600">
+          <div className="mt-8 rounded-lg border border-dashed border-hairline bg-white px-6 py-16 text-center">
+            <LayoutGrid className="mx-auto h-8 w-8 text-ink/20" aria-hidden="true" />
+            <h2 className="mt-4 font-display text-2xl font-bold tracking-tight">
+              Belum ada komponen yang cocok
+            </h2>
+            <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-ink/60">
               {ENTRIES.length === 0
                 ? "Registry masih kosong. Tambah komponen pertama dengan mengikuti cara di README.md."
                 : "Coba kata kunci lain atau pilih kategori “Semua”."}
@@ -220,18 +362,17 @@ export default function App() {
             {ENTRIES.length > 0 && (
               <button
                 type="button"
-                onClick={() => {
-                  setQuery("");
-                  setCategory("Semua");
-                }}
-                className="mt-6 rounded-md bg-gray-900 px-4 py-2 text-sm font-medium text-white"
+                onClick={resetFilters}
+                className="mt-6 rounded-full px-5 py-2.5 text-sm font-bold text-ink"
+                style={{ backgroundColor: ACCENT }}
               >
                 Reset pencarian
               </button>
             )}
           </div>
-        ) : (
-          <ul className="mt-6 grid gap-5 sm:grid-cols-2">
+        ) : view === "grid" ? (
+          /* Grid view */
+          <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {filtered.map((entry) => {
               const Preview = PREVIEW[entry.id];
               return (
@@ -239,38 +380,45 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setSelectedId(entry.id)}
-                    className="block w-full overflow-hidden rounded-lg border border-gray-200 bg-white text-left transition hover:border-gray-900 focus:outline-2 focus:outline-offset-2 focus:outline-gray-900"
+                    className="group block w-full overflow-hidden border border-hairline bg-white text-left transition duration-200 hover:border-ink focus:outline-2 focus:outline-offset-2 focus:outline-ink"
                   >
-                    <div className="pointer-events-none h-52 overflow-hidden border-b border-gray-200 bg-gray-50 select-none">
-                      {Preview ? (
-                        <Preview />
-                      ) : (
-                        <div className="flex h-full items-center justify-center text-sm text-gray-400">
-                          Preview belum terdaftar
-                        </div>
-                      )}
+                    <div className="relative aspect-[4/3] overflow-hidden border-b border-hairline bg-[#ECEAE4]">
+                      <div className="pointer-events-none h-full w-full transition-transform duration-200 select-none group-hover:scale-[1.03]">
+                        {Preview ? (
+                          <Preview />
+                        ) : (
+                          <div className="flex h-full items-center justify-center text-sm text-ink/40">
+                            Preview belum terdaftar
+                          </div>
+                        )}
+                      </div>
+                      <span className="absolute top-3 right-3 inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold opacity-0 transition duration-200 group-hover:opacity-100"
+                        style={{ backgroundColor: ACCENT }}
+                      >
+                        Buka <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                      </span>
                     </div>
                     <div className="p-5">
-                      <div className="flex items-start justify-between gap-3">
-                        <div>
-                          <h2 className="text-base font-semibold tracking-tight">
-                            {entry.name}
-                          </h2>
-                          <p className="mt-0.5 text-xs font-medium tracking-wide text-gray-500 uppercase">
-                            {entry.category} · Ditambahkan {entry.added}
-                          </p>
-                        </div>
-                        <FileCode2 className="h-4 w-4 shrink-0 text-gray-400" aria-hidden="true" />
+                      <div className="flex items-baseline gap-3">
+                        <span className="font-mono text-xs font-medium tabular-nums transition duration-200 group-hover:bg-[#D9F24F] group-hover:px-1">
+                          {indexOf(entry)}
+                        </span>
+                        <h2 className="font-display text-xl font-bold tracking-tight">
+                          {entry.name}
+                        </h2>
                       </div>
-                      <p className="mt-3 text-sm leading-relaxed text-gray-600">
+                      <p className="mt-1 pl-8 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                        {entry.category} · {entry.added}
+                      </p>
+                      <p className="mt-3 text-sm leading-relaxed text-ink/60">
                         {entry.description}
                       </p>
-                      <div className="mt-4 flex items-center justify-between gap-3 border-t border-gray-100 pt-4">
+                      <div className="mt-4 flex items-center justify-between gap-3 border-t border-hairline pt-4">
                         <PaletteSwatches
                           palette={entry.palette}
                           onCopied={(hex) => flashCopied(`Warna ${hex} disalin`)}
                         />
-                        <code className="truncate font-mono text-[11px] text-gray-500">
+                        <code className="truncate font-mono text-[11px] text-ink/50">
                           {entry.path}
                         </code>
                       </div>
@@ -280,40 +428,110 @@ export default function App() {
               );
             })}
           </ul>
+        ) : (
+          /* Index view */
+          <div className="mt-8 overflow-x-auto border border-hairline bg-white">
+            <table className="w-full min-w-[760px] text-left">
+              <thead>
+                <tr className="border-b border-hairline">
+                  <th scope="col" className="py-3 pr-4 pl-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">No.</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Nama</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Kategori</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Path</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Palet</th>
+                  <th scope="col" className="py-3 pr-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Ditambahkan</th>
+                </tr>
+              </thead>
+              <tbody>
+                {filtered.map((entry) => (
+                  <tr
+                    key={entry.id}
+                    tabIndex={0}
+                    onClick={() => setSelectedId(entry.id)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        setSelectedId(entry.id);
+                      }
+                    }}
+                    className="group cursor-pointer border-b border-hairline transition duration-200 last:border-b-0 hover:bg-[#EDECE7] focus:outline-2 focus:outline-ink"
+                  >
+                    <td className="py-4 pr-4 pl-5 font-mono text-xs tabular-nums">
+                      {indexOf(entry)}
+                    </td>
+                    <td className="py-4 pr-4 font-display text-base font-bold tracking-tight">
+                      <span className="group-hover:underline group-hover:decoration-[#D9F24F] group-hover:decoration-4 group-hover:underline-offset-4">
+                        {entry.name}
+                      </span>
+                    </td>
+                    <td className="py-4 pr-4 text-sm text-ink/70">{entry.category}</td>
+                    <td className="py-4 pr-4 font-mono text-xs text-ink/60">{entry.path}</td>
+                    <td className="py-4 pr-4">
+                      <span className="flex items-center gap-1">
+                        {entry.palette.map((hex) => (
+                          <span
+                            key={hex}
+                            title={hex}
+                            className="h-4 w-4 rounded-full border border-black/10"
+                            style={{ backgroundColor: hex }}
+                          />
+                        ))}
+                      </span>
+                    </td>
+                    <td className="py-4 pr-5 font-mono text-xs tabular-nums text-ink/60">
+                      {entry.added}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         )}
-
-        <p className="mt-10 border-t border-gray-200 pt-6 text-sm text-gray-500">
-          Cara menambah komponen baru: tambah file di{" "}
-          <code className="font-mono text-gray-900">components/&lt;kategori&gt;/</code>,
-          tambah satu entri di <code className="font-mono text-gray-900">registry.json</code> —
-          dashboard dan tabel README ikut ter-update otomatis. Lihat README.md
-          untuk langkah lengkapnya.
-        </p>
       </main>
+
+      {/* Footer */}
+      <footer className="border-t border-hairline">
+        <div className="mx-auto max-w-[1440px] px-5 py-8 lg:px-10">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-[11px] font-semibold tracking-[0.18em] uppercase">
+              UI Component Vault — Hasil Bedah Desain
+            </p>
+            <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+              React + TypeScript + Tailwind
+            </p>
+          </div>
+          <p className="mt-3 text-xs leading-relaxed text-ink/50">
+            Tambah komponen: tambah file di{" "}
+            <code className="font-mono text-ink">components/&lt;kategori&gt;/</code>{" "}
+            + satu entri di <code className="font-mono text-ink">registry.json</code> —
+            lihat README.md untuk langkah lengkapnya.
+          </p>
+        </div>
+      </footer>
 
       {/* Detail full-screen */}
       {selected && (
         <div
-          className="fixed inset-0 z-50 overflow-y-auto bg-white"
+          className="fixed inset-0 z-50 overflow-y-auto bg-paper"
           role="dialog"
           aria-modal="true"
           aria-label={`Detail ${selected.name}`}
         >
-          <div className="flex min-h-full w-full flex-col bg-white">
-            <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-gray-200 bg-white px-6 py-5">
+          <div className="flex min-h-full w-full flex-col bg-paper">
+            <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-hairline bg-paper px-5 py-5 lg:px-10">
               <div>
                 <button
                   type="button"
                   onClick={() => setSelectedId(null)}
-                  className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-600 hover:text-gray-900"
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-ink/60 hover:text-ink"
                 >
                   <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                   Kembali ke katalog
                 </button>
-                <p className="mt-2 text-xs font-medium tracking-wide text-gray-500 uppercase">
+                <p className="mt-2 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
                   {selected.category} · Ditambahkan {selected.added}
                 </p>
-                <h2 className="mt-1 text-2xl font-semibold tracking-tight">
+                <h2 className="mt-1 font-display text-2xl font-bold tracking-tight">
                   {selected.name}
                 </h2>
               </div>
@@ -321,29 +539,71 @@ export default function App() {
                 type="button"
                 aria-label="Tutup detail"
                 onClick={() => setSelectedId(null)}
-                className="rounded-md border border-gray-200 p-2 hover:border-gray-900"
+                className="rounded-md border border-hairline bg-white p-2 hover:border-ink"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
 
-            <div className="border-b border-gray-200">
+            {/* Scorecard */}
+            <dl className="grid grid-cols-2 gap-6 border-b border-hairline px-5 py-6 md:grid-cols-5 lg:px-10">
+              <div>
+                <dd className="font-display text-3xl font-extrabold tabular-nums">
+                  {indexOf(selected)}
+                </dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  No.
+                </dt>
+              </div>
+              <div>
+                <dd className="font-display text-3xl font-extrabold">{selected.category}</dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Kategori
+                </dt>
+              </div>
+              <div>
+                <dd className="font-display text-xl leading-9 font-extrabold break-words">
+                  {selected.font}
+                </dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Font
+                </dt>
+              </div>
+              <div>
+                <dd className="font-display text-3xl font-extrabold tabular-nums">
+                  {selected.palette.length} warna
+                </dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Palet
+                </dt>
+              </div>
+              <div>
+                <dd className="font-display text-3xl font-extrabold tabular-nums">
+                  {selected.added}
+                </dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Ditambahkan
+                </dt>
+              </div>
+            </dl>
+
+            <div className="border-b border-hairline">
               {SelectedPreview ? (
                 <SelectedPreview />
               ) : (
-                <p className="px-6 py-10 text-sm text-gray-500">
+                <p className="px-6 py-10 text-sm text-ink/50">
                   Preview belum terdaftar untuk komponen ini.
                 </p>
               )}
             </div>
 
-            <div className="mx-auto w-full max-w-3xl space-y-6 px-6 py-6">
-              <p className="text-sm leading-relaxed text-gray-700">
+            <div className="mx-auto w-full max-w-3xl space-y-6 px-5 py-8 lg:px-10">
+              <p className="text-[15px] leading-relaxed text-ink/70">
                 {selected.description}
               </p>
 
               <section>
-                <h3 className="text-xs font-semibold tracking-wide text-gray-500 uppercase">
+                <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
                   Palet warna
                 </h3>
                 <ul className="mt-3 space-y-2">
@@ -357,7 +617,7 @@ export default function App() {
                       <code className="font-mono">{hex}</code>
                       <button
                         type="button"
-                        className="text-gray-500 underline underline-offset-2 hover:text-gray-900"
+                        className="text-ink/50 underline underline-offset-2 hover:text-ink"
                         onClick={async () => {
                           if (await copyText(hex)) flashCopied(`Warna ${hex} disalin`);
                         }}
@@ -371,13 +631,13 @@ export default function App() {
 
               <dl className="grid gap-4 text-sm sm:grid-cols-2">
                 <div>
-                  <dt className="text-xs font-semibold tracking-wide text-gray-500 uppercase">
+                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
                     Font
                   </dt>
                   <dd className="mt-1">{selected.font}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs font-semibold tracking-wide text-gray-500 uppercase">
+                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
                     Struktur layout
                   </dt>
                   <dd className="mt-1 leading-relaxed">
@@ -385,7 +645,7 @@ export default function App() {
                   </dd>
                 </div>
                 <div className="sm:col-span-2">
-                  <dt className="text-xs font-semibold tracking-wide text-gray-500 uppercase">
+                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
                     Path file
                   </dt>
                   <dd className="mt-1 font-mono text-[13px]">{selected.path}</dd>
@@ -401,7 +661,8 @@ export default function App() {
                       flashCopied("Kode komponen disalin");
                   }}
                   disabled={!SOURCE[selected.id]}
-                  className="inline-flex items-center gap-2 rounded-md bg-gray-900 px-4 py-2.5 text-sm font-medium text-white disabled:opacity-40"
+                  className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink disabled:opacity-40"
+                  style={{ backgroundColor: ACCENT }}
                 >
                   <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
                   Salin kode
@@ -411,13 +672,13 @@ export default function App() {
                   onClick={async () => {
                     if (await copyText(selected.path)) flashCopied("Path disalin");
                   }}
-                  className="inline-flex items-center gap-2 rounded-md border border-gray-300 px-4 py-2.5 text-sm font-medium hover:border-gray-900"
+                  className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white px-5 py-2.5 text-sm font-medium hover:border-ink"
                 >
                   <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
                   Salin path
                 </button>
                 {copied && (
-                  <span className="inline-flex items-center gap-1.5 text-sm text-gray-700">
+                  <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
                     <Check className="h-4 w-4" aria-hidden="true" />
                     {copied}
                   </span>
