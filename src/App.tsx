@@ -185,7 +185,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "ecommerce-hero": 1024,
   "ecommerce-filter-sidebar": 480,
   "ecommerce-product-card": 480,
-  "ecommerce-sort-toolbar": 768,
+  "ecommerce-sort-toolbar": 480,
 };
 
 /**
