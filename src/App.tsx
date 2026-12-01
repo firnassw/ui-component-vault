@@ -93,6 +93,28 @@ const LAYOUT_BY_ID: Record<string, string> = {
 
 const ACCENT = "#D9F24F";
 
+/**
+ * Komponen "kecil" (bukan halaman penuh): preview detail-nya dibungkus
+ * wadah terpusat agar tidak meregang selebar dialog (~1880px) — kartu
+ * produk dan sidebar memang dirancang untuk lebar sempit.
+ * Hanya ecommerce-catalog yang dirender selebar layar penuh.
+ */
+const SMALL_DETAIL_IDS = new Set([
+  "hero-simple",
+  "navbar-simple",
+  "ecommerce-navbar",
+  "ecommerce-hero",
+  "ecommerce-filter-sidebar",
+  "ecommerce-product-card",
+  "ecommerce-sort-toolbar",
+]);
+
+/** Lebar wadah preview detail per komponen kecil (default max-w-5xl). */
+const DETAIL_PREVIEW_WIDTH: Record<string, string> = {
+  "ecommerce-product-card": "max-w-md",
+  "ecommerce-filter-sidebar": "max-w-md",
+};
+
 function indexOf(entry: RegistryEntry) {
   return String(ENTRIES.indexOf(entry) + 1).padStart(2, "0");
 }
@@ -143,20 +165,48 @@ function Label({ children }: { children: React.ReactNode }) {
 }
 
 const PREVIEW_DESIGN_WIDTH = 1280;
+/** Jarak aman di dalam bingkai: konten tidak pernah menyentuh tepi bingkai. */
+const FRAME_PAD = 12;
+
+/**
+ * Lebar desain per komponen untuk preview grid. Dulu semua komponen
+ * dirender pada lebar tetap 1280px, sehingga komponen pendek (navbar,
+ * toolbar) mengecil jadi strip ~16px dengan teks ~5px dan huruf
+ * pertama menempel di tepi bingkai (terlihat terpotong). Lebar desain
+ * yang lebih kecil memberi skala lebih besar untuk komponen kecil:
+ * bar horizontal di 768px, panel/kartu sempit di 480px, halaman
+ * penuh tetap di 1280px.
+ */
+const DESIGN_WIDTH_BY_ID: Record<string, number> = {
+  "hero-simple": 1024,
+  "navbar-simple": 768,
+  "ecommerce-catalog": 1280,
+  "ecommerce-navbar": 768,
+  "ecommerce-hero": 1024,
+  "ecommerce-filter-sidebar": 480,
+  "ecommerce-product-card": 480,
+  "ecommerce-sort-toolbar": 768,
+};
 
 /**
  * Bingkai preview kartu grid yang scale-to-fit dua dimensi: komponen
- * dirender pada lebar desain tetap (1280px) lalu diperkecil dengan
- * transform agar muat di bingkai 4:3 yang tingginya SERAGAM di semua
- * kartu — skala = min(lebar bingkai / 1280, tinggi bingkai / tinggi
- * konten) — dan konten dipusatkan secara vertikal di dalam bingkai.
- * Sisa ruang diisi latar bingkai (#ECEAE4), jadi komponen pendek
- * (mis. navbar) terbaca sebagai thumbnail di tengah, bukan strip
- * tipis, dan tidak ada teks yang terpotong di tengah huruf.
- * Preview kartu tetap non-interaktif (pointer-events-none); preview
- * full-screen di detail tidak memakai bingkai ini.
+ * dirender pada lebar desainnya lalu diperkecil dengan transform agar
+ * muat di bingkai 4:3 yang tingginya SERAGAM di semua kartu —
+ * skala = min(lebar tersedia / lebar desain, tinggi tersedia / tinggi
+ * konten) — dan konten dipusatkan di dalam bingkai dengan inset
+ * FRAME_PAD, jadi tidak ada teks yang terpotong di tepi bingkai.
+ * Offset dijepit >= FRAME_PAD agar konten tidak pernah bergeser ke
+ * luar bingkai. Preview kartu tetap non-interaktif
+ * (pointer-events-none); preview full-screen di detail tidak memakai
+ * bingkai ini.
  */
-function ScaledPreview({ children }: { children: React.ReactNode }) {
+function ScaledPreview({
+  children,
+  designWidth = PREVIEW_DESIGN_WIDTH,
+}: {
+  children: React.ReactNode;
+  designWidth?: number;
+}) {
   const frameRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const [frameSize, setFrameSize] = useState({ width: 0, height: 0 });
@@ -177,15 +227,16 @@ function ScaledPreview({ children }: { children: React.ReactNode }) {
     return () => observer.disconnect();
   }, []);
 
+  const availW = Math.max(0, frameSize.width - FRAME_PAD * 2);
+  const availH = Math.max(0, frameSize.height - FRAME_PAD * 2);
   const scale =
-    frameSize.width > 0 && frameSize.height > 0 && contentHeight > 0
-      ? Math.min(
-          frameSize.width / PREVIEW_DESIGN_WIDTH,
-          frameSize.height / contentHeight,
-        )
+    availW > 0 && availH > 0 && contentHeight > 0
+      ? Math.min(availW / designWidth, availH / contentHeight)
       : 0;
-  const offsetX = (frameSize.width - PREVIEW_DESIGN_WIDTH * scale) / 2;
-  const offsetY = (frameSize.height - contentHeight * scale) / 2;
+  const offsetX =
+    FRAME_PAD + Math.max(0, (availW - designWidth * scale) / 2);
+  const offsetY =
+    FRAME_PAD + Math.max(0, (availH - contentHeight * scale) / 2);
 
   return (
     <div
@@ -196,7 +247,7 @@ function ScaledPreview({ children }: { children: React.ReactNode }) {
         ref={contentRef}
         className="pointer-events-none absolute top-0 left-0 select-none"
         style={{
-          width: PREVIEW_DESIGN_WIDTH,
+          width: designWidth,
           transform: `translate(${offsetX}px, ${offsetY}px) scale(${scale})`,
           transformOrigin: "top left",
         }}
@@ -489,7 +540,12 @@ export default function App() {
                   >
                     <div className="relative overflow-hidden border-b border-hairline bg-[#ECEAE4]">
                       {Preview ? (
-                        <ScaledPreview>
+                        <ScaledPreview
+                          designWidth={
+                            DESIGN_WIDTH_BY_ID[entry.id] ??
+                            PREVIEW_DESIGN_WIDTH
+                          }
+                        >
                           <Preview />
                         </ScaledPreview>
                       ) : (
@@ -626,8 +682,8 @@ export default function App() {
           aria-label={`Detail ${selected.name}`}
         >
           <div className="flex min-h-full w-full flex-col bg-paper">
-            <div className="sticky top-0 z-20 flex items-start justify-between gap-4 border-b border-hairline bg-paper px-5 py-5 lg:px-10">
-              <div>
+            <div className="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-b border-hairline bg-paper px-5 py-4 lg:px-10">
+              <div className="min-w-0">
                 <button
                   type="button"
                   onClick={() => setSelectedId(null)}
@@ -636,21 +692,110 @@ export default function App() {
                   <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                   Kembali ke katalog
                 </button>
-                <p className="mt-2 text-[11px] font-semibold tracking-[0.18em] whitespace-nowrap text-ink/50 uppercase">
+                <div className="mt-2 flex flex-wrap items-center gap-2.5">
+                  <span
+                    className="rounded-full px-2.5 py-1 font-mono text-xs font-bold tabular-nums"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    {indexOf(selected)}
+                  </span>
+                  <h2 className="font-display text-xl font-bold tracking-tight sm:text-2xl">
+                    {selected.name}
+                  </h2>
+                </div>
+                <p className="mt-1.5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
                   {selected.category} · Ditambahkan {selected.added}
                 </p>
-                <h2 className="mt-1 font-display text-2xl font-bold tracking-tight">
-                  {selected.name}
-                </h2>
               </div>
-              <button
-                type="button"
-                aria-label="Tutup detail"
-                onClick={() => setSelectedId(null)}
-                className="rounded-md border border-hairline bg-white p-2 hover:border-ink"
-              >
-                <X className="h-4 w-4" aria-hidden="true" />
-              </button>
+              <div className="flex shrink-0 flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={async () => {
+                    const source = SOURCE[selected.id];
+                    if (source && (await copyText(source)))
+                      flashCopied("Kode komponen disalin");
+                  }}
+                  disabled={!SOURCE[selected.id]}
+                  className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold text-ink disabled:opacity-40"
+                  style={{ backgroundColor: ACCENT }}
+                >
+                  <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                  Salin Kode
+                </button>
+                {selected.aiPrompt && (
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      if (await copyText(selected.aiPrompt ?? ""))
+                        flashCopied("Prompt AI disalin");
+                    }}
+                    className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white px-4 py-2 text-sm font-medium hover:border-ink"
+                  >
+                    <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                    Salin Prompt AI
+                  </button>
+                )}
+                <button
+                  type="button"
+                  aria-label="Tutup detail"
+                  onClick={() => setSelectedId(null)}
+                  className="rounded-full border border-hairline bg-white p-2 hover:border-ink"
+                >
+                  <X className="h-4 w-4" aria-hidden="true" />
+                </button>
+                {copied && (
+                  <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
+                    <Check className="h-4 w-4" aria-hidden="true" />
+                    {copied}
+                  </span>
+                )}
+              </div>
+            </div>
+
+            {/* Cara pakai — 3 langkah */}
+            <div className="border-b border-hairline px-5 py-3 lg:px-10">
+              <ol className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[13px] text-ink/70">
+                <li className="flex items-center gap-2">
+                  <span
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    1
+                  </span>
+                  Salin kode
+                </li>
+                <li aria-hidden="true" className="text-ink/30">
+                  →
+                </li>
+                <li className="flex items-center gap-2">
+                  <span
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    2
+                  </span>
+                  Tempel ke{" "}
+                  <code className="font-mono text-[12px] text-ink">
+                    {selected.path}
+                  </code>{" "}
+                  di proyekmu
+                </li>
+                <li aria-hidden="true" className="text-ink/30">
+                  →
+                </li>
+                <li className="flex items-center gap-2">
+                  <span
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    3
+                  </span>
+                  Import &amp; pakai{" "}
+                  <span className="text-ink/50">
+                    (butuh React + Tailwind + lucide-react)
+                  </span>
+                </li>
+              </ol>
             </div>
 
             {/* Scorecard */}
@@ -697,7 +842,15 @@ export default function App() {
 
             <div className="border-b border-hairline">
               {SelectedPreview ? (
-                <SelectedPreview />
+                SMALL_DETAIL_IDS.has(selected.id) ? (
+                  <div
+                    className={`mx-auto w-full ${DETAIL_PREVIEW_WIDTH[selected.id] ?? "max-w-5xl"} px-5 py-8 lg:px-10`}
+                  >
+                    <SelectedPreview />
+                  </div>
+                ) : (
+                  <SelectedPreview />
+                )
               ) : (
                 <p className="px-6 py-10 text-sm text-ink/50">
                   Preview belum terdaftar untuk komponen ini.
