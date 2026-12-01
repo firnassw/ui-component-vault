@@ -65,3 +65,9 @@
   Bagian kontak dengan form pembangun kalimat: pengunjung mengisi nama, perusahaan, jenis proyek, budget, dan tanggal target dalam satu kalimat mengalir, lalu tombolnya membuka draft email yang sudah terisi lewat mailto — tanpa data tersimpan di server.
 - Portfolio About (Portfolio) — components/portfolio/portfolio-about.tsx
   Bagian tentang diri: label mono, judul besar 'About me.', chip tag fokus, dua paragraf perkenalan dan cerita, lalu lima kartu keyakinan bernomor dalam grid responsif di atas latar kertas hangat.
+- Agats Hero (Hero) — components/agats/agats-hero.tsx
+  Hero agensi kreatif hijau pekat dengan headline raksasa, kata berputar, menu overlay, dan blob pink LET'S BOND.
+- Agats Services Accordion (Accordion) — components/agats/agats-services-accordion.tsx
+  Akordion layanan dengan judul raksasa, ikon Plus berputar, deskripsi, dan grid item 3 kolom.
+- Agats Featured Work (Portfolio) — components/agats/agats-featured-work.tsx
+  Daftar klien raksasa yang bisa diperluas dengan blok visual placeholder dan pernyataan penutup berspiral.

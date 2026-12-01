@@ -12,6 +12,11 @@
   --color-lime: #d9f24f;
 }
 
+/* Display font untuk komponen Agats (Anton, condensed, kapital). */
+.font-agats-display {
+  font-family: "Anton", "Archivo", system-ui, sans-serif;
+}
+
 html {
   scroll-behavior: smooth;
   /* Jarak aman agar konten tidak parkir setengah-terpotong di bawah bar sticky. */

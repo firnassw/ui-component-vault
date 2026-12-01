@@ -302,5 +302,53 @@
       "#E8E3D6"
     ],
     "path": "components/portfolio/portfolio-about.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React + TypeScript hero for a creative and motion agency with Tailwind CSS and lucide-react icons, no external images. Deep green background (#0F7A55), cream text (#F3F0EA), min-height 560px mobile and 640px desktop, generous padding. At the top place a transparent navbar: a spiral SVG mark beside a bold lowercase wordmark on the left, and a round cream Plus button on the right that opens a full overlay menu (About, Work, Blog, Contact) with an X to close. Below, add a small two-line label, then a giant three-line uppercase Anton headline with tight leading: a fixed first line, a middle word rotating every 2.2 seconds with a fade via useState and useEffect, and a final line with a large pink asterisk (#FF9EC4). Anchor a round pink blob to the bottom-right corner, partly cut off, reading LET'S BOND. Finish with a WATCH THE REEL row: a round outlined Play button beside small uppercase tracking-wide text. Expose props for brand, rotating words, and interval in milliseconds; use clamp for responsive display type.",
+    "category": "Hero",
+    "description": "Hero agensi kreatif hijau pekat dengan headline raksasa, kata berputar, menu overlay, dan blob pink LET'S BOND.",
+    "font": "Anton / Archivo",
+    "id": "agats-hero",
+    "name": "Agats Hero",
+    "palette": [
+      "#0F7A55",
+      "#F3F0EA",
+      "#FF9EC4",
+      "#1D2B25"
+    ],
+    "path": "components/agats/agats-hero.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React + TypeScript services accordion section using Tailwind CSS and lucide-react icons, with no external images. Cream background (#F3F0EA), dark green text (#1D2B25), generous vertical padding. At the top place a small uppercase tracking-wide label reading SERVICES. Below, render three service rows separated by thin hairline dividers. Each row is a full-width button with a huge uppercase Anton title using fluid clamp sizing, plus a Plus icon on the right rotating 45 degrees when open. Only one row opens at a time, managed with useState, with the first row open by default. An open row reveals a description paragraph in muted dark green, then a grid of items: one column on mobile, three from sm, each with a thin top divider and medium small text. Default data covers Performance & Growth with its real description and seven items, plus Creative Solutions and Digital Presence as clearly generic placeholders. Expose a services prop as an array of title, description, and items.",
+    "category": "Accordion",
+    "description": "Akordion layanan dengan judul raksasa, ikon Plus berputar, deskripsi, dan grid item 3 kolom.",
+    "font": "Anton / Archivo",
+    "id": "agats-services-accordion",
+    "name": "Agats Services Accordion",
+    "palette": [
+      "#F3F0EA",
+      "#1D2B25",
+      "#0F7A55",
+      "#9AA59F"
+    ],
+    "path": "components/agats/agats-services-accordion.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a self-contained React + TypeScript featured work section for a creative agency with Tailwind CSS and lucide-react icons, no external images. Cream background (#F3F0EA), generous padding, and a small uppercase tracking-wide label reading FEATURED WORK. Below, three client rows separated by thin hairline dividers. Each row is a full-width button with a huge uppercase Anton client name using fluid clamp sizing; inactive rows use muted sage (#9AA59F), turning dark green (#1D2B25) on hover or active, with a ChevronDown icon rotating 180 degrees when open. Only one row expands at a time via useState, first row expanded by default. An expanded row reveals a two-column desktop layout, stacked on mobile: an aspect-video placeholder in deep green (#0F7A55) with spiral and asterisk motifs and a caption to replace it with a project image, plus a tag label and description. Below the list, a large uppercase Anton statement, WHEN THE CONNECTION IS REAL, IT SHOWS, with the O in CONNECTION replaced by a small inline green spiral SVG. Expose a clients prop: name, tag, and description, with placeholder defaults.",
+    "category": "Portfolio",
+    "description": "Daftar klien raksasa yang bisa diperluas dengan blok visual placeholder dan pernyataan penutup berspiral.",
+    "font": "Anton / Archivo",
+    "id": "agats-featured-work",
+    "name": "Agats Featured Work",
+    "palette": [
+      "#F3F0EA",
+      "#1D2B25",
+      "#0F7A55",
+      "#9AA59F"
+    ],
+    "path": "components/agats/agats-featured-work.tsx"
   }
 ]

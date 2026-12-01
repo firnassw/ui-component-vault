@@ -37,6 +37,12 @@ import PortfolioOutro from "../components/portfolio/portfolio-outro";
 import PortfolioFooter from "../components/portfolio/portfolio-footer";
 import PortfolioContactForm from "../components/portfolio/portfolio-contact-form";
 import PortfolioAbout from "../components/portfolio/portfolio-about";
+import AgatsHero from "../components/agats/agats-hero";
+import AgatsServicesAccordion from "../components/agats/agats-services-accordion";
+import AgatsFeaturedWork from "../components/agats/agats-featured-work";
+import agatsHeroSource from "../components/agats/agats-hero.tsx?raw";
+import agatsServicesAccordionSource from "../components/agats/agats-services-accordion.tsx?raw";
+import agatsFeaturedWorkSource from "../components/agats/agats-featured-work.tsx?raw";
 import portfolioNavbarSource from "../components/portfolio/portfolio-navbar.tsx?raw";
 import portfolioHeroSource from "../components/portfolio/portfolio-hero.tsx?raw";
 import portfolioIntroSource from "../components/portfolio/portfolio-intro.tsx?raw";
@@ -92,6 +98,9 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "portfolio-footer": PortfolioFooter,
   "portfolio-contact-form": PortfolioContactForm,
   "portfolio-about": PortfolioAbout,
+  "agats-hero": AgatsHero,
+  "agats-services-accordion": AgatsServicesAccordion,
+  "agats-featured-work": AgatsFeaturedWork,
 };
 
 const SOURCE: Record<string, string> = {
@@ -114,6 +123,9 @@ const SOURCE: Record<string, string> = {
   "portfolio-footer": portfolioFooterSource,
   "portfolio-contact-form": portfolioContactFormSource,
   "portfolio-about": portfolioAboutSource,
+  "agats-hero": agatsHeroSource,
+  "agats-services-accordion": agatsServicesAccordionSource,
+  "agats-featured-work": agatsFeaturedWorkSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -155,6 +167,12 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Dua kolom: info kontak kiri · form pembangun kalimat mailto kanan",
   "portfolio-about":
     "Judul About me. · chip tag · 2 paragraf · 5 kartu keyakinan bernomor",
+  "agats-hero":
+    "Hero hijau full-bleed · navbar + menu overlay · headline 3 baris dengan kata berputar · blob pink LET'S BOND · baris Watch the reel",
+  "agats-services-accordion":
+    "Label SERVICES · 3 baris akordion single-open · Plus berputar 45° · deskripsi + grid item 3 kolom",
+  "agats-featured-work":
+    "Label FEATURED WORK · 3 baris klien raksasa · baris terbuka: blok visual placeholder + deskripsi · pernyataan penutup berspiral",
 };
 
 const ACCENT = "#D9F24F";
@@ -191,6 +209,9 @@ const SMALL_DETAIL_IDS = new Set([
   "portfolio-footer",
   "portfolio-contact-form",
   "portfolio-about",
+  "agats-hero",
+  "agats-services-accordion",
+  "agats-featured-work",
 ]);
 
 /** Lebar wadah preview detail per komponen kecil (default max-w-5xl). */
@@ -281,6 +302,9 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "portfolio-footer": 1024,
   "portfolio-contact-form": 1024,
   "portfolio-about": 1024,
+  "agats-hero": 1024,
+  "agats-services-accordion": 1024,
+  "agats-featured-work": 1024,
 };
 
 /**

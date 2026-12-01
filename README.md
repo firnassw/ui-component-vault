@@ -73,6 +73,9 @@ ui-component-vault/
 | Portfolio Footer | Portfolio | `components/portfolio/portfolio-footer.tsx` | `#121212`, `#F3F0E7`, `#FF5B2E`, `#8D897E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
 | Portfolio Contact Form | Portfolio | `components/portfolio/portfolio-contact-form.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#FF5B2E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
 | Portfolio About | Portfolio | `components/portfolio/portfolio-about.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#E8E3D6` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Agats Hero | Hero | `components/agats/agats-hero.tsx` | `#0F7A55`, `#F3F0EA`, `#FF9EC4`, `#1D2B25` | Anton / Archivo | 2026-12-01 |
+| Agats Services Accordion | Accordion | `components/agats/agats-services-accordion.tsx` | `#F3F0EA`, `#1D2B25`, `#0F7A55`, `#9AA59F` | Anton / Archivo | 2026-12-01 |
+| Agats Featured Work | Portfolio | `components/agats/agats-featured-work.tsx` | `#F3F0EA`, `#1D2B25`, `#0F7A55`, `#9AA59F` | Anton / Archivo | 2026-12-01 |
 
 > Tabel ini mencerminkan `registry.json`. Saat menambah komponen, perbarui
 > tabel ini dengan satu baris yang sama dengan entri registry-nya.
