@@ -145,17 +145,21 @@ function Label({ children }: { children: React.ReactNode }) {
 const PREVIEW_DESIGN_WIDTH = 1280;
 
 /**
- * Bingkai preview kartu grid yang scale-to-fit: komponen dirender pada
- * lebar desain tetap (1280px) lalu diperkecil dengan transform agar muat
- * di kartu pada semua breakpoint. Tinggi bingkai mengikuti tinggi konten
- * yang sudah diskalakan, jadi tidak ada teks yang terpotong di tengah huruf.
+ * Bingkai preview kartu grid yang scale-to-fit dua dimensi: komponen
+ * dirender pada lebar desain tetap (1280px) lalu diperkecil dengan
+ * transform agar muat di bingkai 4:3 yang tingginya SERAGAM di semua
+ * kartu — skala = min(lebar bingkai / 1280, tinggi bingkai / tinggi
+ * konten) — dan konten dipusatkan secara vertikal di dalam bingkai.
+ * Sisa ruang diisi latar bingkai (#ECEAE4), jadi komponen pendek
+ * (mis. navbar) terbaca sebagai thumbnail di tengah, bukan strip
+ * tipis, dan tidak ada teks yang terpotong di tengah huruf.
  * Preview kartu tetap non-interaktif (pointer-events-none); preview
  * full-screen di detail tidak memakai bingkai ini.
  */
 function ScaledPreview({ children }: { children: React.ReactNode }) {
   const frameRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
-  const [frameWidth, setFrameWidth] = useState(0);
+  const [frameSize, setFrameSize] = useState({ width: 0, height: 0 });
   const [contentHeight, setContentHeight] = useState(0);
 
   useEffect(() => {
@@ -163,7 +167,7 @@ function ScaledPreview({ children }: { children: React.ReactNode }) {
     const content = contentRef.current;
     if (!frame || !content) return;
     const update = () => {
-      setFrameWidth(frame.clientWidth);
+      setFrameSize({ width: frame.clientWidth, height: frame.clientHeight });
       setContentHeight(content.offsetHeight);
     };
     update();
@@ -173,23 +177,27 @@ function ScaledPreview({ children }: { children: React.ReactNode }) {
     return () => observer.disconnect();
   }, []);
 
-  const scale = frameWidth > 0 ? frameWidth / PREVIEW_DESIGN_WIDTH : 0;
+  const scale =
+    frameSize.width > 0 && frameSize.height > 0 && contentHeight > 0
+      ? Math.min(
+          frameSize.width / PREVIEW_DESIGN_WIDTH,
+          frameSize.height / contentHeight,
+        )
+      : 0;
+  const offsetX = (frameSize.width - PREVIEW_DESIGN_WIDTH * scale) / 2;
+  const offsetY = (frameSize.height - contentHeight * scale) / 2;
 
   return (
     <div
       ref={frameRef}
-      className="relative w-full overflow-hidden"
-      style={{
-        height:
-          contentHeight > 0 && scale > 0 ? contentHeight * scale : undefined,
-      }}
+      className="relative aspect-[4/3] w-full overflow-hidden bg-[#ECEAE4]"
     >
       <div
         ref={contentRef}
         className="pointer-events-none absolute top-0 left-0 select-none"
         style={{
           width: PREVIEW_DESIGN_WIDTH,
-          transform: `scale(${scale})`,
+          transform: `translate(${offsetX}px, ${offsetY}px) scale(${scale})`,
           transformOrigin: "top left",
         }}
       >
@@ -477,7 +485,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setSelectedId(entry.id)}
-                    className="group block w-full overflow-hidden border border-hairline bg-white text-left transition duration-200 hover:border-ink focus:outline-2 focus:outline-offset-2 focus:outline-ink"
+                    className="group flex h-full w-full flex-col overflow-hidden border border-hairline bg-white text-left transition duration-200 hover:border-ink focus:outline-2 focus:outline-offset-2 focus:outline-ink"
                   >
                     <div className="relative overflow-hidden border-b border-hairline bg-[#ECEAE4]">
                       {Preview ? (
@@ -495,7 +503,7 @@ export default function App() {
                         Buka <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                       </span>
                     </div>
-                    <div className="p-5">
+                    <div className="flex flex-1 flex-col p-5">
                       <div className="flex items-baseline gap-3">
                         <span className="font-mono text-xs font-medium tabular-nums transition duration-200 group-hover:bg-[#D9F24F] group-hover:px-1">
                           {indexOf(entry)}
@@ -504,10 +512,10 @@ export default function App() {
                           {entry.name}
                         </h2>
                       </div>
-                      <p className="mt-1 pl-8 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                      <p className="mt-1 pl-8 text-[11px] font-semibold tracking-[0.18em] whitespace-nowrap text-ink/50 uppercase">
                         {entry.category} · {entry.added}
                       </p>
-                      <p className="mt-3 text-sm leading-relaxed text-ink/60">
+                      <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/60">
                         {entry.description}
                       </p>
                       <div className="mt-4 flex items-center justify-between gap-3 border-t border-hairline pt-4">
@@ -515,8 +523,11 @@ export default function App() {
                           palette={entry.palette}
                           onCopied={(hex) => flashCopied(`Warna ${hex} disalin`)}
                         />
-                        <code className="min-w-0 font-mono text-[11px] break-all text-ink/50">
-                          {entry.path}
+                        <code
+                          title={entry.path}
+                          className="min-w-0 font-mono text-[11px] text-ink/50"
+                        >
+                          {entry.path.split("/").pop()}
                         </code>
                       </div>
                     </div>
@@ -615,7 +626,7 @@ export default function App() {
           aria-label={`Detail ${selected.name}`}
         >
           <div className="flex min-h-full w-full flex-col bg-paper">
-            <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-hairline bg-paper px-5 py-5 lg:px-10">
+            <div className="sticky top-0 z-20 flex items-start justify-between gap-4 border-b border-hairline bg-paper px-5 py-5 lg:px-10">
               <div>
                 <button
                   type="button"
@@ -625,7 +636,7 @@ export default function App() {
                   <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                   Kembali ke katalog
                 </button>
-                <p className="mt-2 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                <p className="mt-2 text-[11px] font-semibold tracking-[0.18em] whitespace-nowrap text-ink/50 uppercase">
                   {selected.category} · Ditambahkan {selected.added}
                 </p>
                 <h2 className="mt-1 font-display text-2xl font-bold tracking-tight">
@@ -708,9 +719,9 @@ export default function App() {
                     Tempel ke v0 / ChatGPT / Claude / Cursor untuk membuat
                     ulang komponen ini.
                   </p>
-                  <pre className="mt-3 max-h-64 overflow-auto rounded-lg border border-hairline bg-white p-4 font-mono text-xs leading-relaxed whitespace-pre-wrap text-ink/80">
-                    {selected.aiPrompt}
-                  </pre>
+                  <div className="mt-3 max-h-72 overflow-x-auto overflow-y-auto rounded-lg border border-hairline bg-white px-5 py-5 font-mono text-xs leading-[1.75] break-words whitespace-pre-wrap text-ink/80">
+                    {selected.aiPrompt?.trim()}
+                  </div>
                   <button
                     type="button"
                     onClick={async () => {
