@@ -40,22 +40,32 @@ export default function AgatsHero({
   intervalMs = 2200,
 }: AgatsHeroProps) {
   const [index, setIndex] = useState(0);
-  const [visible, setVisible] = useState(true);
+  // Kata sebelumnya dipertahankan menumpuk di bawah kata baru selama
+  // crossfade, supaya headline tidak pernah kosong sesaat (sebelumnya
+  // kata lama di-fade-out dulu, lalu kata baru masuk — ada jeda kosong).
+  const [prevWord, setPrevWord] = useState<string | null>(null);
+  const [fadeIn, setFadeIn] = useState(true);
   const [menuOpen, setMenuOpen] = useState(false);
-  const fadeTimer = useRef<number | null>(null);
+  const indexRef = useRef(0);
+  const timers = useRef<number[]>([]);
 
   useEffect(() => {
     if (words.length <= 1) return;
     const timer = window.setInterval(() => {
-      setVisible(false);
-      fadeTimer.current = window.setTimeout(() => {
-        setIndex((i) => (i + 1) % words.length);
-        setVisible(true);
-      }, 250);
+      const next = (indexRef.current + 1) % words.length;
+      setPrevWord(words[indexRef.current]);
+      indexRef.current = next;
+      setIndex(next);
+      setFadeIn(false);
+      timers.current.push(
+        window.setTimeout(() => setFadeIn(true), 30),
+        window.setTimeout(() => setPrevWord(null), 550),
+      );
     }, intervalMs);
     return () => {
       window.clearInterval(timer);
-      if (fadeTimer.current !== null) window.clearTimeout(fadeTimer.current);
+      timers.current.forEach((t) => window.clearTimeout(t));
+      timers.current = [];
     };
   }, [words, intervalMs]);
 
@@ -89,11 +99,21 @@ export default function AgatsHero({
         </p>
         <h1 className="font-agats-display mt-6 text-[clamp(3.5rem,11vw,8rem)] leading-[0.9] tracking-wide uppercase">
           <span className="block">Your</span>
-          <span
-            className="block transition-opacity duration-300"
-            style={{ opacity: visible ? 1 : 0 }}
-          >
-            {words[index] ?? ""}
+          <span className="relative block">
+            {prevWord !== null && (
+              <span
+                aria-hidden="true"
+                className="absolute inset-0 block"
+              >
+                {prevWord}
+              </span>
+            )}
+            <span
+              className="relative block transition-opacity duration-500"
+              style={{ opacity: fadeIn ? 1 : 0 }}
+            >
+              {words[index] ?? ""}
+            </span>
           </span>
           <span className="block">
             Agency{" "}

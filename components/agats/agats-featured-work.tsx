@@ -126,8 +126,13 @@ export default function AgatsFeaturedWork({
         })}
       </div>
 
-      {/* Pernyataan penutup — huruf O pada CONNECTION diganti spiral */}
-      <p className="font-agats-display mt-16 text-[clamp(1.75rem,5vw,3.75rem)] leading-[1.05] tracking-wide uppercase sm:mt-24">
+      {/* Pernyataan penutup — huruf O pada CONNECTION diganti spiral.
+          aria-label menjaga kalimat tetap benar bagi pembaca layar dan
+          salin-tempel (tanpa itu terbaca "CNNECTION"). */}
+      <p
+        aria-label="When the connection is real, it shows"
+        className="font-agats-display mt-16 text-[clamp(1.75rem,5vw,3.75rem)] leading-[1.05] tracking-wide uppercase sm:mt-24"
+      >
         When the c
         <SpiralMark className="inline-block h-[0.82em] w-[0.82em] align-[-0.08em] text-[#0F7A55]" />
         nnection is real, it shows
