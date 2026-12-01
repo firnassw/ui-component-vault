@@ -1,0 +1,73 @@
+# UI Component Vault
+
+Katalog komponen React + TypeScript + Tailwind CSS hasil bedah desain
+(hero, bento grid, navbar, pricing, footer, dan lainnya). Setiap komponen
+adalah satu file yang mandiri (`self-contained`), responsif, memakai ikon
+`lucide-react`, dan memakai teks/data placeholder bersih — tanpa aset
+privat situs aslinya.
+
+Dashboard katalog di `src/App.tsx` membaca satu sumber data tunggal:
+`registry.json` di root proyek. Tambah komponen baru, dashboard dan
+tabel di bawah ikut ter-update otomatis.
+
+## Cara menjalankan
+
+```bash
+npm install
+npm run dev     # dev server di http://localhost:5173
+npm run build   # build produksi ke dist/
+```
+
+Kebutuhan: Node.js 20+ dan npm.
+
+## Struktur folder
+
+```text
+ui-component-vault/
+├── registry.json            # Single source of truth: daftar semua komponen
+├── index.html
+├── src/
+│   ├── App.tsx              # Dashboard katalog (search, filter, grid, detail)
+│   ├── main.tsx
+│   └── index.css            # Tailwind CSS v4
+├── components/
+│   ├── hero/
+│   │   └── hero-simple.tsx
+│   └── navbar/
+│       └── navbar-simple.tsx
+├── public/
+└── README.md
+```
+
+## Daftar komponen
+
+| Nama | Kategori | Path | Palet | Font | Ditambahkan |
+| --- | --- | --- | --- | --- | --- |
+| Hero Simple | Hero | `components/hero/hero-simple.tsx` | `#111827`, `#ffffff`, `#4b5563`, `#2563eb` | Inter / system-ui | 2026-12-01 |
+| Navbar Simple | Navbar | `components/navbar/navbar-simple.tsx` | `#111827`, `#ffffff`, `#6b7280`, `#2563eb` | Inter / system-ui | 2026-12-01 |
+
+> Tabel ini mencerminkan `registry.json`. Saat menambah komponen, perbarui
+> tabel ini dengan satu baris yang sama dengan entri registry-nya.
+
+## Cara menambah komponen baru (3 langkah)
+
+1. **Tambah file komponen** di `components/<kategori>/<nama-komponen>.tsx`
+   — satu file React + TypeScript + Tailwind, mandiri, responsif,
+   ikon `lucide-react`, teks/data placeholder bersih.
+2. **Tambah satu entri di `registry.json`** dengan field yang sama seperti
+   contoh yang ada:
+   `id`, `name`, `category`, `description`, `path`, `palette` (array hex),
+   `font`, `added` (format `YYYY-MM-DD`).
+   Jika komponennya ingin tampil sebagai preview live di dashboard,
+   daftarkan juga di peta preview dan sumber kode di `src/App.tsx`
+   (bagian `PREVIEW` dan `SOURCE`).
+3. **Tambah satu baris di tabel di atas** dan jalankan `npm run build`
+   untuk memastikan tidak ada error kompilasi. Dashboard (search, filter
+   kategori, statistik, dan panel detail) ikut ter-update otomatis dari
+   `registry.json` — tidak perlu mengedit layout dashboard.
+
+## Catatan desain
+
+Gaya dashboard mengikuti selera minimalis, modern, dan editorial:
+hierarki jelas, tipografi rapi, spacing konsisten, palet restrained,
+tanpa gradien, glow, atau dekorasi berlebihan.
