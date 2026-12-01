@@ -1,143 +1,154 @@
+<div align="center">
+
+<img src="brand/vault-symbol-color.svg" alt="UI Component Vault logo" width="72" />
+
 # UI Component Vault
 
-Katalog komponen React + TypeScript + Tailwind CSS hasil bedah desain
-(hero, bento grid, navbar, pricing, footer, dan lainnya). Setiap komponen
-adalah satu file yang mandiri (`self-contained`), responsif, memakai ikon
-`lucide-react`, dan memakai teks/data placeholder bersih — tanpa aset
-privat situs aslinya.
+**A living catalog of production-ready React components — dissected from real designs, rebuilt as clean single files, ready to drop into any project.**
 
-Dashboard katalog di `src/App.tsx` membaca satu sumber data tunggal:
-`registry.json` di root proyek. Tambah komponen baru, dashboard dan
-tabel di bawah ikut ter-update otomatis.
+[🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-## Cara menjalankan
+![Components](https://img.shields.io/badge/components-22-111110)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
+![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
+
+</div>
+
+---
+
+## What is this?
+
+Most component libraries start from a blank page. This one starts from designs that already exist in the wild — a Dribbble shot, an agency site, a portfolio section — and rebuilds the best parts as **self-contained React + TypeScript + Tailwind components**: one file per component, responsive, with `lucide-react` icons and clean placeholder content. No private assets, no copied code.
+
+Each component ships with its design tokens (palette, typography), a live preview, and an **AI prompt** that can recreate it in v0, ChatGPT, Claude, or Cursor.
+
+## Features
+
+- **Live previews** — every component renders in the dashboard at its design width, with grid and index views
+- **Full-screen detail** — scorecard, palette, fonts, file path, and one-click **Copy code** / **Copy AI prompt**
+- **Search & filter** — by name, category, or path
+- **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
+- **Zero setup to reuse** — copy one file, paste it into your project, import it
+
+## Quick start
 
 ```bash
 npm install
-npm run dev     # dev server di http://localhost:5173
-npm run build   # build produksi ke dist/
+npm run dev      # dev server at http://localhost:5173
+npm run build    # production build to dist/
+npm run preview  # preview the production build
 ```
 
-Kebutuhan: Node.js 20+ dan npm.
+Requires Node.js 20+ and npm.
 
-## Struktur folder
+## Catalog
+
+22 components across 5 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+
+| Component | Category | Description | Path |
+| --- | --- | --- | --- |
+| Hero Simple | Hero | Single-column hero with headline, subheadline, two CTAs and a short proof row. | `components/hero/hero-simple.tsx` |
+| Navbar Simple | Navbar | Responsive navbar with logo, nav links, CTA and mobile menu. | `components/navbar/navbar-simple.tsx` |
+| Ecommerce Catalog | Catalog | Body-care catalog with format / scent / price / stock filters, sorting and product cards. | `components/catalog/ecommerce-catalog.tsx` |
+| Ecommerce Navbar | Catalog | Store navbar with centered pill nav, active state and bag button. | `components/catalog/ecommerce-navbar.tsx` |
+| Ecommerce Hero | Catalog | Catalog hero with breadcrumb, giant title, subheading and featured product card. | `components/catalog/ecommerce-hero.tsx` |
+| Ecommerce Filter Sidebar | Catalog | Filter sidebar with counted Format / Scent chips and a price meter. | `components/catalog/ecommerce-filter-sidebar.tsx` |
+| Ecommerce Product Card | Catalog | Single product card with image area, name, attributes, price and add-to-bag. | `components/catalog/ecommerce-product-card.tsx` |
+| Ecommerce Sort Toolbar | Catalog | Sorting toolbar with product count and Featured / price / name sort. | `components/catalog/ecommerce-sort-toolbar.tsx` |
+| Portfolio Navbar | Portfolio | Sticky portfolio navbar with lowercase wordmark and hover-underlined links. | `components/portfolio/portfolio-navbar.tsx` |
+| Portfolio Hero | Portfolio | Full-viewport hero with a giant two-line blue name and mono kicker. | `components/portfolio/portfolio-hero.tsx` |
+| Portfolio Intro | Portfolio | About intro with numbered eyebrow, two-tone display paragraph and meta. | `components/portfolio/portfolio-intro.tsx` |
+| Portfolio Featured | Portfolio | Featured-projects section with big title and three project cards. | `components/portfolio/portfolio-featured.tsx` |
+| Portfolio Work Grid | Portfolio | Editorial project list with hairline-separated rows. | `components/portfolio/portfolio-work-grid.tsx` |
+| Portfolio Project Detail | Portfolio | Single case-study page with back link, big title and meta row. | `components/portfolio/portfolio-project-detail.tsx` |
+| Portfolio Process | Portfolio | "The process" section with five numbered steps. | `components/portfolio/portfolio-process.tsx` |
+| Portfolio Outro | Portfolio | "Let's talk" closing with repeating marquee and big circular CTA. | `components/portfolio/portfolio-outro.tsx` |
+| Portfolio Footer | Portfolio | Dark footer with giant email, back-to-top link and socials. | `components/portfolio/portfolio-footer.tsx` |
+| Portfolio Contact Form | Portfolio | Sentence-builder contact form. | `components/portfolio/portfolio-contact-form.tsx` |
+| Portfolio About | Portfolio | About section with mono label, big "About me." title, focus chips and two paragraphs. | `components/portfolio/portfolio-about.tsx` |
+| Agats Hero | Hero | Bold green agency hero with giant headline, rotating word and overlay menu. | `components/agats/agats-hero.tsx` |
+| Agats Services Accordion | Accordion | Services accordion with giant titles, rotating Plus icon and item grid. | `components/agats/agats-services-accordion.tsx` |
+| Agats Featured Work | Portfolio | Expandable giant client list with placeholder visuals and a spiral statement. | `components/agats/agats-featured-work.tsx` |
+
+## Use a component
+
+Three steps — the dashboard's detail page shows the same three steps for every component:
+
+```tsx
+// 1. Copy the code (or the file) into your project
+//    components/catalog/ecommerce-catalog.tsx
+
+// 2. Import & use it
+import EcommerceCatalog from "./components/catalog/ecommerce-catalog";
+
+export default function ShopPage() {
+  return <EcommerceCatalog />;
+}
+
+// 3. Swap the placeholder text, colors and data with your own
+```
+
+Requirements: React 19 + Tailwind CSS v4 + `lucide-react`.
+
+## Use the vault with AI
+
+Send the vault's link to any AI (v0, ChatGPT, Claude, Cursor) and it can pick and use the components itself:
+
+1. The AI reads the catalog at [`/registry.json`](https://ui-component-vault.vercel.app/registry.json) — every registry field, plus `sourceUrl` (raw GitHub link per file) and `source` (the complete `.tsx` file). A short summary lives in [`/llms.txt`](https://ui-component-vault.vercel.app/llms.txt).
+2. It picks the best-matching components by category and description, fetches the code, and adapts colors and branding to the target project.
+3. The dashboard footer has a **"Copy instruction for AI"** button with a ready-to-paste instruction and the catalog links.
+
+> Not every AI can fetch external URLs. If yours can't, attach `public/registry.json` directly to its chat — it contains everything.
+
+## Add a component
+
+1. **Add the file** at `components/<category>/<name>.tsx` — one self-contained React + TypeScript + Tailwind file, responsive, `lucide-react` icons, clean placeholder content.
+2. **Add one entry to `registry.json`** — `id`, `name`, `category`, `description`, `path`, `palette` (hex array), `font`, `added` (`YYYY-MM-DD`), and `aiPrompt` (English, 120–180 words, for recreating the component with AI). Register it in the `PREVIEW` and `SOURCE` maps in `src/App.tsx` so it renders live in the dashboard.
+3. **Add one row to the table above** and run `npm run build` to verify. Search, filters, stats, and detail pages update automatically from `registry.json`.
+
+The AI index regenerates automatically during `npm run build` (or manually with `npm run build:ai-index`).
+
+## Tech stack
+
+| Layer | Choice |
+| --- | --- |
+| Framework | Vite 8 + React 19 + TypeScript |
+| Styling | Tailwind CSS v4 |
+| Icons | lucide-react |
+| Fonts | Archivo, Instrument Serif (display), Anton (Agats) |
+| Hosting | Vercel — every push to `main` auto-deploys |
+| AI index | `scripts/build-ai-index.mjs` → `public/registry.json` + `public/llms.txt` |
+
+## Project structure
 
 ```text
 ui-component-vault/
-├── registry.json            # Single source of truth: daftar semua komponen
-├── index.html
-├── src/
-│   ├── App.tsx              # Dashboard katalog (search, filter, grid, detail)
-│   ├── main.tsx
-│   └── index.css            # Tailwind CSS v4
+├── registry.json            # Single source of truth: all components
+├── brand/                   # Logo kit — symbol, lockups, favicon, guidelines
 ├── components/
+│   ├── agats/               # Agats agency — hero, services accordion, featured work
+│   ├── catalog/             # Ecommerce catalog + 5 standalone sub-components
 │   ├── hero/
-│   │   └── hero-simple.tsx
 │   ├── navbar/
-│   │   └── navbar-simple.tsx
-│   └── catalog/
-│       ├── ecommerce-catalog.tsx
-│       ├── ecommerce-navbar.tsx
-│       ├── ecommerce-hero.tsx
-│       ├── ecommerce-filter-sidebar.tsx
-│       ├── ecommerce-product-card.tsx
-│       └── ecommerce-sort-toolbar.tsx
+│   └── portfolio/           # 11 sections rebuilt from wahid-firnas.my.id
 ├── public/
-│   ├── registry.json        # Dibangkitkan otomatis dari registry.json root
-│   └── llms.txt             # Dibangkitkan otomatis — pengantar untuk AI
+│   ├── registry.json        # Auto-generated from root registry.json
+│   └── llms.txt             # Auto-generated intro for AI
 ├── scripts/
-│   └── build-ai-index.mjs   # Generator public/registry.json + public/llms.txt
-└── README.md
+│   └── build-ai-index.mjs   # Generator for public/registry.json + llms.txt
+└── src/
+    ├── App.tsx              # Dashboard — search, filter, grid, detail
+    ├── main.tsx
+    └── index.css            # Tailwind CSS v4
 ```
 
-## Daftar komponen
+## Design principles
 
-| Nama | Kategori | Path | Palet | Font | Ditambahkan |
-| --- | --- | --- | --- | --- | --- |
-| Hero Simple | Hero | `components/hero/hero-simple.tsx` | `#111827`, `#ffffff`, `#4b5563`, `#2563eb` | Inter / system-ui | 2026-12-01 |
-| Navbar Simple | Navbar | `components/navbar/navbar-simple.tsx` | `#111827`, `#ffffff`, `#6b7280`, `#2563eb` | Inter / system-ui | 2026-12-01 |
-| Ecommerce Catalog | Catalog | `components/catalog/ecommerce-catalog.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
-| Ecommerce Navbar | Catalog | `components/catalog/ecommerce-navbar.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
-| Ecommerce Hero | Catalog | `components/catalog/ecommerce-hero.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
-| Ecommerce Filter Sidebar | Catalog | `components/catalog/ecommerce-filter-sidebar.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
-| Ecommerce Product Card | Catalog | `components/catalog/ecommerce-product-card.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
-| Ecommerce Sort Toolbar | Catalog | `components/catalog/ecommerce-sort-toolbar.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
-| Portfolio Navbar | Portfolio | `components/portfolio/portfolio-navbar.tsx` | `#F3F0E7`, `#121212`, `#55524B`, `#3A1FFF` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Hero | Portfolio | `components/portfolio/portfolio-hero.tsx` | `#F3F0E7`, `#3A1FFF`, `#121212`, `#C2390F` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Intro | Portfolio | `components/portfolio/portfolio-intro.tsx` | `#F3F0E7`, `#121212`, `#55524B`, `#3A1FFF` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Featured | Portfolio | `components/portfolio/portfolio-featured.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#C2390F` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Work Grid | Portfolio | `components/portfolio/portfolio-work-grid.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#8D897E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Project Detail | Portfolio | `components/portfolio/portfolio-project-detail.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#8D897E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Process | Portfolio | `components/portfolio/portfolio-process.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#FF5B2E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Outro | Portfolio | `components/portfolio/portfolio-outro.tsx` | `#F3F0E7`, `#121212`, `#FF5B2E`, `#3A1FFF` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Footer | Portfolio | `components/portfolio/portfolio-footer.tsx` | `#121212`, `#F3F0E7`, `#FF5B2E`, `#8D897E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio Contact Form | Portfolio | `components/portfolio/portfolio-contact-form.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#FF5B2E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Portfolio About | Portfolio | `components/portfolio/portfolio-about.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#E8E3D6` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
-| Agats Hero | Hero | `components/agats/agats-hero.tsx` | `#0F7A55`, `#F3F0EA`, `#FF9EC4`, `#1D2B25` | Anton / Archivo | 2026-12-01 |
-| Agats Services Accordion | Accordion | `components/agats/agats-services-accordion.tsx` | `#F3F0EA`, `#1D2B25`, `#0F7A55`, `#9AA59F` | Anton / Archivo | 2026-12-01 |
-| Agats Featured Work | Portfolio | `components/agats/agats-featured-work.tsx` | `#F3F0EA`, `#1D2B25`, `#0F7A55`, `#9AA59F` | Anton / Archivo | 2026-12-01 |
+Minimalist, modern, editorial. Strong hierarchy, good typography, consistent spacing, a restrained palette — no gradients, glow, or decoration without a function. The dashboard itself follows the same rules: paper `#F4F3EF`, ink `#111110`, one functional lime accent `#D9F24F`.
 
-> Tabel ini mencerminkan `registry.json`. Saat menambah komponen, perbarui
-> tabel ini dengan satu baris yang sama dengan entri registry-nya.
+The logo is the **"Open Door"**: a solid panel with a vault door swinging open and a single lime component peeking out. The full kit (color / black / white / small symbols, horizontal & stacked lockups, favicon, usage guidelines) lives in [`brand/`](brand/).
 
-## Cara menambah komponen baru (3 langkah)
+## Found a design worth dissecting?
 
-1. **Tambah file komponen** di `components/<kategori>/<nama-komponen>.tsx`
-   — satu file React + TypeScript + Tailwind, mandiri, responsif,
-   ikon `lucide-react`, teks/data placeholder bersih.
-2. **Tambah satu entri di `registry.json`** dengan field yang sama seperti
-   contoh yang ada:
-   `id`, `name`, `category`, `description`, `path`, `palette` (array hex),
-   `font`, `added` (format `YYYY-MM-DD`).
-   Sertakan juga field `aiPrompt`: prompt siap tempel (Bahasa Inggris,
-   120–180 kata) untuk membuat ulang komponen ini lewat v0 / ChatGPT /
-   Claude / Cursor — panel detail menampilkannya di bagian "Prompt AI"
-   beserta tombol salin.
-   Jika komponennya ingin tampil sebagai preview live di dashboard,
-   daftarkan juga di peta preview dan sumber kode di `src/App.tsx`
-   (bagian `PREVIEW` dan `SOURCE`).
-3. **Tambah satu baris di tabel di atas** dan jalankan `npm run build`
-   untuk memastikan tidak ada error kompilasi. Dashboard (search, filter
-   kategori, statistik, dan panel detail) ikut ter-update otomatis dari
-   `registry.json` — tidak perlu mengedit layout dashboard.
-
-## Memakai vault dengan AI
-
-Vault ini bisa dipakai AI lain saat membangun web — cukup kirim link
-https://ui-component-vault.vercel.app/ ke AI (v0 / ChatGPT / Claude /
-Cursor). Cara kerjanya:
-
-1. AI membaca katalog komponen di
-   https://ui-component-vault.vercel.app/registry.json — semua field
-   registry asli, ditambah `sourceUrl` (link raw GitHub tiap file) dan
-   `source` (isi lengkap file `.tsx`). Ringkasannya ada di
-   https://ui-component-vault.vercel.app/llms.txt.
-2. AI memilih komponen yang paling cocok untuk tujuan web berdasarkan
-   kategori dan deskripsi, mengambil kodenya, lalu menyesuaikan warna
-   dan brand dengan proyek tersebut.
-3. Di footer dashboard ada tombol **"Salin instruksi untuk AI"** yang
-   menyalin teks instruksi siap tempel beserta link ke katalog.
-
-Catatan perawatan: tiap tambah komponen baru, jalankan
-`npm run build:ai-index` agar `public/registry.json` dan
-`public/llms.txt` ikut ter-update — atau cukup jalankan `npm run build`,
-karena langkah itu sudah dirangkai otomatis sebelum `tsc`/`vite`.
-
-## Catatan desain
-
-Gaya dashboard mengikuti selera minimalis, modern, dan editorial:
-hierarki jelas, tipografi rapi, spacing konsisten, palet restrained,
-tanpa gradien, glow, atau dekorasi berlebihan.
-
-Preview kartu grid memakai bingkai scale-to-fit: komponen dirender pada
-lebar desain 1280px lalu diperkecil dengan transform agar muat di kartu,
-jadi tidak ada teks yang terpotong di tengah huruf. Preview di halaman
-detail tampil selebar layar tanpa skala dan tetap interaktif.
-
-## Logo
-
-Simbol "Pintu Terbuka" (konsep D): panel solid + pintu brankas yang mengayun
-terbuka, satu komponen (kotak lime `#D9F24F`) mengintip dari dalam. File master
-ada di `brand/` — simbol warna/hitam/putih/ukuran kecil, lockup horizontal &
-stacked, favicon, dan `brand-guidelines.md` (aturan pakai, ruang kosong,
-ukuran minimum). Favicon situs memakai `vault-favicon.svg`.
+Open an issue with the URL — the most interesting sections get rebuilt as components and added to the vault.
