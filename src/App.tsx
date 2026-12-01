@@ -12,8 +12,10 @@ import {
 import registry from "../registry.json";
 import HeroSimple from "../components/hero/hero-simple";
 import NavbarSimple from "../components/navbar/navbar-simple";
+import EcommerceCatalog from "../components/catalog/ecommerce-catalog";
 import heroSource from "../components/hero/hero-simple.tsx?raw";
 import navbarSource from "../components/navbar/navbar-simple.tsx?raw";
+import catalogSource from "../components/catalog/ecommerce-catalog.tsx?raw";
 
 type RegistryEntry = {
   id: string;
@@ -31,11 +33,13 @@ const ENTRIES = registry as RegistryEntry[];
 const PREVIEW: Record<string, React.ComponentType> = {
   "hero-simple": HeroSimple,
   "navbar-simple": NavbarSimple,
+  "ecommerce-catalog": EcommerceCatalog,
 };
 
 const SOURCE: Record<string, string> = {
   "hero-simple": heroSource,
   "navbar-simple": navbarSource,
+  "ecommerce-catalog": catalogSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -43,6 +47,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Satu kolom terpusat · max-w-3xl · headline → sub-headline → 2 CTA → baris bukti singkat",
   "navbar-simple":
     "Bar horizontal h-16 · logo kiri · tautan tengah · CTA kanan · menu mobile di bawah 768px",
+  "ecommerce-catalog":
+    "Header + hero → sidebar filter kiri · grid produk 2/3/4 kolom · toolbar sort di atas grid · filter mobile di balik tombol",
 };
 
 async function copyText(text: string) {

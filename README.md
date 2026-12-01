@@ -33,8 +33,10 @@ ui-component-vault/
 ├── components/
 │   ├── hero/
 │   │   └── hero-simple.tsx
-│   └── navbar/
-│       └── navbar-simple.tsx
+│   ├── navbar/
+│   │   └── navbar-simple.tsx
+│   └── catalog/
+│       └── ecommerce-catalog.tsx
 ├── public/
 └── README.md
 ```
@@ -45,6 +47,7 @@ ui-component-vault/
 | --- | --- | --- | --- | --- | --- |
 | Hero Simple | Hero | `components/hero/hero-simple.tsx` | `#111827`, `#ffffff`, `#4b5563`, `#2563eb` | Inter / system-ui | 2026-12-01 |
 | Navbar Simple | Navbar | `components/navbar/navbar-simple.tsx` | `#111827`, `#ffffff`, `#6b7280`, `#2563eb` | Inter / system-ui | 2026-12-01 |
+| Ecommerce Catalog | Catalog | `components/catalog/ecommerce-catalog.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
 
 > Tabel ini mencerminkan `registry.json`. Saat menambah komponen, perbarui
 > tabel ini dengan satu baris yang sama dengan entri registry-nya.
