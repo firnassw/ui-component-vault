@@ -17,6 +17,11 @@
   font-family: "Anton", "Archivo", system-ui, sans-serif;
 }
 
+/* Display font serif untuk komponen Magugu (Playfair Display, kapital). */
+.font-magugu-display {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+}
+
 html {
   scroll-behavior: smooth;
   /* Jarak aman agar konten tidak parkir setengah-terpotong di bawah bar sticky. */

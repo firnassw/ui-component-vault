@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-22-111110)
+![Components](https://img.shields.io/badge/components-25-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -44,7 +44,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-22 components across 5 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+25 components across 6 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -70,6 +70,9 @@ Requires Node.js 20+ and npm.
 | Agats Hero | Hero | Bold green agency hero with giant headline, rotating word and overlay menu. | `components/agats/agats-hero.tsx` |
 | Agats Services Accordion | Accordion | Services accordion with giant titles, rotating Plus icon and item grid. | `components/agats/agats-services-accordion.tsx` |
 | Agats Featured Work | Portfolio | Expandable giant client list with placeholder visuals and a spiral statement. | `components/agats/agats-featured-work.tsx` |
+| Magugu Product Card | Magugu | Luxury product card with a hover carousel, square dots, serif name and price. | `components/magugu/magugu-product-card.tsx` |
+| Magugu Editorial Mosaic | Magugu | Uneven 12-column mosaic of four full-bleed color tiles with serif titles and underlined CTAs. | `components/magugu/magugu-editorial-mosaic.tsx` |
+| Magugu Campaign Banner | Magugu | Full-width red campaign banner with a giant serif title, two underlined CTAs and a dark film placeholder. | `components/magugu/magugu-campaign-banner.tsx` |
 
 ## Use a component
 
@@ -116,7 +119,7 @@ The AI index regenerates automatically during `npm run build` (or manually with 
 | Framework | Vite 8 + React 19 + TypeScript |
 | Styling | Tailwind CSS v4 |
 | Icons | lucide-react |
-| Fonts | Archivo, Instrument Serif (display), Anton (Agats) |
+| Fonts | Archivo, Instrument Serif (display), Anton (Agats), Playfair Display (Magugu) |
 | Hosting | Vercel — every push to `main` auto-deploys |
 | AI index | `scripts/build-ai-index.mjs` → `public/registry.json` + `public/llms.txt` |
 

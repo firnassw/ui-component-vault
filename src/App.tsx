@@ -40,6 +40,12 @@ import PortfolioAbout from "../components/portfolio/portfolio-about";
 import AgatsHero from "../components/agats/agats-hero";
 import AgatsServicesAccordion from "../components/agats/agats-services-accordion";
 import AgatsFeaturedWork from "../components/agats/agats-featured-work";
+import MaguguProductCard from "../components/magugu/magugu-product-card";
+import MaguguEditorialMosaic from "../components/magugu/magugu-editorial-mosaic";
+import MaguguCampaignBanner from "../components/magugu/magugu-campaign-banner";
+import maguguProductCardSource from "../components/magugu/magugu-product-card.tsx?raw";
+import maguguEditorialMosaicSource from "../components/magugu/magugu-editorial-mosaic.tsx?raw";
+import maguguCampaignBannerSource from "../components/magugu/magugu-campaign-banner.tsx?raw";
 import agatsHeroSource from "../components/agats/agats-hero.tsx?raw";
 import agatsServicesAccordionSource from "../components/agats/agats-services-accordion.tsx?raw";
 import agatsFeaturedWorkSource from "../components/agats/agats-featured-work.tsx?raw";
@@ -101,6 +107,9 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "agats-hero": AgatsHero,
   "agats-services-accordion": AgatsServicesAccordion,
   "agats-featured-work": AgatsFeaturedWork,
+  "magugu-product-card": MaguguProductCard,
+  "magugu-editorial-mosaic": MaguguEditorialMosaic,
+  "magugu-campaign-banner": MaguguCampaignBanner,
 };
 
 const SOURCE: Record<string, string> = {
@@ -126,6 +135,9 @@ const SOURCE: Record<string, string> = {
   "agats-hero": agatsHeroSource,
   "agats-services-accordion": agatsServicesAccordionSource,
   "agats-featured-work": agatsFeaturedWorkSource,
+  "magugu-product-card": maguguProductCardSource,
+  "magugu-editorial-mosaic": maguguEditorialMosaicSource,
+  "magugu-campaign-banner": maguguCampaignBannerSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -173,6 +185,12 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Label SERVICES · 3 baris akordion single-open · Plus berputar 45° · deskripsi + grid item 3 kolom",
   "agats-featured-work":
     "Label FEATURED WORK · 3 baris klien raksasa · baris terbuka: blok visual placeholder + deskripsi · pernyataan penutup berspiral",
+  "magugu-product-card":
+    "Kartu produk luxury · area gambar 3:4 carousel hover · dot persegi · nama serif + harga · Quick View saat hover",
+  "magugu-editorial-mosaic":
+    "Mosaik editorial 4 ubin warna penuh · grid 12 kolom tak beraturan 7/5/5/7 · judul serif + CTA bergaris bawah",
+  "magugu-campaign-banner":
+    "Banner kampanye merah full-width · judul serif raksasa · 2 CTA berdampingan · blok visual gelap dengan tombol Play",
 };
 
 const ACCENT = "#D9F24F";
@@ -212,12 +230,14 @@ const SMALL_DETAIL_IDS = new Set([
   "agats-hero",
   "agats-services-accordion",
   "agats-featured-work",
+  "magugu-product-card",
 ]);
 
 /** Lebar wadah preview detail per komponen kecil (default max-w-5xl). */
 const DETAIL_PREVIEW_WIDTH: Record<string, string> = {
   "ecommerce-product-card": "max-w-md",
   "ecommerce-filter-sidebar": "max-w-md",
+  "magugu-product-card": "max-w-md",
 };
 
 function indexOf(entry: RegistryEntry) {
@@ -305,6 +325,9 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "agats-hero": 1024,
   "agats-services-accordion": 1024,
   "agats-featured-work": 1024,
+  "magugu-product-card": 480,
+  "magugu-editorial-mosaic": 1280,
+  "magugu-campaign-banner": 1280,
 };
 
 /**

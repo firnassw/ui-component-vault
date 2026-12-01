@@ -350,5 +350,52 @@
       "#9AA59F"
     ],
     "path": "components/agats/agats-featured-work.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (magugu-product-card.tsx, default export). No other files, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Card: white background, sharp corners, no shadow. Image area: aspect-[3/4], background from the active slide color, with a centered \"Slide n / N\" label (text-[11px], tracking-[0.2em], uppercase, #111111 at 40% opacity). On hover, square white arrow buttons (h-10 w-10, bg-white, text #111111, absolute top-1/2, -translate-y-1/2, left-3 / right-3, ChevronLeft / ChevronRight icons h-5 w-5) appear; Previous disabled at 40% opacity on the first slide, Next on the last. Below the image, square dots (h-1.5 w-1.5, gap-2, pt-3, centered): active dot solid #111111, inactive dots #111111 at 25% opacity; clicking a dot jumps to that slide. Below the dots (mt-3, gap-4), the product name (font-magugu-display, text-base, uppercase, leading-snug) left and the price (text-sm, shrink-0) right. A \"Quick View\" link (text-xs, tracking-[0.18em], uppercase, underline, underline-offset-4, mt-2) appears on card hover. Props: name (default 'KIWI KNITTED FRINGE DRESS'), price (default '€744,00'), slides (default ['#EDEDEA', '#E4E2DD', '#D8D5CE']), onQuickView (optional); slide index via useState.",
+    "category": "Magugu",
+    "description": "Luxury product card with a hover carousel, square dots, serif name and price.",
+    "font": "Playfair Display",
+    "id": "magugu-product-card",
+    "name": "Magugu Product Card",
+    "palette": [
+      "#EDEDEA",
+      "#D8D5CE",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "path": "components/magugu/magugu-product-card.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (magugu-editorial-mosaic.tsx, default export). No other files, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: grid-cols-1 lg:grid-cols-12, gap-6. Four full-bleed color tiles, sharp corners, no shadow, spanning 7 / 5 / 5 / 7 on desktop (uneven mosaic). Each tile: flex column (min-h-[320px] lg:min-h-[420px], p-8 lg:p-12, justify-between), serif title (font-magugu-display, text-4xl lg:text-5xl, leading-[1.05], uppercase) on top, description (mt-6, max-w-md, text-sm, leading-relaxed) and underlined uppercase CTA (mt-6, text-xs, tracking-[0.18em], underline, underline-offset-4, hover 70%) below. Tiles: FAIR PLAY, #C7D0D6 (\"Two interpretations of our new Esther Shirt Dress in contrasting colours.\", SHOP); CRACKING FORM, #7A1E14, white text (\"White cracks across a deep red surface, printed and pleated.\", PRE-ORDER); INNER CIRCLE, #F2D8D5 (\"A small symbol of a larger sisterhood. The Sisterhood Coin Brooch.\", SHOP); NATURAL SELECTION, #C9CFC0 (\"Inspired by the sundew plant: a sculptural pleated cape and skirt.\", PRE-ORDER). Dark tiles use white text, others #111111. Props: tiles (array of {title, description, ctaLabel, bg, dark}, default the four tiles above).",
+    "category": "Magugu",
+    "description": "Uneven 12-column mosaic of four full-bleed color tiles with serif titles and underlined CTAs.",
+    "font": "Playfair Display",
+    "id": "magugu-editorial-mosaic",
+    "name": "Magugu Editorial Mosaic",
+    "palette": [
+      "#C7D0D6",
+      "#7A1E14",
+      "#F2D8D5",
+      "#C9CFC0"
+    ],
+    "path": "components/magugu/magugu-editorial-mosaic.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (magugu-campaign-banner.tsx, default export). No other files, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Section: background #B02608, white text, sharp corners, no shadow. Inner grid (grid-cols-1 lg:grid-cols-12, items-center, gap-10 lg:gap-12, px-6 py-16 lg:px-12 lg:py-24). Left (lg:col-span-7): eyebrow (text-xs, tracking-[0.2em], uppercase), giant serif title (font-magugu-display, mt-6, text-5xl sm:text-7xl lg:text-8xl, leading-[0.95], uppercase), description (mt-6, max-w-xl, text-base, leading-relaxed, white at 85% opacity), and two CTAs (mt-10, flex flex-wrap, gap-8): primary underlined uppercase link (text-sm, tracking-[0.18em], underline, underline-offset-4, hover 70%) and secondary underlined button with Play icon (h-4 w-4, gap-3). Right (lg:col-span-5): dark placeholder visual block (aspect-[4/3], bg #5C1306) with centered square white play button (h-14 w-14, bg-white, text #B02608, Play icon h-6 w-6) and small caption (absolute bottom-4 left-4, text-[11px], tracking-[0.2em], uppercase, white at 70% opacity). Props: eyebrow (default 'MAGUGU F.C — WOMENS LEAGUE'), title (default 'MEET THE TEAM.'), description (default \"With preparations officially underway for the 'CHOMEE CUP' in 2027, MAGUGU FC presents its starting eleven.\"), ctaPrimary (default 'SHOP THE JERSEY'), ctaSecondary (default 'Watch the film').",
+    "category": "Magugu",
+    "description": "Full-width red campaign banner with a giant serif title, two underlined CTAs and a dark film placeholder.",
+    "font": "Playfair Display",
+    "id": "magugu-campaign-banner",
+    "name": "Magugu Campaign Banner",
+    "palette": [
+      "#B02608",
+      "#5C1306",
+      "#FFFFFF"
+    ],
+    "path": "components/magugu/magugu-campaign-banner.tsx"
   }
 ]
