@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 320" width="384" height="320" role="img" aria-labelledby="title">
+  <title id="title">UI Component Vault — stacked lockup, colour</title>
+  <g id="symbol" transform="translate(96,8) scale(0.75)">
+    <rect x="40" y="32" width="96" height="192" fill="#111110"/>
+    <polygon points="136,32 216,78 216,178 136,224" fill="none" stroke="#111110" stroke-width="16" stroke-linejoin="round"/>
+    <rect x="160" y="104" width="32" height="32" fill="#D9F24F"/>
+  </g>
+  <g id="wordmark" transform="translate(32,232)" fill="#111110">
+    <path d="M0 0 H12 L28 48 L44 0 H56 L34 64 H22 Z"/>
+    <g transform="translate(66,0)">
+      <path fill-rule="evenodd" d="M28 0 L56 64 H44 L40 52 H16 L12 64 H0 Z M28 18 L37 40 H19 Z"/>
+    </g>
+    <g transform="translate(132,0)">
+      <path d="M0 0 H12 V44 Q12 52 28 52 Q44 52 44 44 V0 H56 V44 Q56 64 28 64 Q0 64 0 44 Z"/>
+    </g>
+    <g transform="translate(198,0)">
+      <path d="M0 0 H12 V52 H56 V64 H0 Z"/>
+    </g>
+    <g transform="translate(264,0)">
+      <path d="M0 0 H56 V12 H34 V64 H22 V12 H0 Z"/>
+    </g>
+  </g>
+</svg>

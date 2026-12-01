@@ -119,3 +119,11 @@ Preview kartu grid memakai bingkai scale-to-fit: komponen dirender pada
 lebar desain 1280px lalu diperkecil dengan transform agar muat di kartu,
 jadi tidak ada teks yang terpotong di tengah huruf. Preview di halaman
 detail tampil selebar layar tanpa skala dan tetap interaktif.
+
+## Logo
+
+Simbol "Pintu Terbuka" (konsep D): panel solid + pintu brankas yang mengayun
+terbuka, satu komponen (kotak lime `#D9F24F`) mengintip dari dalam. File master
+ada di `brand/` — simbol warna/hitam/putih/ukuran kecil, lockup horizontal &
+stacked, favicon, dan `brand-guidelines.md` (aturan pakai, ruang kosong,
+ukuran minimum). Favicon situs memakai `vault-favicon.svg`.

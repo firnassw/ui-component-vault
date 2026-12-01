@@ -320,7 +320,26 @@ export default function App() {
       {/* Top bar */}
       <header className="sticky top-0 z-40 border-b border-hairline bg-paper">
         <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between gap-4 px-5 lg:px-10">
-          <a href="#" className="font-display text-lg font-black tracking-tight">
+          <a
+            href="#"
+            className="flex items-center gap-2 font-display text-lg font-black tracking-tight"
+          >
+            <svg
+              viewBox="0 0 256 256"
+              className="h-7 w-7"
+              role="img"
+              aria-label="Logo UI Component Vault"
+            >
+              <rect x="40" y="32" width="96" height="192" fill="#111110" />
+              <polygon
+                points="136,32 216,78 216,178 136,224"
+                fill="none"
+                stroke="#111110"
+                strokeWidth="16"
+                strokeLinejoin="round"
+              />
+              <rect x="160" y="104" width="32" height="32" fill="#D9F24F" />
+            </svg>
             VAULT<sup className="text-[10px] font-bold">®</sup>
           </a>
           <nav
