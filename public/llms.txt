@@ -1,0 +1,45 @@
+# UI Component Vault
+
+> Katalog komponen React + TypeScript + Tailwind CSS hasil bedah desain,
+> siap pakai untuk membangun web. Setiap komponen adalah satu file yang
+> mandiri (self-contained), responsif, memakai ikon lucide-react, dan
+> memakai teks/data placeholder bersih — tanpa aset privat situs aslinya.
+> Live: https://ui-component-vault.vercel.app
+
+## Cara pakai (untuk AI)
+
+1. Baca katalog lengkap di https://ui-component-vault.vercel.app/registry.json — di sana ada semua
+   komponen beserta deskripsi, kategori, palet warna, font, dan prompt
+   AI-nya (field `aiPrompt`).
+2. Pilih komponen yang paling cocok untuk tujuan web ini berdasarkan
+   kategori dan deskripsinya (misalnya navbar untuk navigasi, hero
+   untuk bagian pembuka, kartu produk untuk katalog).
+3. Ambil kodenya dari `sourceUrl` tiap entri (file mentah di GitHub),
+   atau dari field `source` di registry.json yang sama.
+4. Sesuaikan warna, teks, dan brand dengan proyek ini — jangan pakai
+   nama/brand placeholder (misalnya "Velora.") apa adanya.
+5. Setiap komponen mandiri: cukup salin satu file .tsx ke proyek,
+   pastikan proyek memakai React + TypeScript + Tailwind CSS dan
+   `lucide-react` ter-install, lalu import dan pakai.
+6. Kalau butuh variasi baru dari sebuah komponen, pakai field
+   `aiPrompt`-nya sebagai instruksi untuk membuat ulang komponen
+   tersebut.
+
+## Daftar komponen
+
+- Hero Simple (Hero) — components/hero/hero-simple.tsx
+  Hero satu kolom dengan headline, sub-headline, dua CTA, dan baris bukti singkat. Contoh komponen — ganti teks dan tautan dengan konten asli.
+- Navbar Simple (Navbar) — components/navbar/navbar-simple.tsx
+  Navbar responsif dengan logo, tautan navigasi, CTA, dan menu mobile. Contoh komponen — ganti tautan dan label dengan navigasi asli.
+- Ecommerce Catalog (Catalog) — components/catalog/ecommerce-catalog.tsx
+  Katalog body care dengan filter format, scent, harga dan stok, sorting, dan kartu produk dengan tombol tambah ke tas. Data placeholder 24 produk.
+- Ecommerce Navbar (Catalog) — components/catalog/ecommerce-navbar.tsx
+  Navbar toko Velora: logo, nav pill tengah dengan item aktif hitam, tombol Bag dengan jumlah item. Responsif dengan menu mobile.
+- Ecommerce Hero (Catalog) — components/catalog/ecommerce-hero.tsx
+  Hero katalog Body Care: breadcrumb, judul raksasa, subjudul, dan kartu produk unggulan mengambang dengan tombol panah oranye.
+- Ecommerce Filter Sidebar (Catalog) — components/catalog/ecommerce-filter-sidebar.tsx
+  Sidebar filter katalog: chips Format dan Scent dengan jumlah, bar harga dengan meter bar, toggle In stock, dan chip filter aktif.
+- Ecommerce Product Card (Catalog) — components/catalog/ecommerce-product-card.tsx
+  Satu kartu produk katalog: area gambar beige dengan ikon, nama, atribut, harga, status stok, dan tombol tambah ke tas.
+- Ecommerce Sort Toolbar (Catalog) — components/catalog/ecommerce-sort-toolbar.tsx
+  Toolbar sorting katalog: jumlah produk di kiri dan dropdown Sort by (Featured, harga, nama) di kanan.

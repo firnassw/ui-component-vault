@@ -43,6 +43,10 @@ ui-component-vault/
 │       ├── ecommerce-product-card.tsx
 │       └── ecommerce-sort-toolbar.tsx
 ├── public/
+│   ├── registry.json        # Dibangkitkan otomatis dari registry.json root
+│   └── llms.txt             # Dibangkitkan otomatis — pengantar untuk AI
+├── scripts/
+│   └── build-ai-index.mjs   # Generator public/registry.json + public/llms.txt
 └── README.md
 ```
 
@@ -82,6 +86,28 @@ ui-component-vault/
    untuk memastikan tidak ada error kompilasi. Dashboard (search, filter
    kategori, statistik, dan panel detail) ikut ter-update otomatis dari
    `registry.json` — tidak perlu mengedit layout dashboard.
+
+## Memakai vault dengan AI
+
+Vault ini bisa dipakai AI lain saat membangun web — cukup kirim link
+https://ui-component-vault.vercel.app/ ke AI (v0 / ChatGPT / Claude /
+Cursor). Cara kerjanya:
+
+1. AI membaca katalog komponen di
+   https://ui-component-vault.vercel.app/registry.json — semua field
+   registry asli, ditambah `sourceUrl` (link raw GitHub tiap file) dan
+   `source` (isi lengkap file `.tsx`). Ringkasannya ada di
+   https://ui-component-vault.vercel.app/llms.txt.
+2. AI memilih komponen yang paling cocok untuk tujuan web berdasarkan
+   kategori dan deskripsi, mengambil kodenya, lalu menyesuaikan warna
+   dan brand dengan proyek tersebut.
+3. Di footer dashboard ada tombol **"Salin instruksi untuk AI"** yang
+   menyalin teks instruksi siap tempel beserta link ke katalog.
+
+Catatan perawatan: tiap tambah komponen baru, jalankan
+`npm run build:ai-index` agar `public/registry.json` dan
+`public/llms.txt` ikut ter-update — atau cukup jalankan `npm run build`,
+karena langkah itu sudah dirangkai otomatis sebelum `tsc`/`vite`.
 
 ## Catatan desain
 

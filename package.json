@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "node scripts/build-ai-index.mjs && tsc -b && vite build",
+    "build:ai-index": "node scripts/build-ai-index.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },

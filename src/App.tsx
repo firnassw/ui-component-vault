@@ -94,6 +94,14 @@ const LAYOUT_BY_ID: Record<string, string> = {
 const ACCENT = "#D9F24F";
 
 /**
+ * Instruksi siap tempel untuk AI lain (v0 / ChatGPT / Claude / Cursor):
+ * kirim teks ini bersama link vault, dan AI bisa membaca katalog
+ * komponen di /registry.json lalu memakai komponen yang cocok.
+ */
+const AI_INSTRUCTION =
+  "Buka https://ui-component-vault.vercel.app/registry.json — itu katalog komponen React + TypeScript + Tailwind siap pakai. Pilih komponen yang paling cocok untuk tujuan web ini, ambil kodenya dari sourceUrl tiap entri (atau field source), lalu sesuaikan warna dan brand dengan proyek ini.";
+
+/**
  * Komponen "kecil" (bukan halaman penuh): preview detail-nya dibungkus
  * wadah terpusat agar tidak meregang selebar dialog (~1880px) — kartu
  * produk dan sidebar memang dirancang untuk lebar sempit.
@@ -656,7 +664,53 @@ export default function App() {
       {/* Footer */}
       <footer className="border-t border-hairline">
         <div className="mx-auto max-w-[1440px] px-5 py-8 lg:px-10">
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          {/* Untuk AI */}
+          <div className="flex flex-col gap-4 border border-hairline bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="text-[11px] font-semibold tracking-[0.18em] uppercase">
+                Untuk AI
+              </p>
+              <p className="mt-2 max-w-[62ch] text-sm leading-relaxed text-ink/60">
+                Membangun web dengan AI (v0 / ChatGPT / Claude / Cursor)?
+                Kirim link vault ini ke AI-mu — ia bisa membaca katalog di{" "}
+                <a
+                  href="/llms.txt"
+                  className="font-mono text-[13px] text-ink underline underline-offset-2 hover:decoration-[#D9F24F] hover:decoration-2"
+                >
+                  /llms.txt
+                </a>{" "}
+                atau{" "}
+                <a
+                  href="/registry.json"
+                  className="font-mono text-[13px] text-ink underline underline-offset-2 hover:decoration-[#D9F24F] hover:decoration-2"
+                >
+                  /registry.json
+                </a>{" "}
+                dan memakai komponen yang cocok.
+              </p>
+            </div>
+            <div className="flex shrink-0 flex-wrap items-center gap-3">
+              <button
+                type="button"
+                onClick={async () => {
+                  if (await copyText(AI_INSTRUCTION))
+                    flashCopied("Instruksi untuk AI disalin");
+                }}
+                className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink"
+                style={{ backgroundColor: ACCENT }}
+              >
+                <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                Salin instruksi untuk AI
+              </button>
+              {copied === "Instruksi untuk AI disalin" && (
+                <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
+                  <Check className="h-4 w-4" aria-hidden="true" />
+                  {copied}
+                </span>
+              )}
+            </div>
+          </div>
+          <div className="mt-8 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-[11px] font-semibold tracking-[0.18em] uppercase">
               UI Component Vault — Hasil Bedah Desain
             </p>
