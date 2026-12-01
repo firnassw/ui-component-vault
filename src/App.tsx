@@ -26,6 +26,28 @@ import ecommerceHeroSource from "../components/catalog/ecommerce-hero.tsx?raw";
 import ecommerceFilterSidebarSource from "../components/catalog/ecommerce-filter-sidebar.tsx?raw";
 import ecommerceProductCardSource from "../components/catalog/ecommerce-product-card.tsx?raw";
 import ecommerceSortToolbarSource from "../components/catalog/ecommerce-sort-toolbar.tsx?raw";
+import PortfolioNavbar from "../components/portfolio/portfolio-navbar";
+import PortfolioHero from "../components/portfolio/portfolio-hero";
+import PortfolioIntro from "../components/portfolio/portfolio-intro";
+import PortfolioFeatured from "../components/portfolio/portfolio-featured";
+import PortfolioWorkGrid from "../components/portfolio/portfolio-work-grid";
+import PortfolioProjectDetail from "../components/portfolio/portfolio-project-detail";
+import PortfolioProcess from "../components/portfolio/portfolio-process";
+import PortfolioOutro from "../components/portfolio/portfolio-outro";
+import PortfolioFooter from "../components/portfolio/portfolio-footer";
+import PortfolioContactForm from "../components/portfolio/portfolio-contact-form";
+import PortfolioAbout from "../components/portfolio/portfolio-about";
+import portfolioNavbarSource from "../components/portfolio/portfolio-navbar.tsx?raw";
+import portfolioHeroSource from "../components/portfolio/portfolio-hero.tsx?raw";
+import portfolioIntroSource from "../components/portfolio/portfolio-intro.tsx?raw";
+import portfolioFeaturedSource from "../components/portfolio/portfolio-featured.tsx?raw";
+import portfolioWorkGridSource from "../components/portfolio/portfolio-work-grid.tsx?raw";
+import portfolioProjectDetailSource from "../components/portfolio/portfolio-project-detail.tsx?raw";
+import portfolioProcessSource from "../components/portfolio/portfolio-process.tsx?raw";
+import portfolioOutroSource from "../components/portfolio/portfolio-outro.tsx?raw";
+import portfolioFooterSource from "../components/portfolio/portfolio-footer.tsx?raw";
+import portfolioContactFormSource from "../components/portfolio/portfolio-contact-form.tsx?raw";
+import portfolioAboutSource from "../components/portfolio/portfolio-about.tsx?raw";
 
 type RegistryEntry = {
   id: string;
@@ -59,6 +81,17 @@ const PREVIEW: Record<string, React.ComponentType> = {
     />
   ),
   "ecommerce-sort-toolbar": EcommerceSortToolbar,
+  "portfolio-navbar": PortfolioNavbar,
+  "portfolio-hero": PortfolioHero,
+  "portfolio-intro": PortfolioIntro,
+  "portfolio-featured": PortfolioFeatured,
+  "portfolio-work-grid": PortfolioWorkGrid,
+  "portfolio-project-detail": PortfolioProjectDetail,
+  "portfolio-process": PortfolioProcess,
+  "portfolio-outro": PortfolioOutro,
+  "portfolio-footer": PortfolioFooter,
+  "portfolio-contact-form": PortfolioContactForm,
+  "portfolio-about": PortfolioAbout,
 };
 
 const SOURCE: Record<string, string> = {
@@ -70,6 +103,17 @@ const SOURCE: Record<string, string> = {
   "ecommerce-filter-sidebar": ecommerceFilterSidebarSource,
   "ecommerce-product-card": ecommerceProductCardSource,
   "ecommerce-sort-toolbar": ecommerceSortToolbarSource,
+  "portfolio-navbar": portfolioNavbarSource,
+  "portfolio-hero": portfolioHeroSource,
+  "portfolio-intro": portfolioIntroSource,
+  "portfolio-featured": portfolioFeaturedSource,
+  "portfolio-work-grid": portfolioWorkGridSource,
+  "portfolio-project-detail": portfolioProjectDetailSource,
+  "portfolio-process": portfolioProcessSource,
+  "portfolio-outro": portfolioOutroSource,
+  "portfolio-footer": portfolioFooterSource,
+  "portfolio-contact-form": portfolioContactFormSource,
+  "portfolio-about": portfolioAboutSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -89,6 +133,28 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Area gambar 4:3 · nama → atribut → harga + status stok · tombol + bundar",
   "ecommerce-sort-toolbar":
     "Bar horizontal · jumlah produk kiri · dropdown Sort by kanan",
+  "portfolio-navbar":
+    "Bar sticky h-16 · wordmark kiri · nav tengah · toggle tema kanan · menu mobile di bawah 768px",
+  "portfolio-hero":
+    "Hero full-viewport · kicker mono atas · nama raksasa dua baris biru · klaim + Scroll di bawah",
+  "portfolio-intro":
+    "Eyebrow About Me · paragraf display dua warna · tautan About Me",
+  "portfolio-featured":
+    "Judul Featured projects. · 3 kartu proyek besar, kartu pertama lebar ganda di desktop",
+  "portfolio-work-grid":
+    "Judul Latest projects. · daftar baris proyek: nama · chip stack · tahun + panah",
+  "portfolio-project-detail":
+    "Tautan kembali · judul besar · baris meta · deskripsi · 2 galeri · proyek berikutnya",
+  "portfolio-process":
+    "Judul The process. · 5 langkah bernomor dipisah garis hairline",
+  "portfolio-outro":
+    "Marquee Let's talk · tombol CTA lingkaran 194px Start a project",
+  "portfolio-footer":
+    "Footer gelap · email besar · Back to top · kolom Pages / Social / Legal",
+  "portfolio-contact-form":
+    "Dua kolom: info kontak kiri · form pembangun kalimat mailto kanan",
+  "portfolio-about":
+    "Judul About me. · chip tag · 2 paragraf · 5 kartu keyakinan bernomor",
 };
 
 const ACCENT = "#D9F24F";
@@ -115,6 +181,16 @@ const SMALL_DETAIL_IDS = new Set([
   "ecommerce-filter-sidebar",
   "ecommerce-product-card",
   "ecommerce-sort-toolbar",
+  "portfolio-navbar",
+  "portfolio-hero",
+  "portfolio-intro",
+  "portfolio-work-grid",
+  "portfolio-project-detail",
+  "portfolio-process",
+  "portfolio-outro",
+  "portfolio-footer",
+  "portfolio-contact-form",
+  "portfolio-about",
 ]);
 
 /** Lebar wadah preview detail per komponen kecil (default max-w-5xl). */
@@ -194,6 +270,17 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "ecommerce-filter-sidebar": 480,
   "ecommerce-product-card": 480,
   "ecommerce-sort-toolbar": 480,
+  "portfolio-navbar": 768,
+  "portfolio-hero": 1024,
+  "portfolio-intro": 1024,
+  "portfolio-featured": 1280,
+  "portfolio-work-grid": 1024,
+  "portfolio-project-detail": 1024,
+  "portfolio-process": 1024,
+  "portfolio-outro": 1024,
+  "portfolio-footer": 1024,
+  "portfolio-contact-form": 1024,
+  "portfolio-about": 1024,
 };
 
 /**

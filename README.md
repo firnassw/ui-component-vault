@@ -62,6 +62,17 @@ ui-component-vault/
 | Ecommerce Filter Sidebar | Catalog | `components/catalog/ecommerce-filter-sidebar.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
 | Ecommerce Product Card | Catalog | `components/catalog/ecommerce-product-card.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
 | Ecommerce Sort Toolbar | Catalog | `components/catalog/ecommerce-sort-toolbar.tsx` | `#E6E5E1`, `#090809`, `#C84A30`, `#8A8780` | Inter / system-ui | 2026-12-01 |
+| Portfolio Navbar | Portfolio | `components/portfolio/portfolio-navbar.tsx` | `#F3F0E7`, `#121212`, `#55524B`, `#3A1FFF` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Hero | Portfolio | `components/portfolio/portfolio-hero.tsx` | `#F3F0E7`, `#3A1FFF`, `#121212`, `#C2390F` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Intro | Portfolio | `components/portfolio/portfolio-intro.tsx` | `#F3F0E7`, `#121212`, `#55524B`, `#3A1FFF` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Featured | Portfolio | `components/portfolio/portfolio-featured.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#C2390F` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Work Grid | Portfolio | `components/portfolio/portfolio-work-grid.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#8D897E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Project Detail | Portfolio | `components/portfolio/portfolio-project-detail.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#8D897E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Process | Portfolio | `components/portfolio/portfolio-process.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#FF5B2E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Outro | Portfolio | `components/portfolio/portfolio-outro.tsx` | `#F3F0E7`, `#121212`, `#FF5B2E`, `#3A1FFF` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Footer | Portfolio | `components/portfolio/portfolio-footer.tsx` | `#121212`, `#F3F0E7`, `#FF5B2E`, `#8D897E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio Contact Form | Portfolio | `components/portfolio/portfolio-contact-form.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#FF5B2E` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
+| Portfolio About | Portfolio | `components/portfolio/portfolio-about.tsx` | `#F3F0E7`, `#121212`, `#3A1FFF`, `#E8E3D6` | Bricolage Grotesque / JetBrains Mono | 2026-12-01 |
 
 > Tabel ini mencerminkan `registry.json`. Saat menambah komponen, perbarui
 > tabel ini dengan satu baris yang sama dengan entri registry-nya.

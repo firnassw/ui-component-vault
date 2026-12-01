@@ -43,3 +43,25 @@
   Satu kartu produk katalog: area gambar beige dengan ikon, nama, atribut, harga, status stok, dan tombol tambah ke tas.
 - Ecommerce Sort Toolbar (Catalog) — components/catalog/ecommerce-sort-toolbar.tsx
   Toolbar sorting katalog: jumlah produk di kiri dan dropdown Sort by (Featured, harga, nama) di kanan.
+- Portfolio Navbar (Portfolio) — components/portfolio/portfolio-navbar.tsx
+  Navbar sticky portfolio Wahid Firnas: wordmark lowercase, tautan navigasi dengan item aktif, toggle tema visual, dan menu mobile.
+- Portfolio Hero (Portfolio) — components/portfolio/portfolio-hero.tsx
+  Hero full-viewport dengan nama raksasa dua baris berwarna biru, kicker mono di atas, dan klaim plus petunjuk scroll di bawah.
+- Portfolio Intro (Portfolio) — components/portfolio/portfolio-intro.tsx
+  Pernyataan intro About Me dengan eyebrow bernomor, paragraf display dua warna, dan tautan About Me.
+- Portfolio Featured (Portfolio) — components/portfolio/portfolio-featured.tsx
+  Bagian proyek unggulan portofolio: judul besar 'Featured projects.' dengan tiga kartu proyek besar berisi mockup placeholder, deskripsi, chip teknologi, dan tautan lihat proyek.
+- Portfolio Work Grid (Portfolio) — components/portfolio/portfolio-work-grid.tsx
+  Daftar proyek terbaru bergaya editorial: baris-baris proyek dipisah garis halus, nama proyek tebal di kiri, chip teknologi di tengah, dan tahun plus panah di kanan.
+- Portfolio Project Detail (Portfolio) — components/portfolio/portfolio-project-detail.tsx
+  Halaman studi kasus proyek tunggal: tautan kembali, judul besar, baris meta tahun/peran/stack, paragraf deskripsi, dua galeri placeholder, dan navigasi proyek berikutnya.
+- Portfolio Process (Portfolio) — components/portfolio/portfolio-process.tsx
+  Section 'The process' dengan 5 langkah bernomor (Understand, Define, Design, Build, Improve), nomor mono biru di kiri dan judul + deskripsi di kanan, dipisah garis hairline di atas latar kertas.
+- Portfolio Outro (Portfolio) — components/portfolio/portfolio-outro.tsx
+  Penutup 'Let's talk' dengan baris marquee berulang dan tombol CTA lingkaran besar 194px berisi 'Start a project' dengan ikon panah.
+- Portfolio Footer (Portfolio) — components/portfolio/portfolio-footer.tsx
+  Footer gelap dengan email besar 'firnaswahid@gmail.com', tautan Back to top, tiga kolom Pages, Social, dan Legal, serta copyright dan wordmark di baris bawah.
+- Portfolio Contact Form (Portfolio) — components/portfolio/portfolio-contact-form.tsx
+  Bagian kontak dengan form pembangun kalimat: pengunjung mengisi nama, perusahaan, jenis proyek, budget, dan tanggal target dalam satu kalimat mengalir, lalu tombolnya membuka draft email yang sudah terisi lewat mailto — tanpa data tersimpan di server.
+- Portfolio About (Portfolio) — components/portfolio/portfolio-about.tsx
+  Bagian tentang diri: label mono, judul besar 'About me.', chip tag fokus, dua paragraf perkenalan dan cerita, lalu lima kartu keyakinan bernomor dalam grid responsif di atas latar kertas hangat.

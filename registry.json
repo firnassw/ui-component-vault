@@ -3,7 +3,7 @@
     "added": "2026-12-01",
     "aiPrompt": "Build a self-contained React and TypeScript hero section using Tailwind CSS and lucide-react icons, with no external images. The layout is a single centered column with a maximum width of 3xl on a white background and generous vertical padding. Start with a small uppercase eyebrow label in blue (#2563eb) with wide letter spacing, followed by a large semibold heading in dark slate (#111827) at text-3xl on mobile and text-5xl on desktop, with tight tracking and a tight line height. Below it add a one-sentence supporting subtitle in muted grey (#4b5563) at text-base or text-lg, constrained to about 60 characters of width. Add two call-to-action buttons side by side on desktop and stacked on mobile: a dark primary button (#111827 background, white text, ArrowRight icon) and a white secondary button with a light grey border. Finish with a row of three short trust items, each with a blue Check icon. Use Inter or system-ui with font weights 400, 500 and 600. Expose props for eyebrow, title, subtitle, primaryLabel and secondaryLabel, all with sensible defaults, and keep the component fully responsive.",
     "category": "Hero",
-    "description": "Hero satu kolom dengan headline, sub-headline, dua CTA, dan baris bukti singkat. Contoh komponen \u2014 ganti teks dan tautan dengan konten asli.",
+    "description": "Hero satu kolom dengan headline, sub-headline, dua CTA, dan baris bukti singkat. Contoh komponen — ganti teks dan tautan dengan konten asli.",
     "font": "Inter / system-ui",
     "id": "hero-simple",
     "name": "Hero Simple",
@@ -19,7 +19,7 @@
     "added": "2026-12-01",
     "aiPrompt": "Build a self-contained React and TypeScript responsive navbar using Tailwind CSS and lucide-react icons, with no external images. The bar is 64 pixels tall with a white background, a light grey bottom border, and a centered container with a maximum width of 7xl and horizontal padding. On the left place a semibold wordmark in dark slate (#111827). In the center show four text navigation links (Beranda, Fitur, Harga, Tentang) in muted grey (#4b5563) that darken to #111827 on hover, visible from the md breakpoint upward. On the right show a plain Masuk link and a dark pill button labeled Coba gratis with a #111827 background and white text. Below the md breakpoint hide the links and actions and show a hamburger button using the Menu icon that toggles a dropdown panel with the same links and a full-width dark call-to-action, swapping to an X icon when open. Use Inter or system-ui with font weights 400, 500 and 600, manage the mobile menu with useState, and keep all labels as editable constants.",
     "category": "Navbar",
-    "description": "Navbar responsif dengan logo, tautan navigasi, CTA, dan menu mobile. Contoh komponen \u2014 ganti tautan dan label dengan navigasi asli.",
+    "description": "Navbar responsif dengan logo, tautan navigasi, CTA, dan menu mobile. Contoh komponen — ganti tautan dan label dengan navigasi asli.",
     "font": "Inter / system-ui",
     "id": "navbar-simple",
     "name": "Navbar Simple",
@@ -126,5 +126,181 @@
       "#8A8780"
     ],
     "path": "components/catalog/ecommerce-sort-toolbar.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a React 19 and TypeScript sticky navbar using Tailwind CSS v4 and lucide-react icons, with no external images. The bar is 64 pixels tall, sticky at the top, with a paper background of rgba(243,240,231,0.84), a backdrop blur, and a hairline bottom border in rgba(18,18,18,0.14). On the left place a bold lowercase wordmark reading wahid firnas in near-black #121212, set in Bricolage Grotesque. In the center show four navigation links, Home, Work, About and Contact, visible from the md breakpoint upward; the active link is bold and dark #121212 while the others are muted grey #55524B and darken on hover. On the right add a theme toggle with a Sun or Moon lucide icon and a Light or Dark mono label that swaps a visual-only dark state, plus a hamburger below md that opens a dropdown panel with the same links and swaps to an X icon when open. Use JetBrains Mono for uppercase labels, a gutter of clamp(16px,3vw,40px), and manage toggles with useState. Expose props for activeItem defaulting to Home and an items array of label and href pairs.",
+    "category": "Portfolio",
+    "description": "Navbar sticky portfolio Wahid Firnas: wordmark lowercase, tautan navigasi dengan item aktif, toggle tema visual, dan menu mobile.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-navbar",
+    "name": "Portfolio Navbar",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#55524B",
+      "#3A1FFF"
+    ],
+    "path": "components/portfolio/portfolio-navbar.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a React 19 and TypeScript full-viewport hero section using Tailwind CSS v4, with no external images. The section has a minimum height of 600 pixels, or 100svh on larger screens, a warm paper background #F3F0E7, and a flex layout that spaces its three rows apart. At the top place a kicker row in 11 pixel uppercase JetBrains Mono with wide tracking: the left label reads Wahid Firnas — Portfolio and the right reads UI/UX & Web Development · Yogyakarta, Indonesia, shortened on mobile. In the center render the giant two-line word wahid over firnas in blue #3A1FFF, Bricolage Grotesque weight 800, font size clamp(110px,29.5vw,226px), line height 0.86, letter spacing -0.065em, centered, with an aria-label describing the portfolio. At the bottom place a meta row: on the left a bold claim in near-black #121212 at clamp(26px,4vw,52px) constrained to 22 characters width, and on the right a Scroll label in hot orange-red #C2390F with a bouncing ArrowDown lucide icon. Use a gutter of clamp(16px,3vw,40px) and expose props for the name lines, claim, kicker labels and scroll label, with sensible defaults.",
+    "category": "Portfolio",
+    "description": "Hero full-viewport dengan nama raksasa dua baris berwarna biru, kicker mono di atas, dan klaim plus petunjuk scroll di bawah.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-hero",
+    "name": "Portfolio Hero",
+    "palette": [
+      "#F3F0E7",
+      "#3A1FFF",
+      "#121212",
+      "#C2390F"
+    ],
+    "path": "components/portfolio/portfolio-hero.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a React 19 and TypeScript intro statement section using Tailwind CSS v4 and lucide-react icons, with no external images. The section sits on a warm paper background #F3F0E7 with generous vertical padding, 96 pixels on mobile and 128 to 160 pixels on larger screens, and a gutter of clamp(16px,3vw,40px). At the top place an eyebrow in 11 pixel uppercase JetBrains Mono with wide tracking in muted grey #55524B, reading About Me · 00 / 05. Below it render a large display paragraph in Bricolage Grotesque at clamp(28px,4vw,56px) with tight tracking and relaxed leading, constrained to about five rems of max width: the opening phrase Hi, I'm Wahid — is bold near-black #121212, while the rest stays in muted grey #55524B and introduces an Information Systems student exploring UI/UX, Web Development and Business Analysis. Finish with a bold text link reading About Me with an ArrowRight lucide icon that slides right on hover and turns blue #3A1FFF. Expose props for the eyebrow, the bold lead, the body text, the link label and the link href, with sensible defaults.",
+    "category": "Portfolio",
+    "description": "Pernyataan intro About Me dengan eyebrow bernomor, paragraf display dua warna, dan tautan About Me.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-intro",
+    "name": "Portfolio Intro",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#55524B",
+      "#3A1FFF"
+    ],
+    "path": "components/portfolio/portfolio-intro.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a featured projects section for a personal portfolio site on a warm paper background (#F3F0E7) with near-black ink text (#121212). Start with an uppercase monospace label in bright blue (#3A1FFF) reading 'Design × Code · Selected highlights', followed by a bold display heading 'Featured' on one line and 'projects.' on the next in burnt orange (#C2390F), using Bricolage Grotesque. Below it, a short subtitle paragraph in muted grey describing selected work where UI/UX, structured thinking, and clean frontend engineering come together. Render three large project cards in a responsive grid that stacks on mobile; on desktop the first card spans two columns. Each card has a 16/10 placeholder mockup area in beige (#E8E3D6) with a centered Lucide icon inside a white circle, a bold project name, a one-sentence description, small pill-shaped technology tag chips with hairline borders, and a blue 'View [Name]' link with an ArrowUpRight icon. Use a fluid gutter of clamp(16px, 3vw, 40px), a max width of 1280px, hairline borders in rgba(18,18,18,0.14), and JetBrains Mono for all uppercase labels. React 19 + TypeScript + Tailwind v4 only.",
+    "category": "Portfolio",
+    "description": "Bagian proyek unggulan portofolio: judul besar 'Featured projects.' dengan tiga kartu proyek besar berisi mockup placeholder, deskripsi, chip teknologi, dan tautan lihat proyek.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-featured",
+    "name": "Portfolio Featured",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#3A1FFF",
+      "#C2390F"
+    ],
+    "path": "components/portfolio/portfolio-featured.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a latest-projects list section for a personal portfolio site on a warm paper background (#F3F0E7) with near-black ink text (#121212). Begin with an uppercase monospace label in bright blue (#3A1FFF) reading 'Recently built', then a bold display heading 'Latest projects.' in Bricolage Grotesque. Below, render a list of five projects separated by hairline dividers in rgba(18,18,18,0.14). Each row is a link: the project name in display type on the left, a wrapping set of pill-shaped technology tag chips in the middle, and a monospace year (2026) in muted grey plus an ArrowUpRight icon on the right. On hover the whole row fills with beige (#E8E3D6) and the arrow shifts diagonally and turns blue. On mobile the row stacks vertically with the name first, tags second, and year plus arrow last. End with a right-aligned 'View all projects' link in blue with an ArrowRight icon. Use a fluid gutter of clamp(16px, 3vw, 40px), a max width of 1024px, JetBrains Mono for labels and years, and Bricolage Grotesque for names and the heading. React 19 + TypeScript + Tailwind v4 only.",
+    "category": "Portfolio",
+    "description": "Daftar proyek terbaru bergaya editorial: baris-baris proyek dipisah garis halus, nama proyek tebal di kiri, chip teknologi di tengah, dan tahun plus panah di kanan.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-work-grid",
+    "name": "Portfolio Work Grid",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#3A1FFF",
+      "#8D897E"
+    ],
+    "path": "components/portfolio/portfolio-work-grid.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Build a single-project case-study page for a personal portfolio site on a warm paper background (#F3F0E7) with near-black ink text (#121212). At the top, place a back link with a left arrow reading 'All projects'. Below it, show a large bold display title in Bricolage Grotesque, for example 'Student Command Center', with tight leading and tracking. Under the title, add an uppercase monospace meta row in JetBrains Mono separated by middle dots: Year 2026, Role UI/UX & Frontend, and Stack React, TypeScript, Tailwind CSS, Supabase, with values in ink and labels in muted grey. Follow with a description paragraph in muted grey, limited to about 640px width. Then show two gallery placeholders in beige (#E8E3D6) with centered Lucide icons: a 16/10 'Dashboard overview' and a 4/3 'Schedule view'. Finish with a hairline divider and a 'Next project' row: a monospace label above a bold next-project name, with a round button holding an ArrowRight icon that fills blue on hover. Use a fluid gutter of clamp(16px, 3vw, 40px), a max width of 1024px, React 19 + TypeScript + Tailwind v4 only.",
+    "category": "Portfolio",
+    "description": "Halaman studi kasus proyek tunggal: tautan kembali, judul besar, baris meta tahun/peran/stack, paragraf deskripsi, dua galeri placeholder, dan navigasi proyek berikutnya.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-project-detail",
+    "name": "Portfolio Project Detail",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#3A1FFF",
+      "#8D897E"
+    ],
+    "path": "components/portfolio/portfolio-project-detail.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Rebuild a five-step process section for a personal portfolio website. Use a warm paper background (#F3F0E7) and near-black ink text (#121212) with the Bricolage Grotesque display font and JetBrains Mono for small uppercase labels. At the top, place a small mono label reading 'From idea to launch' above a very large bold heading that says 'The process.' Below, render a vertical numbered list of five steps separated by thin hairline dividers in rgba(18,18,18,0.14). Each row shows a large mono step number from 01 to 05 in blue (#3A1FFF) on the left, and on the right a bold step title with an orange period, followed by one sentence of description in muted grey (#55524B). The steps are Understand, Define, Design, Build, and Improve, each with a short sentence explaining that phase. Keep generous responsive gutters using clamp(16px, 3vw, 40px), scale the heading fluidly with clamp, and stack the layout cleanly on mobile so numbers and text never overlap.",
+    "category": "Portfolio",
+    "description": "Section 'The process' dengan 5 langkah bernomor (Understand, Define, Design, Build, Improve), nomor mono biru di kiri dan judul + deskripsi di kanan, dipisah garis hairline di atas latar kertas.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-process",
+    "name": "Portfolio Process",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#3A1FFF",
+      "#FF5B2E"
+    ],
+    "path": "components/portfolio/portfolio-process.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Rebuild a closing call-to-action section for a personal portfolio website. Use a warm paper background (#F3F0E7) and near-black ink text (#121212) with the Bricolage Grotesque display font. At the top, render a single-row repeating marquee reading 'Let's talk' in very large bold display type, with each repetition followed by an orange asterisk or sparkle mark, the row clipped by overflow hidden. Below the marquee, center a large circular call-to-action button exactly 194 pixels in diameter on desktop, filled with near-black ink (#121212) and paper-coloured text (#F3F0E7). Inside the circle, place an ArrowUpRight icon above the two-line label 'Start a project'. On hover, scale the circle slightly larger and shift the arrow diagonally. Link the button to the contact page by default, keep the section fully responsive with the circle shrinking to 160 pixels on mobile, and use generous vertical spacing so the marquee and button breathe.",
+    "category": "Portfolio",
+    "description": "Penutup 'Let's talk' dengan baris marquee berulang dan tombol CTA lingkaran besar 194px berisi 'Start a project' dengan ikon panah.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-outro",
+    "name": "Portfolio Outro",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#FF5B2E",
+      "#3A1FFF"
+    ],
+    "path": "components/portfolio/portfolio-outro.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Rebuild a dark site footer for a personal portfolio website. Use a near-black background (#121212) with warm paper text (#F3F0E7), the Bricolage Grotesque display font, and JetBrains Mono for small uppercase labels. At the top, place a muted mono label reading 'Write to me' above a very large bold email link, with a 'Back to top' link and an upward arrow in a thin circular outline at the right. Below, arrange three link columns separated by a faint hairline: Pages with Home, Work, About, and Contact; Social with LinkedIn, GitHub, and Instagram, each followed by an ArrowUpRight icon and opening in a new tab; and Legal with Imprint, Privacy Policy, and Terms. Finish with a bottom row showing a copyright line on the left and a lowercase bold wordmark on the right. Use muted grey (#8D897E) for labels, orange (#FF5B2E) for hover states, and responsive gutters using clamp(16px, 3vw, 40px).",
+    "category": "Portfolio",
+    "description": "Footer gelap dengan email besar 'firnaswahid@gmail.com', tautan Back to top, tiga kolom Pages, Social, dan Legal, serta copyright dan wordmark di baris bawah.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-footer",
+    "name": "Portfolio Footer",
+    "palette": [
+      "#121212",
+      "#F3F0E7",
+      "#FF5B2E",
+      "#8D897E"
+    ],
+    "path": "components/portfolio/portfolio-footer.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Rebuild a portfolio contact section as a single self-contained React 19 + TypeScript + Tailwind v4 component with lucide-react icons only and no external images. Use a warm paper background #F3F0E7 with ink text #121212, hairline borders rgba(18,18,18,0.14), blue accent #3A1FFF and orange accent #FF5B2E; display type in Bricolage Grotesque with system-ui fallback and uppercase labels in JetBrains Mono. Layout: two columns on desktop, stacked on mobile, with a gutter of clamp(16px,3vw,40px). Left column: a huge bold heading 'Say hello.' with 'hello.' in italic, then an info list with icons for email, location Yogyakarta, Indonesia, and social links LinkedIn, GitHub and Instagram. Right column: a sentence-builder form in a rounded card on #E8E3D6, where inline inputs and selects sit inside flowing sentences — name, company, project type, budget, target date and email — plus an optional 'Anything else?' textarea. The submit button must build a mailto link whose body is the completed sentence, so nothing is stored on any server, with a note saying so and a direct email link below. All values must be overridable via props with defaults.",
+    "category": "Portfolio",
+    "description": "Bagian kontak dengan form pembangun kalimat: pengunjung mengisi nama, perusahaan, jenis proyek, budget, dan tanggal target dalam satu kalimat mengalir, lalu tombolnya membuka draft email yang sudah terisi lewat mailto — tanpa data tersimpan di server.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-contact-form",
+    "name": "Portfolio Contact Form",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#3A1FFF",
+      "#FF5B2E"
+    ],
+    "path": "components/portfolio/portfolio-contact-form.tsx"
+  },
+  {
+    "added": "2026-12-01",
+    "aiPrompt": "Rebuild a portfolio about section as a single self-contained React 19 + TypeScript + Tailwind v4 component with no external images. Use a warm paper background #F3F0E7 with ink text #121212, secondary text #55524B, muted grey #8D897E, hairline borders rgba(18,18,18,0.14), card surfaces in #E8E3D6 and a blue accent #3A1FFF; display type in Bricolage Grotesque with system-ui fallback and uppercase labels in JetBrains Mono. Layout: a centered max-width container with a gutter of clamp(16px,3vw,40px). Top: a mono label 'Who's behind', a huge bold heading 'About me.' with 'me.' in italic, then a row of rounded tag chips for focus areas. Below, two columns on desktop (stacked on mobile) for 'Who I am' and 'My story' paragraphs. Then a 'What I believe' heading with five numbered belief cards in a responsive grid — one column on mobile, two to three on desktop — each showing a mono number 01 to 05 in blue, a bold title and one sentence, with a blue border on hover. All content must be overridable via props with sensible defaults.",
+    "category": "Portfolio",
+    "description": "Bagian tentang diri: label mono, judul besar 'About me.', chip tag fokus, dua paragraf perkenalan dan cerita, lalu lima kartu keyakinan bernomor dalam grid responsif di atas latar kertas hangat.",
+    "font": "Bricolage Grotesque / JetBrains Mono",
+    "id": "portfolio-about",
+    "name": "Portfolio About",
+    "palette": [
+      "#F3F0E7",
+      "#121212",
+      "#3A1FFF",
+      "#E8E3D6"
+    ],
+    "path": "components/portfolio/portfolio-about.tsx"
   }
 ]
