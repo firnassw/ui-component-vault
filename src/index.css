@@ -12,6 +12,11 @@
   --color-lime: #d9f24f;
 }
 
+:root {
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-tactile: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 /* Display font untuk komponen Agats (Anton, condensed, kapital). */
 .font-agats-display {
   font-family: "Anton", "Archivo", system-ui, sans-serif;
@@ -26,6 +31,7 @@ html {
   scroll-behavior: smooth;
   /* Jarak aman agar konten tidak parkir setengah-terpotong di bawah bar sticky. */
   scroll-padding-top: 7.5rem;
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -39,4 +45,258 @@ body {
 ::selection {
   background-color: #d9f24f;
   color: #111110;
+}
+
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]) {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+@keyframes vault-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes vault-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes vault-modal-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+  }
+}
+
+@keyframes vault-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes vault-backdrop-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes vault-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes vault-toast-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+}
+
+@keyframes vault-check-pop {
+  0% {
+    opacity: 0.4;
+    transform: scale(0.65);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes vault-ripple {
+  from {
+    opacity: 0.18;
+    transform: scale(0);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+.animate-vault-enter {
+  animation: vault-fade-up 420ms var(--ease-out-expo) var(--enter-delay, 0ms) both;
+}
+
+.vault-modal-in {
+  animation: vault-modal-in 320ms var(--ease-out-expo) both;
+}
+
+.vault-modal-out {
+  animation: vault-modal-out 200ms ease-in both;
+}
+
+.vault-backdrop-in {
+  animation: vault-backdrop-in 260ms ease-out both;
+}
+
+.vault-backdrop-out {
+  animation: vault-backdrop-out 200ms ease-in both;
+}
+
+.vault-toast-in {
+  animation: vault-toast-in 260ms var(--ease-out-expo) both;
+}
+
+.vault-toast-out {
+  animation: vault-toast-out 180ms ease-in both;
+}
+
+.animate-check-pop {
+  animation: vault-check-pop 240ms var(--ease-out-expo) both;
+}
+
+.vault-ripple {
+  pointer-events: none;
+  position: absolute;
+  border-radius: 9999px;
+  transform-origin: center;
+  animation: vault-ripple 420ms var(--ease-out-expo) forwards;
+}
+
+.vault-ripple--ink {
+  background-color: rgba(17, 17, 16, 0.24);
+}
+
+.vault-ripple--light {
+  background-color: rgba(244, 243, 239, 0.34);
+}
+
+.vault-ripple--lime {
+  background-color: rgba(217, 242, 79, 0.48);
+}
+
+.btn-tactile {
+  position: relative;
+  overflow: hidden;
+  transition-property: transform, background-color, border-color, color, box-shadow, filter;
+  transition-duration: 150ms;
+  transition-timing-function: var(--ease-tactile);
+}
+
+.btn-tactile:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.card-tactile {
+  position: relative;
+  overflow: hidden;
+  transition-property: transform, border-color, box-shadow;
+  transition-duration: 250ms;
+  transition-timing-function: var(--ease-out-expo);
+}
+
+.card-tactile:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-ink);
+  box-shadow: 0 14px 30px -18px rgba(17, 17, 16, 0.22);
+}
+
+.card-tactile:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms var(--ease-out-expo);
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.preview-contain {
+  contain: layout style paint;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .vault-ripple {
+    display: none;
+  }
+
+  .animate-vault-enter,
+  .vault-modal-in,
+  .vault-modal-out,
+  .vault-toast-in,
+  .vault-toast-out {
+    animation-name: vault-backdrop-in;
+    animation-duration: 150ms;
+  }
+
+  .vault-modal-out,
+  .vault-toast-out {
+    animation-name: vault-backdrop-out;
+  }
+
+  .animate-check-pop {
+    animation: none;
+  }
+
+  .btn-tactile:active:not(:disabled),
+  .card-tactile:hover,
+  .card-tactile:active {
+    transform: none;
+  }
+
+  .nav-link::after {
+    transition-duration: 1ms;
+  }
 }

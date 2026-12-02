@@ -71,3 +71,9 @@
   Akordion layanan dengan judul raksasa, ikon Plus berputar, deskripsi, dan grid item 3 kolom.
 - Agats Featured Work (Portfolio) — components/agats/agats-featured-work.tsx
   Daftar klien raksasa yang bisa diperluas dengan blok visual placeholder dan pernyataan penutup berspiral.
+- Magugu Product Card (Magugu) — components/magugu/magugu-product-card.tsx
+  Luxury product card with a hover carousel, square dots, serif name and price.
+- Magugu Editorial Mosaic (Magugu) — components/magugu/magugu-editorial-mosaic.tsx
+  Uneven 12-column mosaic of four full-bleed color tiles with serif titles and underlined CTAs.
+- Magugu Campaign Banner (Magugu) — components/magugu/magugu-campaign-banner.tsx
+  Full-width red campaign banner with a giant serif title, two underlined CTAs and a dark film placeholder.
