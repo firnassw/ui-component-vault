@@ -44,7 +44,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-25 components across 6 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+27 components across 6 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -73,6 +73,8 @@ Requires Node.js 20+ and npm.
 | Magugu Product Card | Magugu | Luxury product card with a hover carousel, square dots, serif name and price. | `components/magugu/magugu-product-card.tsx` |
 | Magugu Editorial Mosaic | Magugu | Uneven 12-column mosaic of four full-bleed color tiles with serif titles and underlined CTAs. | `components/magugu/magugu-editorial-mosaic.tsx` |
 | Magugu Campaign Banner | Magugu | Full-width red campaign banner with a giant serif title, two underlined CTAs and a dark film placeholder. | `components/magugu/magugu-campaign-banner.tsx` |
+| Portfolio Selected Work | Portfolio | Dark selected-work list with hover-following floating previews. | `components/portfolio/portfolio-selected-work.tsx` |
+| Portfolio Services Process | Portfolio | Light services grid with top-border cards and a six-step process. | `components/portfolio/portfolio-services-process.tsx` |
 
 ## Use a component
 

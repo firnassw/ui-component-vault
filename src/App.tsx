@@ -1,15 +1,6 @@
-import {
-  useCallback,
-  useEffect,
-  useLayoutEffect,
-  useMemo,
-  useRef,
-  useState,
-} from "react";
-import type React from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
-  ArrowUp,
   ArrowUpRight,
   Check,
   ClipboardCopy,
@@ -19,8 +10,6 @@ import {
   X,
 } from "lucide-react";
 import registry from "../registry.json";
-import { useScrollProgress } from "./hooks/useScrollProgress";
-import { triggerClickRipple } from "./utils/ripple";
 import HeroSimple from "../components/hero/hero-simple";
 import NavbarSimple from "../components/navbar/navbar-simple";
 import EcommerceCatalog from "../components/catalog/ecommerce-catalog";
@@ -48,6 +37,8 @@ import PortfolioOutro from "../components/portfolio/portfolio-outro";
 import PortfolioFooter from "../components/portfolio/portfolio-footer";
 import PortfolioContactForm from "../components/portfolio/portfolio-contact-form";
 import PortfolioAbout from "../components/portfolio/portfolio-about";
+import PortfolioSelectedWork from "../components/portfolio/portfolio-selected-work";
+import PortfolioServicesProcess from "../components/portfolio/portfolio-services-process";
 import AgatsHero from "../components/agats/agats-hero";
 import AgatsServicesAccordion from "../components/agats/agats-services-accordion";
 import AgatsFeaturedWork from "../components/agats/agats-featured-work";
@@ -71,6 +62,8 @@ import portfolioOutroSource from "../components/portfolio/portfolio-outro.tsx?ra
 import portfolioFooterSource from "../components/portfolio/portfolio-footer.tsx?raw";
 import portfolioContactFormSource from "../components/portfolio/portfolio-contact-form.tsx?raw";
 import portfolioAboutSource from "../components/portfolio/portfolio-about.tsx?raw";
+import portfolioSelectedWorkSource from "../components/portfolio/portfolio-selected-work.tsx?raw";
+import portfolioServicesProcessSource from "../components/portfolio/portfolio-services-process.tsx?raw";
 
 type RegistryEntry = {
   id: string;
@@ -115,6 +108,8 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "portfolio-footer": PortfolioFooter,
   "portfolio-contact-form": PortfolioContactForm,
   "portfolio-about": PortfolioAbout,
+  "portfolio-selected-work": PortfolioSelectedWork,
+  "portfolio-services-process": PortfolioServicesProcess,
   "agats-hero": AgatsHero,
   "agats-services-accordion": AgatsServicesAccordion,
   "agats-featured-work": AgatsFeaturedWork,
@@ -143,6 +138,8 @@ const SOURCE: Record<string, string> = {
   "portfolio-footer": portfolioFooterSource,
   "portfolio-contact-form": portfolioContactFormSource,
   "portfolio-about": portfolioAboutSource,
+  "portfolio-selected-work": portfolioSelectedWorkSource,
+  "portfolio-services-process": portfolioServicesProcessSource,
   "agats-hero": agatsHeroSource,
   "agats-services-accordion": agatsServicesAccordionSource,
   "agats-featured-work": agatsFeaturedWorkSource,
@@ -190,6 +187,10 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Dua kolom: info kontak kiri · form pembangun kalimat mailto kanan",
   "portfolio-about":
     "Judul About me. · chip tag · 2 paragraf · 5 kartu keyakinan bernomor",
+  "portfolio-selected-work":
+    "Judul Selected work. · daftar baris proyek gelap: nomor · judul besar · deskripsi · meta kanan + panah · pratinjau mengambang saat hover",
+  "portfolio-services-process":
+    "Label What I Do · grid layanan 3×2 bergaris atas · proses 6 langkah bernomor",
   "agats-hero":
     "Hero hijau full-bleed · navbar + menu overlay · headline 3 baris dengan kata berputar · blob pink LET'S BOND · baris Watch the reel",
   "agats-services-accordion":
@@ -238,6 +239,8 @@ const SMALL_DETAIL_IDS = new Set([
   "portfolio-footer",
   "portfolio-contact-form",
   "portfolio-about",
+  "portfolio-selected-work",
+  "portfolio-services-process",
   "agats-hero",
   "agats-services-accordion",
   "agats-featured-work",
@@ -271,127 +274,32 @@ function PaletteSwatches({
   palette: string[];
   onCopied: (text: string) => void;
 }) {
-  const [copiedHex, setCopiedHex] = useState<string | null>(null);
-  const timerRef = useRef<number | null>(null);
-
-  useEffect(() => {
-    return () => {
-      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
-    };
-  }, []);
-
   return (
     <div className="flex items-center gap-1.5" aria-label="Palet warna">
-      {palette.map((hex) => {
-        const isJustCopied = copiedHex === hex;
-        return (
-          <button
-            key={hex}
-            type="button"
-            title={`Salin ${hex}`}
-            aria-label={`Salin warna ${hex}`}
-            className={`relative h-5 w-5 rounded-full border border-black/15 transition-[transform,box-shadow] duration-150 ease-[var(--ease-tactile)] hover:scale-125 active:scale-90 ${
-              isJustCopied ? "ring-2 ring-ink ring-offset-1 ring-offset-white" : ""
-            }`}
-            style={{ backgroundColor: hex }}
-            onClick={async (e) => {
-              e.stopPropagation();
-              if (await copyText(hex)) {
-                setCopiedHex(hex);
-                if (timerRef.current !== null) window.clearTimeout(timerRef.current);
-                timerRef.current = window.setTimeout(() => setCopiedHex(null), 1200);
-                onCopied(hex);
-              }
-            }}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") {
-                e.stopPropagation();
-              }
-            }}
-          />
-        );
-      })}
+      {palette.map((hex) => (
+        <button
+          key={hex}
+          type="button"
+          title={`Salin ${hex}`}
+          aria-label={`Salin warna ${hex}`}
+          className="h-5 w-5 rounded-full border border-black/10 transition hover:scale-110"
+          style={{ backgroundColor: hex }}
+          onClick={async (e) => {
+            e.stopPropagation();
+            if (await copyText(hex)) onCopied(hex);
+          }}
+        />
+      ))}
       <span className="ml-1 font-mono text-[11px] text-ink/50">{palette[0]}</span>
     </div>
   );
 }
 
-function Label({
-  children,
-  className = "",
-  style,
-}: {
-  children: React.ReactNode;
-  className?: string;
-  style?: React.CSSProperties;
-}) {
+function Label({ children }: { children: React.ReactNode }) {
   return (
-    <p
-      className={`text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase ${className}`}
-      style={style}
-    >
+    <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
       {children}
     </p>
-  );
-}
-
-function CopyActionButton({
-  label,
-  copiedLabel,
-  onCopy,
-  onCopied,
-  variant = "primary",
-  size = "md",
-  disabled = false,
-  className = "",
-}: {
-  label: string;
-  copiedLabel: string;
-  onCopy: () => Promise<boolean>;
-  onCopied: (message: string) => void;
-  variant?: "primary" | "secondary";
-  size?: "sm" | "md";
-  disabled?: boolean;
-  className?: string;
-}) {
-  const [justCopied, setJustCopied] = useState(false);
-  const timerRef = useRef<number | null>(null);
-
-  useEffect(() => {
-    return () => {
-      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
-    };
-  }, []);
-
-  const sizeClass = size === "sm" ? "px-4 py-2 text-sm" : "px-5 py-2.5 text-sm";
-  const variantClass =
-    variant === "primary"
-      ? "font-bold text-ink hover:brightness-95 hover:shadow-[0_6px_18px_-10px_rgba(17,17,16,0.45)]"
-      : "border border-hairline bg-white font-medium text-ink hover:border-ink hover:bg-paper/60";
-
-  return (
-    <button
-      type="button"
-      disabled={disabled}
-      onClick={async (e) => {
-        triggerClickRipple(e, "ink");
-        if (await onCopy()) {
-          setJustCopied(true);
-          if (timerRef.current !== null) window.clearTimeout(timerRef.current);
-          timerRef.current = window.setTimeout(() => setJustCopied(false), 1600);
-          onCopied(copiedLabel);
-        }
-      }}
-      className={`btn-tactile inline-flex items-center gap-2 rounded-full disabled:opacity-40 ${sizeClass} ${variantClass} ${className}`}
-      style={variant === "primary" ? { backgroundColor: ACCENT } : undefined}
-    >
-      {justCopied ? (
-        <Check className="animate-check-pop h-4 w-4 shrink-0" aria-hidden="true" />
-      ) : (
-        <ClipboardCopy className="h-4 w-4 shrink-0" aria-hidden="true" />
-      )}
-      <span>{justCopied ? "Tersalin" : label}</span>
-    </button>
   );
 }
 
@@ -428,6 +336,8 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "portfolio-footer": 1024,
   "portfolio-contact-form": 1024,
   "portfolio-about": 1024,
+  "portfolio-selected-work": 1280,
+  "portfolio-services-process": 1280,
   "agats-hero": 1024,
   "agats-services-accordion": 1024,
   "agats-featured-work": 1024,
@@ -489,20 +399,18 @@ function ScaledPreview({
   return (
     <div
       ref={frameRef}
-      className="preview-contain relative aspect-[4/3] w-full overflow-hidden bg-[#ECEAE4]"
+      className="relative aspect-[4/3] w-full overflow-hidden bg-[#ECEAE4]"
     >
-      <div className="h-full w-full transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover:scale-[1.02] motion-reduce:transform-none">
-        <div
-          ref={contentRef}
-          className="pointer-events-none absolute top-0 left-0 select-none"
-          style={{
-            width: designWidth,
-            transform: `translate(${offsetX}px, ${offsetY}px) scale(${scale})`,
-            transformOrigin: "top left",
-          }}
-        >
-          {children}
-        </div>
+      <div
+        ref={contentRef}
+        className="pointer-events-none absolute top-0 left-0 select-none"
+        style={{
+          width: designWidth,
+          transform: `translate(${offsetX}px, ${offsetY}px) scale(${scale})`,
+          transformOrigin: "top left",
+        }}
+      >
+        {children}
       </div>
     </div>
   );
@@ -513,29 +421,7 @@ export default function App() {
   const [category, setCategory] = useState("Semua");
   const [view, setView] = useState<"grid" | "index">("grid");
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [isClosing, setIsClosing] = useState(false);
-
-  const [toast, setToast] = useState<{ id: number; text: string } | null>(null);
-  const [isToastClosing, setIsToastClosing] = useState(false);
-
-  const pageProgressRef = useRef<HTMLDivElement>(null);
-  const modalProgressRef = useRef<HTMLDivElement>(null);
-  const modalScrollRef = useRef<HTMLDivElement>(null);
-  const toolbarRef = useRef<HTMLDivElement>(null);
-  const categoryListRef = useRef<HTMLDivElement>(null);
-  const categoryButtonRefs = useRef<Map<string, HTMLButtonElement>>(new Map());
-  const closeTimerRef = useRef<number | null>(null);
-  const toastHideTimerRef = useRef<number | null>(null);
-  const toastRemoveTimerRef = useRef<number | null>(null);
-  const indicatorReadyRef = useRef(false);
-
-  const [pillStyle, setPillStyle] = useState<{
-    left: number;
-    top: number;
-    width: number;
-    height: number;
-    ready: boolean;
-  }>({ left: 0, top: 0, width: 0, height: 0, ready: false });
+  const [copied, setCopied] = useState<string | null>(null);
 
   const categories = useMemo(
     () => ["Semua", ...Array.from(new Set(ENTRIES.map((e) => e.category))).sort()],
@@ -566,166 +452,31 @@ export default function App() {
   }, [query, category]);
 
   const isFiltering = query.trim() !== "" || category !== "Semua";
-  const activeEntry = ENTRIES.find((e) => e.id === selectedId) ?? null;
-  const SelectedPreview = activeEntry ? PREVIEW[activeEntry.id] : null;
+  const selected = ENTRIES.find((e) => e.id === selectedId) ?? null;
+  const SelectedPreview = selected ? PREVIEW[selected.id] : null;
 
-  const { isScrolled, showBackToTop } = useScrollProgress(pageProgressRef);
-
-  const { isScrolled: isModalScrolled } = useScrollProgress(
-    modalProgressRef,
-    modalScrollRef,
-    Boolean(activeEntry),
-  );
-
-  const flashCopied = useCallback((label: string) => {
-    if (toastHideTimerRef.current !== null) {
-      window.clearTimeout(toastHideTimerRef.current);
-    }
-    if (toastRemoveTimerRef.current !== null) {
-      window.clearTimeout(toastRemoveTimerRef.current);
-    }
-    setIsToastClosing(false);
-    setToast({ id: Date.now(), text: label });
-
-    toastHideTimerRef.current = window.setTimeout(() => {
-      setIsToastClosing(true);
-      toastRemoveTimerRef.current = window.setTimeout(() => {
-        setToast(null);
-        setIsToastClosing(false);
-      }, 180);
-    }, 1800);
-  }, []);
-
-  const openDetail = useCallback((id: string) => {
-    if (closeTimerRef.current !== null) {
-      window.clearTimeout(closeTimerRef.current);
-      closeTimerRef.current = null;
-    }
-    setIsClosing(false);
-    setSelectedId(id);
-  }, []);
-
-  const closeDetail = useCallback(() => {
-    if (!selectedId || isClosing) return;
-    setIsClosing(true);
-    closeTimerRef.current = window.setTimeout(() => {
-      setSelectedId(null);
-      setIsClosing(false);
-      closeTimerRef.current = null;
-    }, 200);
-  }, [isClosing, selectedId]);
-
-  useEffect(() => {
-    return () => {
-      if (closeTimerRef.current !== null) window.clearTimeout(closeTimerRef.current);
-      if (toastHideTimerRef.current !== null) window.clearTimeout(toastHideTimerRef.current);
-      if (toastRemoveTimerRef.current !== null) window.clearTimeout(toastRemoveTimerRef.current);
-    };
-  }, []);
-
-  // Lock body scroll and listen for Escape while the detail dialog is open.
-  useEffect(() => {
-    if (!activeEntry) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        e.preventDefault();
-        closeDetail();
-      }
-    };
-    window.addEventListener("keydown", handleKeyDown);
-
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener("keydown", handleKeyDown);
-    };
-  }, [activeEntry, closeDetail]);
-
-  // Reset modal scroll position when opening a new detail entry.
-  useEffect(() => {
-    if (activeEntry && modalScrollRef.current) {
-      modalScrollRef.current.scrollTop = 0;
-    }
-  }, [activeEntry]);
-
-  // Measure active category pill for smooth sliding indicator.
-  const measureCategoryPill = useCallback(() => {
-    const container = categoryListRef.current;
-    const btn = categoryButtonRefs.current.get(category);
-    if (!container || !btn) return;
-    const containerRect = container.getBoundingClientRect();
-    const btnRect = btn.getBoundingClientRect();
-    const shouldAnimate = indicatorReadyRef.current;
-    indicatorReadyRef.current = true;
-    setPillStyle({
-      left: btnRect.left - containerRect.left,
-      top: btnRect.top - containerRect.top,
-      width: btnRect.width,
-      height: btnRect.height,
-      ready: shouldAnimate,
-    });
-  }, [category]);
-
-  useLayoutEffect(() => {
-    measureCategoryPill();
-  }, [measureCategoryPill]);
-
-  useEffect(() => {
-    const container = categoryListRef.current;
-    if (!container) return;
-    const observer = new ResizeObserver(measureCategoryPill);
-    observer.observe(container);
-    return () => observer.disconnect();
-  }, [measureCategoryPill]);
+  const flashCopied = (label: string) => {
+    setCopied(label);
+    window.setTimeout(() => setCopied((c) => (c === label ? null : c)), 1800);
+  };
 
   const resetFilters = () => {
     setQuery("");
     setCategory("Semua");
   };
 
-  const scrollBehavior = (): ScrollBehavior =>
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches
-      ? "auto"
-      : "smooth";
-
-  const handleScrollToCatalog = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    e.preventDefault();
-    const target = toolbarRef.current;
-    if (!target) return;
-    const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - 56);
-    window.scrollTo({ top, behavior: scrollBehavior() });
-  };
-
-  const handleScrollTop = (e: React.MouseEvent<HTMLElement>) => {
-    if (e.currentTarget instanceof HTMLAnchorElement) {
-      e.preventDefault();
-    }
-    window.scrollTo({ top: 0, behavior: scrollBehavior() });
-  };
-
-  const listAnimKey = `${category}-${view}`;
-
   return (
     <div className="min-h-screen bg-paper font-sans text-ink">
       {/* Top bar */}
-      <header
-        className={`sticky top-0 z-40 border-b border-hairline transition-[background-color,box-shadow,backdrop-filter] duration-300 ${
-          isScrolled
-            ? "bg-paper/90 shadow-[0_4px_20px_-12px_rgba(17,17,16,0.12)] backdrop-blur-md"
-            : "bg-paper"
-        }`}
-      >
+      <header className="sticky top-0 z-40 border-b border-hairline bg-paper">
         <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between gap-4 px-5 lg:px-10">
           <a
             href="#"
-            onClick={handleScrollTop}
-            className="group flex items-center gap-2 font-display text-lg font-black tracking-tight transition-opacity duration-150 active:opacity-75"
+            className="flex items-center gap-2 font-display text-lg font-black tracking-tight"
           >
             <svg
               viewBox="0 0 256 256"
-              className="h-7 w-7 transition-transform duration-300 ease-[var(--ease-out-expo)] group-hover:scale-105"
+              className="h-7 w-7"
               role="img"
               aria-label="Logo UI Component Vault"
             >
@@ -747,8 +498,7 @@ export default function App() {
           >
             <a
               href="#katalog"
-              onClick={handleScrollToCatalog}
-              className="nav-link text-[11px] font-semibold tracking-[0.18em] uppercase transition-colors duration-150"
+              className="text-[11px] font-semibold tracking-[0.18em] uppercase hover:underline"
             >
               Katalog
             </a>
@@ -756,80 +506,43 @@ export default function App() {
               href="https://github.com/firnassw/ui-component-vault"
               target="_blank"
               rel="noreferrer"
-              className="nav-link group inline-flex items-center gap-0.5 text-[11px] font-semibold tracking-[0.18em] text-ink/60 uppercase transition-colors duration-150 hover:text-ink"
+              className="text-[11px] font-semibold tracking-[0.18em] text-ink/60 uppercase hover:text-ink hover:underline"
             >
-              GitHub{" "}
-              <span
-                aria-hidden="true"
-                className="inline-block transition-transform duration-200 ease-[var(--ease-out-expo)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              >
-                ↗
-              </span>
+              GitHub ↗
             </a>
             <a
               href="https://ui-component-vault.vercel.app/"
               target="_blank"
               rel="noreferrer"
-              className="nav-link group inline-flex items-center gap-0.5 text-[11px] font-semibold tracking-[0.18em] text-ink/60 uppercase transition-colors duration-150 hover:text-ink"
+              className="text-[11px] font-semibold tracking-[0.18em] text-ink/60 uppercase hover:text-ink hover:underline"
             >
-              Live{" "}
-              <span
-                aria-hidden="true"
-                className="inline-block transition-transform duration-200 ease-[var(--ease-out-expo)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              >
-                ↗
-              </span>
+              Live ↗
             </a>
           </nav>
           <p className="font-mono text-xs font-medium tabular-nums">
             {String(ENTRIES.length).padStart(2, "0")} KOMPONEN
           </p>
         </div>
-        {/* Scroll progress hairline */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute right-0 bottom-0 left-0 h-[2px] overflow-hidden"
-        >
-          <div
-            ref={pageProgressRef}
-            className="h-full w-full origin-left bg-ink will-change-transform"
-            style={{ transform: "scaleX(0)" }}
-          />
-        </div>
       </header>
 
       {/* Hero */}
       <section className="mx-auto max-w-[1440px] px-5 pt-12 pb-10 sm:pt-16 lg:px-10">
-        <Label
-          className="animate-vault-enter"
-          style={{ "--enter-delay": "0ms" } as React.CSSProperties}
-        >
-          Katalog Komponen — React · TypeScript · Tailwind
-        </Label>
-        <h1
-          className="animate-vault-enter mt-5 font-display text-[clamp(3rem,9vw,7.5rem)] leading-[0.9] font-black tracking-tight uppercase"
-          style={{ "--enter-delay": "50ms" } as React.CSSProperties}
-        >
+        <Label>Katalog Komponen — React · TypeScript · Tailwind</Label>
+        <h1 className="mt-5 font-display text-[clamp(3rem,9vw,7.5rem)] leading-[0.9] font-black tracking-tight uppercase">
           UI Component
           <br />
           <span className="font-serif-accent font-normal normal-case italic">
             Vault
           </span>
         </h1>
-        <p
-          className="animate-vault-enter mt-6 max-w-[60ch] text-[15px] leading-relaxed text-ink/60"
-          style={{ "--enter-delay": "100ms" } as React.CSSProperties}
-        >
+        <p className="mt-6 max-w-[60ch] text-[15px] leading-relaxed text-ink/60">
           Koleksi komponen React + TypeScript + Tailwind CSS hasil bedah
           desain. Pilih kartu untuk melihat preview, spesifikasi, dan menyalin
           kodenya.
         </p>
 
         {/* Scoreboard */}
-        <dl
-          className="animate-vault-enter mt-12 grid grid-cols-2 gap-6 border-t border-hairline pt-6 md:grid-cols-4"
-          style={{ "--enter-delay": "150ms" } as React.CSSProperties}
-        >
+        <dl className="mt-12 grid grid-cols-2 gap-6 border-t border-hairline pt-6 md:grid-cols-4">
           <div>
             <dd className="font-display text-4xl font-extrabold tabular-nums">
               {String(ENTRIES.length).padStart(2, "0")}
@@ -868,20 +581,12 @@ export default function App() {
       {/* Toolbar */}
       <div
         id="katalog"
-        ref={toolbarRef}
-        className={`sticky top-14 z-30 border-y border-hairline transition-[background-color,box-shadow,backdrop-filter] duration-300 ${
-          isScrolled
-            ? "bg-paper/90 shadow-[0_6px_24px_-16px_rgba(17,17,16,0.14)] backdrop-blur-md"
-            : "bg-paper"
-        }`}
+        className="sticky top-14 z-30 border-y border-hairline bg-paper"
       >
         <div className="mx-auto flex max-w-[1440px] flex-col gap-4 px-5 py-4 lg:flex-row lg:items-center lg:justify-between lg:px-10">
-          <label className="group relative flex min-w-[220px] flex-1 items-center gap-3 border-b border-ink/25 pb-2 transition-colors duration-200 focus-within:border-ink">
+          <label className="flex min-w-[220px] flex-1 items-center gap-3 border-b border-ink/25 pb-2 focus-within:border-ink">
             <span className="sr-only">Cari komponen</span>
-            <Search
-              className="h-4 w-4 shrink-0 text-ink/40 transition-colors duration-200 group-focus-within:text-ink"
-              aria-hidden="true"
-            />
+            <Search className="h-4 w-4 shrink-0 text-ink/40" aria-hidden="true" />
             <input
               type="search"
               value={query}
@@ -893,43 +598,15 @@ export default function App() {
               <button
                 type="button"
                 aria-label="Bersihkan pencarian"
-                onClick={(e) => {
-                  triggerClickRipple(e, "ink");
-                  setQuery("");
-                }}
-                className="btn-tactile rounded-full p-1 text-ink/60 hover:bg-ink/5 hover:text-ink"
+                onClick={() => setQuery("")}
+                className="rounded-full p-1 hover:bg-ink/5"
               >
                 <X className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
             )}
-            <span
-              aria-hidden="true"
-              className="pointer-events-none absolute right-0 -bottom-px left-0 h-[2px] origin-left scale-x-0 bg-ink transition-transform duration-300 ease-[var(--ease-out-expo)] group-focus-within:scale-x-100"
-            />
           </label>
 
-          <div
-            ref={categoryListRef}
-            className="relative flex flex-wrap items-center gap-2"
-            role="group"
-            aria-label="Filter kategori"
-          >
-            {pillStyle.width > 0 && (
-              <span
-                aria-hidden="true"
-                className={`pointer-events-none absolute top-0 left-0 rounded-full ${
-                  pillStyle.ready
-                    ? "transition-[transform,width,height] duration-300 ease-[var(--ease-out-expo)]"
-                    : ""
-                }`}
-                style={{
-                  backgroundColor: ACCENT,
-                  width: pillStyle.width,
-                  height: pillStyle.height,
-                  transform: `translate3d(${pillStyle.left}px, ${pillStyle.top}px, 0)`,
-                }}
-              />
-            )}
+          <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter kategori">
             {categories.map((cat) => {
               const count =
                 cat === "Semua" ? ENTRIES.length : (categoryCounts.get(cat) ?? 0);
@@ -937,21 +614,15 @@ export default function App() {
               return (
                 <button
                   key={cat}
-                  ref={(el) => {
-                    if (el) categoryButtonRefs.current.set(cat, el);
-                    else categoryButtonRefs.current.delete(cat);
-                  }}
                   type="button"
                   aria-pressed={active}
-                  onClick={(e) => {
-                    triggerClickRipple(e, "ink");
-                    setCategory(cat);
-                  }}
-                  className={`btn-tactile relative z-10 rounded-full border px-3.5 py-1.5 text-[13px] transition-colors duration-200 ${
+                  onClick={() => setCategory(cat)}
+                  className={`rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition duration-200 ${
                     active
-                      ? "border-transparent bg-transparent font-bold text-ink"
-                      : "border-hairline bg-white font-medium text-ink/70 hover:border-ink hover:text-ink"
+                      ? "border-transparent font-bold"
+                      : "border-hairline bg-white text-ink/70 hover:border-ink"
                   }`}
+                  style={active ? { backgroundColor: ACCENT } : undefined}
                 >
                   {cat}{" "}
                   <span className="font-mono text-[11px] tabular-nums opacity-70">
@@ -963,11 +634,8 @@ export default function App() {
             {isFiltering && (
               <button
                 type="button"
-                onClick={(e) => {
-                  triggerClickRipple(e, "ink");
-                  resetFilters();
-                }}
-                className="btn-tactile relative z-10 inline-flex items-center gap-1 rounded-full border border-hairline bg-white px-3.5 py-1.5 text-[13px] font-medium hover:border-ink"
+                onClick={resetFilters}
+                className="inline-flex items-center gap-1 rounded-full border border-hairline bg-white px-3.5 py-1.5 text-[13px] font-medium hover:border-ink"
               >
                 Reset <X className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
@@ -975,26 +643,17 @@ export default function App() {
           </div>
 
           <div
-            className="relative grid shrink-0 grid-cols-2 overflow-hidden rounded-full border border-hairline bg-white p-0.5"
+            className="flex shrink-0 overflow-hidden rounded-full border border-hairline"
             role="group"
             aria-label="Tampilan katalog"
           >
-            <span
-              aria-hidden="true"
-              className={`pointer-events-none absolute top-0.5 bottom-0.5 left-0.5 w-[calc(50%-2px)] rounded-full bg-ink transition-transform duration-300 ease-[var(--ease-out-expo)] ${
-                view === "index" ? "translate-x-full" : "translate-x-0"
-              }`}
-            />
             <button
               type="button"
               aria-pressed={view === "grid"}
               aria-label="Tampilan grid"
-              onClick={(e) => {
-                triggerClickRipple(e, view === "grid" ? "light" : "ink");
-                setView("grid");
-              }}
-              className={`btn-tactile relative z-10 flex items-center justify-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-colors duration-200 ${
-                view === "grid" ? "text-white" : "text-ink/70 hover:text-ink"
+              onClick={() => setView("grid")}
+              className={`flex items-center gap-1.5 px-3.5 py-1.5 text-[13px] font-medium transition ${
+                view === "grid" ? "bg-ink text-white" : "bg-white text-ink/70 hover:text-ink"
               }`}
             >
               <LayoutGrid className="h-4 w-4" aria-hidden="true" /> Grid
@@ -1003,12 +662,9 @@ export default function App() {
               type="button"
               aria-pressed={view === "index"}
               aria-label="Tampilan index"
-              onClick={(e) => {
-                triggerClickRipple(e, view === "index" ? "light" : "ink");
-                setView("index");
-              }}
-              className={`btn-tactile relative z-10 flex items-center justify-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-colors duration-200 ${
-                view === "index" ? "text-white" : "text-ink/70 hover:text-ink"
+              onClick={() => setView("index")}
+              className={`flex items-center gap-1.5 border-l border-hairline px-3.5 py-1.5 text-[13px] font-medium transition ${
+                view === "index" ? "bg-ink text-white" : "bg-white text-ink/70 hover:text-ink"
               }`}
             >
               <List className="h-4 w-4" aria-hidden="true" /> Index
@@ -1018,10 +674,7 @@ export default function App() {
       </div>
 
       <main className="mx-auto max-w-[1440px] px-5 py-10 lg:px-10">
-        <p
-          className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase"
-          aria-live="polite"
-        >
+        <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase" aria-live="polite">
           Menampilkan {filtered.length} dari {ENTRIES.length} komponen
           {category !== "Semua" ? ` · ${category}` : ""}
           {query.trim() ? ` · “${query.trim()}”` : ""}
@@ -1029,7 +682,7 @@ export default function App() {
 
         {/* Empty state */}
         {filtered.length === 0 ? (
-          <div className="animate-vault-enter mt-8 rounded-lg border border-dashed border-hairline bg-white px-6 py-16 text-center">
+          <div className="mt-8 rounded-lg border border-dashed border-hairline bg-white px-6 py-16 text-center">
             <LayoutGrid className="mx-auto h-8 w-8 text-ink/20" aria-hidden="true" />
             <h2 className="mt-4 font-display text-2xl font-bold tracking-tight">
               Belum ada komponen yang cocok
@@ -1042,11 +695,8 @@ export default function App() {
             {ENTRIES.length > 0 && (
               <button
                 type="button"
-                onClick={(e) => {
-                  triggerClickRipple(e, "ink");
-                  resetFilters();
-                }}
-                className="btn-tactile mt-6 rounded-full px-5 py-2.5 text-sm font-bold text-ink hover:brightness-95"
+                onClick={resetFilters}
+                className="mt-6 rounded-full px-5 py-2.5 text-sm font-bold text-ink"
                 style={{ backgroundColor: ACCENT }}
               >
                 Reset pencarian
@@ -1055,40 +705,22 @@ export default function App() {
           </div>
         ) : view === "grid" ? (
           /* Grid view */
-          <ul
-            key={listAnimKey}
-            className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
-          >
-            {filtered.map((entry, idx) => {
+          <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {filtered.map((entry) => {
               const Preview = PREVIEW[entry.id];
-              const delay = `${Math.min(idx * 25, 200)}ms`;
               return (
-                <li
-                  key={entry.id}
-                  className="animate-vault-enter"
-                  style={{ "--enter-delay": delay } as React.CSSProperties}
-                >
-                  <div
-                    role="button"
-                    tabIndex={0}
-                    aria-label={`Buka detail ${entry.name}`}
-                    onClick={(e) => {
-                      triggerClickRipple(e, "ink");
-                      openDetail(entry.id);
-                    }}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        openDetail(entry.id);
-                      }
-                    }}
-                    className="card-tactile group flex h-full w-full flex-col border border-hairline bg-white text-left focus:outline-2 focus:outline-offset-2 focus:outline-ink"
+                <li key={entry.id}>
+                  <button
+                    type="button"
+                    onClick={() => setSelectedId(entry.id)}
+                    className="group flex h-full w-full flex-col overflow-hidden border border-hairline bg-white text-left transition duration-200 hover:border-ink focus:outline-2 focus:outline-offset-2 focus:outline-ink"
                   >
                     <div className="relative overflow-hidden border-b border-hairline bg-[#ECEAE4]">
                       {Preview ? (
                         <ScaledPreview
                           designWidth={
-                            DESIGN_WIDTH_BY_ID[entry.id] ?? PREVIEW_DESIGN_WIDTH
+                            DESIGN_WIDTH_BY_ID[entry.id] ??
+                            PREVIEW_DESIGN_WIDTH
                           }
                         >
                           <Preview />
@@ -1098,27 +730,22 @@ export default function App() {
                           Preview belum terdaftar
                         </div>
                       )}
-                      <span
-                        className="pointer-events-none absolute top-3 right-3 z-10 inline-flex translate-y-1.5 scale-95 items-center gap-1 rounded-full px-3 py-1 text-xs font-bold opacity-0 shadow-sm transition-all duration-250 ease-[var(--ease-out-expo)] group-hover:translate-y-0 group-hover:scale-100 group-hover:opacity-100"
+                      <span className="absolute top-3 right-3 z-10 inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold opacity-0 transition duration-200 group-hover:opacity-100"
                         style={{ backgroundColor: ACCENT }}
                       >
-                        Buka{" "}
-                        <ArrowUpRight
-                          className="h-3.5 w-3.5 transition-transform duration-200 ease-[var(--ease-out-expo)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                          aria-hidden="true"
-                        />
+                        Buka <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                       </span>
                     </div>
                     <div className="flex flex-1 flex-col p-5">
-                      <div className="flex items-baseline gap-2">
-                        <span className="-ml-1.5 rounded-sm px-1.5 py-0.5 font-mono text-xs font-medium tabular-nums transition-colors duration-200 group-hover:bg-lime">
+                      <div className="flex items-baseline gap-3">
+                        <span className="font-mono text-xs font-medium tabular-nums transition duration-200 group-hover:bg-[#D9F24F] group-hover:px-1">
                           {indexOf(entry)}
                         </span>
-                        <h2 className="font-display text-xl font-bold tracking-tight transition-colors duration-200">
+                        <h2 className="font-display text-xl font-bold tracking-tight">
                           {entry.name}
                         </h2>
                       </div>
-                      <p className="mt-1 pl-7 text-[11px] font-semibold tracking-[0.18em] whitespace-nowrap text-ink/50 uppercase">
+                      <p className="mt-1 pl-8 text-[11px] font-semibold tracking-[0.18em] whitespace-nowrap text-ink/50 uppercase">
                         {entry.category} · {entry.added}
                       </p>
                       <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/60">
@@ -1137,56 +764,23 @@ export default function App() {
                         </code>
                       </div>
                     </div>
-                  </div>
+                  </button>
                 </li>
               );
             })}
           </ul>
         ) : (
           /* Index view */
-          <div
-            key={listAnimKey}
-            className="animate-vault-enter mt-8 overflow-x-auto border border-hairline bg-white"
-          >
+          <div className="mt-8 overflow-x-auto border border-hairline bg-white">
             <table className="w-full min-w-[760px] text-left">
               <thead>
                 <tr className="border-b border-hairline">
-                  <th
-                    scope="col"
-                    className="py-3 pr-4 pl-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase"
-                  >
-                    No.
-                  </th>
-                  <th
-                    scope="col"
-                    className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase"
-                  >
-                    Nama
-                  </th>
-                  <th
-                    scope="col"
-                    className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase"
-                  >
-                    Kategori
-                  </th>
-                  <th
-                    scope="col"
-                    className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase"
-                  >
-                    Path
-                  </th>
-                  <th
-                    scope="col"
-                    className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase"
-                  >
-                    Palet
-                  </th>
-                  <th
-                    scope="col"
-                    className="py-3 pr-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase"
-                  >
-                    Ditambahkan
-                  </th>
+                  <th scope="col" className="py-3 pr-4 pl-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">No.</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Nama</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Kategori</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Path</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Palet</th>
+                  <th scope="col" className="py-3 pr-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Ditambahkan</th>
                 </tr>
               </thead>
               <tbody>
@@ -1194,44 +788,32 @@ export default function App() {
                   <tr
                     key={entry.id}
                     tabIndex={0}
-                    onClick={() => openDetail(entry.id)}
+                    onClick={() => setSelectedId(entry.id)}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
                         e.preventDefault();
-                        openDetail(entry.id);
+                        setSelectedId(entry.id);
                       }
                     }}
-                    className="group cursor-pointer border-b border-hairline transition-colors duration-200 last:border-b-0 hover:bg-[#EDECE7] active:bg-[#E5E3DC] focus:outline-2 focus:outline-ink"
+                    className="group cursor-pointer border-b border-hairline transition duration-200 last:border-b-0 hover:bg-[#EDECE7] focus:outline-2 focus:outline-ink"
                   >
                     <td className="py-4 pr-4 pl-5 font-mono text-xs tabular-nums">
-                      <span className="-ml-1.5 rounded-sm px-1.5 py-0.5 transition-colors duration-200 group-hover:bg-lime">
-                        {indexOf(entry)}
-                      </span>
+                      {indexOf(entry)}
                     </td>
                     <td className="py-4 pr-4 font-display text-base font-bold tracking-tight">
-                      <span className="inline-flex items-center gap-1.5">
-                        <span className="group-hover:underline group-hover:decoration-[#D9F24F] group-hover:decoration-4 group-hover:underline-offset-4">
-                          {entry.name}
-                        </span>
-                        <ArrowUpRight
-                          className="h-3.5 w-3.5 -translate-x-1 opacity-0 transition-all duration-200 ease-[var(--ease-out-expo)] group-hover:translate-x-0 group-hover:opacity-60"
-                          aria-hidden="true"
-                        />
+                      <span className="group-hover:underline group-hover:decoration-[#D9F24F] group-hover:decoration-4 group-hover:underline-offset-4">
+                        {entry.name}
                       </span>
                     </td>
-                    <td className="py-4 pr-4 text-sm text-ink/70">
-                      {entry.category}
-                    </td>
-                    <td className="py-4 pr-4 font-mono text-xs text-ink/60">
-                      {entry.path}
-                    </td>
+                    <td className="py-4 pr-4 text-sm text-ink/70">{entry.category}</td>
+                    <td className="py-4 pr-4 font-mono text-xs text-ink/60">{entry.path}</td>
                     <td className="py-4 pr-4">
                       <span className="flex items-center gap-1">
                         {entry.palette.map((hex) => (
                           <span
                             key={hex}
                             title={hex}
-                            className="h-4 w-4 rounded-full border border-black/10 transition-transform duration-150 group-hover:scale-105"
+                            className="h-4 w-4 rounded-full border border-black/10"
                             style={{ backgroundColor: hex }}
                           />
                         ))}
@@ -1252,7 +834,7 @@ export default function App() {
       <footer className="border-t border-hairline">
         <div className="mx-auto max-w-[1440px] px-5 py-8 lg:px-10">
           {/* Untuk AI */}
-          <div className="flex flex-col gap-4 border border-hairline bg-white p-5 transition-colors duration-200 hover:border-ink/30 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col gap-4 border border-hairline bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <p className="text-[11px] font-semibold tracking-[0.18em] uppercase">
                 Untuk AI
@@ -1262,14 +844,14 @@ export default function App() {
                 Kirim link vault ini ke AI-mu — ia bisa membaca katalog di{" "}
                 <a
                   href="/llms.txt"
-                  className="font-mono text-[13px] text-ink underline underline-offset-2 transition-colors hover:decoration-[#D9F24F] hover:decoration-2"
+                  className="font-mono text-[13px] text-ink underline underline-offset-2 hover:decoration-[#D9F24F] hover:decoration-2"
                 >
                   /llms.txt
                 </a>{" "}
                 atau{" "}
                 <a
                   href="/registry.json"
-                  className="font-mono text-[13px] text-ink underline underline-offset-2 transition-colors hover:decoration-[#D9F24F] hover:decoration-2"
+                  className="font-mono text-[13px] text-ink underline underline-offset-2 hover:decoration-[#D9F24F] hover:decoration-2"
                 >
                   /registry.json
                 </a>{" "}
@@ -1277,12 +859,24 @@ export default function App() {
               </p>
             </div>
             <div className="flex shrink-0 flex-wrap items-center gap-3">
-              <CopyActionButton
-                label="Salin instruksi untuk AI"
-                copiedLabel="Instruksi untuk AI disalin"
-                onCopy={() => copyText(AI_INSTRUCTION)}
-                onCopied={flashCopied}
-              />
+              <button
+                type="button"
+                onClick={async () => {
+                  if (await copyText(AI_INSTRUCTION))
+                    flashCopied("Instruksi untuk AI disalin");
+                }}
+                className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink"
+                style={{ backgroundColor: ACCENT }}
+              >
+                <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                Salin instruksi untuk AI
+              </button>
+              {copied === "Instruksi untuk AI disalin" && (
+                <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
+                  <Check className="h-4 w-4" aria-hidden="true" />
+                  {copied}
+                </span>
+              )}
             </div>
           </div>
           <div className="mt-8 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
@@ -1302,357 +896,312 @@ export default function App() {
         </div>
       </footer>
 
-      {/* Floating Back to Top */}
-      <button
-        type="button"
-        aria-label="Kembali ke atas"
-        onClick={(e) => {
-          triggerClickRipple(e, "light");
-          handleScrollTop(e);
-        }}
-        className={`btn-tactile fixed right-5 bottom-5 z-30 flex h-11 w-11 items-center justify-center rounded-full border border-ink bg-ink text-paper shadow-[0_10px_24px_-10px_rgba(17,17,16,0.45)] transition-all duration-300 ease-[var(--ease-out-expo)] hover:border-lime hover:ring-2 hover:ring-lime/70 lg:right-8 lg:bottom-8 ${
-          showBackToTop && !activeEntry
-            ? "translate-y-0 scale-100 opacity-100"
-            : "pointer-events-none translate-y-3 scale-90 opacity-0"
-        }`}
-      >
-        <ArrowUp className="h-4 w-4" aria-hidden="true" />
-      </button>
-
       {/* Detail full-screen */}
-      {activeEntry && (
+      {selected && (
         <div
-          className={`fixed inset-0 z-50 ${
-            isClosing ? "vault-backdrop-out" : "vault-backdrop-in"
-          }`}
+          className="fixed inset-0 z-50 overflow-y-auto bg-paper"
           role="dialog"
           aria-modal="true"
-          aria-label={`Detail ${activeEntry.name}`}
+          aria-label={`Detail ${selected.name}`}
         >
-          <div
-            ref={modalScrollRef}
-            className={`h-full w-full overflow-y-auto bg-paper ${
-              isClosing ? "vault-modal-out" : "vault-modal-in"
-            }`}
-          >
-            <div className="flex min-h-full w-full flex-col bg-paper">
-              <div
-                className={`sticky top-0 z-20 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-b border-hairline px-5 py-4 transition-[background-color,box-shadow,backdrop-filter] duration-300 lg:px-10 ${
-                  isModalScrolled
-                    ? "bg-paper/90 shadow-[0_4px_20px_-12px_rgba(17,17,16,0.12)] backdrop-blur-md"
-                    : "bg-paper"
-                }`}
-              >
-                <div className="min-w-0">
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      triggerClickRipple(e, "ink");
-                      closeDetail();
-                    }}
-                    className="btn-tactile group -ml-2 inline-flex items-center gap-1.5 rounded-full px-2 py-1 text-sm font-medium text-ink/60 hover:bg-ink/5 hover:text-ink"
-                  >
-                    <ArrowLeft
-                      className="h-4 w-4 transition-transform duration-200 ease-[var(--ease-out-expo)] group-hover:-translate-x-0.5"
-                      aria-hidden="true"
-                    />
-                    Kembali ke katalog
-                  </button>
-                  <div className="mt-2 flex flex-wrap items-center gap-2.5">
-                    <span
-                      className="rounded-full px-2.5 py-1 font-mono text-xs font-bold tabular-nums"
-                      style={{ backgroundColor: ACCENT }}
-                    >
-                      {indexOf(activeEntry)}
-                    </span>
-                    <h2 className="font-display text-xl font-bold tracking-tight sm:text-2xl">
-                      {activeEntry.name}
-                    </h2>
-                  </div>
-                  <p className="mt-1.5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    {activeEntry.category} · Ditambahkan {activeEntry.added}
-                  </p>
-                </div>
-                <div className="flex shrink-0 flex-wrap items-center gap-2">
-                  <CopyActionButton
-                    label="Salin Kode"
-                    copiedLabel="Kode komponen disalin"
-                    size="sm"
-                    disabled={!SOURCE[activeEntry.id]}
-                    onCopy={() => {
-                      const source = SOURCE[activeEntry.id];
-                      return source ? copyText(source) : Promise.resolve(false);
-                    }}
-                    onCopied={flashCopied}
-                  />
-                  {activeEntry.aiPrompt && (
-                    <CopyActionButton
-                      label="Salin Prompt AI"
-                      copiedLabel="Prompt AI disalin"
-                      variant="secondary"
-                      size="sm"
-                      onCopy={() => copyText(activeEntry.aiPrompt ?? "")}
-                      onCopied={flashCopied}
-                    />
-                  )}
-                  <button
-                    type="button"
-                    aria-label="Tutup detail"
-                    onClick={(e) => {
-                      triggerClickRipple(e, "ink");
-                      closeDetail();
-                    }}
-                    className="btn-tactile group rounded-full border border-hairline bg-white p-2 hover:border-ink"
-                  >
-                    <X
-                      className="h-4 w-4 transition-transform duration-250 ease-[var(--ease-out-expo)] group-hover:rotate-90"
-                      aria-hidden="true"
-                    />
-                  </button>
-                </div>
-                {/* Modal scroll progress hairline */}
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute right-0 bottom-0 left-0 h-[2px] overflow-hidden"
+          <div className="flex min-h-full w-full flex-col bg-paper">
+            <div className="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-b border-hairline bg-paper px-5 py-4 lg:px-10">
+              <div className="min-w-0">
+                <button
+                  type="button"
+                  onClick={() => setSelectedId(null)}
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-ink/60 hover:text-ink"
                 >
+                  <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                  Kembali ke katalog
+                </button>
+                <div className="mt-2 flex flex-wrap items-center gap-2.5">
+                  <span
+                    className="rounded-full px-2.5 py-1 font-mono text-xs font-bold tabular-nums"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    {indexOf(selected)}
+                  </span>
+                  <h2 className="font-display text-xl font-bold tracking-tight sm:text-2xl">
+                    {selected.name}
+                  </h2>
+                </div>
+                <p className="mt-1.5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  {selected.category} · Ditambahkan {selected.added}
+                </p>
+              </div>
+              <div className="flex shrink-0 flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={async () => {
+                    const source = SOURCE[selected.id];
+                    if (source && (await copyText(source)))
+                      flashCopied("Kode komponen disalin");
+                  }}
+                  disabled={!SOURCE[selected.id]}
+                  className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold text-ink disabled:opacity-40"
+                  style={{ backgroundColor: ACCENT }}
+                >
+                  <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                  Salin Kode
+                </button>
+                {selected.aiPrompt && (
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      if (await copyText(selected.aiPrompt ?? ""))
+                        flashCopied("Prompt AI disalin");
+                    }}
+                    className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white px-4 py-2 text-sm font-medium hover:border-ink"
+                  >
+                    <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                    Salin Prompt AI
+                  </button>
+                )}
+                <button
+                  type="button"
+                  aria-label="Tutup detail"
+                  onClick={() => setSelectedId(null)}
+                  className="rounded-full border border-hairline bg-white p-2 hover:border-ink"
+                >
+                  <X className="h-4 w-4" aria-hidden="true" />
+                </button>
+                {copied && (
+                  <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
+                    <Check className="h-4 w-4" aria-hidden="true" />
+                    {copied}
+                  </span>
+                )}
+              </div>
+            </div>
+
+            {/* Cara pakai — 3 langkah */}
+            <div className="border-b border-hairline px-5 py-3 lg:px-10">
+              <ol className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[13px] text-ink/70">
+                <li className="flex items-center gap-2">
+                  <span
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    1
+                  </span>
+                  Salin kode
+                </li>
+                <li aria-hidden="true" className="text-ink/30">
+                  →
+                </li>
+                <li className="flex items-center gap-2">
+                  <span
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    2
+                  </span>
+                  Tempel ke{" "}
+                  <code className="font-mono text-[12px] text-ink">
+                    {selected.path}
+                  </code>{" "}
+                  di proyekmu
+                </li>
+                <li aria-hidden="true" className="text-ink/30">
+                  →
+                </li>
+                <li className="flex items-center gap-2">
+                  <span
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    3
+                  </span>
+                  Import &amp; pakai{" "}
+                  <span className="text-ink/50">
+                    (butuh React + Tailwind + lucide-react)
+                  </span>
+                </li>
+              </ol>
+            </div>
+
+            {/* Scorecard */}
+            <dl className="grid grid-cols-2 gap-6 border-b border-hairline px-5 py-6 md:grid-cols-5 lg:px-10">
+              <div>
+                <dd className="font-display text-3xl font-extrabold tabular-nums">
+                  {indexOf(selected)}
+                </dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  No.
+                </dt>
+              </div>
+              <div>
+                <dd className="font-display text-3xl font-extrabold">{selected.category}</dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Kategori
+                </dt>
+              </div>
+              <div>
+                <dd className="font-display text-xl leading-9 font-extrabold break-words">
+                  {selected.font}
+                </dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Font
+                </dt>
+              </div>
+              <div>
+                <dd className="font-display text-3xl font-extrabold tabular-nums">
+                  {selected.palette.length} warna
+                </dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Palet
+                </dt>
+              </div>
+              <div>
+                <dd className="font-display text-3xl font-extrabold tabular-nums">
+                  {selected.added}
+                </dd>
+                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Ditambahkan
+                </dt>
+              </div>
+            </dl>
+
+            <div className="border-b border-hairline">
+              {SelectedPreview ? (
+                SMALL_DETAIL_IDS.has(selected.id) ? (
                   <div
-                    ref={modalProgressRef}
-                    className="h-full w-full origin-left bg-ink will-change-transform"
-                    style={{ transform: "scaleX(0)" }}
-                  />
-                </div>
-              </div>
+                    className={`mx-auto w-full ${DETAIL_PREVIEW_WIDTH[selected.id] ?? "max-w-5xl"} px-5 py-8 lg:px-10`}
+                  >
+                    <SelectedPreview />
+                  </div>
+                ) : (
+                  <SelectedPreview />
+                )
+              ) : (
+                <p className="px-6 py-10 text-sm text-ink/50">
+                  Preview belum terdaftar untuk komponen ini.
+                </p>
+              )}
+            </div>
 
-              {/* Cara pakai — 3 langkah */}
-              <div className="border-b border-hairline px-5 py-3 lg:px-10">
-                <ol className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[13px] text-ink/70">
-                  <li className="flex items-center gap-2">
-                    <span
-                      className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
-                      style={{ backgroundColor: ACCENT }}
-                    >
-                      1
-                    </span>
-                    Salin kode
-                  </li>
-                  <li aria-hidden="true" className="text-ink/30">
-                    →
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <span
-                      className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
-                      style={{ backgroundColor: ACCENT }}
-                    >
-                      2
-                    </span>
-                    Tempel ke{" "}
-                    <code className="font-mono text-[12px] text-ink">
-                      {activeEntry.path}
-                    </code>{" "}
-                    di proyekmu
-                  </li>
-                  <li aria-hidden="true" className="text-ink/30">
-                    →
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <span
-                      className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
-                      style={{ backgroundColor: ACCENT }}
-                    >
-                      3
-                    </span>
-                    Import &amp; pakai{" "}
-                    <span className="text-ink/50">
-                      (butuh React + Tailwind + lucide-react)
-                    </span>
-                  </li>
-                </ol>
-              </div>
+            <div className="mx-auto w-full max-w-3xl space-y-6 px-5 py-8 lg:px-10">
+              <p className="text-[15px] leading-relaxed text-ink/70">
+                {selected.description}
+              </p>
 
-              {/* Scorecard */}
-              <dl className="grid grid-cols-2 gap-6 border-b border-hairline px-5 py-6 md:grid-cols-5 lg:px-10">
+              {selected.aiPrompt && (
+                <section>
+                  <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                    Prompt AI
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-ink/60">
+                    Tempel ke v0 / ChatGPT / Claude / Cursor untuk membuat
+                    ulang komponen ini.
+                  </p>
+                  <div className="mt-3 max-h-72 overflow-x-auto overflow-y-auto rounded-lg border border-hairline bg-white px-5 py-5 font-mono text-xs leading-[1.75] break-words whitespace-pre-wrap text-ink/80">
+                    {selected.aiPrompt?.trim()}
+                  </div>
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      if (await copyText(selected.aiPrompt ?? ""))
+                        flashCopied("Prompt AI disalin");
+                    }}
+                    className="mt-3 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink"
+                    style={{ backgroundColor: ACCENT }}
+                  >
+                    <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                    Salin prompt AI
+                  </button>
+                  {copied === "Prompt AI disalin" && (
+                    <span className="ml-3 inline-flex items-center gap-1.5 text-sm text-ink/70">
+                      <Check className="h-4 w-4" aria-hidden="true" />
+                      {copied}
+                    </span>
+                  )}
+                </section>
+              )}
+
+              <section>
+                <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  Palet warna
+                </h3>
+                <ul className="mt-3 space-y-2">
+                  {selected.palette.map((hex) => (
+                    <li key={hex} className="flex items-center gap-3 text-sm">
+                      <span
+                        className="h-6 w-6 rounded border border-black/10"
+                        style={{ backgroundColor: hex }}
+                        aria-hidden="true"
+                      />
+                      <code className="font-mono">{hex}</code>
+                      <button
+                        type="button"
+                        className="text-ink/50 underline underline-offset-2 hover:text-ink"
+                        onClick={async () => {
+                          if (await copyText(hex)) flashCopied(`Warna ${hex} disalin`);
+                        }}
+                      >
+                        Salin
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+
+              <dl className="grid gap-4 text-sm sm:grid-cols-2">
                 <div>
-                  <dd className="font-display text-3xl font-extrabold tabular-nums">
-                    {indexOf(activeEntry)}
-                  </dd>
-                  <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    No.
-                  </dt>
-                </div>
-                <div>
-                  <dd className="font-display text-3xl font-extrabold">
-                    {activeEntry.category}
-                  </dd>
-                  <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    Kategori
-                  </dt>
-                </div>
-                <div>
-                  <dd className="font-display text-xl leading-9 font-extrabold break-words">
-                    {activeEntry.font}
-                  </dd>
-                  <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
                     Font
                   </dt>
+                  <dd className="mt-1">{selected.font}</dd>
                 </div>
                 <div>
-                  <dd className="font-display text-3xl font-extrabold tabular-nums">
-                    {activeEntry.palette.length} warna
-                  </dd>
-                  <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    Palet
+                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                    Struktur layout
                   </dt>
+                  <dd className="mt-1 leading-relaxed">
+                    {LAYOUT_BY_ID[selected.id] ?? "Lihat file komponen untuk detail layout."}
+                  </dd>
                 </div>
-                <div>
-                  <dd className="font-display text-3xl font-extrabold tabular-nums">
-                    {activeEntry.added}
-                  </dd>
-                  <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    Ditambahkan
+                <div className="sm:col-span-2">
+                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+                    Path file
                   </dt>
+                  <dd className="mt-1 font-mono text-[13px]">{selected.path}</dd>
                 </div>
               </dl>
 
-              <div className="border-b border-hairline">
-                {SelectedPreview ? (
-                  SMALL_DETAIL_IDS.has(activeEntry.id) ? (
-                    <div
-                      className={`mx-auto w-full ${DETAIL_PREVIEW_WIDTH[activeEntry.id] ?? "max-w-5xl"} px-5 py-8 lg:px-10`}
-                    >
-                      <SelectedPreview />
-                    </div>
-                  ) : (
-                    <SelectedPreview />
-                  )
-                ) : (
-                  <p className="px-6 py-10 text-sm text-ink/50">
-                    Preview belum terdaftar untuk komponen ini.
-                  </p>
+              <div className="flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onClick={async () => {
+                    const source = SOURCE[selected.id];
+                    if (source && (await copyText(source)))
+                      flashCopied("Kode komponen disalin");
+                  }}
+                  disabled={!SOURCE[selected.id]}
+                  className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink disabled:opacity-40"
+                  style={{ backgroundColor: ACCENT }}
+                >
+                  <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                  Salin kode
+                </button>
+                <button
+                  type="button"
+                  onClick={async () => {
+                    if (await copyText(selected.path)) flashCopied("Path disalin");
+                  }}
+                  className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white px-5 py-2.5 text-sm font-medium hover:border-ink"
+                >
+                  <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
+                  Salin path
+                </button>
+                {copied && (
+                  <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
+                    <Check className="h-4 w-4" aria-hidden="true" />
+                    {copied}
+                  </span>
                 )}
-              </div>
-
-              <div className="mx-auto w-full max-w-3xl space-y-6 px-5 py-8 lg:px-10">
-                <p className="text-[15px] leading-relaxed text-ink/70">
-                  {activeEntry.description}
-                </p>
-
-                {activeEntry.aiPrompt && (
-                  <section>
-                    <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                      Prompt AI
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-ink/60">
-                      Tempel ke v0 / ChatGPT / Claude / Cursor untuk membuat
-                      ulang komponen ini.
-                    </p>
-                    <div className="mt-3 max-h-72 overflow-x-auto overflow-y-auto rounded-lg border border-hairline bg-white px-5 py-5 font-mono text-xs leading-[1.75] break-words whitespace-pre-wrap text-ink/80">
-                      {activeEntry.aiPrompt?.trim()}
-                    </div>
-                    <CopyActionButton
-                      label="Salin prompt AI"
-                      copiedLabel="Prompt AI disalin"
-                      onCopy={() => copyText(activeEntry.aiPrompt ?? "")}
-                      onCopied={flashCopied}
-                      className="mt-3"
-                    />
-                  </section>
-                )}
-
-                <section>
-                  <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    Palet warna
-                  </h3>
-                  <ul className="mt-3 space-y-2">
-                    {activeEntry.palette.map((hex) => (
-                      <li key={hex} className="flex items-center gap-3 text-sm">
-                        <span
-                          className="h-6 w-6 rounded border border-black/10"
-                          style={{ backgroundColor: hex }}
-                          aria-hidden="true"
-                        />
-                        <code className="font-mono">{hex}</code>
-                        <button
-                          type="button"
-                          className="btn-tactile rounded px-1.5 py-0.5 text-ink/50 underline underline-offset-2 hover:bg-ink/5 hover:text-ink"
-                          onClick={async (e) => {
-                            triggerClickRipple(e, "ink");
-                            if (await copyText(hex))
-                              flashCopied(`Warna ${hex} disalin`);
-                          }}
-                        >
-                          Salin
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-
-                <dl className="grid gap-4 text-sm sm:grid-cols-2">
-                  <div>
-                    <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                      Font
-                    </dt>
-                    <dd className="mt-1">{activeEntry.font}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                      Struktur layout
-                    </dt>
-                    <dd className="mt-1 leading-relaxed">
-                      {LAYOUT_BY_ID[activeEntry.id] ??
-                        "Lihat file komponen untuk detail layout."}
-                    </dd>
-                  </div>
-                  <div className="sm:col-span-2">
-                    <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                      Path file
-                    </dt>
-                    <dd className="mt-1 font-mono text-[13px]">
-                      {activeEntry.path}
-                    </dd>
-                  </div>
-                </dl>
-
-                <div className="flex flex-wrap gap-3">
-                  <CopyActionButton
-                    label="Salin kode"
-                    copiedLabel="Kode komponen disalin"
-                    disabled={!SOURCE[activeEntry.id]}
-                    onCopy={() => {
-                      const source = SOURCE[activeEntry.id];
-                      return source ? copyText(source) : Promise.resolve(false);
-                    }}
-                    onCopied={flashCopied}
-                  />
-                  <CopyActionButton
-                    label="Salin path"
-                    copiedLabel="Path disalin"
-                    variant="secondary"
-                    onCopy={() => copyText(activeEntry.path)}
-                    onCopied={flashCopied}
-                  />
-                </div>
               </div>
             </div>
-          </div>
-        </div>
-      )}
-
-      {/* Global copy feedback toast */}
-      {toast && (
-        <div
-          key={toast.id}
-          role="status"
-          aria-live="polite"
-          className={`pointer-events-none fixed bottom-6 left-1/2 z-[60] -translate-x-1/2`}
-        >
-          <div
-            className={`inline-flex items-center gap-2 rounded-full border border-ink/10 bg-ink px-4 py-2 text-sm font-medium text-paper shadow-[0_12px_30px_-10px_rgba(17,17,16,0.5)] ${
-              isToastClosing ? "vault-toast-out" : "vault-toast-in"
-            }`}
-          >
-            <Check className="h-4 w-4 shrink-0 text-lime" aria-hidden="true" />
-            <span>{toast.text}</span>
           </div>
         </div>
       )}

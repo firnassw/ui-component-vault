@@ -397,5 +397,37 @@
       "#FFFFFF"
     ],
     "path": "components/magugu/magugu-campaign-banner.tsx"
+  },
+  {
+    "added": "2026-12-04",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-selected-work.tsx, default export). No other files or sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons. A dark section (bg #0E0E0E, text #ECEAE7, px-6 sm:px-8 lg:px-12, py-16 sm:py-20 lg:py-24). A periwinkle label (text-xs, font-medium, tracking-[0.2em], uppercase, #A0A1E3), a heading (mt-4, text-[clamp(36px,3.3vw,48px)], leading-none, font-medium, tracking-[-0.02em]). Rows (mt-12, border-t #2A2A2A; each row border-b): each link (flex, items-center, gap-4 sm:gap-6, py-6 lg:py-8) with a number (w-8, text-sm, #6E6E6E), a middle column (flex-1), a big title (text-[clamp(28px,3.3vw,48px)], font-medium, tracking-[-0.02em], #6E6E6E; #ECEAE7 on the hovered row) and a description (mt-2, truncate, text-base, #6E6E6E), a right meta column (hidden sm:block, text-sm, text-right), an arrow (ArrowRight h-6 w-6, #6E6E6E; ArrowUpRight #ECEAE7 on the hovered row). On hover (fine pointer only), a floating preview follows the cursor: fixed, w-[345px] h-[266px], rotate-[-7deg], rounded-2xl, gradient placeholder, domain pill bottom-left, blue button (h-[75px] w-[75px], bg #5B5FE0) centered. System-ui, weights 400/500. Props: label, heading, projects {id, number, title, description, category, platform, builtAt, domain, href, previewFrom, previewTo}, accent (default #5B5FE0); state: hoveredIndex, cursor position (useState), driving title color, arrow swap and preview.",
+    "category": "Portfolio",
+    "description": "Daftar proyek pilihan di latar gelap: baris besar dengan judul abu-abu yang memutih saat hover dan pratinjau mengambang mengikuti kursor.",
+    "font": "Archivo / Inter",
+    "id": "portfolio-selected-work",
+    "name": "Portfolio Selected Work",
+    "palette": [
+      "#0E0E0E",
+      "#ECEAE7",
+      "#5B5FE0",
+      "#A0A1E3"
+    ],
+    "path": "components/portfolio/portfolio-selected-work.tsx"
+  },
+  {
+    "added": "2026-12-04",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-services-process.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a light section (bg #EDEBE7, text #0E0E0E, px-6 sm:px-8 lg:px-12, py-16 sm:py-20 lg:py-24). Top: a label row (flex, gap-2, text-xs, font-medium, tracking-[0.2em], uppercase, #6B6B66) with a blue dot (h-2 w-2, bg #5B5FE0), then a heading (mt-4, max-w-3xl, text-[clamp(28px,2.8vw,40px)], leading-[1.1], font-medium, tracking-[-0.01em]). Grid (mt-12, grid-cols-1 sm:grid-cols-2 lg:grid-cols-3, gap-x-8, gap-y-12 sm:gap-y-16): each card: only a 1px top border (border-t #D8D5CF, pt-6), a number (text-sm, #6B6B66), a title (mt-4, text-[clamp(28px,2.5vw,36px)], font-medium, tracking-[-0.01em]) and a description (mt-3, max-w-md, text-base, leading-relaxed, #6B6B66). No hover, no card background, no radius, no shadow. Process (mt-20 sm:mt-24): a heading (text-[clamp(24px,2vw,32px)], font-medium) and a 6-step grid (mt-10, grid-cols-2 sm:grid-cols-3 lg:grid-cols-5, gap-x-6, gap-y-10); each step: a 1px top border (border-t #D8D5CF, pt-5), a number (text-sm, #6B6B66), a title (mt-3, text-xl, font-medium) and a description (mt-2, text-sm, leading-relaxed, #6B6B66). System-ui, weights 400/500. Props: label, heading, services {number, title, description}, processHeading, steps {number, title, description}; no interactive state.",
+    "category": "Portfolio",
+    "description": "Layanan dan proses di latar terang: grid 3x2 kartu editorial bergaris atas dan enam langkah proses bernomor.",
+    "font": "Archivo / Inter",
+    "id": "portfolio-services-process",
+    "name": "Portfolio Services Process",
+    "palette": [
+      "#EDEBE7",
+      "#0E0E0E",
+      "#6B6B66",
+      "#5B5FE0"
+    ],
+    "path": "components/portfolio/portfolio-services-process.tsx"
   }
 ]
