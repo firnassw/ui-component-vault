@@ -429,5 +429,37 @@
       "#5B5FE0"
     ],
     "path": "components/portfolio/portfolio-services-process.tsx"
+  },
+  {
+    "added": "2026-12-05",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sjs-prime-cuts.tsx, default export). No other files, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. A white section (bg #FFFFFF, text #0D0809) with a centered container (max-w-[1440px], px-6 sm:px-8 lg:px-12, py-16 sm:py-20 lg:py-24). Top: a red label chip (bg #FAD9DA, text #D00934, text-xs, font-bold, tracking-[0.18em], uppercase) and a giant heading (mt-5, clamp(40px,6vw,72px), font-extrabold, first word #D00934). Below (mt-10): four filter pills (Interactive, Linear, Technology, SweejTech) with type dots (#00DB0F, #EA04FF, #FF4400, #006FFF); clicking a filter dims non-matching rows to #C9C9C9 instead of hiding them, and a second click clears it. A header row (hidden sm:grid, text-[13px], font-bold, uppercase, #999999) reads Title, Year, Info, Types. Rows (border-b #E5E5E5): bold title (text-xl), year, truncated info (#6B6B66), and 1–2 type dots. On hover (fine pointer only), a row turns red (#D00934) with white text and a floating poster preview (120×184px, rotate -4deg, gradient) follows the cursor. Default data: ten fictional game rows. Props: label, heading, rows; state: activeFilter, hoveredIndex, cursor position (useState).",
+    "category": "Portfolio",
+    "description": "Tabel karya studio audio game: 10 kolaborasi fiktif dengan filter tipe yang meredupkan baris tak cocok, plus pratinjau poster mengambang saat hover.",
+    "font": "Archivo / Inter",
+    "id": "sjs-prime-cuts",
+    "name": "SJS Prime Cuts",
+    "palette": [
+      "#FFFFFF",
+      "#0D0809",
+      "#D00934",
+      "#FAD9DA"
+    ],
+    "path": "components/portfolio/sjs-prime-cuts.tsx"
+  },
+  {
+    "added": "2026-12-05",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sjs-deep-dives.tsx, default export). No other files, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. A white section (bg #FFFFFF, text #0D0809) with a centered container (max-w-[1440px], px-6 sm:px-8 lg:px-12, py-16 sm:py-20 lg:py-24). Top: a red label chip (bg #FAD9DA, text #D00934, text-xs, font-bold, tracking-[0.18em], uppercase), a giant heading (mt-5, clamp(40px,6vw,72px), font-extrabold, first word #D00934), and two circular arrow buttons (h-11 w-11, rounded-full, bg #F0F0F0, red ChevronLeft/ChevronRight icons); Prev is disabled at the start. Below (mt-10): a horizontal scroll-snap carousel (flex, gap-5, overflow-x-auto, snap-x) of three cards (w-[86vw], max-w-[566px], snap-start): two published case studies plus one Coming soon card. Each card has a black square panel (aspect-[755/870], bg #000000) with a centered gradient poster (74% wide, aspect-[560/675]) and, below it, a red kicker, a big title, a 2–3 line description (#555555), and a circular arrow button (h-11 w-11, bg #F0F0F0). Props: label, heading, cards; state: scroll edges via useRef and useState.",
+    "category": "Portfolio",
+    "description": "Korsel studi kasus horizontal: dua kartu terbit dan satu Coming soon, panel hitam persegi dengan poster placeholder dan tombol panah melingkar.",
+    "font": "Archivo / Inter",
+    "id": "sjs-deep-dives",
+    "name": "SJS Deep Dives",
+    "palette": [
+      "#FFFFFF",
+      "#0D0809",
+      "#D00934",
+      "#000000"
+    ],
+    "path": "components/portfolio/sjs-deep-dives.tsx"
   }
 ]

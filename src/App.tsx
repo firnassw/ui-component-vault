@@ -39,6 +39,8 @@ import PortfolioContactForm from "../components/portfolio/portfolio-contact-form
 import PortfolioAbout from "../components/portfolio/portfolio-about";
 import PortfolioSelectedWork from "../components/portfolio/portfolio-selected-work";
 import PortfolioServicesProcess from "../components/portfolio/portfolio-services-process";
+import SjsPrimeCuts from "../components/portfolio/sjs-prime-cuts";
+import SjsDeepDives from "../components/portfolio/sjs-deep-dives";
 import AgatsHero from "../components/agats/agats-hero";
 import AgatsServicesAccordion from "../components/agats/agats-services-accordion";
 import AgatsFeaturedWork from "../components/agats/agats-featured-work";
@@ -64,6 +66,8 @@ import portfolioContactFormSource from "../components/portfolio/portfolio-contac
 import portfolioAboutSource from "../components/portfolio/portfolio-about.tsx?raw";
 import portfolioSelectedWorkSource from "../components/portfolio/portfolio-selected-work.tsx?raw";
 import portfolioServicesProcessSource from "../components/portfolio/portfolio-services-process.tsx?raw";
+import sjsPrimeCutsSource from "../components/portfolio/sjs-prime-cuts.tsx?raw";
+import sjsDeepDivesSource from "../components/portfolio/sjs-deep-dives.tsx?raw";
 
 type RegistryEntry = {
   id: string;
@@ -110,6 +114,8 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "portfolio-about": PortfolioAbout,
   "portfolio-selected-work": PortfolioSelectedWork,
   "portfolio-services-process": PortfolioServicesProcess,
+  "sjs-prime-cuts": SjsPrimeCuts,
+  "sjs-deep-dives": SjsDeepDives,
   "agats-hero": AgatsHero,
   "agats-services-accordion": AgatsServicesAccordion,
   "agats-featured-work": AgatsFeaturedWork,
@@ -140,6 +146,8 @@ const SOURCE: Record<string, string> = {
   "portfolio-about": portfolioAboutSource,
   "portfolio-selected-work": portfolioSelectedWorkSource,
   "portfolio-services-process": portfolioServicesProcessSource,
+  "sjs-prime-cuts": sjsPrimeCutsSource,
+  "sjs-deep-dives": sjsDeepDivesSource,
   "agats-hero": agatsHeroSource,
   "agats-services-accordion": agatsServicesAccordionSource,
   "agats-featured-work": agatsFeaturedWorkSource,
@@ -191,6 +199,10 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Judul Selected work. · daftar baris proyek gelap: nomor · judul besar · deskripsi · meta kanan + panah · pratinjau mengambang saat hover",
   "portfolio-services-process":
     "Label What I Do · grid layanan 3×2 bergaris atas · proses 6 langkah bernomor",
+  "sjs-prime-cuts":
+    "Label Prime Cuts · 4 filter tipe (baris tak cocok meredup) · tabel baris merah saat hover + pratinjau poster mengambang",
+  "sjs-deep-dives":
+    "Label Deep Dives · korsel horizontal 2 kartu + 1 Coming soon · panel hitam persegi dengan poster · panah melingkar",
   "agats-hero":
     "Hero hijau full-bleed · navbar + menu overlay · headline 3 baris dengan kata berputar · blob pink LET'S BOND · baris Watch the reel",
   "agats-services-accordion":
@@ -338,6 +350,8 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "portfolio-about": 1024,
   "portfolio-selected-work": 1280,
   "portfolio-services-process": 1280,
+  "sjs-prime-cuts": 1280,
+  "sjs-deep-dives": 1280,
   "agats-hero": 1024,
   "agats-services-accordion": 1024,
   "agats-featured-work": 1024,
