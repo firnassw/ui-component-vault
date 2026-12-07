@@ -77,3 +77,25 @@
   Uneven 12-column mosaic of four full-bleed color tiles with serif titles and underlined CTAs.
 - Magugu Campaign Banner (Magugu) — components/magugu/magugu-campaign-banner.tsx
   Full-width red campaign banner with a giant serif title, two underlined CTAs and a dark film placeholder.
+- Portfolio Selected Work (Portfolio) — components/portfolio/portfolio-selected-work.tsx
+  Daftar proyek pilihan di latar gelap: baris besar dengan judul abu-abu yang memutih saat hover dan pratinjau mengambang mengikuti kursor.
+- Portfolio Services Process (Portfolio) — components/portfolio/portfolio-services-process.tsx
+  Layanan dan proses di latar terang: grid 3x2 kartu editorial bergaris atas dan enam langkah proses bernomor.
+- SJS Prime Cuts (Portfolio) — components/portfolio/sjs-prime-cuts.tsx
+  Tabel karya studio audio game: 10 kolaborasi fiktif dengan filter tipe yang meredupkan baris tak cocok, plus pratinjau poster mengambang saat hover.
+- SJS Deep Dives (Portfolio) — components/portfolio/sjs-deep-dives.tsx
+  Korsel studi kasus horizontal: dua kartu terbit dan satu Coming soon, panel hitam persegi dengan poster placeholder dan tombol panah melingkar.
+- 6G Studio Navbar (Navbar) — components/6g-studio/6g-studio-navbar.tsx
+  Navbar fixed 6G Studio dengan mix-blend difference, jam live Paris dan Seoul, tautan navigasi, toggle suara, dan menu mobile.
+- 6G Studio Hero (Hero) — components/6g-studio/6g-studio-hero.tsx
+  Hero full-viewport hitam dengan blok visual placeholder, headline Eurostile raksasa beraksen pink, dan bar bawah berisi lokasi, petunjuk scroll, dan tahun.
+- 6G Studio Works List (6G Studio) — components/6g-studio/6g-studio-works-list.tsx
+  Daftar karya raksasa Eurostile uppercase dengan filter kategori, baris abu-abu yang menghitam saat hover, dan on-pink state saat baris dipilih.
+- 6G Studio Clients (6G Studio) — components/6g-studio/6g-studio-clients.tsx
+  Strip logo klien sebagai wordmark yang saling tumpang tindih dan daftar lengkap 44 nama klien.
+- 6G Studio About (6G Studio) — components/6g-studio/6g-studio-about.tsx
+  Section tentang studio: judul besar, paragraf bio dua kolom, 8 layanan bergaris hairline, dan bahasa yang dikuasai.
+- 6G Studio Footer (Footer) — components/6g-studio/6g-studio-footer.tsx
+  Footer hitam dengan email raksasa yang berubah pink saat hover, tombol WhatsApp, sosial, dan worlds-switch Paris / Seoul.
+- 6G Studio Lightbox (6G Studio) — components/6g-studio/6g-studio-lightbox.tsx
+  Modal detail proyek: permukaan putih rounded 14px, kolom media bertint, judul besar, meta dt/dd, deskripsi, dan tombol kaca tutup serta prev/next.

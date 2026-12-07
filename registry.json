@@ -461,5 +461,117 @@
       "#000000"
     ],
     "path": "components/portfolio/sjs-deep-dives.tsx"
+  },
+  {
+    "added": "2026-12-07",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-navbar.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a sticky header (top-0, z-30, text-white, mix-blend-difference); inner bar (flex, items-center, justify-between, gap-8, px-6 py-6). Left: a wordmark (font-6g-display, text-base, font-bold, tracking-[0.08em], uppercase, whitespace-nowrap) plus two live clocks (hidden lg:flex, gap-6; each a 10px uppercase label with a grey city name #7F7F7F and a tabular-nums time). Right: four nav links (hidden md:flex, gap-8, lg:gap-24; text-[10px], uppercase, tracking-[0.14em]; active link font-bold) and a Sound toggle (hidden md:flex, gap-2, Volume2/VolumeX h-3.5 w-3.5) swapping 'Sound on' and 'Sound off'. Below md, a hamburger (Menu/X h-5 w-5) opens a black mobile menu (bg #000000, px-6 py-4) with stacked links and a sound button. Eurostile display font. Props: wordmark ('6G STUDIO'), links, activeItem ('Works'), showClocks (default true), soundOn (default true); state via useState, live clocks via useEffect interval.",
+    "category": "Navbar",
+    "description": "Navbar fixed 6G Studio dengan mix-blend difference, jam live Paris dan Seoul, tautan navigasi, toggle suara, dan menu mobile.",
+    "font": "Eurostile / Arial Narrow",
+    "id": "6g-studio-navbar",
+    "name": "6G Studio Navbar",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#7F7F7F",
+      "#FF295E"
+    ],
+    "path": "components/6g-studio/6g-studio-navbar.tsx"
+  },
+  {
+    "added": "2026-12-07",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-hero.tsx, default export). No other files, no navbar, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a black full-viewport section (relative, flex, min-h-[600px], sm:min-h-[100svh], flex-col, justify-between, bg #000000, text-white, px-6 py-6, overflow-hidden). Top row: a small bold wordmark left and a grey micro label right (#7F7F7F, text-[10px], uppercase). Middle: a dark placeholder visual (mx-auto, aspect-video, w-full, max-w-5xl, rounded-[10px], bg #1A1A1A) with a pink Asterisk icon (h-16 w-16, #FF295E) and a grey micro caption, then a giant centered Eurostile headline (mt-10, max-w-6xl, clamp(40px,7vw,96px), leading-[0.95], font-bold, uppercase) with one accent word in #FF295E, and a grey tagline below (mt-6, max-w-xl, text-sm sm:text-base, #7F7F7F). Bottom row: a grey location label left (hidden sm:block), a centered scroll cue with a bouncing ChevronDown in #FF295E, and a grey year right. Props: headline, accentWord ('SOCIAL MEDIA'), tagline, scrollLabel ('Scroll to discover'), locationLabel, year ('2026').",
+    "category": "Hero",
+    "description": "Hero full-viewport hitam dengan blok visual placeholder, headline Eurostile raksasa beraksen pink, dan bar bawah berisi lokasi, petunjuk scroll, dan tahun.",
+    "font": "Eurostile / Arial Narrow",
+    "id": "6g-studio-hero",
+    "name": "6G Studio Hero",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#FF295E",
+      "#7F7F7F"
+    ],
+    "path": "components/6g-studio/6g-studio-hero.tsx"
+  },
+  {
+    "added": "2026-12-07",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-works-list.tsx, default export). No other files, no navbar, no images. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a white section (bg #FFFFFF, text #000000) with a centered container (mx-auto, max-w-[1440px], px-6 py-16, sm:py-20, lg:px-12). Header: a grey micro label (text-[8px], tracking-[0.2em], uppercase, #7F7F7F) left and a project count right (text-[10px], tabular-nums). On mobile, filter chips (flex-wrap, gap-2) as rounded-full bordered pills; on lg, a vertical filter column (hidden lg:block, 180px) with a pink ChevronRight marker on the active filter (#FF295E). Rows (border-t black/10, last border-b): full-width buttons (flex, items-baseline, justify-between, gap-4, py-3) with a giant uppercase Eurostile title (clamp(22px,2.93vw,40px), leading-[1.075], #7F7F7F; black on hover, pink on select) and a right group with a grey client-year micro label (hidden sm:block, text-[10px]) plus an ArrowUpRight (h-5 w-5) that appears on hover. Clicking a row turns the section pink (bg #FF295E, on-pink state); clicking again restores white. Default data: 12 projects with id, title, client, category, year. Props: label ('Works'), projects; state: activeFilter, hoveredId, selectedId via useState.",
+    "category": "6G Studio",
+    "description": "Daftar karya raksasa Eurostile uppercase dengan filter kategori, baris abu-abu yang menghitam saat hover, dan on-pink state saat baris dipilih.",
+    "font": "Eurostile / Arial Narrow",
+    "id": "6g-studio-works-list",
+    "name": "6G Studio Works List",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#7F7F7F",
+      "#FF295E"
+    ],
+    "path": "components/6g-studio/6g-studio-works-list.tsx"
+  },
+  {
+    "added": "2026-12-07",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-clients.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a white section (bg #FFFFFF, text #000000), container (mx-auto, max-w-[1024px], px-6 py-16, sm:py-20). Top: a grey micro label (text-[8px], tracking-[0.2em], uppercase, #7F7F7F). Below it (mt-8): a logo strip (flex, flex-wrap, items-center) of bordered white boxes (flex, h-14, items-center, border #E5E5E5, bg #FFFFFF, px-5) holding Eurostile uppercase wordmarks (text-sm, font-bold, tracking-[0.06em]), each overlapping the previous by -ml-3. Below that (mt-14): a client count (text-[10px], tracking-[0.14em], uppercase, #7F7F7F, tabular-nums) and a name grid (mt-4, grid-cols-2, sm:grid-cols-3, lg:grid-cols-4, gap-x-6) where each name is a hairline-topped row (border-t black/10, py-2.5, text-[10px], tracking-[0.14em], uppercase, #555555). Default data: 9 logos and 44 client names. Props: label ('My clients include'), logos, clients; no interactive state.",
+    "category": "6G Studio",
+    "description": "Strip logo klien sebagai wordmark yang saling tumpang tindih dan daftar lengkap 44 nama klien.",
+    "font": "Eurostile / Arial Narrow",
+    "id": "6g-studio-clients",
+    "name": "6G Studio Clients",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#7F7F7F",
+      "#555555"
+    ],
+    "path": "components/6g-studio/6g-studio-clients.tsx"
+  },
+  {
+    "added": "2026-12-07",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-about.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a white section (bg #FFFFFF, text #000000), container (mx-auto, max-w-6xl, px-6 py-16, sm:py-20). Top: a grey micro label (text-[8px], tracking-[0.2em], uppercase, #7F7F7F) and a giant Eurostile heading below it (mt-4, clamp(22px,2.93vw,40px), leading-[1.075], font-bold, uppercase). Bio (mt-10, grid, gap-8, lg:grid-cols-2, lg:gap-16): the first paragraph is medium (text-base, leading-relaxed, font-medium), the rest are grey body text (text-sm, leading-relaxed, #555555). Services (mt-16): a grey micro label and a two-column list (mt-6, grid, gap-x-12, sm:grid-cols-2) where each service is a hairline-topped row (border-t black/10, py-3) with a medium name (text-sm) and a grey two-digit number right (text-[10px], tabular-nums, #7F7F7F). Languages (mt-12): a grey micro label plus rounded-full bordered pills (border #E5E5E5, px-3 py-1.5, text-[10px], uppercase). Default data: 5 bio paragraphs, 8 services, 2 languages. Props: heading ('About 6G Studio'), bio, services, languages; no interactive state.",
+    "category": "6G Studio",
+    "description": "Section tentang studio: judul besar, paragraf bio dua kolom, 8 layanan bergaris hairline, dan bahasa yang dikuasai.",
+    "font": "Eurostile / Arial Narrow",
+    "id": "6g-studio-about",
+    "name": "6G Studio About",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#555555",
+      "#7F7F7F"
+    ],
+    "path": "components/6g-studio/6g-studio-about.tsx"
+  },
+  {
+    "added": "2026-12-07",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-footer.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a black footer (bg #000000, text-white, px-6, pt-16, pb-6). Top: a giant Eurostile email link (clamp(24px,4vw,48px), leading-[1.05], font-bold, uppercase, break-all, hover #FF295E) beside a WhatsApp pill button (inline-flex, gap-2, rounded-full, border white/30, px-4 py-2, text-[10px], uppercase, MessageCircle h-3.5 w-3.5, hover border #FF295E). Below (mt-10): a grey socials row (flex-wrap, gap-x-6, text-[10px], tracking-[0.14em], uppercase, #7F7F7F) with white Instagram and X handles plus a tabular-nums phone number. Bottom bar (mt-10, flex-wrap, justify-between, gap-4, border-t white/15, pt-6): a copyright micro line, four nav links (gap-6, text-[10px], uppercase, ArrowUpRight h-3 w-3, hover #FF295E), and a Paris/Seoul worlds-switch (rounded-full, border white/30, p-1) whose active city is a white pill with black bold text. Props: email ('hi@6g-studio.com'), instagram ('@6g.studio'), xHandle ('@vdvisuals'), phone, year ('2026'), links; state: world via useState.",
+    "category": "Footer",
+    "description": "Footer hitam dengan email raksasa yang berubah pink saat hover, tombol WhatsApp, sosial, dan worlds-switch Paris / Seoul.",
+    "font": "Eurostile / Arial Narrow",
+    "id": "6g-studio-footer",
+    "name": "6G Studio Footer",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#FF295E",
+      "#7F7F7F"
+    ],
+    "path": "components/6g-studio/6g-studio-footer.tsx"
+  },
+  {
+    "added": "2026-12-07",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-lightbox.tsx, default export). No other files, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a dark stage (flex, justify-center, bg #111111, p-6, sm:p-10) holding a white modal card (relative, grid, w-full, max-w-[1100px], rounded-[14px], bg #FFFFFF, text #000000, lg:grid-cols-[662px_minmax(0,1fr)], overflow-hidden). Media column: a tinted tile (aspect-[16/10], lg:min-h-[420px]) with a centered Image icon (h-10 w-10, white/40) and a grey micro caption. Side column (p-6, pt-16, sm:p-10, sm:pt-20): a glass close button (absolute, top-4, left-6, h-10 w-10, rounded-[12px], bg #E2E2E29E, backdrop-blur-md, X h-3.5 w-3.5), a giant Eurostile title (max-w-[8em], clamp(22px,2.93vw,40px), leading-[0.94], font-bold, uppercase), a meta list of three hairline rows (grid-cols-[120px_minmax(0,1fr)], border-b #EEEEEE, py-2) with grey 8px labels (#7F7F7F) and 10px values, a grey description (mt-6, max-w-[388px], text-[10px], leading-[1.45], tracking-[0.34px], #7F7F7F), and a bottom row with a tabular-nums counter and two glass arrows (h-10 w-10, rounded-[12px], bg #E2E2E29E, hover #D2D2D29E, ChevronLeft/ChevronRight h-4 w-4) cycling projects. Default data: 3 projects (id, title, client, category, year, description, tint). Props: projects, initialIndex (default 0); state: index via useState.",
+    "category": "6G Studio",
+    "description": "Modal detail proyek: permukaan putih rounded 14px, kolom media bertint, judul besar, meta dt/dd, deskripsi, dan tombol kaca tutup serta prev/next.",
+    "font": "Eurostile / Arial Narrow",
+    "id": "6g-studio-lightbox",
+    "name": "6G Studio Lightbox",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#111111",
+      "#7F7F7F"
+    ],
+    "path": "components/6g-studio/6g-studio-lightbox.tsx"
   }
 ]

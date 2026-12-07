@@ -300,3 +300,8 @@ button:disabled {
     transition-duration: 1ms;
   }
 }
+
+/* Display font untuk komponen 6G Studio (Eurostile, kapital). */
+.font-6g-display {
+  font-family: "Eurostile", "Arial Narrow", sans-serif;
+}

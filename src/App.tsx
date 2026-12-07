@@ -47,9 +47,23 @@ import AgatsFeaturedWork from "../components/agats/agats-featured-work";
 import MaguguProductCard from "../components/magugu/magugu-product-card";
 import MaguguEditorialMosaic from "../components/magugu/magugu-editorial-mosaic";
 import MaguguCampaignBanner from "../components/magugu/magugu-campaign-banner";
+import SixGStudioNavbar from "../components/6g-studio/6g-studio-navbar";
+import SixGStudioHero from "../components/6g-studio/6g-studio-hero";
+import SixGStudioWorksList from "../components/6g-studio/6g-studio-works-list";
+import SixGStudioClients from "../components/6g-studio/6g-studio-clients";
+import SixGStudioAbout from "../components/6g-studio/6g-studio-about";
+import SixGStudioFooter from "../components/6g-studio/6g-studio-footer";
+import SixGStudioLightbox from "../components/6g-studio/6g-studio-lightbox";
 import maguguProductCardSource from "../components/magugu/magugu-product-card.tsx?raw";
 import maguguEditorialMosaicSource from "../components/magugu/magugu-editorial-mosaic.tsx?raw";
 import maguguCampaignBannerSource from "../components/magugu/magugu-campaign-banner.tsx?raw";
+import sixGStudioNavbarSource from "../components/6g-studio/6g-studio-navbar.tsx?raw";
+import sixGStudioHeroSource from "../components/6g-studio/6g-studio-hero.tsx?raw";
+import sixGStudioWorksListSource from "../components/6g-studio/6g-studio-works-list.tsx?raw";
+import sixGStudioClientsSource from "../components/6g-studio/6g-studio-clients.tsx?raw";
+import sixGStudioAboutSource from "../components/6g-studio/6g-studio-about.tsx?raw";
+import sixGStudioFooterSource from "../components/6g-studio/6g-studio-footer.tsx?raw";
+import sixGStudioLightboxSource from "../components/6g-studio/6g-studio-lightbox.tsx?raw";
 import agatsHeroSource from "../components/agats/agats-hero.tsx?raw";
 import agatsServicesAccordionSource from "../components/agats/agats-services-accordion.tsx?raw";
 import agatsFeaturedWorkSource from "../components/agats/agats-featured-work.tsx?raw";
@@ -122,6 +136,13 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "magugu-product-card": MaguguProductCard,
   "magugu-editorial-mosaic": MaguguEditorialMosaic,
   "magugu-campaign-banner": MaguguCampaignBanner,
+  "6g-studio-navbar": SixGStudioNavbar,
+  "6g-studio-hero": SixGStudioHero,
+  "6g-studio-works-list": SixGStudioWorksList,
+  "6g-studio-clients": SixGStudioClients,
+  "6g-studio-about": SixGStudioAbout,
+  "6g-studio-footer": SixGStudioFooter,
+  "6g-studio-lightbox": SixGStudioLightbox,
 };
 
 const SOURCE: Record<string, string> = {
@@ -154,6 +175,13 @@ const SOURCE: Record<string, string> = {
   "magugu-product-card": maguguProductCardSource,
   "magugu-editorial-mosaic": maguguEditorialMosaicSource,
   "magugu-campaign-banner": maguguCampaignBannerSource,
+  "6g-studio-navbar": sixGStudioNavbarSource,
+  "6g-studio-hero": sixGStudioHeroSource,
+  "6g-studio-works-list": sixGStudioWorksListSource,
+  "6g-studio-clients": sixGStudioClientsSource,
+  "6g-studio-about": sixGStudioAboutSource,
+  "6g-studio-footer": sixGStudioFooterSource,
+  "6g-studio-lightbox": sixGStudioLightboxSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -215,6 +243,20 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Mosaik editorial 4 ubin warna penuh · grid 12 kolom tak beraturan 7/5/5/7 · judul serif + CTA bergaris bawah",
   "magugu-campaign-banner":
     "Banner kampanye merah full-width · judul serif raksasa · 2 CTA berdampingan · blok visual gelap dengan tombol Play",
+  "6g-studio-navbar":
+    "Bar atas fixed · wordmark + jam live Paris / Seoul · tautan + toggle suara · menu mobile",
+  "6g-studio-hero":
+    "Hero full-viewport hitam · blok visual placeholder · headline raksasa beraksen pink · bar bawah lokasi + Scroll",
+  "6g-studio-works-list":
+    "Daftar karya Eurostile raksasa · filter kategori · baris abu-abu menghitam saat hover · on-pink saat dipilih",
+  "6g-studio-clients":
+    "Label My clients include · strip logo wordmark tumpang tindih · daftar 44 nama klien",
+  "6g-studio-about":
+    "Judul About 6G Studio · bio dua kolom · 8 layanan bergaris hairline · bahasa",
+  "6g-studio-footer":
+    "Footer hitam · email raksasa hover pink · tombol WhatsApp · sosial · worlds-switch Paris / Seoul",
+  "6g-studio-lightbox":
+    "Modal detail proyek · kolom media bertint + kolom sisi · meta dt/dd · tombol kaca tutup dan prev/next",
 };
 
 const ACCENT = "#D9F24F";
@@ -257,6 +299,8 @@ const SMALL_DETAIL_IDS = new Set([
   "agats-services-accordion",
   "agats-featured-work",
   "magugu-product-card",
+  "6g-studio-navbar",
+  "6g-studio-footer",
 ]);
 
 /** Lebar wadah preview detail per komponen kecil (default max-w-5xl). */
@@ -358,6 +402,13 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "magugu-product-card": 480,
   "magugu-editorial-mosaic": 1280,
   "magugu-campaign-banner": 1280,
+  "6g-studio-navbar": 768,
+  "6g-studio-hero": 1280,
+  "6g-studio-works-list": 1280,
+  "6g-studio-clients": 1024,
+  "6g-studio-about": 1024,
+  "6g-studio-footer": 1024,
+  "6g-studio-lightbox": 1280,
 };
 
 /**

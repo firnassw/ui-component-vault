@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-25-111110)
+![Components](https://img.shields.io/badge/components-36-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -44,7 +44,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-29 components across 6 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+36 components across 7 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -77,6 +77,13 @@ Requires Node.js 20+ and npm.
 | Portfolio Services Process | Portfolio | Light services grid with top-border cards and a six-step process. | `components/portfolio/portfolio-services-process.tsx` |
 | SJS Prime Cuts | Portfolio | Filterable work table with dimming type filters and a cursor-following poster preview on hover. | `components/portfolio/sjs-prime-cuts.tsx` |
 | SJS Deep Dives | Portfolio | Horizontal case-study carousel with black square panels, poster placeholders and circular arrows. | `components/portfolio/sjs-deep-dives.tsx` |
+| 6G Studio Navbar | Navbar | Fixed top bar with mix-blend difference, live Paris / Seoul clocks, nav links, sound toggle and mobile menu. | `components/6g-studio/6g-studio-navbar.tsx` |
+| 6G Studio Hero | Hero | Black full-viewport hero with a placeholder visual, giant Eurostile headline with a pink accent word, and a bottom bar with location, scroll hint and year. | `components/6g-studio/6g-studio-hero.tsx` |
+| 6G Studio Works List | 6G Studio | Giant uppercase Eurostile work list with category filters, grey rows that turn black on hover, and an on-pink state when a row is selected. | `components/6g-studio/6g-studio-works-list.tsx` |
+| 6G Studio Clients | 6G Studio | Overlapping client wordmark strip and the full list of 44 client names. | `components/6g-studio/6g-studio-clients.tsx` |
+| 6G Studio About | 6G Studio | About section with a big title, two-column bio, eight hairline services and languages. | `components/6g-studio/6g-studio-about.tsx` |
+| 6G Studio Footer | Footer | Black footer with a giant email that turns pink on hover, a WhatsApp button, socials and a Paris / Seoul worlds-switch. | `components/6g-studio/6g-studio-footer.tsx` |
+| 6G Studio Lightbox | 6G Studio | Project detail modal with a tinted media column, big title, dt/dd meta, description and glass close / prev / next buttons. | `components/6g-studio/6g-studio-lightbox.tsx` |
 
 ## Use a component
 
@@ -123,7 +130,7 @@ The AI index regenerates automatically during `npm run build` (or manually with 
 | Framework | Vite 8 + React 19 + TypeScript |
 | Styling | Tailwind CSS v4 |
 | Icons | lucide-react |
-| Fonts | Archivo, Instrument Serif (display), Anton (Agats), Playfair Display (Magugu) |
+| Fonts | Archivo, Instrument Serif (display), Anton (Agats), Playfair Display (Magugu), Eurostile (6G Studio) |
 | Hosting | Vercel — every push to `main` auto-deploys |
 | AI index | `scripts/build-ai-index.mjs` → `public/registry.json` + `public/llms.txt` |
 
@@ -136,6 +143,7 @@ ui-component-vault/
 ├── components/
 │   ├── agats/               # Agats agency — hero, services accordion, featured work
 │   ├── catalog/             # Ecommerce catalog + 5 standalone sub-components
+│   ├── 6g-studio/           # 6G Studio — navbar, hero, works list, clients, about, footer, lightbox
 │   ├── hero/
 │   ├── navbar/
 │   └── portfolio/           # 11 sections rebuilt from wahid-firnas.my.id
