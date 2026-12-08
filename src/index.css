@@ -27,6 +27,11 @@
   font-family: "Playfair Display", Georgia, "Times New Roman", serif;
 }
 
+/* Font untuk komponen Orange Panda (Inter, sesuai situs aslinya). */
+.font-orangepanda {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
 html {
   scroll-behavior: smooth;
   /* Jarak aman agar konten tidak parkir setengah-terpotong di bawah bar sticky. */

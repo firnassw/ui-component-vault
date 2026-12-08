@@ -99,3 +99,5 @@
   Footer hitam dengan email raksasa yang berubah pink saat hover, tombol WhatsApp, sosial, dan worlds-switch Paris / Seoul.
 - 6G Studio Lightbox (6G Studio) — components/6g-studio/6g-studio-lightbox.tsx
   Modal detail proyek: permukaan putih rounded 14px, kolom media bertint, judul besar, meta dt/dd, deskripsi, dan tombol kaca tutup serta prev/next.
+- Orange Panda Navbar (Navbar) — components/orangepanda/orangepanda-navbar.tsx
+  Navbar Orange Panda dengan logo abu-abu, tautan navigasi, tombol Contact us, dan tombol Menu beranimasi huruf yang membuka overlay menu fullscreen.

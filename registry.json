@@ -573,5 +573,20 @@
       "#7F7F7F"
     ],
     "path": "components/6g-studio/6g-studio-lightbox.tsx"
+  },
+  {
+    "added": "2026-12-08",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-navbar.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white top bar (flex, items-center, justify-between, gap-1, whitespace-nowrap, px-4 sm:px-5, bg #FFFFFF, text #000000). Left: a logo box (max-w-[80px], rounded-[5px], bg #F5F5F5, p-[10px]) holding a 56px PawPrint icon and a 12px \"Orange Panda\" label. Right (hidden md:flex, gap-6): four text-roll links (Products, Where to Buy, About Orange Panda, Login as retailer) plus a \"Contact us\" button (rounded-[2px], px-[10px], py-[5px]). A Menu button (rounded-[4px]) animates its letters one by one (\"Menu\" to \"Close\", each letter transition-delay calc(i * 30ms), translateY(-100%) when open). The overlay menu (fixed inset-0, z-50, h-[100dvh], bg #FFFFFF, pt-16, opacity transition .4s) shows centered capitalized links (flex-col, gap-2.5, text-[32px], hover opacity-60) and a bottom black Contact button (h-[50px], rounded-[4px], p-2, bg #000000, text #FFFFFF) with an ArrowUpRight icon. Inter, weights 400/500/600/700. Props: logoLabel, links {label, href}, contactLabel, menuLabel, closeLabel, contactHref — all optional with placeholder defaults. State: open via useState (Menu/X swap, aria-expanded).",
+    "category": "Navbar",
+    "description": "Navbar Orange Panda dengan logo abu-abu, tautan navigasi, tombol Contact us, dan tombol Menu beranimasi huruf yang membuka overlay menu fullscreen.",
+    "font": "Inter",
+    "id": "orangepanda-navbar",
+    "name": "Orange Panda Navbar",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#F5F5F5"
+    ],
+    "path": "components/orangepanda/orangepanda-navbar.tsx"
   }
 ]
