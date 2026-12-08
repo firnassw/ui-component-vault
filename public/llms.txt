@@ -109,3 +109,5 @@
   Section koleksi dengan empat kartu berselang-seling, efek tilt 3D ringan saat hover, dan slot escape bergaris putus-putus.
 - Orange Panda Projects (Orange Panda) — components/orangepanda/orangepanda-projects.tsx
   Section proyek dengan dua baris marquee horizontal yang bisa di-drag berisi tile proyek lenticular.
+- Orange Panda About (Orange Panda) — components/orangepanda/orangepanda-about.tsx
+  Section tentang Orange Panda: heading dua baris, bio founders, dan tile foto placeholder dengan caption.

@@ -89,6 +89,7 @@ Requires Node.js 20+ and npm.
 | Orange Panda Clients | Orange Panda | Black interactive Europe map with 15 clickable city markers and destination previews. | `components/orangepanda/orangepanda-clients.tsx` |
 | Orange Panda Collections | Orange Panda | Alternating collection cards with a light 3D hover tilt and a dashed escape slot. | `components/orangepanda/orangepanda-collections.tsx` |
 | Orange Panda Projects | Orange Panda | Two draggable horizontal marquee rows of lenticular project tiles. | `components/orangepanda/orangepanda-projects.tsx` |
+| Orange Panda About | Orange Panda | White about section with a two-line heading, founders bio, and a portrait media tile placeholder. | `components/orangepanda/orangepanda-about.tsx` |
 
 ## Use a component
 

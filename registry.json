@@ -650,5 +650,20 @@
       "#080808"
     ],
     "path": "components/orangepanda/orangepanda-projects.tsx"
+  },
+  {
+    "added": "2026-12-08",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-about.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white section (#FFFFFF, text #000000, Inter) with padding 8.75rem top and bottom (5rem on mobile) and horizontal padding 20px. A heading, 48px desktop and 30px mobile, line-height 1.1, letter-spacing -0.04em desktop and -0.02em mobile, split over two lines. Below it, a two-column desktop grid (one column on mobile) with a 3.75rem gap (2.5rem on mobile): a bio paragraph on the left in text-p size, 14px desktop and 12px mobile, font-weight 500, max-width 35rem, and on the right a media tile placeholder (grey #F5F5F5, border-radius 0.3125rem, overflow hidden, aspect-ratio 1/1.5 desktop and 1/1 mobile) with a centered Image icon and a caption line underneath naming the founders. Props: headingLineOne (default 'We Create Worlds You'), headingLineTwo (default 'Can Take Home'), bio (default the full founders bio), caption (default 'Sebastiaan Duong & Rudy Elerie, founders of Orange Panda'), mediaLabel (default 'Sebastiaan Duong & Rudy Elerie'); no interactive state.",
+    "category": "Orange Panda",
+    "description": "Section tentang Orange Panda: heading dua baris, bio founders, dan tile foto placeholder dengan caption.",
+    "font": "Inter",
+    "id": "orangepanda-about",
+    "name": "Orange Panda About",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#F5F5F5"
+    ],
+    "path": "components/orangepanda/orangepanda-about.tsx"
   }
 ]
