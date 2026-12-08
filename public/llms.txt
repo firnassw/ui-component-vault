@@ -103,3 +103,5 @@
   Navbar Orange Panda dengan logo abu-abu, tautan navigasi, tombol Contact us, dan tombol Menu beranimasi huruf yang membuka overlay menu fullscreen.
 - Orange Panda Hero (Hero) — components/orangepanda/orangepanda-hero.tsx
   Hero Orange Panda setinggi viewport dengan headline 'Flat becomes magic', tile kartu lenticular yang miring mengikuti mouse, dan wordmark raksasa yang terpotong di bawah.
+- Orange Panda Clients (Orange Panda) — components/orangepanda/orangepanda-clients.tsx
+  Section hitam dengan peta Eropa interaktif berisi 15 marker kota yang menampilkan pratinjau destinasi saat diklik.

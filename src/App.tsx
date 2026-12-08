@@ -56,6 +56,7 @@ import SixGStudioFooter from "../components/6g-studio/6g-studio-footer";
 import SixGStudioLightbox from "../components/6g-studio/6g-studio-lightbox";
 import OrangePandaNavbar from "../components/orangepanda/orangepanda-navbar";
 import OrangePandaHero from "../components/orangepanda/orangepanda-hero";
+import OrangePandaClients from "../components/orangepanda/orangepanda-clients";
 import maguguProductCardSource from "../components/magugu/magugu-product-card.tsx?raw";
 import maguguEditorialMosaicSource from "../components/magugu/magugu-editorial-mosaic.tsx?raw";
 import maguguCampaignBannerSource from "../components/magugu/magugu-campaign-banner.tsx?raw";
@@ -68,6 +69,7 @@ import sixGStudioFooterSource from "../components/6g-studio/6g-studio-footer.tsx
 import sixGStudioLightboxSource from "../components/6g-studio/6g-studio-lightbox.tsx?raw";
 import orangepandaNavbarSource from "../components/orangepanda/orangepanda-navbar.tsx?raw";
 import orangepandaHeroSource from "../components/orangepanda/orangepanda-hero.tsx?raw";
+import orangepandaClientsSource from "../components/orangepanda/orangepanda-clients.tsx?raw";
 import agatsHeroSource from "../components/agats/agats-hero.tsx?raw";
 import agatsServicesAccordionSource from "../components/agats/agats-services-accordion.tsx?raw";
 import agatsFeaturedWorkSource from "../components/agats/agats-featured-work.tsx?raw";
@@ -149,6 +151,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "6g-studio-lightbox": SixGStudioLightbox,
   "orangepanda-navbar": OrangePandaNavbar,
   "orangepanda-hero": OrangePandaHero,
+  "orangepanda-clients": OrangePandaClients,
 };
 
 const SOURCE: Record<string, string> = {
@@ -190,6 +193,7 @@ const SOURCE: Record<string, string> = {
   "6g-studio-lightbox": sixGStudioLightboxSource,
   "orangepanda-navbar": orangepandaNavbarSource,
   "orangepanda-hero": orangepandaHeroSource,
+  "orangepanda-clients": orangepandaClientsSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -269,6 +273,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Bar atas · logo kiri · tautan tengah · tombol Contact + Menu · overlay menu fullscreen",
   "orangepanda-hero":
     "Full-viewport · headline raksasa → subcopy → CTA → kartu tilt → wordmark raksasa bawah",
+  "orangepanda-clients":
+    "Section hitam · heading tengah · peta Eropa + 15 marker kota · preview destinasi",
 };
 
 const ACCENT = "#D9F24F";
@@ -423,6 +429,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "6g-studio-lightbox": 1280,
   "orangepanda-navbar": 768,
   "orangepanda-hero": 1280,
+  "orangepanda-clients": 1280,
 };
 
 /**

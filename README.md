@@ -86,6 +86,7 @@ Requires Node.js 20+ and npm.
 | 6G Studio Lightbox | 6G Studio | Project detail modal with a tinted media column, big title, dt/dd meta, description and glass close / prev / next buttons. | `components/6g-studio/6g-studio-lightbox.tsx` |
 | Orange Panda Navbar | Navbar | Orange Panda navbar with a grey logo tile, nav links, Contact button, and a letter-animated Menu button opening a fullscreen overlay menu. | `components/orangepanda/orangepanda-navbar.tsx` |
 | Orange Panda Hero | Hero | Full-viewport Orange Panda hero with a "Flat becomes magic" headline, a mouse-tilt lenticular card tile, and a giant clipped "Orange Panda" wordmark. | `components/orangepanda/orangepanda-hero.tsx` |
+| Orange Panda Clients | Orange Panda | Black interactive Europe map with 15 clickable city markers and destination previews. | `components/orangepanda/orangepanda-clients.tsx` |
 
 ## Use a component
 
