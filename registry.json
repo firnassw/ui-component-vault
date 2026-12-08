@@ -665,5 +665,20 @@
       "#F5F5F5"
     ],
     "path": "components/orangepanda/orangepanda-about.tsx"
+  },
+  {
+    "added": "2026-12-08",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-formats.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a dark section (background #080808, text #FFFFFF, Inter), min-height 100svh, padding clamp(3rem, 9vh, 6.875rem) on top, 1rem at the bottom and sides, overflow hidden. A heading in h-l size, 48px desktop and 30px mobile, line-height 1.1, letter-spacing -0.04em, max-width 650px. Below it an intro in secondary text #D0CEC4, max-width 560px. Then five numbered format tabs (Museum Classics, City Collections, Contemporary, Themed Collections, Custom Designs): the active tab is white #FFFFFF, inactive tabs are #D0CEC4. Below the tabs, a full-width shop-counter tile placeholder with border-radius 0.3125rem showing the active format name with a Store icon, and one placeholder description line in #D0CEC4 that changes with the active format. Props: heading (default 'Find the Right Collection for Your Store'), intro (default the full intro sentence), formats (default the five named formats with one-line placeholder descriptions), defaultFormat (default 0); state: activeFormat via useState.",
+    "category": "Orange Panda",
+    "description": "Section gelap pemilih lima format koleksi dengan tab bernomor dan visual shop counter yang berganti sesuai format aktif.",
+    "font": "Inter",
+    "id": "orangepanda-formats",
+    "name": "Orange Panda Formats",
+    "palette": [
+      "#080808",
+      "#FFFFFF",
+      "#D0CEC4"
+    ],
+    "path": "components/orangepanda/orangepanda-formats.tsx"
   }
 ]
