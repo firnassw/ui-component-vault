@@ -117,3 +117,5 @@
   Daftar venue dengan counter 75, filter tipe dan negara, kartu venue, dan pagination.
 - Orange Panda CTA (Orange Panda) — components/orangepanda/orangepanda-cta.tsx
   Section kontak putih di tengah dengan judul 48px, dua baris kecil, tombol hitam Start a Project, dan tautan email.
+- Orange Panda Footer (Footer) — components/orangepanda/orangepanda-footer.tsx
+  Footer putih dengan brand, lima kolom Follow Us, Location, Contacts, Legal, dan For retailers, plus copyright dan credit di baris bawah.

@@ -93,6 +93,7 @@ Requires Node.js 20+ and npm.
 | Orange Panda Formats | Orange Panda | Dark section with five numbered format tabs and a shop-counter visual that changes with the active format. | `components/orangepanda/orangepanda-formats.tsx` |
 | Orange Panda Venues | Orange Panda | Venue directory with a rolling count, type and country filters, venue cards, and pagination. | `components/orangepanda/orangepanda-venues.tsx` |
 | Orange Panda CTA | Orange Panda | Centered white contact section with a 48px headline, two small lines, a black Start a Project button, and an email link. | `components/orangepanda/orangepanda-cta.tsx` |
+| Orange Panda Footer | Footer | White footer with brand, five link columns (Follow Us, Location, Contacts, Legal, For retailers), copyright, and site credit. | `components/orangepanda/orangepanda-footer.tsx` |
 
 ## Use a component
 

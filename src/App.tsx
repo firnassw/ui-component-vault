@@ -63,6 +63,7 @@ import OrangePandaAbout from "../components/orangepanda/orangepanda-about";
 import OrangePandaFormats from "../components/orangepanda/orangepanda-formats";
 import OrangePandaVenues from "../components/orangepanda/orangepanda-venues";
 import OrangePandaCta from "../components/orangepanda/orangepanda-cta";
+import OrangePandaFooter from "../components/orangepanda/orangepanda-footer";
 import maguguProductCardSource from "../components/magugu/magugu-product-card.tsx?raw";
 import maguguEditorialMosaicSource from "../components/magugu/magugu-editorial-mosaic.tsx?raw";
 import maguguCampaignBannerSource from "../components/magugu/magugu-campaign-banner.tsx?raw";
@@ -82,6 +83,7 @@ import orangepandaAboutSource from "../components/orangepanda/orangepanda-about.
 import orangepandaFormatsSource from "../components/orangepanda/orangepanda-formats.tsx?raw";
 import orangepandaVenuesSource from "../components/orangepanda/orangepanda-venues.tsx?raw";
 import orangepandaCtaSource from "../components/orangepanda/orangepanda-cta.tsx?raw";
+import orangepandaFooterSource from "../components/orangepanda/orangepanda-footer.tsx?raw";
 import agatsHeroSource from "../components/agats/agats-hero.tsx?raw";
 import agatsServicesAccordionSource from "../components/agats/agats-services-accordion.tsx?raw";
 import agatsFeaturedWorkSource from "../components/agats/agats-featured-work.tsx?raw";
@@ -170,6 +172,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-formats": OrangePandaFormats,
   "orangepanda-venues": OrangePandaVenues,
   "orangepanda-cta": OrangePandaCta,
+  "orangepanda-footer": OrangePandaFooter,
 };
 
 const SOURCE: Record<string, string> = {
@@ -218,6 +221,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-formats": orangepandaFormatsSource,
   "orangepanda-venues": orangepandaVenuesSource,
   "orangepanda-cta": orangepandaCtaSource,
+  "orangepanda-footer": orangepandaFooterSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -311,6 +315,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Heading + counter 75 · filter tipe + dropdown negara · grid kartu 3 kolom · pagination",
   "orangepanda-cta":
     "Satu kolom tengah · judul 48px → dua baris kecil → tombol hitam + email",
+  "orangepanda-footer":
+    "Brand + 5 kolom tautan · bar bawah copyright dan credit",
 };
 
 const ACCENT = "#D9F24F";
@@ -472,6 +478,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-formats": 1280,
   "orangepanda-venues": 1280,
   "orangepanda-cta": 1024,
+  "orangepanda-footer": 1280,
 };
 
 /**
