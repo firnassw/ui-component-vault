@@ -88,6 +88,7 @@ Requires Node.js 20+ and npm.
 | Orange Panda Hero | Hero | Full-viewport Orange Panda hero with a "Flat becomes magic" headline, a mouse-tilt lenticular card tile, and a giant clipped "Orange Panda" wordmark. | `components/orangepanda/orangepanda-hero.tsx` |
 | Orange Panda Clients | Orange Panda | Black interactive Europe map with 15 clickable city markers and destination previews. | `components/orangepanda/orangepanda-clients.tsx` |
 | Orange Panda Collections | Orange Panda | Alternating collection cards with a light 3D hover tilt and a dashed escape slot. | `components/orangepanda/orangepanda-collections.tsx` |
+| Orange Panda Projects | Orange Panda | Two draggable horizontal marquee rows of lenticular project tiles. | `components/orangepanda/orangepanda-projects.tsx` |
 
 ## Use a component
 

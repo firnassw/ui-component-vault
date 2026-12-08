@@ -634,5 +634,21 @@
       "#F5F5F5"
     ],
     "path": "components/orangepanda/orangepanda-collections.tsx"
+  },
+  {
+    "added": "2026-12-08",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-projects.tsx, default export). No other files, no external images. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white section (id projects, bg #FFFFFF, text #000000, py-20 lg:py-[8.75rem], px-6) with a centered heading (text-[30px] sm:text-[48px], leading-[1.1], font-bold, tracking-[-0.02em] sm:tracking-[-0.04em]) reading 'Projects in the Wild' and an intro (mx-auto, mt-6, max-w-[35rem], text-[14px], font-medium). Below (mt-12): two draggable horizontal marquee rows; the second row has mt-[10px]. Each row is an overflow-x-auto track (flex, gap-[10px], pr-[10px], cursor-grab, select-none, scrollbar hidden; cursor-grabbing while dragging) of 14 tiles (the 7 captions duplicated). Each tile is h-[142px] sm:h-[284px], aspect-[3/2], shrink-0, overflow-hidden, rounded-[5px], bg #F5F5F5 or bg #080808, with a centered Image icon and a white caption chip (bg #FFFFFF, text #000000, rounded-[2px], px-2 py-1, text-[11px], font-medium). Optional prev/next Chevron buttons scroll the row. Props: heading, intro, captions (default the 7 project captions), showControls (default true); state: isDragging via useState, drag start and scroll offset via useRef.",
+    "category": "Orange Panda",
+    "description": "Section proyek dengan dua baris marquee horizontal yang bisa di-drag berisi tile proyek lenticular.",
+    "font": "Inter",
+    "id": "orangepanda-projects",
+    "name": "Orange Panda Projects",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#F5F5F5",
+      "#080808"
+    ],
+    "path": "components/orangepanda/orangepanda-projects.tsx"
   }
 ]

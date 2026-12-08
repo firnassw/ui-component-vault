@@ -58,6 +58,7 @@ import OrangePandaNavbar from "../components/orangepanda/orangepanda-navbar";
 import OrangePandaHero from "../components/orangepanda/orangepanda-hero";
 import OrangePandaClients from "../components/orangepanda/orangepanda-clients";
 import OrangePandaCollections from "../components/orangepanda/orangepanda-collections";
+import OrangePandaProjects from "../components/orangepanda/orangepanda-projects";
 import maguguProductCardSource from "../components/magugu/magugu-product-card.tsx?raw";
 import maguguEditorialMosaicSource from "../components/magugu/magugu-editorial-mosaic.tsx?raw";
 import maguguCampaignBannerSource from "../components/magugu/magugu-campaign-banner.tsx?raw";
@@ -72,6 +73,7 @@ import orangepandaNavbarSource from "../components/orangepanda/orangepanda-navba
 import orangepandaHeroSource from "../components/orangepanda/orangepanda-hero.tsx?raw";
 import orangepandaClientsSource from "../components/orangepanda/orangepanda-clients.tsx?raw";
 import orangepandaCollectionsSource from "../components/orangepanda/orangepanda-collections.tsx?raw";
+import orangepandaProjectsSource from "../components/orangepanda/orangepanda-projects.tsx?raw";
 import agatsHeroSource from "../components/agats/agats-hero.tsx?raw";
 import agatsServicesAccordionSource from "../components/agats/agats-services-accordion.tsx?raw";
 import agatsFeaturedWorkSource from "../components/agats/agats-featured-work.tsx?raw";
@@ -155,6 +157,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-hero": OrangePandaHero,
   "orangepanda-clients": OrangePandaClients,
   "orangepanda-collections": OrangePandaCollections,
+  "orangepanda-projects": OrangePandaProjects,
 };
 
 const SOURCE: Record<string, string> = {
@@ -198,6 +201,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-hero": orangepandaHeroSource,
   "orangepanda-clients": orangepandaClientsSource,
   "orangepanda-collections": orangepandaCollectionsSource,
+  "orangepanda-projects": orangepandaProjectsSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -281,6 +285,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Section hitam · heading tengah · peta Eropa + 15 marker kota · preview destinasi",
   "orangepanda-collections":
     "Heading + intro → kartu koleksi selang-seling · slot escape garis putus-putus",
+  "orangepanda-projects":
+    "Heading + intro → dua baris marquee drag horizontal kartu proyek",
 };
 
 const ACCENT = "#D9F24F";
@@ -437,6 +443,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-hero": 1280,
   "orangepanda-clients": 1280,
   "orangepanda-collections": 1280,
+  "orangepanda-projects": 1280,
 };
 
 /**
