@@ -87,6 +87,7 @@ Requires Node.js 20+ and npm.
 | Orange Panda Navbar | Navbar | Orange Panda navbar with a grey logo tile, nav links, Contact button, and a letter-animated Menu button opening a fullscreen overlay menu. | `components/orangepanda/orangepanda-navbar.tsx` |
 | Orange Panda Hero | Hero | Full-viewport Orange Panda hero with a "Flat becomes magic" headline, a mouse-tilt lenticular card tile, and a giant clipped "Orange Panda" wordmark. | `components/orangepanda/orangepanda-hero.tsx` |
 | Orange Panda Clients | Orange Panda | Black interactive Europe map with 15 clickable city markers and destination previews. | `components/orangepanda/orangepanda-clients.tsx` |
+| Orange Panda Collections | Orange Panda | Alternating collection cards with a light 3D hover tilt and a dashed escape slot. | `components/orangepanda/orangepanda-collections.tsx` |
 
 ## Use a component
 

@@ -619,5 +619,20 @@
       "#D0CEC4"
     ],
     "path": "components/orangepanda/orangepanda-clients.tsx"
+  },
+  {
+    "added": "2026-12-08",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-collections.tsx, default export). No other files, no video, no external images. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white section (bg #FFFFFF, text #000000, py-20 lg:py-[8.75rem], px-6, text-center) with a centered top block (space-y-6): a heading (text-[30px] sm:text-[48px], leading-[1.1], font-bold, tracking-[-0.02em] sm:tracking-[-0.04em]) reading 'Every story demands a different visual language' and an intro (mx-auto, max-w-[35rem], text-[14px], font-medium). Below (mt-20): a list (mx-auto, max-w-5xl, space-y-[3.75rem], text-left) of four cards (w-full, max-w-[25rem]); odd cards use ml-auto so cards alternate left and right. Each card has a placeholder media tile (rounded-[5px], bg #F5F5F5, Image icon) with aspect-[1.40562/1] or aspect-[2/3] and a light 3D tilt on hover, plus a title below (mt-4, text-[24px], font-semibold, leading-[1.2]). After the cards, a dashed escape slot (rounded-[8px], border border-dashed border-[#000000], p-[32px], text-center) reading 'This magnet is on the move. Catch it if you can.' with an 'Explore the collection' link. Props: heading, intro, collections {title, orientation} (default the four collections), escapeText, escapeLinkLabel, escapeLinkHref; state: tilt angles via useState.",
+    "category": "Orange Panda",
+    "description": "Section koleksi dengan empat kartu berselang-seling, efek tilt 3D ringan saat hover, dan slot escape bergaris putus-putus.",
+    "font": "Inter",
+    "id": "orangepanda-collections",
+    "name": "Orange Panda Collections",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#F5F5F5"
+    ],
+    "path": "components/orangepanda/orangepanda-collections.tsx"
   }
 ]

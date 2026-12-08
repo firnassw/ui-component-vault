@@ -105,3 +105,5 @@
   Hero Orange Panda setinggi viewport dengan headline 'Flat becomes magic', tile kartu lenticular yang miring mengikuti mouse, dan wordmark raksasa yang terpotong di bawah.
 - Orange Panda Clients (Orange Panda) — components/orangepanda/orangepanda-clients.tsx
   Section hitam dengan peta Eropa interaktif berisi 15 marker kota yang menampilkan pratinjau destinasi saat diklik.
+- Orange Panda Collections (Orange Panda) — components/orangepanda/orangepanda-collections.tsx
+  Section koleksi dengan empat kartu berselang-seling, efek tilt 3D ringan saat hover, dan slot escape bergaris putus-putus.
