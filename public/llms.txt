@@ -115,3 +115,5 @@
   Section gelap pemilih lima format koleksi dengan tab bernomor dan visual shop counter yang berganti sesuai format aktif.
 - Orange Panda Venues (Orange Panda) — components/orangepanda/orangepanda-venues.tsx
   Daftar venue dengan counter 75, filter tipe dan negara, kartu venue, dan pagination.
+- Orange Panda CTA (Orange Panda) — components/orangepanda/orangepanda-cta.tsx
+  Section kontak putih di tengah dengan judul 48px, dua baris kecil, tombol hitam Start a Project, dan tautan email.

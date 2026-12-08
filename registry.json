@@ -695,5 +695,20 @@
       "#000000"
     ],
     "path": "components/orangepanda/orangepanda-venues.tsx"
+  },
+  {
+    "added": "2026-12-08",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-cta.tsx, default export). No other files, no form, no modal, no banner, no footer. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white centered section (id contact, bg #FFFFFF, text #000000, px-5, py-20 mobile, py-[8.75rem] desktop, overflow-hidden) with a flex column (gap-10 mobile, gap-20 desktop). Top block (flex column, gap-4 mobile, gap-6 desktop): a title (text-[30px] mobile, text-[48px] desktop, leading-[1.1], font-bold, tracking-[-0.02em] mobile, tracking-[-0.04em] desktop, max-w-3xl) reading \"Let's Build Your Next Iconic Product\", then two small lines (text-xs mobile, sm:text-sm, font-medium, leading-[1.4], tracking-[-0.01em]) reading \"Designed to engage visitors.\" and \"Crafted to be remembered.\". Bottom block (flex column, gap-3.5 mobile, gap-5 desktop): a black button (bg #000000, white text, rounded-[2px], px-[0.625rem] py-[0.3125rem], text-sm, font-medium, hover bg #F5F5F5 with black text) reading \"Start a Project\" with an ArrowUpRight icon (h-4 w-4), and a mailto email link (text-sm, font-medium, underline, hover opacity-60) with a Mail icon (h-4 w-4). Inter. Props: title, lineOne, lineTwo, buttonLabel (default 'Start a Project'), buttonHref (default '#contact'), email (default 'hello@orangepanda.nl'); no interactive state.",
+    "category": "Orange Panda",
+    "description": "Section kontak putih di tengah dengan judul 48px, dua baris kecil, tombol hitam Start a Project, dan tautan email.",
+    "font": "Inter",
+    "id": "orangepanda-cta",
+    "name": "Orange Panda CTA",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#F5F5F5"
+    ],
+    "path": "components/orangepanda/orangepanda-cta.tsx"
   }
 ]
