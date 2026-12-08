@@ -680,5 +680,20 @@
       "#D0CEC4"
     ],
     "path": "components/orangepanda/orangepanda-formats.tsx"
+  },
+  {
+    "added": "2026-12-08",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-venues.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Section (background #F5F5F5, Inter; padding 0 20px, 0 16px mobile; 5rem gap, 2.5rem mobile). Heading (48px, 30px mobile, line-height 1.1, letter-spacing -0.04em) plus a 24px counter in parentheses (letter-spacing -0.025em) whose digits roll vertically. Filters: All, Museums, Stores (padding 10px 0; active underlined 0.08em) and a Country dropdown (trigger gap 10px; white #FFFFFF panel, radius 0.3125rem; options padding 10px 15px, selected background #F5F5F5; chevron rotates 180deg when open), 13 countries plus All countries. Cards (3 columns desktop, 1 column mobile, gap 5px; white #FFFFFF, radius 0.3125rem, padding 20px, gap 12px; type icon top 20px right 20px; hover dims the others to opacity 0.5), showing name and address. Pagination: prev/next, centered 'Page X of Y' (min-width 3rem); disabled opacity 0.3. Props: heading ('Where to Get Yours'), totalCount (75), venues (nine placeholders, three real), pageSize (3), countries (13 plus All); state: activeType, activeCountry, dropdownOpen, hoveredVenue, page via useState.",
+    "category": "Orange Panda",
+    "description": "Daftar venue dengan counter 75, filter tipe dan negara, kartu venue, dan pagination.",
+    "font": "Inter",
+    "id": "orangepanda-venues",
+    "name": "Orange Panda Venues",
+    "palette": [
+      "#F5F5F5",
+      "#FFFFFF",
+      "#000000"
+    ],
+    "path": "components/orangepanda/orangepanda-venues.tsx"
   }
 ]

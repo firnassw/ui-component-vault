@@ -113,3 +113,5 @@
   Section tentang Orange Panda: heading dua baris, bio founders, dan tile foto placeholder dengan caption.
 - Orange Panda Formats (Orange Panda) — components/orangepanda/orangepanda-formats.tsx
   Section gelap pemilih lima format koleksi dengan tab bernomor dan visual shop counter yang berganti sesuai format aktif.
+- Orange Panda Venues (Orange Panda) — components/orangepanda/orangepanda-venues.tsx
+  Daftar venue dengan counter 75, filter tipe dan negara, kartu venue, dan pagination.

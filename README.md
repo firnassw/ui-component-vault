@@ -91,6 +91,7 @@ Requires Node.js 20+ and npm.
 | Orange Panda Projects | Orange Panda | Two draggable horizontal marquee rows of lenticular project tiles. | `components/orangepanda/orangepanda-projects.tsx` |
 | Orange Panda About | Orange Panda | White about section with a two-line heading, founders bio, and a portrait media tile placeholder. | `components/orangepanda/orangepanda-about.tsx` |
 | Orange Panda Formats | Orange Panda | Dark section with five numbered format tabs and a shop-counter visual that changes with the active format. | `components/orangepanda/orangepanda-formats.tsx` |
+| Orange Panda Venues | Orange Panda | Venue directory with a rolling count, type and country filters, venue cards, and pagination. | `components/orangepanda/orangepanda-venues.tsx` |
 
 ## Use a component
 
