@@ -101,3 +101,5 @@
   Modal detail proyek: permukaan putih rounded 14px, kolom media bertint, judul besar, meta dt/dd, deskripsi, dan tombol kaca tutup serta prev/next.
 - Orange Panda Navbar (Navbar) — components/orangepanda/orangepanda-navbar.tsx
   Navbar Orange Panda dengan logo abu-abu, tautan navigasi, tombol Contact us, dan tombol Menu beranimasi huruf yang membuka overlay menu fullscreen.
+- Orange Panda Hero (Hero) — components/orangepanda/orangepanda-hero.tsx
+  Hero Orange Panda setinggi viewport dengan headline 'Flat becomes magic', tile kartu lenticular yang miring mengikuti mouse, dan wordmark raksasa yang terpotong di bawah.

@@ -588,5 +588,20 @@
       "#F5F5F5"
     ],
     "path": "components/orangepanda/orangepanda-navbar.tsx"
+  },
+  {
+    "added": "2026-12-08",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-hero.tsx, default export). No other files, no navbar, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a section (flex min-h-[100svh] flex-col justify-between overflow-hidden, p-4 sm:p-5, bg #FFFFFF, text #000000). Top: a headline (max-w-[450px], text-[44px] sm:text-[75px], leading-[0.9], tracking-[-0.04em], font-bold) reading \"Flat becomes magic\", a subcopy below it (mt-4, max-w-md, text-sm, font-medium) reading \"Turning art, stories and ideas into premium lenticular products for museums, attractions, destinations and retail brands.\", and a CTA row (mt-6, gap-2.5) with a primary button (bg #000000, text #FFFFFF, rounded-[2px], px-[10px], py-[5px]) labeled \"Contact us\" and a secondary \"Explore collections\" link with an ArrowRight icon. Middle: a lenticular tile placeholder (mx-auto, aspect-[4/3], w-full, max-w-[420px], rounded-[5px], bg #F5F5F5) with a Layers icon, tilting with the mouse (onMouseMove sets rotateX/rotateY, drop-shadow(0 8px 24px #0000002E)). Bottom: a wordmark (min-w-[100vw], whitespace-nowrap, text-center, text-[90px] sm:text-[216px], leading-none, tracking-[-0.03em], font-bold, -mb-10 sm:-mb-20) reading \"Orange Panda\", clipped below. Inter, weights 400/500/600/700. Props: headline, subcopy, primaryLabel, secondaryLabel, wordmark, tileCaption — all optional with placeholder defaults. State: tilt via useState.",
+    "category": "Hero",
+    "description": "Hero Orange Panda setinggi viewport dengan headline 'Flat becomes magic', tile kartu lenticular yang miring mengikuti mouse, dan wordmark raksasa yang terpotong di bawah.",
+    "font": "Inter",
+    "id": "orangepanda-hero",
+    "name": "Orange Panda Hero",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#F5F5F5"
+    ],
+    "path": "components/orangepanda/orangepanda-hero.tsx"
   }
 ]
