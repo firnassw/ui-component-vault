@@ -121,3 +121,5 @@
   Footer putih dengan brand, lima kolom Follow Us, Location, Contacts, Legal, dan For retailers, plus copyright dan credit di baris bawah.
 - MentalEdge Navbar (Navbar) — components/mentaledge/mentaledge-navbar.tsx
   Navbar MentalEdge: pill mengambang dengan logo serif + 'team' script, tautan tengah, CTA script 'Get in touch', 13 tema warna, dan menu drawer midnight di mobile.
+- MentalEdge Hero (Hero) — components/mentaledge/mentaledge-hero.tsx
+  Hero MentalEdge: kartu indigo sticky 230svh dengan pegunungan parallax, eyebrow berputar, judul raksasa 'matters.', dan badge 'learn more' yang berputar.

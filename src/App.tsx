@@ -64,6 +64,7 @@ import OrangePandaFormats from "../components/orangepanda/orangepanda-formats";
 import OrangePandaVenues from "../components/orangepanda/orangepanda-venues";
 import OrangePandaCta from "../components/orangepanda/orangepanda-cta";
 import OrangePandaFooter from "../components/orangepanda/orangepanda-footer";
+import MentalEdgeHero from "../components/mentaledge/mentaledge-hero";
 import MentalEdgeNavbar from "../components/mentaledge/mentaledge-navbar";
 import maguguProductCardSource from "../components/magugu/magugu-product-card.tsx?raw";
 import maguguEditorialMosaicSource from "../components/magugu/magugu-editorial-mosaic.tsx?raw";
@@ -85,6 +86,7 @@ import orangepandaFormatsSource from "../components/orangepanda/orangepanda-form
 import orangepandaVenuesSource from "../components/orangepanda/orangepanda-venues.tsx?raw";
 import orangepandaCtaSource from "../components/orangepanda/orangepanda-cta.tsx?raw";
 import orangepandaFooterSource from "../components/orangepanda/orangepanda-footer.tsx?raw";
+import mentaledgeHeroSource from "../components/mentaledge/mentaledge-hero.tsx?raw";
 import mentaledgeNavbarSource from "../components/mentaledge/mentaledge-navbar.tsx?raw";
 import agatsHeroSource from "../components/agats/agats-hero.tsx?raw";
 import agatsServicesAccordionSource from "../components/agats/agats-services-accordion.tsx?raw";
@@ -175,6 +177,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-venues": OrangePandaVenues,
   "orangepanda-cta": OrangePandaCta,
   "orangepanda-footer": OrangePandaFooter,
+  "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
 };
 
@@ -225,6 +228,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-venues": orangepandaVenuesSource,
   "orangepanda-cta": orangepandaCtaSource,
   "orangepanda-footer": orangepandaFooterSource,
+  "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
 };
 
@@ -321,6 +325,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Satu kolom tengah · judul 48px → dua baris kecil → tombol hitam + email",
   "orangepanda-footer":
     "Brand + 5 kolom tautan · bar bawah copyright dan credit",
+  "mentaledge-hero":
+    "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
 };
@@ -485,6 +491,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-venues": 1280,
   "orangepanda-cta": 1024,
   "orangepanda-footer": 1280,
+  "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
 };
 

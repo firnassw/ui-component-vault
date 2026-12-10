@@ -94,6 +94,7 @@ Requires Node.js 20+ and npm.
 | Orange Panda Venues | Orange Panda | Venue directory with a rolling count, type and country filters, venue cards, and pagination. | `components/orangepanda/orangepanda-venues.tsx` |
 | Orange Panda CTA | Orange Panda | Centered white contact section with a 48px headline, two small lines, a black Start a Project button, and an email link. | `components/orangepanda/orangepanda-cta.tsx` |
 | Orange Panda Footer | Footer | White footer with brand, five link columns (Follow Us, Location, Contacts, Legal, For retailers), copyright, and site credit. | `components/orangepanda/orangepanda-footer.tsx` |
+| MentalEdge Hero | Hero | Sticky indigo hero card with parallax mountain layers, rotating eyebrow phrases, giant 'matters.' title, and a spinning 'learn more' badge. | `components/mentaledge/mentaledge-hero.tsx` |
 | MentalEdge Navbar | Navbar | Floating pill navbar with serif + script wordmark, center links, script 'Get in touch' CTA, 13 color themes, and a midnight mobile menu drawer. | `components/mentaledge/mentaledge-navbar.tsx` |
 
 ## Use a component

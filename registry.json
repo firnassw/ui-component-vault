@@ -742,5 +742,22 @@
       "#935bbe"
     ],
     "path": "components/mentaledge/mentaledge-navbar.tsx"
+  },
+  {
+    "added": "2026-12-10",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (mentaledge-hero.tsx, default export). No other files. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a 230svh section, padding clamp(12px,2.4vw,28px), with a sticky card (top equal to the gutter, height 100svh minus 2 gutters, radius clamp(20px,2.6vw,36px), overflow hidden, background #3f409e, white text). Four parallax art layers (SVG ridges, fills #2f2f80, #23214f, #1d1b3a) sink at 0.24, 0.15, 0.08, 0.03 while the art shifts -13.04%. Top bar: serif logo clamp(18px,1.9vw,25px) plus script word, 18px links, gaps clamp(28px,4.4vw,64px), script CTA clamp(24px,1.85vw,29px), padding 10px 24px, radius 6px, hidden below 760px. Center: eyebrow phrases rotate (Archivo light, clamp(30px,5.9vw,86px), letter-spacing 0.205em) above a serif title clamp(88px,17vw,250px), line-height 0.8, letter-spacing -0.02em, margin-top -0.13em. Bottom: lead clamp(18px,1.9vw,27px), max-width 28em, opacity (progress minus 0.45) times 2.2 with 24px translateY, plus a 'learn more' badge clamp(100px,9vw,140px); below 760px a white pill button instead. Props: eyebrowPhrases (default three phrases), title (default 'matters.'), lead, learnMoreLabel (default 'Learn more'), learnMoreHref (default '#needs'), links, ctaLabel (default 'Get in touch'), ctaHref (default '#contact'). State: scroll progress (number), active phrase index (number).",
+    "category": "Hero",
+    "description": "Hero MentalEdge: kartu indigo sticky 230svh dengan pegunungan parallax, eyebrow berputar, judul raksasa 'matters.', dan badge 'learn more' yang berputar.",
+    "font": "Silk Serif / Archivo",
+    "id": "mentaledge-hero",
+    "name": "MentalEdge Hero",
+    "palette": [
+      "#3f409e",
+      "#2f2f80",
+      "#23214f",
+      "#1d1b3a",
+      "#f7f3ea"
+    ],
+    "path": "components/mentaledge/mentaledge-hero.tsx"
   }
 ]
