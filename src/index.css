@@ -32,6 +32,15 @@
   font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
+/* Font serif + script untuk komponen MentalEdge (Silk Serif / Olive Hand). */
+.font-mentaledge-serif {
+  font-family: "Silk Serif", "Instrument Serif", Georgia, "Times New Roman", serif;
+}
+
+.font-mentaledge-script {
+  font-family: "Olive Hand", "Story Script", "Segoe Script", cursive;
+}
+
 html {
   scroll-behavior: smooth;
   /* Jarak aman agar konten tidak parkir setengah-terpotong di bawah bar sticky. */

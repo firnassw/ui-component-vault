@@ -725,5 +725,22 @@
       "#F5F5F5"
     ],
     "path": "components/orangepanda/orangepanda-footer.tsx"
+  },
+  {
+    "added": "2026-12-10",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (mentaledge-navbar.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a floating pill bar (sticky, top 14px, max-w-[1720px], centered, rounded-full, border 1px, shadow 0 12px 32px rgba(15,10,40,0.16), padding 14px 14px 14px clamp(28px,2.6vw,44px), bg #f7f3ea, ink #3f409e) in a 1fr auto 1fr grid. Left: serif wordmark 'MentalEdge' (27px, 21px mobile) plus script 'team'. Center (hidden below md): three links (Services, About, FAQS), 17px, gaps clamp(28px,4.4vw,64px), hover scale 1.08. Right: a script CTA 'Get in touch' (clamp(24px,1.85vw,29px), padding 15px 28px, rounded-full, bg #3f409e, white text). Below 760px hide links and CTA, show a 44px round menu button. The drawer (fixed inset-0, scrim rgba(20,18,50,0.5), midnight #23214f panel, amethyst radial glow, radius 36px, inset clamp(12px,2.4vw,28px)) shows serif 48px links with ArrowUpRight icons and a full-width white CTA (18px 24px, 17px). Props: theme (13 named themes, default cream), logoLabel, links {label, href}, ctaLabel, ctaHref — all optional with placeholder defaults. State: open via useState (Menu/X swap, aria-expanded, Escape closes).",
+    "category": "Navbar",
+    "description": "Navbar MentalEdge: pill mengambang dengan logo serif + 'team' script, tautan tengah, CTA script 'Get in touch', 13 tema warna, dan menu drawer midnight di mobile.",
+    "font": "Silk Serif / Archivo",
+    "id": "mentaledge-navbar",
+    "name": "MentalEdge Navbar",
+    "palette": [
+      "#f7f3ea",
+      "#3f409e",
+      "#23214f",
+      "#ffffff",
+      "#935bbe"
+    ],
+    "path": "components/mentaledge/mentaledge-navbar.tsx"
   }
 ]

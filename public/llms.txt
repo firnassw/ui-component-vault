@@ -119,3 +119,5 @@
   Section kontak putih di tengah dengan judul 48px, dua baris kecil, tombol hitam Start a Project, dan tautan email.
 - Orange Panda Footer (Footer) — components/orangepanda/orangepanda-footer.tsx
   Footer putih dengan brand, lima kolom Follow Us, Location, Contacts, Legal, dan For retailers, plus copyright dan credit di baris bawah.
+- MentalEdge Navbar (Navbar) — components/mentaledge/mentaledge-navbar.tsx
+  Navbar MentalEdge: pill mengambang dengan logo serif + 'team' script, tautan tengah, CTA script 'Get in touch', 13 tema warna, dan menu drawer midnight di mobile.
