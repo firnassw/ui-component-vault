@@ -111,6 +111,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Journal | journal | Grey journal section with cropped giant heading and tabbed article. | `components/fineacts/fineacts-journal.tsx` |
 
+| Fine Acts Partners | partners | Black partners section with cropped grey heading and logo grid. | `components/fineacts/fineacts-partners.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

@@ -138,3 +138,5 @@
   Pink stats section with clickable categories and giant number.
 - Fine Acts Journal (journal) — components/fineacts/fineacts-journal.tsx
   Grey journal section with cropped giant heading and tabbed article.
+- Fine Acts Partners (partners) — components/fineacts/fineacts-partners.tsx
+  Black partners section with cropped grey heading and logo grid.

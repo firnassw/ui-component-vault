@@ -870,5 +870,20 @@
       "#A9DEF7"
     ],
     "path": "components/fineacts/fineacts-journal.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-partners.tsx, default export). No other files, no external assets or logo images. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react ArrowUpRight icon. Build a section overflow-hidden bg-[#050505], px-6, pt-16, text-[#FFFFFF], font-fineacts. Top row flex justify-between items-center: text-sm uppercase text-[#AFAFAF] label left, uppercase text-sm view-all link with 16px icon right. Heading whitespace-nowrap text-[100px] md:text-[380px] font-bold leading-none text-[#AFAFAF] with -mb-6 md:-mb-16 so the grid overlaps its cropped bottom. Logo grid relative grid-cols-2 md:grid-cols-4 bg-[#050505]; each cell h-44 md:h-52 flex items-center justify-center border-l border-white/15 px-4 text-center text-xl font-semibold text-white/60 placeholder wordmark centered on every screen size. Props: label default \"Trusted by\", heading default \"Partners\", partners default eight names, viewAllLabel default \"View all partners\". State: none, no state.",
+    "category": "partners",
+    "description": "Black partners section with cropped grey heading and logo grid.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-partners",
+    "name": "Fine Acts Partners",
+    "palette": [
+      "#050505",
+      "#FFFFFF",
+      "#AFAFAF"
+    ],
+    "path": "components/fineacts/fineacts-partners.tsx"
   }
 ]
