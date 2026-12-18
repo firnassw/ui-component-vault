@@ -123,6 +123,8 @@ Requires Node.js 20+ and npm.
 
 | Ethiack Hero | ethiack | Dark pixel-grid hero with neon title, red labels, and a floating test card. | `components/ethiack/ethiack-hero.tsx` |
 
+| Ethiack Logo Strip | ethiack | Dark marquee strip of placeholder wordmarks that pauses on hover. | `components/ethiack/ethiack-logo-strip.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

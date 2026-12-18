@@ -967,5 +967,20 @@
       "#FF1F2C"
     ],
     "path": "components/ethiack/ethiack-hero.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-logo-strip.tsx, default export). No other files, no explanations. Build an overflow-hidden strip on bg-[#041613] px-6 py-10 with border-y border-[#FFFFFF]/10, a centered font-mono text-[11px] uppercase tracking-[0.3em] eyebrow in text-[#CFF7D8]/60, and a marquee: duplicate the wordmark array, render a flex w-max gap-16 pr-16 row of font-ethiack-pixel text-xl whitespace-nowrap wordmarks in text-[#FFFFFF]/60, animate it with an inline style tag defining keyframes translating from translateX(0) to translateX(-50%) over 28s linear infinite, and pause on hover with group-hover:[animation-play-state:paused]. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack, pixel display text in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: logos (default eight placeholder wordmark strings). State: none.",
+    "category": "ethiack",
+    "description": "Dark marquee strip of placeholder wordmarks that pauses on hover.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-logo-strip",
+    "name": "Ethiack Logo Strip",
+    "palette": [
+      "#041613",
+      "#CFF7D8",
+      "#FFFFFF"
+    ],
+    "path": "components/ethiack/ethiack-logo-strip.tsx"
   }
 ]

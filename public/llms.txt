@@ -150,3 +150,5 @@
   Dark file-tab chrome with console panel and floating mint pill navigation.
 - Ethiack Hero (ethiack) — components/ethiack/ethiack-hero.tsx
   Dark pixel-grid hero with neon title, red labels, and a floating test card.
+- Ethiack Logo Strip (ethiack) — components/ethiack/ethiack-logo-strip.tsx
+  Dark marquee strip of placeholder wordmarks that pauses on hover.
