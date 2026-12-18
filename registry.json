@@ -931,5 +931,23 @@
       "#050505"
     ],
     "path": "components/fineacts/fineacts-footer.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-navbar.tsx, default export). No other files, no explanations. Build a relative h-40 overflow-hidden demo on bg-[#041613] px-6: a top font-mono text-[11px] file-tab row whose active tab gets border-b-2 border-[#63F28A] text-[#63F28A], a hidden lg:block console aside w-56 rounded-[16px] bg-[#07110F] with line numbers and red, green, and white code spans, then a bottom-center floating rounded-full bg-[#CFF7D8] pill nav holding a dark logo pill, links with ChevronDown on the first three, and a dark call to action with a Plus icon inside a bg-[#63F28A] circle; collapse links behind a hamburger below lg. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack, pixel display text in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: logo (default 'ethiack'), links (default seven labels from Platform to Login), ctaLabel (default 'Try'). State: open (boolean, toggles the mobile menu) and activeTab (string, default 'Index.page').",
+    "category": "ethiack",
+    "description": "Dark file-tab chrome with console panel and floating mint pill navigation.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-navbar",
+    "name": "Ethiack Navbar",
+    "palette": [
+      "#041613",
+      "#07110F",
+      "#63F28A",
+      "#CFF7D8",
+      "#FFFFFF",
+      "#FF1F2C"
+    ],
+    "path": "components/ethiack/ethiack-navbar.tsx"
   }
 ]

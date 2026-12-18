@@ -146,3 +146,5 @@
   Light blue newsletter with big title, yellow blob and underline email form.
 - Fine Acts Footer (footer) — components/fineacts/fineacts-footer.tsx
   White footer with giant rotated letters and two link columns.
+- Ethiack Navbar (ethiack) — components/ethiack/ethiack-navbar.tsx
+  Dark file-tab chrome with console panel and floating mint pill navigation.

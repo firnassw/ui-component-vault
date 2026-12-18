@@ -119,6 +119,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Footer | footer | White footer with giant rotated letters and two link columns. | `components/fineacts/fineacts-footer.tsx` |
 
+| Ethiack Navbar | ethiack | Dark file-tab chrome with console panel and floating mint pill navigation. | `components/ethiack/ethiack-navbar.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:
