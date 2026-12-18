@@ -152,3 +152,5 @@
   Dark pixel-grid hero with neon title, red labels, and a floating test card.
 - Ethiack Logo Strip (ethiack) — components/ethiack/ethiack-logo-strip.tsx
   Dark marquee strip of placeholder wordmarks that pauses on hover.
+- Ethiack Intro Newsletter (ethiack) — components/ethiack/ethiack-intro-newsletter.tsx
+  Mint two-column intro statement with an email capture form.

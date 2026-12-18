@@ -149,6 +149,9 @@ import ethiackHeroSource from "../components/ethiack/ethiack-hero.tsx?raw";
 import EthiackLogoStrip from "../components/ethiack/ethiack-logo-strip";
 import ethiackLogoStripSource from "../components/ethiack/ethiack-logo-strip.tsx?raw";
 
+import EthiackIntroNewsletter from "../components/ethiack/ethiack-intro-newsletter";
+import ethiackIntroNewsletterSource from "../components/ethiack/ethiack-intro-newsletter.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -221,6 +224,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-footer": OrangePandaFooter,
   "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
+  "ethiack-intro-newsletter": EthiackIntroNewsletter,
   "ethiack-logo-strip": EthiackLogoStrip,
   "ethiack-hero": EthiackHero,
   "ethiack-navbar": EthiackNavbar,
@@ -286,6 +290,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-footer": orangepandaFooterSource,
   "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
+  "ethiack-intro-newsletter": ethiackIntroNewsletterSource,
   "ethiack-logo-strip": ethiackLogoStripSource,
   "ethiack-hero": ethiackHeroSource,
   "ethiack-navbar": ethiackNavbarSource,
@@ -399,6 +404,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
+  "ethiack-intro-newsletter":
+    "Pernyataan besar kiri di latar mint, form email pill kanan.",
   "ethiack-logo-strip":
     "Baris wordmark placeholder berjalan marquee, berhenti saat hover.",
   "ethiack-hero":
@@ -591,6 +598,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-footer": 1280,
   "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
+  "ethiack-intro-newsletter": 1280,
   "ethiack-logo-strip": 1280,
   "ethiack-hero": 1280,
   "ethiack-navbar": 768,
