@@ -135,6 +135,8 @@ Requires Node.js 20+ and npm.
 
 | Ethiack Stats | ethiack | Dark asymmetric bento grid of five stat cards in white, dark, and green. | `components/ethiack/ethiack-stats.tsx` |
 
+| Ethiack See Panel | ethiack | Maroon rounded panel with giant SEE code and three feature columns. | `components/ethiack/ethiack-see-panel.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

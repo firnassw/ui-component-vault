@@ -162,3 +162,5 @@
   Mint grid section with giant display words and a pixel robot placeholder.
 - Ethiack Stats (ethiack) — components/ethiack/ethiack-stats.tsx
   Dark asymmetric bento grid of five stat cards in white, dark, and green.
+- Ethiack See Panel (ethiack) — components/ethiack/ethiack-see-panel.tsx
+  Maroon rounded panel with giant SEE code and three feature columns.

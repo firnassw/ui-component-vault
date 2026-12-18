@@ -1065,5 +1065,23 @@
       "#CFF7D8"
     ],
     "path": "components/ethiack/ethiack-stats.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-see-panel.tsx, default export). No other files, no explanations. Build a section on bg-[#041613] with a font-mono text-xs uppercase tracking-[0.35em] eyebrow in text-[#CFF7D8] above a relative overflow-hidden rounded-3xl bg-[#5A1020] p-8 md:p-14 panel with an inline 45deg repeating-linear-gradient pixel overlay: an md:grid-cols-[auto_1fr] header pairing a font-ethiack-pixel text-7xl md:text-[120px] leading-none code word with a max-w-xl text-3xl md:text-4xl title and text-[#FFFFFF]/75 description, then an mt-14 md:grid-cols-3 gap-8 feature row separated by border-t border-[#FFFFFF]/20, each feature with an h-12 w-12 rounded-[16px] bg-[#07110F]/40 icon tile holding Globe, Users, or Layers in text-[#63F28A]. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: eyebrow (default 'Stay secure'), code (default 'SEE'), title (default placeholder heading), description (default placeholder copy), features (default three objects with title and text fields). State: none.",
+    "category": "ethiack",
+    "description": "Maroon rounded panel with giant SEE code and three feature columns.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-see-panel",
+    "name": "Ethiack See Panel",
+    "palette": [
+      "#041613",
+      "#5A1020",
+      "#FFFFFF",
+      "#CFF7D8",
+      "#07110F",
+      "#63F28A"
+    ],
+    "path": "components/ethiack/ethiack-see-panel.tsx"
   }
 ]
