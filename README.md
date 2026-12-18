@@ -127,6 +127,8 @@ Requires Node.js 20+ and npm.
 
 | Ethiack Intro Newsletter | ethiack | Mint two-column intro statement with an email capture form. | `components/ethiack/ethiack-intro-newsletter.tsx` |
 
+| Ethiack Issue | ethiack | Framed dark panel rotating giant pixel phrases with a red accent word. | `components/ethiack/ethiack-issue.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

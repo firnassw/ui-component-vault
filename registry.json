@@ -998,5 +998,22 @@
       "#63F28A"
     ],
     "path": "components/ethiack/ethiack-intro-newsletter.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-issue.tsx, default export). No other files, no explanations. Build a section on bg-[#041613] with an inline repeating-linear-gradient scanline grid, containing a relative max-w-6xl border border-[#FFFFFF]/15 px-6 py-20 md:py-28 text-center frame with Plus icons in text-[#63F28A] pinned to all four corners, a font-mono text-xs uppercase tracking-[0.35em] label, and a font-ethiack-pixel text-6xl md:text-[120px] leading-none phrase in text-[#CFF7D8] where the accent substring renders in text-[#FF1F2C]; rotate phrases automatically with an interval and offer dot buttons, the active dot w-10 bg-[#63F28A] and inactive dots w-2.5 bg-[#FFFFFF]/25. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: label (default 'The issue'), phrases (default three objects with text and accent fields). State: active (number index, advanced by interval and dot clicks).",
+    "category": "ethiack",
+    "description": "Framed dark panel rotating giant pixel phrases with a red accent word.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-issue",
+    "name": "Ethiack Issue",
+    "palette": [
+      "#041613",
+      "#FFFFFF",
+      "#63F28A",
+      "#CFF7D8",
+      "#FF1F2C"
+    ],
+    "path": "components/ethiack/ethiack-issue.tsx"
   }
 ]

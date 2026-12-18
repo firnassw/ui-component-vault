@@ -154,3 +154,5 @@
   Dark marquee strip of placeholder wordmarks that pauses on hover.
 - Ethiack Intro Newsletter (ethiack) — components/ethiack/ethiack-intro-newsletter.tsx
   Mint two-column intro statement with an email capture form.
+- Ethiack Issue (ethiack) — components/ethiack/ethiack-issue.tsx
+  Framed dark panel rotating giant pixel phrases with a red accent word.

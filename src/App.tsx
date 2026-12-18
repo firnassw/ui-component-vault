@@ -152,6 +152,9 @@ import ethiackLogoStripSource from "../components/ethiack/ethiack-logo-strip.tsx
 import EthiackIntroNewsletter from "../components/ethiack/ethiack-intro-newsletter";
 import ethiackIntroNewsletterSource from "../components/ethiack/ethiack-intro-newsletter.tsx?raw";
 
+import EthiackIssue from "../components/ethiack/ethiack-issue";
+import ethiackIssueSource from "../components/ethiack/ethiack-issue.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -224,6 +227,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-footer": OrangePandaFooter,
   "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
+  "ethiack-issue": EthiackIssue,
   "ethiack-intro-newsletter": EthiackIntroNewsletter,
   "ethiack-logo-strip": EthiackLogoStrip,
   "ethiack-hero": EthiackHero,
@@ -290,6 +294,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-footer": orangepandaFooterSource,
   "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
+  "ethiack-issue": ethiackIssueSource,
   "ethiack-intro-newsletter": ethiackIntroNewsletterSource,
   "ethiack-logo-strip": ethiackLogoStripSource,
   "ethiack-hero": ethiackHeroSource,
@@ -404,6 +409,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
+  "ethiack-issue":
+    "Bingkai tipis plus di sudut, frasa pixel raksasa berganti otomatis.",
   "ethiack-intro-newsletter":
     "Pernyataan besar kiri di latar mint, form email pill kanan.",
   "ethiack-logo-strip":
@@ -598,6 +605,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-footer": 1280,
   "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
+  "ethiack-issue": 1280,
   "ethiack-intro-newsletter": 1280,
   "ethiack-logo-strip": 1280,
   "ethiack-hero": 1280,
