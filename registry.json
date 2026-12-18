@@ -806,5 +806,22 @@
       "#FFB7F5"
     ],
     "path": "components/fineacts/fineacts-hero.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-work.tsx, default export). No other files, no external assets or images. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react ArrowUpRight icon. Build a section bg-[#050505], px-6, py-16, text-[#FFFFFF], font-fineacts. Top row flex justify-between: text-sm uppercase text-[#AFAFAF] label left, giant heading text-[80px] md:text-[150px] font-bold leading-none right. Below mt-10 grid gap-10 md:grid-cols-2: left list gap-3 of seven project buttons text-4xl md:text-5xl, active text-[#FFFFFF], inactive text-[#AFAFAF], changing on hover and click; right media panel h-[65vh] rounded-sm p-6 flex items-end with gradient placeholder backgrounds including #FFB7F5 and #D98BD8 plus a black label chip. Finish with mt-10 uppercase text-sm view-all link and 18px icon. Props: heading default \"WORK\", label default \"Selected projects\", projects default seven titles, viewAllLabel default \"View all projects\". State: active index number.",
+    "category": "portfolio",
+    "description": "Black work index with giant heading, project list and changing media panel.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-work",
+    "name": "Fine Acts Work",
+    "palette": [
+      "#050505",
+      "#FFFFFF",
+      "#AFAFAF",
+      "#FFB7F5",
+      "#D98BD8"
+    ],
+    "path": "components/fineacts/fineacts-work.tsx"
   }
 ]

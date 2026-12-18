@@ -103,6 +103,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Hero | hero | Black hero with giant three-line title and rotating italic script phrase. | `components/fineacts/fineacts-hero.tsx` |
 
+| Fine Acts Work | portfolio | Black work index with giant heading, project list and changing media panel. | `components/fineacts/fineacts-work.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

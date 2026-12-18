@@ -130,3 +130,5 @@
   Black top bar with spread uppercase links and mobile hamburger menu.
 - Fine Acts Hero (hero) — components/fineacts/fineacts-hero.tsx
   Black hero with giant three-line title and rotating italic script phrase.
+- Fine Acts Work (portfolio) — components/fineacts/fineacts-work.tsx
+  Black work index with giant heading, project list and changing media panel.
