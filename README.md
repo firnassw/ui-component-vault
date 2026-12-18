@@ -133,6 +133,8 @@ Requires Node.js 20+ and npm.
 
 | Ethiack Hackian | ethiack | Mint grid section with giant display words and a pixel robot placeholder. | `components/ethiack/ethiack-hackian.tsx` |
 
+| Ethiack Stats | ethiack | Dark asymmetric bento grid of five stat cards in white, dark, and green. | `components/ethiack/ethiack-stats.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

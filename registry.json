@@ -1048,5 +1048,22 @@
       "#FF1F2C"
     ],
     "path": "components/ethiack/ethiack-hackian.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-stats.tsx, default export). No other files, no explanations. Build a section on bg-[#041613] text-[#FFFFFF]: a font-mono text-xs uppercase tracking-[0.35em] eyebrow in text-[#63F28A], an md:grid-cols-2 header with a font-ethiack-pixel text-4xl md:text-5xl uppercase title and a max-w-md paragraph in text-[#FFFFFF]/70, then an mt-14 grid gap-5 md:grid-cols-2 bento of rounded-[20px] p-8 stat cards in three tones (bg-[#FFFFFF], bg-[#07110F] with border-[#FFFFFF]/10, bg-[#63F28A]), the first card md:row-span-2 md:min-h-[340px] and the last md:col-span-2, each with a font-ethiack-pixel text-6xl md:text-7xl value and font-mono text-xs uppercase label, plus a Know more link with ArrowUpRight in text-[#CFF7D8]. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: eyebrow (default 'Why it matters'), title (default 'Exposure, measured'), paragraph (default placeholder copy), stats (default five objects with value, label, and tone fields), linkLabel (default 'Know more'). State: none.",
+    "category": "ethiack",
+    "description": "Dark asymmetric bento grid of five stat cards in white, dark, and green.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-stats",
+    "name": "Ethiack Stats",
+    "palette": [
+      "#041613",
+      "#FFFFFF",
+      "#63F28A",
+      "#07110F",
+      "#CFF7D8"
+    ],
+    "path": "components/ethiack/ethiack-stats.tsx"
   }
 ]

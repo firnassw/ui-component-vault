@@ -160,3 +160,5 @@
   Minimal dark statement section with neon highlighted words.
 - Ethiack Hackian (ethiack) — components/ethiack/ethiack-hackian.tsx
   Mint grid section with giant display words and a pixel robot placeholder.
+- Ethiack Stats (ethiack) — components/ethiack/ethiack-stats.tsx
+  Dark asymmetric bento grid of five stat cards in white, dark, and green.

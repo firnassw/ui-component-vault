@@ -161,6 +161,9 @@ import ethiackSolutionSource from "../components/ethiack/ethiack-solution.tsx?ra
 import EthiackHackian from "../components/ethiack/ethiack-hackian";
 import ethiackHackianSource from "../components/ethiack/ethiack-hackian.tsx?raw";
 
+import EthiackStats from "../components/ethiack/ethiack-stats";
+import ethiackStatsSource from "../components/ethiack/ethiack-stats.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -233,6 +236,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-footer": OrangePandaFooter,
   "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
+  "ethiack-stats": EthiackStats,
   "ethiack-hackian": EthiackHackian,
   "ethiack-solution": EthiackSolution,
   "ethiack-issue": EthiackIssue,
@@ -302,6 +306,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-footer": orangepandaFooterSource,
   "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
+  "ethiack-stats": ethiackStatsSource,
   "ethiack-hackian": ethiackHackianSource,
   "ethiack-solution": ethiackSolutionSource,
   "ethiack-issue": ethiackIssueSource,
@@ -419,6 +424,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
+  "ethiack-stats":
+    "Judul kiri atas, bento lima kartu statistik asimetris tiga warna.",
   "ethiack-hackian":
     "Kata raksasa memenuhi lebar, kartu hijau, kepala robot pixel dari div.",
   "ethiack-solution":
@@ -619,6 +626,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-footer": 1280,
   "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
+  "ethiack-stats": 1280,
   "ethiack-hackian": 1280,
   "ethiack-solution": 1280,
   "ethiack-issue": 1280,
