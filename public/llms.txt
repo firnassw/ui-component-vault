@@ -156,3 +156,5 @@
   Mint two-column intro statement with an email capture form.
 - Ethiack Issue (ethiack) — components/ethiack/ethiack-issue.tsx
   Framed dark panel rotating giant pixel phrases with a red accent word.
+- Ethiack Solution (ethiack) — components/ethiack/ethiack-solution.tsx
+  Minimal dark statement section with neon highlighted words.

@@ -1015,5 +1015,21 @@
       "#FF1F2C"
     ],
     "path": "components/ethiack/ethiack-issue.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-solution.tsx, default export). No other files, no explanations. Build a section on bg-[#041613] text-[#FFFFFF] whose max-w-6xl inner column is flex min-h-[420px] flex-col: a font-mono text-xs uppercase tracking-[0.35em] label in text-[#63F28A], a font-ethiack-pixel mt-10 max-w-4xl text-4xl md:text-6xl leading-[1.15] statement where every occurrence of the highlight substring is split out and rendered in text-[#63F28A], generous empty space via mt-auto, and a bottom font-mono text-[11px] uppercase tracking-[0.3em] hint in text-[#CFF7D8]/60 beside an animate-bounce ArrowDown icon in text-[#63F28A]. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: label (default 'The solution'), statement (default placeholder sentence), highlight (default 'autonomous hacker'). State: none.",
+    "category": "ethiack",
+    "description": "Minimal dark statement section with neon highlighted words.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-solution",
+    "name": "Ethiack Solution",
+    "palette": [
+      "#041613",
+      "#FFFFFF",
+      "#63F28A",
+      "#CFF7D8"
+    ],
+    "path": "components/ethiack/ethiack-solution.tsx"
   }
 ]

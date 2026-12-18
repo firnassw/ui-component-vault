@@ -129,6 +129,8 @@ Requires Node.js 20+ and npm.
 
 | Ethiack Issue | ethiack | Framed dark panel rotating giant pixel phrases with a red accent word. | `components/ethiack/ethiack-issue.tsx` |
 
+| Ethiack Solution | ethiack | Minimal dark statement section with neon highlighted words. | `components/ethiack/ethiack-solution.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:
