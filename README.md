@@ -99,6 +99,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Intro Loader | loader | Full-screen black intro loader with giant falling letters and replay button. | `components/fineacts/fineacts-intro-loader.tsx` |
 
+| Fine Acts Navbar | navigation | Black top bar with spread uppercase links and mobile hamburger menu. | `components/fineacts/fineacts-navbar.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

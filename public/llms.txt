@@ -126,3 +126,5 @@
   Needs MentalEdge: gradien krem ke koral, header 'you need?' violet, dan 4 kartu kebutuhan warna-warni miring dengan foto placeholder grayscale.
 - Fine Acts Intro Loader (loader) — components/fineacts/fineacts-intro-loader.tsx
   Full-screen black intro loader with giant falling letters and replay button.
+- Fine Acts Navbar (navigation) — components/fineacts/fineacts-navbar.tsx
+  Black top bar with spread uppercase links and mobile hamburger menu.

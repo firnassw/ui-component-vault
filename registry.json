@@ -774,5 +774,20 @@
       "#AFAFAF"
     ],
     "path": "components/fineacts/fineacts-intro-loader.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-navbar.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react Menu and X icons. Build a header bg-[#050505], px-6, py-5, text-[#FFFFFF], font-fineacts. Inside, a flex row items-center justify-between gap-6 holds a text-xl font-bold logo left, a hidden md:flex flex-1 row justify-between px-10 with text-sm uppercase links hovering to text-[#FFB7F5], and a hidden md:block rounded-full border px-4 py-2 text-sm call-to-action. On mobile show only logo and a 24px hamburger button toggling a stacked mt-6 flex-col gap-4 menu with text-2xl uppercase links and a pink call-to-action. Keep spacing exact and responsive without images. Props: logo default \"Fine Acts\", links default Work About Services Journal Contact, ctaLabel default \"Start a project\". State: open boolean for mobile menu.",
+    "category": "navigation",
+    "description": "Black top bar with spread uppercase links and mobile hamburger menu.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-navbar",
+    "name": "Fine Acts Navbar",
+    "palette": [
+      "#050505",
+      "#FFFFFF",
+      "#FFB7F5"
+    ],
+    "path": "components/fineacts/fineacts-navbar.tsx"
   }
 ]
