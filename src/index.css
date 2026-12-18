@@ -319,3 +319,22 @@ button:disabled {
 .font-6g-display {
   font-family: "Eurostile", "Arial Narrow", sans-serif;
 }
+
+/* Font untuk komponen Fine Acts (grotesque tebal + aksen script italic). */
+.font-fineacts {
+  font-family: "Archivo", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.font-fineacts-script {
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-style: italic;
+}
+
+/* Font untuk komponen Ethiack (sans modern + display piksel + mono). */
+.font-ethiack {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.font-ethiack-pixel {
+  font-family: ui-monospace, "Courier New", monospace;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}

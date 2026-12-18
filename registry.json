@@ -759,5 +759,20 @@
       "#f7f3ea"
     ],
     "path": "components/mentaledge/mentaledge-hero.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-intro-loader.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react for the RotateCcw icon. Build a full-screen section with min-h-screen, bg-[#050505], px-6, centered flex column, overflow-hidden, and font-fineacts. Render each letter of the word at text-[64px] on mobile and md:text-[160px], font-bold, leading-none, text-[#FFFFFF], animated with an inline style tag defining fa-fall keyframes translating from -120% to 0 over 700ms with 90ms stagger per letter. Below, show the label mt-8, text-sm, uppercase, tracking-[0.3em], text-[#AFAFAF]. Place a replay pill button absolute bottom-6 right-6, rounded-full, border, px-4 py-2, text-sm, inverting on hover. Props: word default \"FINEACTS\", label default \"Loading\". State: replay number key incremented on click to restart animation.",
+    "category": "loader",
+    "description": "Full-screen black intro loader with giant falling letters and replay button.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-intro-loader",
+    "name": "Fine Acts Intro Loader",
+    "palette": [
+      "#050505",
+      "#FFFFFF",
+      "#AFAFAF"
+    ],
+    "path": "components/fineacts/fineacts-intro-loader.tsx"
   }
 ]

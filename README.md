@@ -97,6 +97,8 @@ Requires Node.js 20+ and npm.
 | MentalEdge Hero | Hero | Sticky indigo hero card with parallax mountain layers, rotating eyebrow phrases, giant 'matters.' title, and a spinning 'learn more' badge. | `components/mentaledge/mentaledge-hero.tsx` |
 | MentalEdge Navbar | Navbar | Floating pill navbar with serif + script wordmark, center links, script 'Get in touch' CTA, 13 color themes, and a midnight mobile menu drawer. | `components/mentaledge/mentaledge-navbar.tsx` |
 
+| Fine Acts Intro Loader | loader | Full-screen black intro loader with giant falling letters and replay button. | `components/fineacts/fineacts-intro-loader.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:
