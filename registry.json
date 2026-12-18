@@ -823,5 +823,21 @@
       "#D98BD8"
     ],
     "path": "components/fineacts/fineacts-work.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-services.tsx, default export). No other files, no external assets or images. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react ArrowUpRight icon. Build a section bg-[#FFFFFF], px-6, py-16, text-[#050505], font-fineacts. Use grid gap-10 md:grid-cols-[320px_1fr]: left column has text-6xl font-medium heading and mt-8 media tile h-[190px] w-[300px] max-w-full rounded-sm with gradient placeholders including #FFB7F5 that change per active item; right column lists seven service phrase buttons text-4xl md:text-6xl leading-tight, active color #050505 and inactive #D8D8D8, updating on hover and click. Below add mt-12 inline-flex gap-2 text-sm uppercase view-all link with 18px ArrowUpRight. Stack columns on mobile with exact spacing. Props: heading default \"We\", services default seven phrases, viewAllLabel default \"View our services\". State: active index number.",
+    "category": "services",
+    "description": "White services section with narrow intro column and large phrase list.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-services",
+    "name": "Fine Acts Services",
+    "palette": [
+      "#FFFFFF",
+      "#050505",
+      "#D8D8D8",
+      "#FFB7F5"
+    ],
+    "path": "components/fineacts/fineacts-services.tsx"
   }
 ]

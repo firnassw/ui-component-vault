@@ -105,6 +105,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Work | portfolio | Black work index with giant heading, project list and changing media panel. | `components/fineacts/fineacts-work.tsx` |
 
+| Fine Acts Services | services | White services section with narrow intro column and large phrase list. | `components/fineacts/fineacts-services.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:
