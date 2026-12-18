@@ -136,3 +136,5 @@
   White services section with narrow intro column and large phrase list.
 - Fine Acts Stats (stats) — components/fineacts/fineacts-stats.tsx
   Pink stats section with clickable categories and giant number.
+- Fine Acts Journal (journal) — components/fineacts/fineacts-journal.tsx
+  Grey journal section with cropped giant heading and tabbed article.

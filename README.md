@@ -109,6 +109,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Stats | stats | Pink stats section with clickable categories and giant number. | `components/fineacts/fineacts-stats.tsx` |
 
+| Fine Acts Journal | journal | Grey journal section with cropped giant heading and tabbed article. | `components/fineacts/fineacts-journal.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

@@ -854,5 +854,21 @@
       "#B98AAE"
     ],
     "path": "components/fineacts/fineacts-stats.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-journal.tsx, default export). No other files, no external assets or images. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react ArrowUpRight icon. Build a section overflow-hidden bg-[#AFAFAF], px-6, py-16, text-[#050505], font-fineacts. Heading is whitespace-nowrap text-[90px] md:text-[340px] font-bold leading-none so it crops at the edge. Below mt-8 flex justify-between: left tabs gap-6 text-sm labelled 01 02 03 with active underline underline-offset-4, right uppercase text-sm view-all link with 16px icon. Article area mt-10 grid gap-10 md:grid-cols-2: left title text-4xl leading-tight, mt-4 uppercase text-sm date, mt-4 max-w-md summary; right h-[320px] rounded-sm gradient panel from #FFB7F5 to #A9DEF7. Props: heading default \"JOURNAL\", articles default three title date summary objects, viewAllLabel default \"View all articles\". State: active index number.",
+    "category": "journal",
+    "description": "Grey journal section with cropped giant heading and tabbed article.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-journal",
+    "name": "Fine Acts Journal",
+    "palette": [
+      "#AFAFAF",
+      "#050505",
+      "#FFB7F5",
+      "#A9DEF7"
+    ],
+    "path": "components/fineacts/fineacts-journal.tsx"
   }
 ]
