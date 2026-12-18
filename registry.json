@@ -949,5 +949,23 @@
       "#FF1F2C"
     ],
     "path": "components/ethiack/ethiack-navbar.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-hero.tsx, default export). No other files, no explanations. Build a relative overflow-hidden section on bg-[#041613] with an inline repeating-linear-gradient grid in rgba(99,242,138,0.05) at 28px intervals: a two-column md:grid-cols-[1.4fr_1fr] layout with a font-ethiack-pixel text-5xl md:text-7xl leading-[1.02] title in text-[#63F28A] split into block lines, a max-w-md text-lg white paragraph in the right column, an outline rounded-xl border-[#63F28A] button with a solid bg-[#63F28A] Plus square, scattered hidden md:block font-mono text-[11px] uppercase labels in text-[#FF1F2C], and a w-64 rounded-[20px] border-[#FF1F2C] bg-[#07110F] card with a full-width bg-[#FF1F2C] button. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: title (default two lines 'Hack yourself' and 'before others do'), paragraph (default placeholder copy), ctaLabel (default 'Start testing'), badgeLabel (default 'TEST'). State: none.",
+    "category": "ethiack",
+    "description": "Dark pixel-grid hero with neon title, red labels, and a floating test card.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-hero",
+    "name": "Ethiack Hero",
+    "palette": [
+      "#041613",
+      "#07110F",
+      "#63F28A",
+      "#CFF7D8",
+      "#FFFFFF",
+      "#FF1F2C"
+    ],
+    "path": "components/ethiack/ethiack-hero.tsx"
   }
 ]

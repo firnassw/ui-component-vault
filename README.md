@@ -121,6 +121,8 @@ Requires Node.js 20+ and npm.
 
 | Ethiack Navbar | ethiack | Dark file-tab chrome with console panel and floating mint pill navigation. | `components/ethiack/ethiack-navbar.tsx` |
 
+| Ethiack Hero | ethiack | Dark pixel-grid hero with neon title, red labels, and a floating test card. | `components/ethiack/ethiack-hero.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

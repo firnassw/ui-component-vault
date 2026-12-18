@@ -143,6 +143,9 @@ import fineActsFooterSource from "../components/fineacts/fineacts-footer.tsx?raw
 import EthiackNavbar from "../components/ethiack/ethiack-navbar";
 import ethiackNavbarSource from "../components/ethiack/ethiack-navbar.tsx?raw";
 
+import EthiackHero from "../components/ethiack/ethiack-hero";
+import ethiackHeroSource from "../components/ethiack/ethiack-hero.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -215,6 +218,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-footer": OrangePandaFooter,
   "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
+  "ethiack-hero": EthiackHero,
   "ethiack-navbar": EthiackNavbar,
   "fineacts-footer": FineActsFooter,
   "fineacts-newsletter": FineActsNewsletter,
@@ -278,6 +282,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-footer": orangepandaFooterSource,
   "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
+  "ethiack-hero": ethiackHeroSource,
   "ethiack-navbar": ethiackNavbarSource,
   "fineacts-footer": fineActsFooterSource,
   "fineacts-newsletter": fineActsNewsletterSource,
@@ -389,6 +394,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
+  "ethiack-hero":
+    "Judul neon kiri, paragraf kanan, label merah tersebar, kartu TEST melayang.",
   "ethiack-navbar":
     "Tab file mono di atas, panel console kanan, pill nav mint melayang di tengah bawah.",
   "fineacts-footer":
@@ -577,6 +584,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-footer": 1280,
   "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
+  "ethiack-hero": 1280,
   "ethiack-navbar": 768,
   "fineacts-footer": 1280,
   "fineacts-newsletter": 1280,
