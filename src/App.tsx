@@ -170,6 +170,24 @@ import ethiackSeePanelSource from "../components/ethiack/ethiack-see-panel.tsx?r
 import EthiackTestPanel from "../components/ethiack/ethiack-test-panel";
 import ethiackTestPanelSource from "../components/ethiack/ethiack-test-panel.tsx?raw";
 
+import EthiackActPanel from "../components/ethiack/ethiack-act-panel";
+import ethiackActPanelSource from "../components/ethiack/ethiack-act-panel.tsx?raw";
+
+import EthiackPlatform from "../components/ethiack/ethiack-platform";
+import ethiackPlatformSource from "../components/ethiack/ethiack-platform.tsx?raw";
+
+import EthiackUseCases from "../components/ethiack/ethiack-use-cases";
+import ethiackUseCasesSource from "../components/ethiack/ethiack-use-cases.tsx?raw";
+
+import EthiackImpact from "../components/ethiack/ethiack-impact";
+import ethiackImpactSource from "../components/ethiack/ethiack-impact.tsx?raw";
+
+import EthiackCta from "../components/ethiack/ethiack-cta";
+import ethiackCtaSource from "../components/ethiack/ethiack-cta.tsx?raw";
+
+import EthiackFooter from "../components/ethiack/ethiack-footer";
+import ethiackFooterSource from "../components/ethiack/ethiack-footer.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -242,6 +260,12 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-footer": OrangePandaFooter,
   "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
+  "ethiack-footer": EthiackFooter,
+  "ethiack-cta": EthiackCta,
+  "ethiack-impact": EthiackImpact,
+  "ethiack-use-cases": EthiackUseCases,
+  "ethiack-platform": EthiackPlatform,
+  "ethiack-act-panel": EthiackActPanel,
   "ethiack-test-panel": EthiackTestPanel,
   "ethiack-see-panel": EthiackSeePanel,
   "ethiack-stats": EthiackStats,
@@ -314,6 +338,12 @@ const SOURCE: Record<string, string> = {
   "orangepanda-footer": orangepandaFooterSource,
   "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
+  "ethiack-footer": ethiackFooterSource,
+  "ethiack-cta": ethiackCtaSource,
+  "ethiack-impact": ethiackImpactSource,
+  "ethiack-use-cases": ethiackUseCasesSource,
+  "ethiack-platform": ethiackPlatformSource,
+  "ethiack-act-panel": ethiackActPanelSource,
   "ethiack-test-panel": ethiackTestPanelSource,
   "ethiack-see-panel": ethiackSeePanelSource,
   "ethiack-stats": ethiackStatsSource,
@@ -434,6 +464,18 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
+  "ethiack-footer":
+    "Latar neon, kata pixel raksasa, badge ISO, ikon sosial vertikal.",
+  "ethiack-cta":
+    "Judul uppercase tengah, baris kedua gradien neon, tombol hijau.",
+  "ethiack-impact":
+    "Tab pelanggan kiri, kartu kasus tengah, dua statistik persen kanan.",
+  "ethiack-use-cases":
+    "Judul dua baris, grid enam kartu gelap yang ungu saat aktif.",
+  "ethiack-platform":
+    "Judul neon tengah, mockup laptop besar berisi dashboard gelap.",
+  "ethiack-act-panel":
+    "Panel hijau gelap membulat, kode ACT raksasa, tiga fitur berikon di bawah.",
   "ethiack-test-panel":
     "Panel ungu membulat, kode TEST raksasa, tiga fitur berikon di bawah.",
   "ethiack-see-panel":
@@ -640,6 +682,12 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-footer": 1280,
   "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
+  "ethiack-footer": 1280,
+  "ethiack-cta": 1280,
+  "ethiack-impact": 1280,
+  "ethiack-use-cases": 1280,
+  "ethiack-platform": 1280,
+  "ethiack-act-panel": 1280,
   "ethiack-test-panel": 1280,
   "ethiack-see-panel": 1280,
   "ethiack-stats": 1280,

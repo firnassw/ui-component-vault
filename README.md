@@ -139,6 +139,18 @@ Requires Node.js 20+ and npm.
 
 | Ethiack Test Panel | ethiack | Purple rounded panel with giant TEST code and three feature columns. | `components/ethiack/ethiack-test-panel.tsx` |
 
+| Ethiack Act Panel | ethiack | Dark green rounded panel with giant ACT code and three feature columns. | `components/ethiack/ethiack-act-panel.tsx` |
+
+| Ethiack Platform | ethiack | Black scanline section with a large div-built laptop dashboard mockup. | `components/ethiack/ethiack-platform.tsx` |
+
+| Ethiack Use Cases | ethiack | Dark grid of six use-case cards that turn purple and reveal text. | `components/ethiack/ethiack-use-cases.tsx` |
+
+| Ethiack Impact | ethiack | Customer tabs with a case card and two stacked percentage stat cards. | `components/ethiack/ethiack-impact.tsx` |
+
+| Ethiack CTA | ethiack | Centered uppercase call to action over faint terminal text lines. | `components/ethiack/ethiack-cta.tsx` |
+
+| Ethiack Footer | ethiack | Neon footer with a giant pixel word, badge, socials, and legal row. | `components/ethiack/ethiack-footer.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

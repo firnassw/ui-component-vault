@@ -1101,5 +1101,108 @@
       "#63F28A"
     ],
     "path": "components/ethiack/ethiack-test-panel.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-act-panel.tsx, default export). No other files, no explanations. Build a section on bg-[#041613] with a font-mono text-xs uppercase tracking-[0.35em] eyebrow in text-[#CFF7D8] above a relative overflow-hidden rounded-3xl bg-[#0B3D2A] p-8 md:p-14 panel with an inline 45deg repeating-linear-gradient pixel overlay: an md:grid-cols-[auto_1fr] header pairing a font-ethiack-pixel text-7xl md:text-[120px] leading-none code word with a max-w-xl text-3xl md:text-4xl title and text-[#FFFFFF]/75 description, then an mt-14 md:grid-cols-3 gap-8 feature row separated by border-t border-[#FFFFFF]/20, each feature with an h-12 w-12 rounded-[16px] bg-[#07110F]/40 icon tile holding Wrench, ShieldCheck, or Rocket in text-[#63F28A]. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: eyebrow (default 'Stay secure'), code (default 'ACT'), title (default placeholder heading), description (default placeholder copy), features (default three objects with title and text fields). State: none.",
+    "category": "ethiack",
+    "description": "Dark green rounded panel with giant ACT code and three feature columns.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-act-panel",
+    "name": "Ethiack Act Panel",
+    "palette": [
+      "#041613",
+      "#0B3D2A",
+      "#FFFFFF",
+      "#CFF7D8",
+      "#07110F",
+      "#63F28A"
+    ],
+    "path": "components/ethiack/ethiack-act-panel.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-platform.tsx, default export). No other files, no explanations. Build a text-center section on bg-[#07110F] with an inline repeating-linear-gradient scanline at 26px intervals: a font-mono text-xs uppercase tracking-[0.35em] eyebrow in text-[#CFF7D8], a font-ethiack-pixel max-w-3xl text-4xl md:text-6xl uppercase title in text-[#63F28A], a max-w-2xl paragraph in text-[#FFFFFF]/70, a rounded-full bg-[#63F28A] px-7 py-3.5 button, and a centered w-[80%] rounded-[24px] border border-[#FFFFFF]/15 bg-[#041613] p-3 laptop frame with three window dots including bg-[#FF1F2C], an md:grid-cols-[180px_1fr] dashboard with a hidden md:block sidebar, rounded-full border-[#63F28A]/40 stat chips, and an h-44 flex items-end gap-3 bar chart of bg-[#63F28A] bars. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: eyebrow (default 'The platform'), title (default 'One console for continuous hacking'), paragraph (default placeholder copy), ctaLabel (default 'Meet the Platform'). State: none.",
+    "category": "ethiack",
+    "description": "Black scanline section with a large div-built laptop dashboard mockup.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-platform",
+    "name": "Ethiack Platform",
+    "palette": [
+      "#07110F",
+      "#CFF7D8",
+      "#63F28A",
+      "#FFFFFF",
+      "#041613",
+      "#FF1F2C"
+    ],
+    "path": "components/ethiack/ethiack-platform.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-use-cases.tsx, default export). No other files, no explanations. Build a section on bg-[#041613] text-[#FFFFFF]: a font-mono text-xs uppercase tracking-[0.35em] eyebrow in text-[#63F28A], a font-ethiack-pixel text-4xl md:text-6xl two-line title, an mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 of min-h-[220px] rounded-[20px] p-7 cards in bg-[#0A1F1A] that switch to bg-[#6C5CE7] when active on hover, click, or focus, each card holding a text-2xl title, an ArrowUpRight icon in text-[#63F28A], and a description that stays in the DOM while toggling between opacity-0 and opacity-100, followed by a rounded-full border border-[#63F28A] px-7 py-3.5 button below the grid. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: title (default two lines), cases (default six objects with title and text fields), ctaLabel (default 'Explore use cases'). State: active (number or null, set by hover, click, and focus).",
+    "category": "ethiack",
+    "description": "Dark grid of six use-case cards that turn purple and reveal text.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-use-cases",
+    "name": "Ethiack Use Cases",
+    "palette": [
+      "#041613",
+      "#FFFFFF",
+      "#63F28A",
+      "#0A1F1A",
+      "#6C5CE7"
+    ],
+    "path": "components/ethiack/ethiack-use-cases.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-impact.tsx, default export). No other files, no explanations. Build a section on bg-[#041613] text-[#FFFFFF]: a font-mono text-xs uppercase tracking-[0.35em] eyebrow in text-[#63F28A], a font-ethiack-pixel text-5xl title, and an mt-14 lg:grid-cols-[220px_1fr_260px] gap-8 layout with vertical customer tab buttons (active border-[#63F28A] text-[#63F28A], inactive border-[#FFFFFF]/15 text-[#FFFFFF]/60), a center rounded-[24px] bg-[#07110F] case card whose h-52 media block uses bg-gradient-to-br from-[#63F28A] via-[#0B3D2A] to-[#6C5CE7] above a text-2xl case title and rounded-full bg-[#63F28A] Read more button, and a right grid gap-5 of two rounded-[20px] p-7 stat cards with font-ethiack-pixel text-6xl percentages, the first bg-[#CFF7D8] text-[#041613]. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: title (default 'Impact in the field'), cases (default three objects with customer, caseTitle, statOne, and statTwo fields), linkLabel (default 'Read all stories'). State: active (number index of the selected customer).",
+    "category": "ethiack",
+    "description": "Customer tabs with a case card and two stacked percentage stat cards.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-impact",
+    "name": "Ethiack Impact",
+    "palette": [
+      "#041613",
+      "#FFFFFF",
+      "#63F28A",
+      "#07110F",
+      "#0B3D2A",
+      "#6C5CE7",
+      "#CFF7D8"
+    ],
+    "path": "components/ethiack/ethiack-impact.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-cta.tsx, default export). No other files, no explanations. Build a relative overflow-hidden text-center section on bg-[#041613] text-[#FFFFFF] with faint absolute font-mono text-xs leading-loose terminal lines in text-[#63F28A]/15 alternating left and right alignment behind the content: a relative max-w-5xl column with a font-mono text-xs uppercase tracking-[0.35em] eyebrow in text-[#CFF7D8], a font-ethiack-pixel text-5xl md:text-7xl uppercase leading-[1.05] headline whose second line uses bg-gradient-to-r from-[#63F28A] to-[#CFF7D8] bg-clip-text text-transparent, a rounded-full bg-[#63F28A] px-9 py-4 text-lg font-bold button with ArrowRight, and a font-mono text-[11px] uppercase tracking-[0.25em] trial note in text-[#FFFFFF]/50. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: lineOne (default 'Start hacking'), lineTwo (default 'yourself today'), ctaLabel (default 'Try Ethiack'), note (default trial note). State: none.",
+    "category": "ethiack",
+    "description": "Centered uppercase call to action over faint terminal text lines.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-cta",
+    "name": "Ethiack CTA",
+    "palette": [
+      "#041613",
+      "#FFFFFF",
+      "#CFF7D8",
+      "#63F28A"
+    ],
+    "path": "components/ethiack/ethiack-cta.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-footer.tsx, default export). No other files, no explanations. Build a footer on bg-[#63F28A] text-[#041613]: a top row with a rounded-full border border-[#041613]/30 px-4 py-2 font-mono text-[11px] uppercase ISO badge chip holding a ShieldCheck icon on the left and a vertical flex-col gap-3 stack of h-11 w-11 rounded-full bordered social buttons (Github, Linkedin, Twitter) on the right, a font-ethiack-pixel mt-10 w-full text-center text-6xl md:text-[200px] leading-none tracking-tight giant word, a max-w-xl text-lg subtitle, centered rounded-full px-8 py-4 buttons (solid bg-[#041613] text-[#FFFFFF] primary, border-2 border-[#041613] secondary), and an mt-20 border-t border-[#041613]/20 pt-6 font-mono text-[11px] uppercase legal row. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: word (default 'ACTIVATE'), subtitle (default placeholder line), primaryLabel (default 'Try Ethiack'), secondaryLabel (default 'Book a Demo'), links (default four legal labels), credit (default placeholder credit). State: none.",
+    "category": "ethiack",
+    "description": "Neon footer with a giant pixel word, badge, socials, and legal row.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-footer",
+    "name": "Ethiack Footer",
+    "palette": [
+      "#63F28A",
+      "#041613",
+      "#FFFFFF"
+    ],
+    "path": "components/ethiack/ethiack-footer.tsx"
   }
 ]

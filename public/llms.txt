@@ -166,3 +166,15 @@
   Maroon rounded panel with giant SEE code and three feature columns.
 - Ethiack Test Panel (ethiack) — components/ethiack/ethiack-test-panel.tsx
   Purple rounded panel with giant TEST code and three feature columns.
+- Ethiack Act Panel (ethiack) — components/ethiack/ethiack-act-panel.tsx
+  Dark green rounded panel with giant ACT code and three feature columns.
+- Ethiack Platform (ethiack) — components/ethiack/ethiack-platform.tsx
+  Black scanline section with a large div-built laptop dashboard mockup.
+- Ethiack Use Cases (ethiack) — components/ethiack/ethiack-use-cases.tsx
+  Dark grid of six use-case cards that turn purple and reveal text.
+- Ethiack Impact (ethiack) — components/ethiack/ethiack-impact.tsx
+  Customer tabs with a case card and two stacked percentage stat cards.
+- Ethiack CTA (ethiack) — components/ethiack/ethiack-cta.tsx
+  Centered uppercase call to action over faint terminal text lines.
+- Ethiack Footer (ethiack) — components/ethiack/ethiack-footer.tsx
+  Neon footer with a giant pixel word, badge, socials, and legal row.
