@@ -131,6 +131,8 @@ Requires Node.js 20+ and npm.
 
 | Ethiack Solution | ethiack | Minimal dark statement section with neon highlighted words. | `components/ethiack/ethiack-solution.tsx` |
 
+| Ethiack Hackian | ethiack | Mint grid section with giant display words and a pixel robot placeholder. | `components/ethiack/ethiack-hackian.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

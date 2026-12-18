@@ -1031,5 +1031,22 @@
       "#CFF7D8"
     ],
     "path": "components/ethiack/ethiack-solution.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-hackian.tsx, default export). No other files, no explanations. Build a section on bg-[#CFF7D8] text-[#041613] with an inline repeating-linear-gradient tile grid at 72px intervals: two font-ethiack-pixel text-6xl md:text-[170px] leading-none flex flex-wrap justify-between headline rows, the second word in text-[#63F28A] with a 2px #041613 text stroke, then an mt-14 md:grid-cols-[1fr_auto_1fr] items-end row holding a max-w-sm rounded-[24px] bg-[#63F28A] p-7 card, a center robot head built from divs (h-44 w-44 rounded-[28px] border-4 border-[#041613] bg-[#07110F] with two h-9 w-9 rounded-[8px] bg-[#63F28A] eyes and a bg-[#FF1F2C] accent bar), and a font-mono uppercase tracking-[0.25em] supporting line. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack with section spacing py-20 md:py-32 and px-6, pixel display headings in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: lineOne (default 'MEET THE'), lineTwo (default 'HACKIAN'), cardTitle (default 'Your autonomous hacker'), cardText (default placeholder copy), supporting (default 'Autonomous. Relentless. Continuous.'). State: none.",
+    "category": "ethiack",
+    "description": "Mint grid section with giant display words and a pixel robot placeholder.",
+    "font": "Inter-like sans + pixel display + monospace labels",
+    "id": "ethiack-hackian",
+    "name": "Ethiack Hackian",
+    "palette": [
+      "#CFF7D8",
+      "#041613",
+      "#63F28A",
+      "#07110F",
+      "#FF1F2C"
+    ],
+    "path": "components/ethiack/ethiack-hackian.tsx"
   }
 ]
