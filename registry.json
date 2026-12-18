@@ -839,5 +839,20 @@
       "#FFB7F5"
     ],
     "path": "components/fineacts/fineacts-services.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-stats.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react only if an icon is needed, otherwise none. Build a section bg-[#FFB7F5], px-6, py-16, text-[#050505], font-fineacts. Start with text-sm font-medium uppercase label. Below mt-10 grid gap-10 md:grid-cols-2 items-center: left clickable list gap-4 of five categories text-3xl md:text-4xl leading-tight, active color #050505 with a h-3 w-3 rounded-full bg-[#050505] dot, inactive color #B98AAE; right giant value text-[160px] md:text-[320px] font-bold leading-none with a plus suffix at text-[80px] md:text-[160px] align-top. Clicking a category swaps the number instantly, stacking cleanly on mobile. Props: label default \"We've been busy.\", items default five label and value pairs. State: active index number.",
+    "category": "stats",
+    "description": "Pink stats section with clickable categories and giant number.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-stats",
+    "name": "Fine Acts Stats",
+    "palette": [
+      "#FFB7F5",
+      "#050505",
+      "#B98AAE"
+    ],
+    "path": "components/fineacts/fineacts-stats.tsx"
   }
 ]

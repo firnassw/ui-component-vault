@@ -134,3 +134,5 @@
   Black work index with giant heading, project list and changing media panel.
 - Fine Acts Services (services) — components/fineacts/fineacts-services.tsx
   White services section with narrow intro column and large phrase list.
+- Fine Acts Stats (stats) — components/fineacts/fineacts-stats.tsx
+  Pink stats section with clickable categories and giant number.

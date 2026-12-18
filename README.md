@@ -107,6 +107,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Services | services | White services section with narrow intro column and large phrase list. | `components/fineacts/fineacts-services.tsx` |
 
+| Fine Acts Stats | stats | Pink stats section with clickable categories and giant number. | `components/fineacts/fineacts-stats.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

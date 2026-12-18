@@ -122,6 +122,9 @@ import fineActsWorkSource from "../components/fineacts/fineacts-work.tsx?raw";
 import FineActsServices from "../components/fineacts/fineacts-services";
 import fineActsServicesSource from "../components/fineacts/fineacts-services.tsx?raw";
 
+import FineActsStats from "../components/fineacts/fineacts-stats";
+import fineActsStatsSource from "../components/fineacts/fineacts-stats.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -194,6 +197,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-footer": OrangePandaFooter,
   "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
+  "fineacts-stats": FineActsStats,
   "fineacts-services": FineActsServices,
   "fineacts-work": FineActsWork,
   "fineacts-hero": FineActsHero,
@@ -250,6 +254,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-footer": orangepandaFooterSource,
   "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
+  "fineacts-stats": fineActsStatsSource,
   "fineacts-services": fineActsServicesSource,
   "fineacts-work": fineActsWorkSource,
   "fineacts-hero": fineActsHeroSource,
@@ -354,6 +359,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
+  "fineacts-stats":
+    "Pink · daftar kategori klik · angka raksasa plus",
   "fineacts-services":
     "Kolom We sempit · tile media kecil · daftar frasa besar",
   "fineacts-work":
@@ -528,6 +535,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-footer": 1280,
   "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
+  "fineacts-stats": 1280,
   "fineacts-services": 1280,
   "fineacts-work": 1280,
   "fineacts-hero": 1280,
