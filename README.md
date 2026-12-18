@@ -115,6 +115,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Spin Wheels | interactive | Yellow spin section with two overlapping wheels and center spin button. | `components/fineacts/fineacts-spin-wheels.tsx` |
 
+| Fine Acts Newsletter | newsletter | Light blue newsletter with big title, yellow blob and underline email form. | `components/fineacts/fineacts-newsletter.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

@@ -901,5 +901,21 @@
       "#FFFFFF"
     ],
     "path": "components/fineacts/fineacts-spin-wheels.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-newsletter.tsx, default export). No other files, no external assets or images. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react ArrowRight and Check icons. Build a section bg-[#A9DEF7], px-6, py-16, text-[#050505], font-fineacts. Top grid gap-10 md:grid-cols-[1fr_320px] items-center: left title whitespace-pre-line text-5xl md:text-[88px] font-medium leading-[1.02] over three lines; right yellow blob h-64 w-64 bg-[#FFFF4F] with borderRadius 58% 42% 55% 45% / 52% 58% 42% 48%, two h-4 w-4 bg-[#050505] eyes and a bordered smile. Form mt-12: uppercase text-sm label, mt-3 flex gap-4 items-center, underline input w-[55%] border-b-2 border-[#050505] bg-transparent py-3 text-xl, circular h-12 w-12 bg-[#050505] text-[#FFFFFF] submit button. Props: title default three-line title, label default \"Email address\", placeholder default \"you@example.com\", buttonLabel default \"Subscribe\". State: email string and sent boolean.",
+    "category": "newsletter",
+    "description": "Light blue newsletter with big title, yellow blob and underline email form.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-newsletter",
+    "name": "Fine Acts Newsletter",
+    "palette": [
+      "#A9DEF7",
+      "#050505",
+      "#FFFF4F",
+      "#FFFFFF"
+    ],
+    "path": "components/fineacts/fineacts-newsletter.tsx"
   }
 ]
