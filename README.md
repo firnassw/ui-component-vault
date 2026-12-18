@@ -117,6 +117,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Newsletter | newsletter | Light blue newsletter with big title, yellow blob and underline email form. | `components/fineacts/fineacts-newsletter.tsx` |
 
+| Fine Acts Footer | footer | White footer with giant rotated letters and two link columns. | `components/fineacts/fineacts-footer.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

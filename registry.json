@@ -917,5 +917,19 @@
       "#FFFFFF"
     ],
     "path": "components/fineacts/fineacts-newsletter.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-footer.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react only if needed, otherwise no icons. Build a footer overflow-hidden bg-[#FFFFFF], px-6, pt-16, pb-10, text-[#050505], font-fineacts. Top row flex justify-between renders each letter of the word at text-[80px] md:text-[300px] font-bold leading-none with varied inline rotations between -5deg and 5deg from a rotations array, cropped by overflow. Below mt-16 flex flex-col gap-10 md:flex-row md:items-end: far-left slogan max-w-[140px] text-sm font-bold uppercase leading-tight, then two link columns flex flex-col gap-1 with text-xl links hovering underline, first site navigation and second socials. Keep placeholder links as href hash. Props: word default \"FINEACTS\", navLinks default five links, socialLinks default four links, slogan default \"Make it matter\". State: none, no state.",
+    "category": "footer",
+    "description": "White footer with giant rotated letters and two link columns.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-footer",
+    "name": "Fine Acts Footer",
+    "palette": [
+      "#FFFFFF",
+      "#050505"
+    ],
+    "path": "components/fineacts/fineacts-footer.tsx"
   }
 ]

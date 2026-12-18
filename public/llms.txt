@@ -144,3 +144,5 @@
   Yellow spin section with two overlapping wheels and center spin button.
 - Fine Acts Newsletter (newsletter) — components/fineacts/fineacts-newsletter.tsx
   Light blue newsletter with big title, yellow blob and underline email form.
+- Fine Acts Footer (footer) — components/fineacts/fineacts-footer.tsx
+  White footer with giant rotated letters and two link columns.

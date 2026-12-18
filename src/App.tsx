@@ -137,6 +137,9 @@ import fineActsSpinWheelsSource from "../components/fineacts/fineacts-spin-wheel
 import FineActsNewsletter from "../components/fineacts/fineacts-newsletter";
 import fineActsNewsletterSource from "../components/fineacts/fineacts-newsletter.tsx?raw";
 
+import FineActsFooter from "../components/fineacts/fineacts-footer";
+import fineActsFooterSource from "../components/fineacts/fineacts-footer.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -209,6 +212,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-footer": OrangePandaFooter,
   "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
+  "fineacts-footer": FineActsFooter,
   "fineacts-newsletter": FineActsNewsletter,
   "fineacts-spin-wheels": FineActsSpinWheels,
   "fineacts-partners": FineActsPartners,
@@ -270,6 +274,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-footer": orangepandaFooterSource,
   "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
+  "fineacts-footer": fineActsFooterSource,
   "fineacts-newsletter": fineActsNewsletterSource,
   "fineacts-spin-wheels": fineActsSpinWheelsSource,
   "fineacts-partners": fineActsPartnersSource,
@@ -379,6 +384,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
+  "fineacts-footer":
+    "Huruf raksasa miring bervariasi · dua kolom link · slogan",
   "fineacts-newsletter":
     "Biru muda · judul besar · blob kuning senyum · form underline",
   "fineacts-spin-wheels":
@@ -563,6 +570,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-footer": 1280,
   "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
+  "fineacts-footer": 1280,
   "fineacts-newsletter": 1280,
   "fineacts-spin-wheels": 1280,
   "fineacts-partners": 1280,
