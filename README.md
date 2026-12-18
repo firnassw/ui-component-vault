@@ -113,6 +113,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Partners | partners | Black partners section with cropped grey heading and logo grid. | `components/fineacts/fineacts-partners.tsx` |
 
+| Fine Acts Spin Wheels | interactive | Yellow spin section with two overlapping wheels and center spin button. | `components/fineacts/fineacts-spin-wheels.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

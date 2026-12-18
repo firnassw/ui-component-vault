@@ -885,5 +885,21 @@
       "#AFAFAF"
     ],
     "path": "components/fineacts/fineacts-partners.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-spin-wheels.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react RotateCw icon. Build a relative overflow-hidden section bg-[#FFFF4F], px-6, pt-16, text-[#050505], font-fineacts. Prompt text max-w-xl text-3xl md:text-4xl leading-tight sits top-left with optional mt-4 text-sm font-bold uppercase result. Below relative mt-10 h-[460px] md:h-[560px] cropped area holds two overlapping circles h-[420px] w-[420px] md:h-[560px] md:w-[560px] rounded-full bg-[#FFFDF0], left and right, each with six absolute uppercase text-sm labels rotated around and translateY(-170px), transition-transform duration-1000. Center black button h-28 w-28 rounded-full bg-[#050505] text-[#FFFFFF] uppercase text-sm font-bold spins both wheels opposite directions. Props: prompt default spin question, leftLabels default six categories, rightLabels default six moods, buttonLabel default \"Spin\". State: rotation number and result string.",
+    "category": "interactive",
+    "description": "Yellow spin section with two overlapping wheels and center spin button.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-spin-wheels",
+    "name": "Fine Acts Spin Wheels",
+    "palette": [
+      "#FFFF4F",
+      "#FFFDF0",
+      "#050505",
+      "#FFFFFF"
+    ],
+    "path": "components/fineacts/fineacts-spin-wheels.tsx"
   }
 ]

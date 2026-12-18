@@ -140,3 +140,5 @@
   Grey journal section with cropped giant heading and tabbed article.
 - Fine Acts Partners (partners) — components/fineacts/fineacts-partners.tsx
   Black partners section with cropped grey heading and logo grid.
+- Fine Acts Spin Wheels (interactive) — components/fineacts/fineacts-spin-wheels.tsx
+  Yellow spin section with two overlapping wheels and center spin button.
