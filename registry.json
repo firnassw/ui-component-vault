@@ -789,5 +789,22 @@
       "#FFB7F5"
     ],
     "path": "components/fineacts/fineacts-navbar.tsx"
+  },
+  {
+    "added": "2026-12-18",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-hero.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react ArrowDown icon. Build a min-h-screen flex column justify-between section bg-[#050505], px-6, pt-24, pb-8, text-[#FFFFFF], font-fineacts. The headline uses text-[64px] md:text-[110px], leading-[0.95], tracking-tight, font-medium, with two block lines then a rotating third line in font-fineacts-script italic text-[#D98BD8], changing every 2400ms. Below, mt-16, a responsive bottom row stacks on mobile and becomes md:flex-row justify-between items-end: max-w-xs text-sm text-[#AFAFAF] small text left, uppercase Scroll label with bouncing 18px ArrowDown center, and a rounded-full border px-6 py-3 text-sm pill button right hovering bg-[#FFB7F5]. Props: lineOne default \"We make\", lineTwo default \"brands\", phrases default three phrases, smallText default studio line, ctaLabel default \"See our work\". State: index number for current phrase.",
+    "category": "hero",
+    "description": "Black hero with giant three-line title and rotating italic script phrase.",
+    "font": "Grotesque sans (Archivo fallback) + italic script accent",
+    "id": "fineacts-hero",
+    "name": "Fine Acts Hero",
+    "palette": [
+      "#050505",
+      "#FFFFFF",
+      "#D98BD8",
+      "#AFAFAF",
+      "#FFB7F5"
+    ],
+    "path": "components/fineacts/fineacts-hero.tsx"
   }
 ]

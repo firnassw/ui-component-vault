@@ -101,6 +101,8 @@ Requires Node.js 20+ and npm.
 
 | Fine Acts Navbar | navigation | Black top bar with spread uppercase links and mobile hamburger menu. | `components/fineacts/fineacts-navbar.tsx` |
 
+| Fine Acts Hero | hero | Black hero with giant three-line title and rotating italic script phrase. | `components/fineacts/fineacts-hero.tsx` |
+
 ## Use a component
 
 Three steps — the dashboard's detail page shows the same three steps for every component:

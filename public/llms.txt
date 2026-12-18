@@ -128,3 +128,5 @@
   Full-screen black intro loader with giant falling letters and replay button.
 - Fine Acts Navbar (navigation) — components/fineacts/fineacts-navbar.tsx
   Black top bar with spread uppercase links and mobile hamburger menu.
+- Fine Acts Hero (hero) — components/fineacts/fineacts-hero.tsx
+  Black hero with giant three-line title and rotating italic script phrase.

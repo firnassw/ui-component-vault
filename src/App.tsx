@@ -113,6 +113,9 @@ import fineActsIntroLoaderSource from "../components/fineacts/fineacts-intro-loa
 import FineActsNavbar from "../components/fineacts/fineacts-navbar";
 import fineActsNavbarSource from "../components/fineacts/fineacts-navbar.tsx?raw";
 
+import FineActsHero from "../components/fineacts/fineacts-hero";
+import fineActsHeroSource from "../components/fineacts/fineacts-hero.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -185,6 +188,7 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "orangepanda-footer": OrangePandaFooter,
   "mentaledge-hero": MentalEdgeHero,
   "mentaledge-navbar": MentalEdgeNavbar,
+  "fineacts-hero": FineActsHero,
   "fineacts-navbar": FineActsNavbar,
   "fineacts-intro-loader": FineActsIntroLoader,
 };
@@ -238,6 +242,7 @@ const SOURCE: Record<string, string> = {
   "orangepanda-footer": orangepandaFooterSource,
   "mentaledge-hero": mentaledgeHeroSource,
   "mentaledge-navbar": mentaledgeNavbarSource,
+  "fineacts-hero": fineActsHeroSource,
   "fineacts-navbar": fineActsNavbarSource,
   "fineacts-intro-loader": fineActsIntroLoaderSource,
 };
@@ -339,6 +344,8 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
   "mentaledge-navbar":
     "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
+  "fineacts-hero":
+    "Judul raksasa 3 baris · frasa script berputar · baris bawah scroll",
   "fineacts-navbar":
     "Bar hitam · link uppercase menyebar · hamburger mobile",
   "fineacts-intro-loader":
@@ -507,6 +514,7 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "orangepanda-footer": 1280,
   "mentaledge-hero": 1280,
   "mentaledge-navbar": 768,
+  "fineacts-hero": 1280,
   "fineacts-navbar": 768,
   "fineacts-intro-loader": 1280,
 };
