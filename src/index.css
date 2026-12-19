@@ -44,9 +44,11 @@
 html {
   scroll-behavior: smooth;
   /* Jarak aman agar konten tidak parkir setengah-terpotong di bawah bar sticky. */
-  scroll-padding-top: 7.5rem;
+  scroll-padding-top: 9rem;
   scrollbar-gutter: stable;
 }
+
+html.lenis.lenis-smooth { scroll-behavior:auto; }
 
 body {
   background-color: #f4f3ef;
@@ -368,9 +370,9 @@ button:disabled {
   color-scheme: dark;
 }
 .vault[data-theme="dark"] .bg-white:not(.vault-sample *, iframe) { background-color: var(--surface); }
-.vault[data-theme="dark"] header a[href="#"] svg { filter: invert(1); }
+
 .vault[data-theme="dark"] [style*="background-color: rgb(217, 242, 79)"]:not(.vault-sample *) { color:#111110; }
-.vault[data-theme="dark"] main tbody tr:hover { background: #30312b; }
+.vault[data-theme="dark"] main tbody tr:hover:not(.vault-sample *) { background: #30312b; }
 .vault-sample {
   --color-paper: #f4f3ef;
   --color-ink: #111110;
@@ -470,7 +472,7 @@ html:has(.vault-dialog[open]) { overflow:hidden; }
 }
 @media(max-width: 49rem) {
   .vault-controls { grid-template-columns:minmax(0,1fr) 6.25rem auto; }
-  .vault-controls label { grid-column:1/-1; }
+  .vault-controls .catalog-search { grid-column:1/-1; }
   .vault-controls [role=group] button { padding-inline:.65rem; }
   .vault-menu summary { padding-inline:.45rem; gap:.2rem; font-size:.8rem; }
   .vault-tool { padding-inline:.52rem; }

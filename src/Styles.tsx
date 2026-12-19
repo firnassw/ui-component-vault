@@ -1,0 +1,148 @@
+import { useResultsStart } from "./usePageScroll";
+import { useEffect, useRef, useState } from "react";
+import CatalogSearch from "./CatalogSearch";
+import { useNearViewport } from "./useNearViewport";
+import { ArrowUpRight, Copy, X } from "lucide-react";
+import SiteShell from "./SiteShell";
+import "./styles.css";
+
+// Curated specimens. Palette and font labels follow the corresponding hero entries.
+const collection = [
+  { name: "Agats", category: "Playful", font: "Anton / Archivo", site: "agats", colors: ["#0F7A55", "#F3F0EA", "#FF9EC4", "#1D2B25"] },
+  { name: "MentalEdge", category: "Editorial", font: "Silk Serif / Archivo", site: "mentaledge", colors: ["#3F409E", "#F7F3EA", "#2F2F80", "#23214F", "#1D1B3A"] },
+  { name: "BooleanSequence", category: "Tech", font: "Grotesque sans / Monospace", site: "booleansequence", colors: ["#0A0A0A", "#FFFFFF", "#FF2A1A", "#9A9A9A"] },
+  { name: "Portfolio", category: "Editorial", font: "Bricolage Grotesque / JetBrains Mono", site: "portfolio", colors: ["#F3F0E7", "#3A1FFF", "#121212", "#C2390F"] },
+  { name: "Fine Acts", category: "Playful", font: "Grotesque sans / Italic script", site: "fineacts", colors: ["#D98BD8", "#050505", "#FFB7F5", "#FFFFFF", "#AFAFAF"] },
+  { name: "Ethiack", category: "Tech", font: "Sans / Pixel display / Monospace", site: "ethiack", colors: ["#041613", "#63F28A", "#CFF7D8", "#07110F", "#FFFFFF", "#FF1F2C"] },
+  { name: "Orange Panda", category: "Minimal", font: "Inter", site: "orangepanda", colors: ["#FFFFFF", "#000000", "#F5F5F5"] },
+  { name: "6G Studio", category: "Tech", font: "Eurostile / Arial Narrow", site: "6g-studio", colors: ["#000000", "#FFFFFF", "#FF295E", "#7F7F7F"] },
+  { name: "Ecommerce", category: "Minimal", font: "Inter / System UI", site: "ecommerce", colors: ["#E6E5E1", "#090809", "#C84A30", "#8A8780"] },
+];
+
+type Style = typeof collection[number];
+const filters = ["Semua", ...new Set(collection.map(item => item.category))];
+
+function Specimen({ item }: { item: Style }) {
+  const {ref, visible} = useNearViewport();
+  return (
+    <div ref={ref} inert aria-hidden="true">
+      <div className="style-print" style={{ backgroundColor: item.colors[0] }}>
+        {visible && <iframe
+          src={"/styles?specimen=" + item.site}
+          title={"Pratinjau web " + item.name}
+          tabIndex={-1}
+        />}
+      </div>
+      <div className="flex h-8 border-t border-black/10">
+        {item.colors.map(hex => <span key={hex} style={{background: hex}} className="flex-1"/>)}
+      </div>
+    </div>
+  );
+}
+
+function Detail({ item, close }: { item: Style; close: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  const [rgb, setRgb] = useState(false);
+  const [notice, setNotice] = useState("");
+  useEffect(() => {
+    const dialog = ref.current!;
+    dialog.showModal();
+    return () => dialog.close();
+  }, []);
+  const values = item.colors.map(hex => rgb
+    ? "rgb(" + hex.slice(1).match(/../g)?.map(pair => parseInt(pair, 16)).join(", ") + ")"
+    : hex);
+  async function copy(text: string, label: string) {
+    try {
+      await navigator.clipboard.writeText(text);
+      setNotice(label + " disalin");
+    } catch { setNotice("Gagal menyalin. Pilih kode warna secara manual."); }
+  }
+  return (
+    <dialog className="style-detail" ref={ref} onCancel={close} aria-label={item.name}>
+      <div className="flex items-center justify-between gap-2 p-4">
+        <h2 className="text-xl font-bold">{item.name}</h2>
+        <button className="vault-tool" aria-label="Tutup detail" onClick={close}><X size={19}/></button>
+      </div>
+      <Specimen item={item}/>
+      <div className="p-5">
+        <h3 className="text-sm text-ink/65">Tipografi</h3>
+        <p className="mt-1 text-lg font-semibold">{item.font}</p>
+        <div className="mt-5 flex items-center justify-between border-t border-hairline py-3">
+          <h3 className="font-bold">Palet warna</h3>
+          <div className="flex gap-1">
+            {["HEX","RGB"].map(format => <button key={format} className="vault-tool" aria-pressed={rgb === (format === "RGB")} onClick={() => { setRgb(format === "RGB"); setNotice(""); }}>{format}</button>)}
+          </div>
+        </div>
+        {values.map((value, i) => (
+          <button key={value} className="flex w-full items-center gap-3 rounded-lg py-1.5 hover:bg-ink/5" onClick={() => copy(value, value)}>
+            <span className="size-8 rounded-lg border border-black/10" style={{background: item.colors[i]}}/>
+            <code className="text-sm">{value}</code><Copy size={15} className="ml-auto mr-2"/>
+          </button>
+        ))}
+        <div className="mt-5 flex flex-wrap items-center gap-3">
+          <button className="home-cta" onClick={() => copy(values.join(", "), "Palet")}>Salin palet <Copy size={16}/></button>
+          <span className="text-sm" role="status">{notice}</span>
+        </div>
+      </div>
+    </dialog>
+  );
+}
+
+export default function Styles() {
+  const [query, setQuery] = useState("");
+  const [filter, setFilter] = useState("Semua");
+  const [selected, setSelected] = useState<Style | null>(null);
+  const resultsStart = useResultsStart(JSON.stringify([query, filter]));
+  const results = collection.filter(item =>
+    (filter === "Semua" || filter === item.category) &&
+    [item.name,item.font,item.category,...item.colors].join(" ").toLowerCase().includes(query.trim().toLowerCase()));
+  return (
+    <SiteShell>
+      <main className="home-wrap styles-page">
+        <section className="catalog-hero">
+          <p className="home-kicker">Warna · Tipografi · Desain UI</p>
+          <h1>Style <em>Library</em></h1>
+          <p className="text-ink/70">Jelajahi gaya visual, cek tipografi, dan salin palet warna untuk proyekmu.</p>
+        </section>
+        <div ref={resultsStart} />
+        <div className="catalog-toolbar style-toolbar sticky top-16 z-30 flex items-center gap-3 border-y border-hairline bg-paper py-3">
+          <CatalogSearch value={query} change={setQuery} placeholder="Cari nama, font, atau HEX…"/>
+          <div className="flex flex-wrap gap-1" role="group" aria-label="Filter gaya">
+            {filters.map(label => <button key={label} className="vault-tool" aria-pressed={filter === label} onClick={() => setFilter(label)}>{label}</button>)}
+          </div>
+        </div>
+        <div className="mt-5 mb-4 flex min-h-8 items-center justify-between text-sm text-ink/65">
+          <p aria-live="polite"><strong className="text-ink">{results.length}</strong> gaya</p>
+          {(query || filter !== "Semua") && (
+            <button className="flex items-center gap-1 text-ink hover:underline" onClick={() => { setQuery(""); setFilter("Semua"); }}>Reset filter <X size={14}/></button>
+          )}
+        </div>
+        {results.length ? (
+          <ul className="catalog-grid grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {results.map(item => (
+              <li key={item.name} className="min-w-0">
+                <button className="style-card" onClick={() => setSelected(item)}>
+                  <Specimen item={item}/>
+                  <div className="flex items-center justify-between gap-2 p-5">
+                    <div className="min-w-0">
+                      <h2 className="truncate text-xl font-bold tracking-tight">{item.name}</h2>
+                      <p className="mt-1 text-sm text-ink/65">{item.category} · {item.colors.length} warna</p>
+                    </div>
+                    <ArrowUpRight size={21}/>
+                  </div>
+                </button>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <div className="py-12 text-center">
+            <p>Belum ada gaya yang cocok.</p>
+            <button className="mt-4 underline" onClick={() => {setFilter("Semua"); setQuery("");}}>Reset pencarian</button>
+          </div>
+        )}
+        {selected && <Detail item={selected} close={() => setSelected(null)}/>}
+      </main>
+    </SiteShell>
+  );
+}

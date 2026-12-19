@@ -1,0 +1,40 @@
+.guide h1 {
+  font-size:clamp(3rem,7vw,6.5rem);
+  line-height:1;
+  font-weight:900;
+  letter-spacing:-.065em;
+  margin:1.25rem 0;
+}
+.guide h1 em { font:italic 400 1.15em/1 var(--font-serif-accent); }
+.guide h2 { font-size:clamp(1.6rem,2.6vw,2.4rem); font-weight:800; letter-spacing:-.045em; line-height:1.1; }
+.guide p { color:color-mix(in srgb,currentColor 75%,transparent); line-height:1.65; max-width:65ch; }
+.guide p a { color:var(--color-ink); text-decoration:underline; text-underline-offset:4px; }
+.guide-options { display:flex; gap:.25rem; flex-wrap:wrap; padding-block:.8rem; border-block:1px solid var(--color-hairline); }
+.guide-columns { display:grid; grid-template-columns:minmax(0, 4fr) minmax(0,5fr); gap:5vw; padding-block:clamp(2rem,4vw,4rem); }
+.guide-columns p { margin:1rem 0 1.5rem; }
+.guide label { font-size:.95rem; font-weight:700; }
+.guide textarea {
+  display:block; width:100%; resize:vertical; background:var(--surface);
+  border:1px solid var(--color-hairline); border-radius:12px;
+  padding:1rem; margin:.6rem 0; line-height:1.55; min-height:9rem;
+}
+.prompt-sheet { background:#191a18; color:#f6f5ef; border-radius:1rem; padding:clamp(1rem,2vw,2rem); min-width:0; }
+.prompt-sheet .home-cta { font-size:.83rem; gap:.55rem; padding:.7rem 1rem; }
+.prompt-sheet .home-cta:disabled { opacity:.6; }
+.guide pre { font: .85rem/1.75 var(--font-mono); white-space:pre-wrap; overflow-wrap:anywhere; }
+.prompt-sheet pre { margin-top:1.2rem; border-top:1px solid #ffffff29; padding:1rem .8rem 0 0; max-height:22rem; overflow:auto; scrollbar-width:thin; color:#e2e2dc; }
+.guide-steps { border-top:1px solid var(--color-hairline); padding:3rem 0 5rem; }
+.guide-steps ol { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2rem; margin:2rem 0; counter-reset:step; }
+.guide-steps li { border-top:1px solid var(--color-hairline); padding-top:1rem; counter-increment:step; }
+.guide-steps h3 { font-size:1.2rem; font-weight:700; letter-spacing:-.03em; margin-bottom:.65rem; }
+.guide-steps li h3::before { content:counter(step,decimal-leading-zero); font: .8rem var(--font-mono); margin-right:.85rem; opacity:.65; }
+.guide-steps code { font-size:.9em; overflow-wrap:anywhere; }
+.guide-steps pre { margin-top:1rem; border-radius:.75rem; background:var(--surface); padding:1rem; }
+.guide-steps blockquote { max-width:70ch; border-left:4px solid var(--color-lime); padding-left:1.25rem; margin:1rem 0 2rem; line-height:1.65; }
+@media(max-width:850px) {
+  .guide-columns, .guide-steps ol { grid-template-columns:minmax(0,1fr); }
+  .guide textarea { min-height:12rem; }
+}
+@media(max-width:450px) {
+  .guide-options .vault-tool { font-size:.75rem; padding-inline:.45rem; }
+}

@@ -1,0 +1,35 @@
+.styles-page { padding-bottom:3rem; }
+.styles-page h1 { margin:1.25rem 0 1.5rem; font-size:clamp(2.8rem,7vw,6.5rem); font-weight:900; letter-spacing:-.06em; line-height:1; }
+.styles-page h1 em { font:italic 400 1.12em/1 var(--font-serif-accent); margin-left:.08em; }
+.style-card, .style-detail {
+  display:block;
+  width:100%;
+  background:var(--surface);
+  color:var(--color-ink);
+  border:1px solid var(--color-hairline);
+  border-radius:1rem;
+  text-align:left;
+  overflow:hidden;
+}
+.style-card { transition:border-color .2s; }
+.style-card:hover { border-color:var(--color-ink); }
+.style-print {
+  container-type:inline-size;
+  aspect-ratio: 16/10;
+  overflow:hidden;
+  pointer-events:none;
+}
+.style-print iframe {
+  width:1200px;
+  height:750px;
+  max-width:none;
+  border:0;
+  transform-origin:top left;
+  transform:scale(calc(100cqw / 1200px));
+}
+.style-detail { margin:auto; width:min(92vw,700px); max-height:90dvh; overflow:auto; overscroll-behavior:contain; }
+.style-detail::backdrop { background:#11111088; backdrop-filter:blur(4px); }
+html:has(.style-detail[open]) { overflow:hidden; }
+@media(max-width:520px) {
+  .style-toolbar .vault-tool { padding:.4rem; font-size:.78rem; }
+}

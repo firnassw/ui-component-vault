@@ -10,10 +10,16 @@
       href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;800;900&family=Instrument+Serif:ital@0;1&family=Playfair+Display:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <title>UI Component Vault — Katalog Komponen</title>
+    <script>
+      if (window.self === window.top && localStorage.getItem('vault-theme') === 'dark') {
+        document.documentElement.classList.add('vault-dark')
+      }
+    </script>
+    <style>html.vault-dark, html.vault-dark body { background: #161715 }</style>
+    <title>UI Component — Vault</title>
     <meta
       name="description"
-      content="Katalog komponen React + TypeScript + Tailwind CSS hasil bedah desain."
+      content="Koleksi komponen React + TypeScript + Tailwind CSS hasil bedah desain."
     />
   </head>
   <body>

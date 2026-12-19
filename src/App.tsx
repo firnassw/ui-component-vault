@@ -1,12 +1,13 @@
+import { useResultsStart } from "./usePageScroll";
+import SiteShell from "./SiteShell";
+import CatalogSearch from "./CatalogSearch";
+import { useNearViewport } from "./useNearViewport";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  Moon, Sun,
   ArrowUpRight,
-  Check,
   ClipboardCopy,
   LayoutGrid,
   List,
-  Search,
   X,
 } from "lucide-react";
 import { Dropdown, Inspector } from "./Inspector";
@@ -465,14 +466,6 @@ const LAYOUT_BY_ID: Record<string, string> = {
 const ACCENT = "#D9F24F";
 
 /**
- * Instruksi siap tempel untuk AI lain (v0 / ChatGPT / Claude / Cursor):
- * kirim teks ini bersama link vault, dan AI bisa membaca katalog
- * komponen di /registry.json lalu memakai komponen yang cocok.
- */
-const AI_INSTRUCTION =
-  "Buka https://ui-component-vault.vercel.app/registry.json — itu katalog komponen React + TypeScript + Tailwind siap pakai. Pilih komponen yang paling cocok untuk tujuan web ini, ambil kodenya dari sourceUrl tiap entri (atau field source), lalu sesuaikan warna dan brand dengan proyek ini.";
-
-/**
  * Komponen "kecil" (bukan halaman penuh): preview detail-nya dibungkus
  * wadah terpusat agar tidak meregang selebar dialog (~1880px) — kartu
  * produk dan sidebar memang dirancang untuk lebar sempit.
@@ -555,7 +548,7 @@ function PaletteSwatches({
 
 function Label({ children }: { children: React.ReactNode }) {
   return (
-    <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
+    <p className="home-kicker">
       {children}
     </p>
   );
@@ -693,26 +686,15 @@ function ScaledPreview({
   children: React.ReactNode;
   designWidth?: number;
 }) {
-  const frameRef = useRef<HTMLDivElement>(null);
+  const { ref: frameRef, visible } = useNearViewport();
   const contentRef = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
-  useEffect(() => {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
-        setVisible(true);
-        observer.disconnect();
-      }
-    }, { rootMargin: "500px" });
-    observer.observe(frameRef.current!);
-    return () => observer.disconnect();
-  }, []);
   const [frameSize, setFrameSize] = useState({ width: 0, height: 0 });
   const [contentHeight, setContentHeight] = useState(0);
 
   useEffect(() => {
     const frame = frameRef.current;
     const content = contentRef.current;
-    if (!frame || !content) return;
+    if (!visible || !frame || !content) return;
     const update = () => {
       setFrameSize({ width: frame.clientWidth, height: frame.clientHeight });
       setContentHeight(content.offsetHeight);
@@ -722,7 +704,7 @@ function ScaledPreview({
     observer.observe(frame);
     observer.observe(content);
     return () => observer.disconnect();
-  }, []);
+  }, [visible, frameRef]);
 
   const availW = Math.max(0, frameSize.width - FRAME_PAD * 2);
   const availH = Math.max(0, frameSize.height - FRAME_PAD * 2);
@@ -740,7 +722,7 @@ function ScaledPreview({
       ref={frameRef}
       className="vault-frame vault-dots relative aspect-[4/3] w-full overflow-hidden"
     >
-      {!scale && <div className="vault-loading absolute inset-0" />}
+      {visible && !scale && <div className="vault-loading absolute inset-0" />}
       <div
         ref={contentRef}
         className="pointer-events-none absolute top-0 left-0 select-none"
@@ -757,27 +739,17 @@ function ScaledPreview({
 }
 
 function Catalog() {
+  useEffect(() => {
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, []);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Semua");
   const [view, setView] = useState<"grid" | "index">("grid");
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
 
-  const search = useRef<HTMLInputElement>(null);
   const [order, setOrder] = useState("Terbaru");
-  const [dark, setDark] = useState(() => localStorage.getItem("vault-theme") === "dark");
-  useEffect(() => {
-    function shortcut(event: KeyboardEvent) {
-      if (!selectedId && (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
-        event.preventDefault();
-        search.current?.focus();
-        search.current?.select();
-      }
-    }
-    window.addEventListener("keydown", shortcut);
-    return () => window.removeEventListener("keydown", shortcut);
-  }, [selectedId]);
-
+  const resultsStart = useResultsStart(JSON.stringify([query, category, order, view]));
   const categories = useMemo(
     () => ["Semua", ...Array.from(new Set(ENTRIES.map((e) => e.category))).sort()],
     [],
@@ -788,11 +760,6 @@ function Catalog() {
     for (const e of ENTRIES) counts.set(e.category, (counts.get(e.category) ?? 0) + 1);
     return counts;
   }, []);
-
-  const lastAdded = useMemo(
-    () => ENTRIES.reduce((max, e) => (e.added > max ? e.added : max), ENTRIES[0]?.added ?? ""),
-    [],
-  );
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -837,153 +804,32 @@ function Catalog() {
   };
 
   return (
-    <div data-theme={dark ? "dark" : "light"} className="vault min-h-screen bg-paper font-sans text-ink">
-      {/* Top bar */}
-      <header className="sticky top-0 z-40 border-b border-hairline bg-paper">
-        <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between gap-4 px-5 lg:px-10">
-          <a
-            href="#"
-            className="flex items-center gap-2 font-display text-lg font-black tracking-tight"
-          >
-            <svg
-              viewBox="0 0 256 256"
-              className="h-7 w-7"
-              role="img"
-              aria-label="Logo UI Component Vault"
-            >
-              <rect x="40" y="32" width="96" height="192" fill="#111110" />
-              <polygon
-                points="136,32 216,78 216,178 136,224"
-                fill="none"
-                stroke="#111110"
-                strokeWidth="16"
-                strokeLinejoin="round"
-              />
-              <rect x="160" y="104" width="32" height="32" fill="#D9F24F" />
-            </svg>
-            VAULT<sup className="text-[10px] font-bold">®</sup>
-          </a>
-          <nav
-            aria-label="Navigasi utama"
-            className="hidden items-center gap-6 md:flex"
-          >
-            <a
-              href="#katalog"
-              className="text-[11px] font-semibold tracking-[0.18em] uppercase hover:underline"
-            >
-              Katalog
-            </a>
-            <a
-              href="https://github.com/firnassw/ui-component-vault"
-              target="_blank"
-              rel="noreferrer"
-              className="text-[11px] font-semibold tracking-[0.18em] text-ink/60 uppercase hover:text-ink hover:underline"
-            >
-              GitHub ↗
-            </a>
-            <a href="#untuk-ai" className="text-xs font-bold uppercase tracking-widest hover:underline">
-              Untuk AI
-            </a>
-          </nav>
-          <div className="flex items-center gap-3">
-          <button className="vault-tool" aria-label={dark ? "Mode terang" : "Mode gelap"}
-            onClick={() => {
-              setDark(!dark);
-              localStorage.setItem("vault-theme", dark ? "light" : "dark");
-            }}>
-            {dark ? <Sun size={18}/> : <Moon size={18}/>}
-          </button>
-          <p className="font-mono text-xs font-medium tabular-nums">
-            {String(ENTRIES.length).padStart(2, "0")} KOMPONEN
-          </p>
-          </div>
-        </div>
-      </header>
-
+    <SiteShell>
       {/* Hero */}
-      <section className="mx-auto max-w-[1440px] px-5 pt-12 pb-10 sm:pt-16 lg:px-10">
-        <Label>Katalog Komponen — React · TypeScript · Tailwind</Label>
-        <h1 className="mt-5 font-display text-[clamp(3rem,9vw,7.5rem)] leading-[0.9] font-black tracking-tight uppercase">
+      <section className="home-wrap catalog-hero">
+        <Label>React · TypeScript · Tailwind CSS</Label>
+        <h1 className="mt-5 font-display text-[clamp(2rem,9vw,7.5rem)] leading-[0.9] font-black tracking-tight uppercase">
           UI Component
           <br />
           <span className="font-serif-accent font-normal normal-case italic">
             Vault
           </span>
         </h1>
-        <p className="mt-6 max-w-[60ch] text-[15px] leading-relaxed text-ink/60">
+        <p className="mt-6 max-w-[60ch] leading-relaxed text-ink/70">
           Koleksi komponen React + TypeScript + Tailwind CSS hasil bedah
           desain. Pilih kartu untuk melihat preview, spesifikasi, dan menyalin
           kodenya.
         </p>
-
-        {/* Scoreboard */}
-        <dl className="mt-12 grid grid-cols-2 gap-6 border-t border-hairline pt-6 md:grid-cols-4">
-          <div>
-            <dd className="font-display text-4xl font-extrabold tabular-nums">
-              {String(ENTRIES.length).padStart(2, "0")}
-            </dd>
-            <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-              Komponen
-            </dt>
-          </div>
-          <div>
-            <dd className="font-display text-4xl font-extrabold tabular-nums">
-              {String(categories.length - 1).padStart(2, "0")}
-            </dd>
-            <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-              Kategori
-            </dt>
-          </div>
-          <div>
-            <dd className="font-display text-4xl font-extrabold tabular-nums">
-              {lastAdded}
-            </dd>
-            <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-              Ditambahkan terakhir
-            </dt>
-          </div>
-          <div>
-            <dd className="font-display text-4xl font-extrabold tabular-nums">
-              100%
-            </dd>
-            <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-              Self-contained
-            </dt>
-          </div>
-        </dl>
       </section>
 
+      <div ref={resultsStart} />
       {/* Toolbar */}
       <div
         id="katalog"
-        className="sticky top-14 z-30 border-y border-hairline bg-paper"
+        className="catalog-toolbar sticky top-16 z-30 border-y border-hairline bg-paper"
       >
-        <div className="mx-auto grid max-w-[1440px] vault-controls gap-2 px-4 py-3 sm:gap-3 lg:px-10">
-          <label className="flex h-11 min-w-0 items-center gap-3 rounded-xl border border-hairline bg-white px-4 focus-within:border-ink sm:col-span-1">
-            <span className="sr-only">Cari komponen</span>
-            <Search className="h-4 w-4 shrink-0 text-ink/40" aria-hidden="true" />
-            <input
-              ref={search}
-              aria-keyshortcuts="Control+k Meta+k"
-              type="search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Cari komponen…"
-              className="min-w-0 flex-1 bg-transparent text-base [&::-webkit-search-cancel-button]:hidden outline-none placeholder:text-ink/40"
-            />
-            {!query && <kbd className="hidden shrink-0 rounded border border-hairline px-2 py-1 text-xs text-ink/60 lg:block">Ctrl K</kbd>}
-            {query && (
-              <button
-                type="button"
-                aria-label="Bersihkan pencarian"
-                onClick={() => setQuery("")}
-                className="rounded-full p-1 hover:bg-ink/5"
-              >
-                <X className="h-3.5 w-3.5" aria-hidden="true" />
-              </button>
-            )}
-          </label>
-
+        <div className="home-wrap grid vault-controls gap-2 py-3 sm:gap-3">
+          <CatalogSearch value={query} change={setQuery} placeholder="Cari komponen…"/>
           <Dropdown label="Filter kategori" value={category} onChange={setCategory}
             options={categories.map(cat => ({
               value: cat, text: cat === "Semua" ? "Semua kategori" : cat,
@@ -994,7 +840,7 @@ function Catalog() {
           <div
             className="flex h-11 overflow-hidden rounded-xl border border-hairline"
             role="group"
-            aria-label="Tampilan katalog"
+            aria-label="Tampilan UI Component"
           >
             <button
               type="button"
@@ -1022,7 +868,7 @@ function Catalog() {
         </div>
       </div>
 
-      <main className="mx-auto max-w-[1440px] px-5 py-5 lg:px-10">
+      <main className="home-wrap py-5">
         <div className="flex min-h-8 items-center justify-between gap-3 text-sm text-ink/65">
           <p aria-live="polite">
             <strong className="text-ink">{filtered.length}</strong> {isFiltering && <>dari {ENTRIES.length} </>}komponen
@@ -1059,12 +905,12 @@ function Catalog() {
           </div>
         ) : view === "grid" ? (
           /* Grid view */
-          <ul className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="catalog-grid mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {filtered.map((entry) => {
               const Preview = PREVIEW[entry.id];
               return (
                 <li key={entry.id} className="vault-card group relative isolate flex min-w-0 flex-col overflow-hidden rounded-2xl border border-hairline bg-white transition hover:border-ink/40 hover:shadow-md focus-within:border-ink">
-                    <div inert className="vault-sample relative w-full overflow-hidden border-b border-hairline">
+                    <div inert className="vault-sample preview-contain relative w-full overflow-hidden border-b border-hairline">
                       {Preview ? (
                         <ScaledPreview
                           designWidth={
@@ -1127,7 +973,7 @@ function Catalog() {
         ) : (
           /* Index view */
           <div className="mt-4 overflow-x-auto rounded-xl border border-hairline bg-white">
-            <table className="w-full min-w-[760px] text-left">
+            <table className="catalog-table w-full text-left">
               <thead>
                 <tr className="border-b border-hairline">
                   <th scope="col" className="py-3 pr-4 pl-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">No.</th>
@@ -1159,6 +1005,7 @@ function Catalog() {
                       <span className="group-hover:underline group-hover:decoration-[#D9F24F] group-hover:decoration-4 group-hover:underline-offset-4">
                         {entry.name}
                       </span>
+                      <span className="mt-1 block text-xs font-medium tracking-normal text-ink/60 sm:hidden">{entry.category}</span>
                     </td>
                     <td className="py-4 pr-4 text-sm text-ink/70">{entry.category}</td>
                     <td className="py-4 pr-4 font-mono text-xs text-ink/60">{entry.path}</td>
@@ -1185,73 +1032,7 @@ function Catalog() {
         )}
       </main>
 
-      {/* Footer */}
-      <footer id="untuk-ai" className="border-t border-hairline">
-        <div className="mx-auto max-w-[1440px] px-5 py-8 lg:px-10">
-          {/* Untuk AI */}
-          <div className="flex flex-col gap-4 border border-hairline bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p className="text-[11px] font-semibold tracking-[0.18em] uppercase">
-                Untuk AI
-              </p>
-              <p className="mt-2 max-w-[62ch] text-sm leading-relaxed text-ink/60">
-                Membangun web dengan AI (v0 / ChatGPT / Claude / Cursor)?
-                Kirim link vault ini ke AI-mu — ia bisa membaca katalog di{" "}
-                <a
-                  href="/llms.txt"
-                  className="font-mono text-[13px] text-ink underline underline-offset-2 hover:decoration-[#D9F24F] hover:decoration-2"
-                >
-                  /llms.txt
-                </a>{" "}
-                atau{" "}
-                <a
-                  href="/registry.json"
-                  className="font-mono text-[13px] text-ink underline underline-offset-2 hover:decoration-[#D9F24F] hover:decoration-2"
-                >
-                  /registry.json
-                </a>{" "}
-                dan memakai komponen yang cocok.
-              </p>
-            </div>
-            <div className="flex shrink-0 flex-wrap items-center gap-3">
-              <button
-                type="button"
-                onClick={async () => {
-                  if (await copyText(AI_INSTRUCTION))
-                    flashCopied("Instruksi untuk AI disalin");
-                }}
-                className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink"
-                style={{ backgroundColor: ACCENT }}
-              >
-                <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
-                Salin instruksi untuk AI
-              </button>
-              {copied === "Instruksi untuk AI disalin" && (
-                <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
-                  <Check className="h-4 w-4" aria-hidden="true" />
-                  {copied}
-                </span>
-              )}
-            </div>
-          </div>
-          <div className="mt-8 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-[11px] font-semibold tracking-[0.18em] uppercase">
-              UI Component Vault — Hasil Bedah Desain
-            </p>
-            <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-              React + TypeScript + Tailwind
-            </p>
-          </div>
-          <p className="mt-3 text-xs leading-relaxed text-ink/50">
-            Tambah komponen: tambah file di{" "}
-            <code className="font-mono text-ink">components/&lt;kategori&gt;/</code>{" "}
-            + satu entri di <code className="font-mono text-ink">registry.json</code> —
-            lihat README.md untuk langkah lengkapnya.
-          </p>
-        </div>
-      </footer>
-
-      {!selected && copied && copied !== "Instruksi untuk AI disalin" && (
+      {!selected && copied && (
         <p role="status" className="vault-notice">
           {copied}
         </p>
@@ -1263,7 +1044,7 @@ function Catalog() {
           move={index => setSelectedId(filtered[index].id)}
           close={() => setSelectedId(null)} copy={copy} notice={copied}/>
       )}
-    </div>
+    </SiteShell>
   );
 }
 
