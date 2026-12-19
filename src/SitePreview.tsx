@@ -11,6 +11,8 @@ import EthiackHero from "../components/ethiack/ethiack-hero";
 import OrangeHero from "../components/orangepanda/orangepanda-hero";
 import OrangeNav from "../components/orangepanda/orangepanda-navbar";
 import StudioHero from "../components/6g-studio/6g-studio-hero";
+import DwellNav from "../components/dwell/dwell-navbar";
+import DwellHero from "../components/dwell/dwell-hero";
 
 const examples = {
   agats: <AgatsHero/>,
@@ -22,6 +24,7 @@ const examples = {
   orangepanda: <><OrangeNav/><OrangeHero/></>,
   "6g-studio": <StudioHero/>,
   ecommerce: <Store/>,
+  dwell: <><DwellNav/><DwellHero/></>,
 };
 
 export default function SitePreview() {

@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-97-111110)
+![Components](https://img.shields.io/badge/components-105-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,6 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (10 styles so far, latest: Dwell)
 
 ## Quick start
 
@@ -44,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-97 components across 20 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+105 components across 21 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -174,6 +175,14 @@ Requires Node.js 20+ and npm.
 | Content Architecture CTA | content-architecture | Airy centered closing section with a small charcoal text spiral, big headline, and one black button. | `components/content-architecture/contentarch-cta.tsx` |
 
 | Content Architecture Footer | content-architecture | Cream footer with diagonal logo mark, newsletter form, Resources and Legal columns, and a mono bottom bar. | `components/content-architecture/contentarch-footer.tsx` |
+| Dwell Navbar | dwell | Olive bar with small serif wordmark, mono uppercase links and a round menu button opening giant serif menu rows. | `components/dwell/dwell-navbar.tsx` |
+| Dwell Hero | dwell | Full-bleed olive landscape gradient inside a sky-bordered inset frame, giant lowercase serif words scattered around a centred video card. | `components/dwell/dwell-hero.tsx` |
+| Dwell Intro | dwell | Chalk statement section: giant serif lead, struck-through rent and buy, then the third-way question and meet Dwell. | `components/dwell/dwell-intro.tsx` |
+| Dwell Pillars | dwell | Three numbered promise panels; the active one turns dark olive with sky numbering while the rest stay stone. | `components/dwell/dwell-pillars.tsx` |
+| Dwell Comparison | dwell | Night-olive comparison with a year 5/7/10 pill toggle driving sky versus moss wealth bars. | `components/dwell/dwell-comparison.tsx` |
+| Dwell Register | dwell | Sky-blue register section with serif interest tabs, pill inputs and a dark thank-you panel after submit. | `components/dwell/dwell-register.tsx` |
+| Dwell FAQ | dwell | Chalk FAQ list of giant serif questions; the open one reveals a dark olive answer panel with video label. | `components/dwell/dwell-faq.tsx` |
+| Dwell Footer | dwell | Night-olive footer with giant sky serif headline, mono link grid, live Melbourne clock and legal row. | `components/dwell/dwell-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

@@ -16,7 +16,7 @@ const collection = [
   { name: "Ethiack", category: "Tech", font: "Sans / Pixel display / Monospace", site: "ethiack", colors: ["#041613", "#63F28A", "#CFF7D8", "#07110F", "#FFFFFF", "#FF1F2C"] },
   { name: "Orange Panda", category: "Minimal", font: "Inter", site: "orangepanda", colors: ["#FFFFFF", "#000000", "#F5F5F5"] },
   { name: "6G Studio", category: "Tech", font: "Eurostile / Arial Narrow", site: "6g-studio", colors: ["#000000", "#FFFFFF", "#FF295E", "#7F7F7F"] },
-  { name: "Ecommerce", category: "Minimal", font: "Inter / System UI", site: "ecommerce", colors: ["#E6E5E1", "#090809", "#C84A30", "#8A8780"] },
+  { name: "Ecommerce", category: "Minimal", font: "Inter / System UI", site: "ecommerce", colors: ["#E6E5E1", "#090809", "#C84A30", "#8A8780"] },  { name: "Dwell", category: "Editorial", font: "Serif display / Monospace", site: "dwell", colors: ["#373710", "#AAD1EE", "#F5F4ED", "#5D5D49", "#D1E5F4", "#161605"] },
 ];
 
 type Style = typeof collection[number];

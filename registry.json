@@ -1573,5 +1573,154 @@
       "#FFFFFF"
     ],
     "path": "components/content-architecture/contentarch-footer.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (dwell-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, serif via inline Georgia. Layout: header bg-[#373710] text-[#F5F4ED]; inner mx-auto max-w-[1440px] h-[76px] px-5 md:px-10 flex items-center justify-between. Left wordmark link text-[28px] tracking-tight text-[#AAD1EE] with a chalk full stop. Right nav gap-6 md:gap-9: links hidden sm:block font-mono text-[11px] uppercase tracking-[0.18em] text-[#D1E5F4], then a round h-11 w-11 border border-[#AAD1EE]/50 menu button toggling Menu and X icons, hover fills sky with #161605 icon. Open panel: border-t border-[#F5F4ED]/15, menu rows border-b py-3, lowercase serif text-3xl md:text-4xl with ArrowUpRight in #5D5D49, then a mono social row in #DAD9D2. Props: wordmark, links, menuLinks, all optional with placeholder defaults. State: open boolean toggling the panel.",
+    "category": "dwell",
+    "description": "Olive bar with small serif wordmark, mono uppercase links and a round menu button opening giant serif menu rows.",
+    "font": "Serif display (Georgia) + monospace labels",
+    "id": "dwell-navbar",
+    "name": "Dwell Navbar",
+    "palette": [
+      "#373710",
+      "#F5F4ED",
+      "#AAD1EE",
+      "#D1E5F4",
+      "#161605",
+      "#5D5D49",
+      "#DAD9D2"
+    ],
+    "path": "components/dwell/dwell-navbar.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (dwell-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, serif via inline Georgia, landscape faked with CSS gradients. Layout: section relative overflow-hidden bg-[#373710] text-[#AAD1EE]; absolute gradient layer mixing #BADCF7, #DAD9D2, #5D5D49 and #161605. Inset frame m-3 md:m-6 rounded-[24px] border border-[#AAD1EE]/70 px-5 md:px-12 pt-16 md:pt-20 pb-10. Headline lowercase serif leading-[0.92] tracking-tight, three block spans text-[19vw] md:text-[150px]: first pl-[6%], second text-right, third pl-[30%]. Centred hidden md:block video card w-[min(560px,44%)] aspect-[16/10] rounded-[20px] bg-[#161605] with a mono story label, Play icon and sky underline. Bottom row: mono scroll label with fading sky rule, dark #30301A pill CTA, serif subtext max-w-[300px] text-[19px] text-[#D1E5F4], one #F5F4ED glow inside the card. Props: words, subtext, storyLabel, ctaLabel, scrollLabel, all optional. State: none.",
+    "category": "dwell",
+    "description": "Full-bleed olive landscape gradient inside a sky-bordered inset frame, giant lowercase serif words scattered around a centred video card.",
+    "font": "Serif display (Georgia) + monospace labels",
+    "id": "dwell-hero",
+    "name": "Dwell Hero",
+    "palette": [
+      "#373710",
+      "#AAD1EE",
+      "#BADCF7",
+      "#5D5D49",
+      "#DAD9D2",
+      "#161605",
+      "#D1E5F4",
+      "#F5F4ED",
+      "#30301A"
+    ],
+    "path": "components/dwell/dwell-hero.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (dwell-intro.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, serif via inline Georgia. Layout: section bg-[#F5F4ED] text-[#373710] px-5 md:px-12 py-24 md:py-36; inner mx-auto max-w-[1200px]. Lead paragraph serif max-w-[820px] text-4xl md:text-6xl leading-[1.12] tracking-tight. Below mt-14, two lowercase serif choices text-6xl md:text-8xl text-[#5D5D49] with line-through decoration-[#AAD1EE] decoration-[3px], separated by a mono uppercase or label text-[11px] tracking-[0.18em]. Then mt-20 border-t border-[#373710]/15 pt-10 flex flex-wrap items-end justify-between gap-10: serif question text-4xl md:text-6xl max-w-[640px], meet heading mt-6 lowercase serif text-6xl md:text-8xl text-[#5D5D49], and a dark pill CTA bg-[#373710] hover:bg-[#161605] mono uppercase text-[11px] with ArrowRight sliding on hover. Props: lead, choices, question, meetLabel, ctaLabel, all optional with placeholder defaults. State: none.",
+    "category": "dwell",
+    "description": "Chalk statement section: giant serif lead, struck-through rent and buy, then the third-way question and meet Dwell.",
+    "font": "Serif display (Georgia) + monospace labels",
+    "id": "dwell-intro",
+    "name": "Dwell Intro",
+    "palette": [
+      "#F5F4ED",
+      "#373710",
+      "#5D5D49",
+      "#AAD1EE",
+      "#161605"
+    ],
+    "path": "components/dwell/dwell-intro.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (dwell-pillars.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, serif via inline Georgia. Layout: section bg-[#F5F4ED] text-[#373710] px-5 md:px-12 pb-24 md:pb-36; inner mx-auto max-w-[1200px]; grid gap-4 md:grid-cols-3 of button panels rounded-[24px] p-8 text-left md:min-h-[420px] transition-colors duration-300. Active panel bg-[#373710] text-[#F5F4ED]; inactive bg-[#DAD9D2]/60 hover:bg-[#D1E5F4]/70. Each panel: mono number text-[11px] uppercase tracking-[0.18em], sky #AAD1EE when active else #5D5D49; serif title mt-16 md:mt-24 text-4xl md:text-[44px] leading-[1.05] tracking-tight; body mt-5 max-w-[320px] text-[17px] leading-relaxed. Below mt-10 a centred outline pill CTA border-[#373710] mono uppercase with ArrowRight, filling dark on hover. Props: pillars array of title and body, ctaLabel, both optional. State: active index, first panel selected by default.",
+    "category": "dwell",
+    "description": "Three numbered promise panels; the active one turns dark olive with sky numbering while the rest stay stone.",
+    "font": "Serif display (Georgia) + monospace labels",
+    "id": "dwell-pillars",
+    "name": "Dwell Pillars",
+    "palette": [
+      "#F5F4ED",
+      "#373710",
+      "#AAD1EE",
+      "#DAD9D2",
+      "#D1E5F4",
+      "#5D5D49"
+    ],
+    "path": "components/dwell/dwell-pillars.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (dwell-comparison.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, serif via inline Georgia. Layout: section bg-[#161605] text-[#F5F4ED] px-5 md:px-12 py-24 md:py-36; inner mx-auto max-w-[1200px]. Header flex flex-wrap items-end justify-between gap-8: lowercase serif heading max-w-[620px] text-5xl md:text-7xl leading-[1.02] tracking-tight, subtext max-w-[320px] text-[17px] text-[#DAD9D2]. Toggle row mt-16: mono label text-[11px] uppercase tracking-[0.18em], pill group rounded-full border border-[#F5F4ED]/25 p-1, year buttons rounded-full px-6 py-2 font-mono text-[12px], active bg-[#AAD1EE] text-[#161605]. Bars mt-12 space-y-10: serif label text-3xl, mono value text-[#D1E5F4], track h-14 md:h-[72px] rounded-full bg-[#F5F4ED]/10, fill rounded-full transition-all duration-700 width as value over max percent, sky for Dwell and #5D5D49 for Buying, mono note under each. Footnote mt-14 max-w-[760px] text-sm text-[#DAD9D2]/80. Props: heading, subtext, years, dwellValues, buyingValues, footnote, all optional. State: selected year index.",
+    "category": "dwell",
+    "description": "Night-olive comparison with a year 5/7/10 pill toggle driving sky versus moss wealth bars.",
+    "font": "Serif display (Georgia) + monospace labels",
+    "id": "dwell-comparison",
+    "name": "Dwell Comparison",
+    "palette": [
+      "#161605",
+      "#F5F4ED",
+      "#AAD1EE",
+      "#5D5D49",
+      "#DAD9D2",
+      "#D1E5F4"
+    ],
+    "path": "components/dwell/dwell-comparison.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (dwell-register.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, serif via inline Georgia. Layout: section bg-[#D1E5F4] text-[#373710] px-5 md:px-12 py-24 md:py-36; inner mx-auto max-w-[1200px] grid gap-14 md:grid-cols-[1fr_1.1fr]. Left: lowercase serif heading text-5xl md:text-7xl leading-[1.02] tracking-tight, mono label mt-8 text-[11px] uppercase tracking-[0.18em] text-[#5D5D49], interest tabs mt-4 flex flex-wrap gap-2, serif lowercase rounded-full px-7 py-2.5 text-2xl, active bg-[#373710] text-[#F5F4ED], inactive border border-[#373710]/30. Right form space-y-4: pill inputs w-full rounded-full border border-[#373710]/25 bg-transparent px-5 py-3.5 placeholder:text-[#5D5D49], name and state rows grid gap-4 sm:grid-cols-2, checkbox accent-[#373710], submit pill bg-[#373710] hover:bg-[#161605] mono uppercase with ArrowRight. Submitted state swaps the form for a rounded-[24px] bg-[#373710] panel with sky #AAD1EE Check badge, serif success heading and #DAD9D2 body. Props: heading, tabs, submitLabel, successHeading, all optional. State: active tab and sent boolean.",
+    "category": "dwell",
+    "description": "Sky-blue register section with serif interest tabs, pill inputs and a dark thank-you panel after submit.",
+    "font": "Serif display (Georgia) + monospace labels",
+    "id": "dwell-register",
+    "name": "Dwell Register",
+    "palette": [
+      "#D1E5F4",
+      "#373710",
+      "#5D5D49",
+      "#F5F4ED",
+      "#161605",
+      "#AAD1EE",
+      "#DAD9D2"
+    ],
+    "path": "components/dwell/dwell-register.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (dwell-faq.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, serif via inline Georgia. Layout: section bg-[#F5F4ED] text-[#373710] px-5 md:px-12 py-24 md:py-36; inner mx-auto max-w-[1200px]. Lowercase serif heading max-w-[700px] text-5xl md:text-7xl leading-[1.02] tracking-tight. List mt-16, each item border-t border-[#373710]/15, last also border-b. Row button flex w-full items-center justify-between gap-6 py-5 text-left: serif question text-3xl md:text-[40px] tracking-tight, open turns #5D5D49; round h-11 w-11 border border-[#373710]/30 Plus icon that rotates 45 degrees and fills bg-[#373710] text-[#F5F4ED] when open. Open answer mb-6 max-w-[760px] rounded-[20px] bg-[#373710] p-7 md:p-9, body text-[17px] leading-relaxed text-[#DAD9D2], mono video label mt-5 text-[11px] uppercase tracking-[0.18em] text-[#AAD1EE]. Outline pill more link mt-10 with ArrowRight. Props: heading, questions, answer, moreLabel, all optional. State: open index, first question open, clicking it closes.",
+    "category": "dwell",
+    "description": "Chalk FAQ list of giant serif questions; the open one reveals a dark olive answer panel with video label.",
+    "font": "Serif display (Georgia) + monospace labels",
+    "id": "dwell-faq",
+    "name": "Dwell FAQ",
+    "palette": [
+      "#F5F4ED",
+      "#373710",
+      "#5D5D49",
+      "#AAD1EE",
+      "#DAD9D2"
+    ],
+    "path": "components/dwell/dwell-faq.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (dwell-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, serif via inline Georgia. Layout: footer overflow-hidden bg-[#161605] text-[#F5F4ED] px-5 md:px-12 pt-20 md:pt-28 pb-10; inner mx-auto max-w-[1300px]. Top flex flex-wrap items-start justify-between gap-10: lowercase serif heading max-w-[720px] text-6xl md:text-8xl leading-[0.98] tracking-tight text-[#AAD1EE], pill CTA bg-[#373710] hover:bg-[#30301A] mono uppercase text-[11px] tracking-[0.18em] text-[#D1E5F4]. Link grid mt-16 grid-cols-2 sm:grid-cols-4 gap-x-8 gap-y-3 border-t border-[#F5F4ED]/15 pt-10, mono uppercase links text-[#DAD9D2] with ArrowUpRight fading in on hover. Bottom row mt-14 flex flex-wrap justify-between gap-5 font-mono text-[11px] uppercase tracking-[0.18em] text-[#5D5D49]: city plus live clock, copyright, legal links. Props: heading, links, city, legal, all optional with placeholder defaults. State: time string updated every thirty seconds for Australia/Melbourne.",
+    "category": "dwell",
+    "description": "Night-olive footer with giant sky serif headline, mono link grid, live Melbourne clock and legal row.",
+    "font": "Serif display (Georgia) + monospace labels",
+    "id": "dwell-footer",
+    "name": "Dwell Footer",
+    "palette": [
+      "#161605",
+      "#F5F4ED",
+      "#AAD1EE",
+      "#373710",
+      "#D1E5F4",
+      "#30301A",
+      "#DAD9D2",
+      "#5D5D49"
+    ],
+    "path": "components/dwell/dwell-footer.tsx"
   }
 ]

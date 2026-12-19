@@ -140,6 +140,15 @@ import BooleansequencePlayground from "../components/booleansequence/booleansequ
 import BooleansequenceExhibition from "../components/booleansequence/booleansequence-exhibition";
 import BooleansequenceFooter from "../components/booleansequence/booleansequence-footer";
 
+import DwellNavbar from "../components/dwell/dwell-navbar";
+import DwellHero from "../components/dwell/dwell-hero";
+import DwellIntro from "../components/dwell/dwell-intro";
+import DwellPillars from "../components/dwell/dwell-pillars";
+import DwellComparison from "../components/dwell/dwell-comparison";
+import DwellRegister from "../components/dwell/dwell-register";
+import DwellFaq from "../components/dwell/dwell-faq";
+import DwellFooter from "../components/dwell/dwell-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -264,6 +273,14 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "booleansequence-playground": BooleansequencePlayground,
   "booleansequence-exhibition": BooleansequenceExhibition,
   "booleansequence-footer": BooleansequenceFooter,
+  "dwell-navbar": DwellNavbar,
+  "dwell-hero": DwellHero,
+  "dwell-intro": DwellIntro,
+  "dwell-pillars": DwellPillars,
+  "dwell-comparison": DwellComparison,
+  "dwell-register": DwellRegister,
+  "dwell-faq": DwellFaq,
+  "dwell-footer": DwellFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -460,7 +477,22 @@ const LAYOUT_BY_ID: Record<string, string> = {
   "booleansequence-exhibition":
     "Headline raksasa, panel 3 monitor, statement, grid metadata, galeri 3 panel.",
   "booleansequence-footer":
-    "Marquee raksasa berjalan, statement kiri, tabel mono + tombol biru kanan.",
+    "Marquee raksasa berjalan, statement kiri, tabel mono + tombol biru kanan.",  "dwell-navbar":
+    "Bar olive, wordmark serif kiri, tautan mono + tombol menu bundar kanan, panel menu serif raksasa.",
+  "dwell-hero":
+    "Frame inset berborder langit di atas gradasi olive, kata serif raksasa tersebar, kartu video tengah, pill register.",
+  "dwell-intro":
+    "Pernyataan serif di kapur, rent/buy tercoret langit, pertanyaan jalan ketiga + meet Dwell.",
+  "dwell-pillars":
+    "3 panel janji bernomor, panel aktif olive gelap, CTA outline di tengah bawah.",
+  "dwell-comparison":
+    "Bg malam olive, toggle tahun 5/7/10, bar kekayaan langit vs moss, catatan ilustrasi.",
+  "dwell-register":
+    "Bg biru awan, tab serif living/trades/enquiry, input pill, panel terima kasih olive.",
+  "dwell-faq":
+    "Daftar pertanyaan serif raksasa, jawaban terbuka di panel olive + label video.",
+  "dwell-footer":
+    "Judul serif langit raksasa di malam olive, grid tautan mono, jam Melbourne, bar legal.",
 };
 
 const ACCENT = "#D9F24F";

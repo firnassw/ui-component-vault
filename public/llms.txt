@@ -221,3 +221,19 @@
   Airy centered closing section with a small charcoal text spiral, big headline, and one black button.
 - Content Architecture Footer (content-architecture) — components/content-architecture/contentarch-footer.tsx
   Cream footer with diagonal logo mark, newsletter form, Resources and Legal columns, and a mono bottom bar.
+- Dwell Navbar (dwell) — components/dwell/dwell-navbar.tsx
+  Olive bar with small serif wordmark, mono uppercase links and a round menu button opening giant serif menu rows.
+- Dwell Hero (dwell) — components/dwell/dwell-hero.tsx
+  Full-bleed olive landscape gradient inside a sky-bordered inset frame, giant lowercase serif words scattered around a centred video card.
+- Dwell Intro (dwell) — components/dwell/dwell-intro.tsx
+  Chalk statement section: giant serif lead, struck-through rent and buy, then the third-way question and meet Dwell.
+- Dwell Pillars (dwell) — components/dwell/dwell-pillars.tsx
+  Three numbered promise panels; the active one turns dark olive with sky numbering while the rest stay stone.
+- Dwell Comparison (dwell) — components/dwell/dwell-comparison.tsx
+  Night-olive comparison with a year 5/7/10 pill toggle driving sky versus moss wealth bars.
+- Dwell Register (dwell) — components/dwell/dwell-register.tsx
+  Sky-blue register section with serif interest tabs, pill inputs and a dark thank-you panel after submit.
+- Dwell FAQ (dwell) — components/dwell/dwell-faq.tsx
+  Chalk FAQ list of giant serif questions; the open one reveals a dark olive answer panel with video label.
+- Dwell Footer (dwell) — components/dwell/dwell-footer.tsx
+  Night-olive footer with giant sky serif headline, mono link grid, live Melbourne clock and legal row.
