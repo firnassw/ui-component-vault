@@ -224,7 +224,7 @@
 - Dwell Navbar (dwell) — components/dwell/dwell-navbar.tsx
   Olive bar with small serif wordmark, mono uppercase links and a round menu button opening giant serif menu rows.
 - Dwell Hero (dwell) — components/dwell/dwell-hero.tsx
-  Full-bleed olive landscape gradient inside a sky-bordered inset frame, giant lowercase serif words scattered around a centred video card.
+  Olive-to-night gradient inside a sky-bordered inset frame, giant lowercase serif words layered over a centred illustrated landscape card with a small house.
 - Dwell Intro (dwell) — components/dwell/dwell-intro.tsx
   Chalk statement section: giant serif lead, struck-through rent and buy, then the third-way question and meet Dwell.
 - Dwell Pillars (dwell) — components/dwell/dwell-pillars.tsx
