@@ -123,7 +123,6 @@
   Navbar MentalEdge: pill mengambang dengan logo serif + 'team' script, tautan tengah, CTA script 'Get in touch', 13 tema warna, dan menu drawer midnight di mobile.
 - MentalEdge Hero (Hero) — components/mentaledge/mentaledge-hero.tsx
   Hero MentalEdge: kartu indigo sticky 230svh dengan pegunungan parallax, eyebrow berputar, judul raksasa 'matters.', dan badge 'learn more' yang berputar.
-  Needs MentalEdge: gradien krem ke koral, header 'you need?' violet, dan 4 kartu kebutuhan warna-warni miring dengan foto placeholder grayscale.
 - Fine Acts Intro Loader (loader) — components/fineacts/fineacts-intro-loader.tsx
   Full-screen black intro loader with giant falling letters and replay button.
 - Fine Acts Navbar (navigation) — components/fineacts/fineacts-navbar.tsx
@@ -178,3 +177,47 @@
   Centered uppercase call to action over faint terminal text lines.
 - Ethiack Footer (ethiack) — components/ethiack/ethiack-footer.tsx
   Neon footer with a giant pixel word, badge, socials, and legal row.
+- BooleanSequence Loader (booleansequence) — components/booleansequence/booleansequence-loader.tsx
+  Black loading screen with a dim binary sign field and a giant counting percent.
+- BooleanSequence Navbar (booleansequence) — components/booleansequence/booleansequence-navbar.tsx
+  Transparent black navbar with a two-weight wordmark and segmented sign-mode controls.
+- BooleanSequence Hero (booleansequence) — components/booleansequence/booleansequence-hero.tsx
+  Generative red plus/minus sign field behind a giant white headline; clicking reshapes the wave.
+- BooleanSequence Concept (booleansequence) — components/booleansequence/booleansequence-concept.tsx
+  Giant red three-line statement with inline sign chips and two red text columns on the right half.
+- BooleanSequence Society (booleansequence) — components/booleansequence/booleansequence-society.tsx
+  Split panel with a distant sign crowd and an altitude slider that zooms the field.
+- BooleanSequence Verbs (booleansequence) — components/booleansequence/booleansequence-verbs.tsx
+  Numbered verb list beside a framed sign field that changes with the selected verb.
+- BooleanSequence Alphabets (booleansequence) — components/booleansequence/booleansequence-alphabets.tsx
+  Sliding strip of three monitor cards, each showing a different sign alphabet and colour pairing.
+- BooleanSequence Playground (booleansequence) — components/booleansequence/booleansequence-playground.tsx
+  Pale pink playground with a live sign field driven by colour swatches, characters and sliders.
+- BooleanSequence Exhibition (booleansequence) — components/booleansequence/booleansequence-exhibition.tsx
+  Exhibition page section with a three-monitor panel, statement, metadata grids and gallery placeholders.
+- BooleanSequence Footer (booleansequence) — components/booleansequence/booleansequence-footer.tsx
+  Warm grey footer with a giant scrolling sign marquee, statement and mono table in electric blue.
+- Content Architecture Loader (content-architecture) — components/content-architecture/contentarch-loader.tsx
+  Split cream and charcoal loader with a rotating monospace text spiral and a dotted progress pill.
+- Content Architecture Navbar (content-architecture) — components/content-architecture/contentarch-navbar.tsx
+  Floating dark dotted pill navbar with mono links, an orange pricing dot, and a scrolling promo marquee strip.
+- Content Architecture Hero (content-architecture) — components/content-architecture/contentarch-hero.tsx
+  Split hero with a giant two-line headline on cream and a rotating monospace text spiral on charcoal.
+- Content Architecture Cost (content-architecture) — components/content-architecture/contentarch-cost.tsx
+  Cream cost section with an animated giant hour counter beside a dotted monospace receipt table grouped by day.
+- Content Architecture Features (content-architecture) — components/content-architecture/contentarch-features.tsx
+  Charcoal feature index of ten numbered mono items with zig-zag indentation, expandable details, and a minimap.
+- Content Architecture Repo (content-architecture) — components/content-architecture/contentarch-repo.tsx
+  IDE-style repository panel with edition tabs, a mono file explorer, markdown editor, minimap, and toggleable terminal.
+- Content Architecture Showcase (content-architecture) — components/content-architecture/contentarch-showcase.tsx
+  Two-column grid of six projects with monochrome ASCII dither thumbnails and mono captions.
+- Content Architecture Testimonials (content-architecture) — components/content-architecture/contentarch-testimonials.tsx
+  Testimonial slider with a large charcoal dotted card, next-card peek, and mono prev/next controls.
+- Content Architecture Pricing (content-architecture) — components/content-architecture/contentarch-pricing.tsx
+  Ticket-style pricing card with giant price, edition toggle, feature checklist, and ASCII building illustration.
+- Content Architecture FAQ (content-architecture) — components/content-architecture/contentarch-faq.tsx
+  Charcoal two-column FAQ with a sticky headline and an eight-question hairline mono accordion.
+- Content Architecture CTA (content-architecture) — components/content-architecture/contentarch-cta.tsx
+  Airy centered closing section with a small charcoal text spiral, big headline, and one black button.
+- Content Architecture Footer (content-architecture) — components/content-architecture/contentarch-footer.tsx
+  Cream footer with diagonal logo mark, newsletter form, Resources and Legal columns, and a mono bottom bar.

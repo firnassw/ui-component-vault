@@ -338,3 +338,15 @@ button:disabled {
   letter-spacing: -0.02em;
   text-transform: uppercase;
 }
+
+/* Font untuk komponen booleanSequence (grotesk tebal + mono). */
+.font-boolean {
+  font-family: "Archivo", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Font untuk komponen The Content Architecture (sans humanis + mono). */
+.font-tca {
+  font-family: "Inter", "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: -0.01em;
+}

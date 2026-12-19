@@ -188,6 +188,52 @@ import ethiackCtaSource from "../components/ethiack/ethiack-cta.tsx?raw";
 import EthiackFooter from "../components/ethiack/ethiack-footer";
 import ethiackFooterSource from "../components/ethiack/ethiack-footer.tsx?raw";
 
+import ContentarchLoader from "../components/content-architecture/contentarch-loader";
+import contentarchLoaderSource from "../components/content-architecture/contentarch-loader.tsx?raw";
+import ContentarchNavbar from "../components/content-architecture/contentarch-navbar";
+import contentarchNavbarSource from "../components/content-architecture/contentarch-navbar.tsx?raw";
+import ContentarchHero from "../components/content-architecture/contentarch-hero";
+import contentarchHeroSource from "../components/content-architecture/contentarch-hero.tsx?raw";
+import ContentarchCost from "../components/content-architecture/contentarch-cost";
+import contentarchCostSource from "../components/content-architecture/contentarch-cost.tsx?raw";
+import ContentarchFeatures from "../components/content-architecture/contentarch-features";
+import contentarchFeaturesSource from "../components/content-architecture/contentarch-features.tsx?raw";
+import ContentarchRepo from "../components/content-architecture/contentarch-repo";
+import contentarchRepoSource from "../components/content-architecture/contentarch-repo.tsx?raw";
+import ContentarchShowcase from "../components/content-architecture/contentarch-showcase";
+import contentarchShowcaseSource from "../components/content-architecture/contentarch-showcase.tsx?raw";
+import ContentarchTestimonials from "../components/content-architecture/contentarch-testimonials";
+import contentarchTestimonialsSource from "../components/content-architecture/contentarch-testimonials.tsx?raw";
+import ContentarchPricing from "../components/content-architecture/contentarch-pricing";
+import contentarchPricingSource from "../components/content-architecture/contentarch-pricing.tsx?raw";
+import ContentarchFaq from "../components/content-architecture/contentarch-faq";
+import contentarchFaqSource from "../components/content-architecture/contentarch-faq.tsx?raw";
+import ContentarchCta from "../components/content-architecture/contentarch-cta";
+import contentarchCtaSource from "../components/content-architecture/contentarch-cta.tsx?raw";
+import ContentarchFooter from "../components/content-architecture/contentarch-footer";
+import contentarchFooterSource from "../components/content-architecture/contentarch-footer.tsx?raw";
+
+import BooleansequenceLoader from "../components/booleansequence/booleansequence-loader";
+import booleansequenceLoaderSource from "../components/booleansequence/booleansequence-loader.tsx?raw";
+import BooleansequenceNavbar from "../components/booleansequence/booleansequence-navbar";
+import booleansequenceNavbarSource from "../components/booleansequence/booleansequence-navbar.tsx?raw";
+import BooleansequenceHero from "../components/booleansequence/booleansequence-hero";
+import booleansequenceHeroSource from "../components/booleansequence/booleansequence-hero.tsx?raw";
+import BooleansequenceConcept from "../components/booleansequence/booleansequence-concept";
+import booleansequenceConceptSource from "../components/booleansequence/booleansequence-concept.tsx?raw";
+import BooleansequenceSociety from "../components/booleansequence/booleansequence-society";
+import booleansequenceSocietySource from "../components/booleansequence/booleansequence-society.tsx?raw";
+import BooleansequenceVerbs from "../components/booleansequence/booleansequence-verbs";
+import booleansequenceVerbsSource from "../components/booleansequence/booleansequence-verbs.tsx?raw";
+import BooleansequenceAlphabets from "../components/booleansequence/booleansequence-alphabets";
+import booleansequenceAlphabetsSource from "../components/booleansequence/booleansequence-alphabets.tsx?raw";
+import BooleansequencePlayground from "../components/booleansequence/booleansequence-playground";
+import booleansequencePlaygroundSource from "../components/booleansequence/booleansequence-playground.tsx?raw";
+import BooleansequenceExhibition from "../components/booleansequence/booleansequence-exhibition";
+import booleansequenceExhibitionSource from "../components/booleansequence/booleansequence-exhibition.tsx?raw";
+import BooleansequenceFooter from "../components/booleansequence/booleansequence-footer";
+import booleansequenceFooterSource from "../components/booleansequence/booleansequence-footer.tsx?raw";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -287,6 +333,28 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "fineacts-hero": FineActsHero,
   "fineacts-navbar": FineActsNavbar,
   "fineacts-intro-loader": FineActsIntroLoader,
+  "contentarch-loader": ContentarchLoader,
+  "contentarch-navbar": ContentarchNavbar,
+  "contentarch-hero": ContentarchHero,
+  "contentarch-cost": ContentarchCost,
+  "contentarch-features": ContentarchFeatures,
+  "contentarch-repo": ContentarchRepo,
+  "contentarch-showcase": ContentarchShowcase,
+  "contentarch-testimonials": ContentarchTestimonials,
+  "contentarch-pricing": ContentarchPricing,
+  "contentarch-faq": ContentarchFaq,
+  "contentarch-cta": ContentarchCta,
+  "contentarch-footer": ContentarchFooter,
+  "booleansequence-loader": BooleansequenceLoader,
+  "booleansequence-navbar": BooleansequenceNavbar,
+  "booleansequence-hero": BooleansequenceHero,
+  "booleansequence-concept": BooleansequenceConcept,
+  "booleansequence-society": BooleansequenceSociety,
+  "booleansequence-verbs": BooleansequenceVerbs,
+  "booleansequence-alphabets": BooleansequenceAlphabets,
+  "booleansequence-playground": BooleansequencePlayground,
+  "booleansequence-exhibition": BooleansequenceExhibition,
+  "booleansequence-footer": BooleansequenceFooter,
 };
 
 const SOURCE: Record<string, string> = {
@@ -365,6 +433,28 @@ const SOURCE: Record<string, string> = {
   "fineacts-hero": fineActsHeroSource,
   "fineacts-navbar": fineActsNavbarSource,
   "fineacts-intro-loader": fineActsIntroLoaderSource,
+  "contentarch-loader": contentarchLoaderSource,
+  "contentarch-navbar": contentarchNavbarSource,
+  "contentarch-hero": contentarchHeroSource,
+  "contentarch-cost": contentarchCostSource,
+  "contentarch-features": contentarchFeaturesSource,
+  "contentarch-repo": contentarchRepoSource,
+  "contentarch-showcase": contentarchShowcaseSource,
+  "contentarch-testimonials": contentarchTestimonialsSource,
+  "contentarch-pricing": contentarchPricingSource,
+  "contentarch-faq": contentarchFaqSource,
+  "contentarch-cta": contentarchCtaSource,
+  "contentarch-footer": contentarchFooterSource,
+  "booleansequence-loader": booleansequenceLoaderSource,
+  "booleansequence-navbar": booleansequenceNavbarSource,
+  "booleansequence-hero": booleansequenceHeroSource,
+  "booleansequence-concept": booleansequenceConceptSource,
+  "booleansequence-society": booleansequenceSocietySource,
+  "booleansequence-verbs": booleansequenceVerbsSource,
+  "booleansequence-alphabets": booleansequenceAlphabetsSource,
+  "booleansequence-playground": booleansequencePlaygroundSource,
+  "booleansequence-exhibition": booleansequenceExhibitionSource,
+  "booleansequence-footer": booleansequenceFooterSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -518,6 +608,50 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Bar hitam · link uppercase menyebar · hamburger mobile",
   "fineacts-intro-loader":
     "Loader hitam · huruf raksasa jatuh berurutan · tombol replay",
+  "contentarch-loader":
+    "Layar terbelah vertikal krem-charcoal, spiral teks mono, pill progress di tengah-atas.",
+  "contentarch-navbar":
+    "Pill gelap melayang di tengah plus strip marquee promo mono di bawahnya.",
+  "contentarch-hero":
+    "Split 50/50: teks krem kiri, spiral teks mono charcoal kanan; mobile tumpuk.",
+  "contentarch-cost":
+    "Headline besar, angka raksasa counter kiri, tabel struk mono DAY 01-05 kanan.",
+  "contentarch-features":
+    "Bg charcoal, daftar 10 item bernomor zig-zag, minimap bar kanan-atas.",
+  "contentarch-repo":
+    "Panel IDE: tab edisi, explorer kiri, editor tengah, minimap kanan, terminal bawah.",
+  "contentarch-showcase":
+    "Grid 2 kolom 6 kartu, thumbnail dither karakter mono, caption mono kapital.",
+  "contentarch-testimonials":
+    "Slider kartu charcoal besar, kartu berikut mengintip kanan, kontrol 01/03.",
+  "contentarch-pricing":
+    "Kartu tiket: harga raksasa charcoal kiri, ilustrasi ASCII krem kanan, perforasi dashed.",
+  "contentarch-faq":
+    "Bg charcoal 2 kolom: headline sticky kiri, accordion 8 pertanyaan kanan.",
+  "contentarch-cta":
+    "Tengah lapang: spiral kecil charcoal di krem, headline besar, satu tombol hitam.",
+  "contentarch-footer":
+    "Hairline atas, newsletter kiri, kolom Resources tengah, Legal kanan, bar mono bawah.",
+  "booleansequence-loader":
+    "Layar hitam, field biner redup, persen raksasa di tengah, tombol replay.",
+  "booleansequence-navbar":
+    "Bar hitam hairline, wordmark kiri, grup tombol mode tanda + pause kanan.",
+  "booleansequence-hero":
+    "Field tanda +/− merah, label mono kiri-atas, headline raksasa, blok mono kanan-bawah.",
+  "booleansequence-concept":
+    "Headline merah 3 baris ber-chip, dua kolom teks merah di separuh kanan.",
+  "booleansequence-society":
+    "Panel hitam kiri 42%, field tanda kanan, slider altitude mengubah zoom.",
+  "booleansequence-verbs":
+    "Daftar 4 kata kerja bernomor kiri, headline merah + panel field kanan.",
+  "booleansequence-alphabets":
+    "Headline raksasa + simbol, strip 3 kartu monitor geser prev/next.",
+  "booleansequence-playground":
+    "Bg pink pucat teks biru, panel field live kiri, form mono + 3 slider kanan.",
+  "booleansequence-exhibition":
+    "Headline raksasa, panel 3 monitor, statement, grid metadata, galeri 3 panel.",
+  "booleansequence-footer":
+    "Marquee raksasa berjalan, statement kiri, tabel mono + tombol biru kanan.",
 };
 
 const ACCENT = "#D9F24F";
@@ -709,6 +843,28 @@ const DESIGN_WIDTH_BY_ID: Record<string, number> = {
   "fineacts-hero": 1280,
   "fineacts-navbar": 768,
   "fineacts-intro-loader": 1280,
+  "contentarch-loader": 1280,
+  "contentarch-navbar": 768,
+  "contentarch-hero": 1280,
+  "contentarch-cost": 1280,
+  "contentarch-features": 1280,
+  "contentarch-repo": 1280,
+  "contentarch-showcase": 1280,
+  "contentarch-testimonials": 1280,
+  "contentarch-pricing": 1280,
+  "contentarch-faq": 1280,
+  "contentarch-cta": 1280,
+  "contentarch-footer": 1280,
+  "booleansequence-loader": 1280,
+  "booleansequence-navbar": 768,
+  "booleansequence-hero": 1280,
+  "booleansequence-concept": 1280,
+  "booleansequence-society": 1280,
+  "booleansequence-verbs": 1280,
+  "booleansequence-alphabets": 1280,
+  "booleansequence-playground": 1280,
+  "booleansequence-exhibition": 1280,
+  "booleansequence-footer": 1280,
 };
 
 /**

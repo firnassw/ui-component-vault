@@ -1204,5 +1204,374 @@
       "#FFFFFF"
     ],
     "path": "components/ethiack/ethiack-footer.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-loader.tsx, default export). No other files, no explanations. Build a loading screen: section font-boolean relative overflow-hidden bg-[#0A0A0A] px-6 py-20 md:px-10 md:py-32 text-[#FFFFFF], with an absolute inset-0 deterministic grid of 288 dim binary glyphs in font-mono text-[10px], mostly text-[#FFFFFF]/10 with some text-[#FF2A1A]/40, grid-cols-[repeat(16,minmax(0,1fr))] becoming md:grid-cols-[repeat(24,minmax(0,1fr))]. Center a min-h-[420px] max-w-6xl column: a small binary code line in font-mono text-[11px] uppercase tracking-[0.3em] text-[#9A9A9A], a giant bold percent text-[120px] md:text-[220px] leading-none with the percent sign in text-[#FF2A1A], a max-w-md h-px progress track bg-[#FFFFFF]/15 filled by bg-[#FF2A1A] at the current percent width, a mono status label, and a bordered replay button px-5 py-3 font-mono text-[11px] uppercase with a RotateCcw icon. The percent counts from 0 to 100 on a 24ms interval and stops at 100; replay restarts the count. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners, responsive on mobile. Props: code (default binary string), label (default 'LOADING SEQUENCE'), doneLabel (default 'SEQUENCE READY'), replayLabel (default 'REPLAY'). State: percent number and run counter.",
+    "category": "booleansequence",
+    "description": "Black loading screen with a dim binary sign field and a giant counting percent.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-loader",
+    "name": "BooleanSequence Loader",
+    "palette": [
+      "#0A0A0A",
+      "#9A9A9A",
+      "#FF2A1A",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-loader.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-navbar.tsx, default export). No other files, no explanations. Build a sticky top-0 navbar: header font-boolean border-b border-[#FFFFFF]/15 bg-[#0A0A0A] px-6 md:px-10 text-[#FFFFFF], inner mx-auto max-w-7xl flex h-16 md:h-20 flex-wrap items-center justify-between gap-4. Left is a wordmark at text-xl md:text-2xl tracking-tight pairing a font-light first half with a font-bold second half, plus a hidden lg:inline mono tag in font-mono text-[10px] uppercase tracking-[0.25em] text-[#9A9A9A]. Right holds a segmented control, a flex row inside border border-[#FFFFFF]/25, with three mono buttons px-3 py-2 md:px-4 font-mono text-xs tracking-widest labelled '+ −', '0 1' and '> <'; the active button fills bg-[#FF2A1A] with text-[#0A0A0A], inactive ones hover to text-[#FF2A1A]. Beside it sits a square h-9 w-9 bordered pause/play toggle button switching Pause and Play icons. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners, wrapping on mobile. Props: wordLight (default 'boolean'), wordBold (default 'Sequence'), tag (default 'GENERATIVE SIGNS'). State: active mode and paused boolean.",
+    "category": "booleansequence",
+    "description": "Transparent black navbar with a two-weight wordmark and segmented sign-mode controls.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-navbar",
+    "name": "BooleanSequence Navbar",
+    "palette": [
+      "#0A0A0A",
+      "#9A9A9A",
+      "#FF2A1A",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-navbar.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-hero.tsx, default export). No other files, no explanations. Build a clickable hero: section font-boolean relative cursor-pointer overflow-hidden bg-[#0A0A0A] px-6 py-20 md:px-10 md:py-32 text-[#FFFFFF]. Behind, an absolute inset-0 grid of 16 columns by 12 rows of plus and minus glyphs chosen by a sine/cosine wave, each cell aspect-square grid place-items-center font-mono text-[10px] md:text-sm, coloured text-[#FF2A1A] or text-[#FFFFFF]/20, a few cells animate-pulse. Overlay a relative mx-auto max-w-7xl flex min-h-[520px] md:min-h-[640px] flex-col: a mono label font-mono text-[11px] uppercase tracking-[0.3em] text-[#9A9A9A] top-left, then mt-auto a giant bold headline text-6xl md:text-8xl lg:text-[120px] leading-[0.95] tracking-tight with a red mono subtext below, and a bottom row with a bordered hint chip holding a MousePointerClick icon and a max-w-xs right-aligned mono side note. Clicking increments the wave offset, reshaping the pattern. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners, responsive on mobile. Props: label (default '000 / BOOLEAN SEQUENCE'), headline (default 'Every sign decides.'), subtext (default mono line), sideNote (default placeholder note), hint (default 'CLICK THE FIELD'). State: wave offset number.",
+    "category": "booleansequence",
+    "description": "Generative red plus/minus sign field behind a giant white headline; clicking reshapes the wave.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-hero",
+    "name": "BooleanSequence Hero",
+    "palette": [
+      "#0A0A0A",
+      "#9A9A9A",
+      "#FF2A1A",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-hero.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-concept.tsx, default export). No other files, no explanations. Build a concept section: section font-boolean bg-[#0A0A0A] px-6 py-20 md:px-10 md:py-32 text-[#FFFFFF], inner mx-auto max-w-7xl. Top flex justify-between border-b border-[#FFFFFF]/15 pb-6 with a mono label font-mono text-[11px] uppercase tracking-[0.3em] text-[#9A9A9A] and a small ArrowDown icon in text-[#FF2A1A]. Below, mt-16, a giant uppercase red headline text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.02] tracking-tight text-[#FF2A1A] across three lines, with two inline mono chips px-3 py-2 font-mono text-xs md:text-sm tracking-widest: one solid bg-[#FF2A1A] with text-[#0A0A0A], one outline border border-[#FF2A1A] with text-[#FF2A1A]. Then mt-20 grid gap-12 md:grid-cols-2, left half empty on desktop, right half split sm:grid-cols-2 gap-10, both columns in text-[#FF2A1A]: a sans paragraph text-base md:text-lg leading-relaxed and a mono paragraph font-mono text-xs uppercase leading-loose tracking-widest. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners. Props: label (default '001 / CONCEPT'), lineOne (default 'Two signs.'), lineTwo (default 'One rule.'), lineThree (default 'No neutral.'), chipSolid (default 'TRUE +'), chipOutline (default 'FALSE −'), bodySans (default placeholder paragraph), bodyMono (default placeholder mono note). State: none.",
+    "category": "booleansequence",
+    "description": "Giant red three-line statement with inline sign chips and two red text columns on the right half.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-concept",
+    "name": "BooleanSequence Concept",
+    "palette": [
+      "#0A0A0A",
+      "#9A9A9A",
+      "#FF2A1A",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-concept.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-society.tsx, default export). No other files, no explanations. Build a split section: section font-boolean bg-[#0A0A0A] text-[#FFFFFF] with flex flex-col md:flex-row. The left panel is md:w-[42%] px-6 py-20 md:px-10 md:py-32 flex flex-col: a mono label font-mono text-[11px] uppercase tracking-[0.3em] text-[#9A9A9A], a bold white headline mt-10 text-4xl md:text-6xl leading-[1.05] tracking-tight, a max-w-md paragraph mt-8 text-base md:text-lg text-[#9A9A9A], and at the bottom a border-t border-[#FFFFFF]/15 pt-8 block with a Gauge icon, a mono slider label, the padded altitude readout, and a full-width range input accent-[#FF2A1A]. The right side is relative min-h-[480px] flex-1 overflow-hidden border-t md:border-l border-[#FFFFFF]/15 holding a deterministic grid-cols-[repeat(28,minmax(0,1fr))] field of 560 tiny plus/minus glyphs font-mono text-[9px] in text-[#FF2A1A] and text-[#FFFFFF]/25, scaled by the altitude value with transition-transform duration-300, plus an absolute right-6 top-6 bordered mono altimeter badge bg-[#0A0A0A] px-4 py-2. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners, stacking on mobile. Props: label (default '002 / SOCIETY'), headline (default placeholder headline), body (default placeholder paragraph), sliderLabel (default 'ALTITUDE'), unit (default 'M'). State: altitude number, default 42.",
+    "category": "booleansequence",
+    "description": "Split panel with a distant sign crowd and an altitude slider that zooms the field.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-society",
+    "name": "BooleanSequence Society",
+    "palette": [
+      "#0A0A0A",
+      "#9A9A9A",
+      "#FF2A1A",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-society.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-verbs.tsx, default export). No other files, no explanations. Build a verbs section: section font-boolean bg-[#0A0A0A] px-6 py-20 md:px-10 md:py-32 text-[#FFFFFF], inner mx-auto max-w-7xl, mono label font-mono text-[11px] uppercase tracking-[0.3em] text-[#9A9A9A] over border-b border-[#FFFFFF]/15 pb-6. Below, mt-16 grid gap-16 md:grid-cols-2. Left: four full-width buttons flex gap-6 border-t border-[#FFFFFF]/15 py-6 text-left, each with a mono number font-mono text-xs (text-[#FF2A1A] when active, else text-[#9A9A9A]), a bold title text-3xl md:text-4xl tracking-tight (dimmed text-[#FFFFFF]/50 when inactive), a description text-sm md:text-base text-[#9A9A9A], and an ArrowRight icon on the active row. Right: a red headline text-4xl md:text-6xl font-bold text-[#FF2A1A] and mt-10 an aspect-[16/10] panel border border-[#FFFFFF]/20 filled with a deterministic grid-cols-[repeat(20,minmax(0,1fr))] field of 240 glyphs font-mono text-xs md:text-sm in text-[#FF2A1A] and text-[#FFFFFF]/30 using the active verb's sign pair, with a small mono caption badge bottom-left. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners. Props: label (default '003 / VERBS'), headline (default 'One rule, four verbs.'), items (default four verbs with title, description, signs). State: active index number.",
+    "category": "booleansequence",
+    "description": "Numbered verb list beside a framed sign field that changes with the selected verb.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-verbs",
+    "name": "BooleanSequence Verbs",
+    "palette": [
+      "#0A0A0A",
+      "#9A9A9A",
+      "#FF2A1A",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-verbs.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-alphabets.tsx, default export). No other files, no explanations. Build an alphabets section: section font-boolean overflow-hidden bg-[#0A0A0A] px-6 py-20 md:px-10 md:py-32 text-[#FFFFFF], inner mx-auto max-w-7xl. Header flex flex-wrap items-end justify-between border-b border-[#FFFFFF]/15 pb-10: mono label font-mono text-[11px] uppercase tracking-[0.3em] text-[#9A9A9A], then a giant headline mt-8 text-5xl md:text-8xl font-bold leading-none tracking-tight ending with a solid text-[#FF2A1A] plus and an outlined minus using WebkitTextStroke 2px #FFFFFF with transparent fill; right: two square h-11 w-11 bordered prev/next buttons with ArrowLeft and ArrowRight icons. Below, mt-12, an overflow-hidden strip, flex track transition-transform duration-500, translateX by index; each card is w-full shrink-0 grid gap-10 md:grid-cols-2 with an aspect-[16/10] monitor panel border border-[#FFFFFF]/20 filled by a deterministic grid-cols-[repeat(18,minmax(0,1fr))] field of 180 glyphs font-mono text-xs md:text-sm, themed red-on-[#0A0A0A] plus/minus, black-and-[#9A9A9A]-on-[#FFFFFF] zero/one, and white-and-[#FFC4C2]-on-[#2E4BFF] greater/less, mono monitor badge, title text-3xl md:text-5xl, description text-[#9A9A9A], and a mono SIGNS/COLOURS table with hairline rows. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners. Props: label (default '004 / ALPHABETS'), headline (default 'Three alphabets'). State: card index number.",
+    "category": "booleansequence",
+    "description": "Sliding strip of three monitor cards, each showing a different sign alphabet and colour pairing.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-alphabets",
+    "name": "BooleanSequence Alphabets",
+    "palette": [
+      "#0A0A0A",
+      "#2E4BFF",
+      "#9A9A9A",
+      "#FF2A1A",
+      "#FFC4C2",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-alphabets.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-playground.tsx, default export). No other files, no explanations. Build a playground: section font-boolean bg-[#FFC4C2]/40 px-6 py-20 md:px-10 md:py-32 text-[#006BFF], inner mx-auto max-w-7xl, mono label font-mono text-[11px] uppercase over border-b border-[#006BFF]/25 pb-6, headline mt-12 max-w-3xl text-5xl md:text-7xl font-bold leading-[0.98]. Below mt-16 grid gap-12 md:grid-cols-2. Left: relative aspect-[16/11] live panel border border-[#006BFF] bg-[#FFFFFF], mono LIVE FIELD badge bg-[#006BFF] text-[#FFFFFF] px-3 py-1, sign grid, columns from the cells slider, glyphs font-mono text-sm in #006BFF or #FFC4C2, grain opacity, some animate-pulse. Right: mono form font-mono text-xs uppercase tracking-widest: two rows border-t border-[#006BFF]/25 py-5, each an h-10 w-10 swatch (#006BFF TRUE, #FFC4C2 FALSE), hex caption, h-12 w-14 single-character input border border-[#006BFF]; swap-colours button (ArrowUpDown); three sliders accent-[#006BFF] (noise, cells, speed); Random (Shuffle, solid bg-[#006BFF]), Fullscreen (Maximize), Save PNG (Download) buttons. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners. Props: label (default '005 / PLAYGROUND'), headline (default 'Try the rule yourself.'), trueLabel (default 'TRUE'), falseLabel (default 'FALSE'). State: true/false characters, swapped boolean, noise 40, cells 18, speed 50, seed.",
+    "category": "booleansequence",
+    "description": "Pale pink playground with a live sign field driven by colour swatches, characters and sliders.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-playground",
+    "name": "BooleanSequence Playground",
+    "palette": [
+      "#006BFF",
+      "#FFC4C2",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-playground.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-exhibition.tsx, default export). No other files, no explanations. Build an exhibition: section font-boolean bg-[#0A0A0A] px-6 py-20 md:px-10 md:py-32 text-[#FFFFFF], inner mx-auto max-w-7xl, mono label font-mono text-[11px] uppercase text-[#9A9A9A] over border-b border-[#FFFFFF]/15 pb-6. Header mt-14 flex flex-wrap items-end justify-between gap-10: headline text-6xl md:text-8xl lg:text-[120px] font-bold leading-none, max-w-sm intro text-base md:text-lg text-[#9A9A9A]. Then mt-16 aspect-[16/9] panel grid grid-cols-3 gap-px border border-[#FFFFFF]/20 bg-[#FFFFFF]/20; each monitor bg-[#0A0A0A] holds grid-cols-[repeat(12,minmax(0,1fr))] field, 120 plus/minus glyphs font-mono text-[10px] md:text-xs, text-[#FF2A1A]/text-[#FFFFFF]/30, mono caption. Below: statement mt-20 max-w-5xl text-4xl md:text-6xl font-bold, accent word text-[#FF2A1A]; metadata grid mt-16 grid-cols-2 md:grid-cols-3 gap-px border border-[#FFFFFF]/15, bg-[#0A0A0A] mono cells p-4 md:p-5; gallery mt-16 grid gap-6 md:grid-cols-2: aspect-[16/7] md:col-span-2 plus two aspect-[4/3] panels bg-[#FFFFFF]/5, giant mono sign pairs text-7xl md:text-8xl text-[#FF2A1A]/60, ArrowUpRight captions; second metadata grid md:grid-cols-4. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners. Props: label (default '006 / EXHIBITION'), headline (default 'Trip 2026'), intro (default placeholder paragraph), statementBefore, statementAccent (default 'landscape'), statementAfter, meta (default nine pairs), galleryLabels (default three labels), metaSecondary (default eight pairs). State: none.",
+    "category": "booleansequence",
+    "description": "Exhibition page section with a three-monitor panel, statement, metadata grids and gallery placeholders.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-exhibition",
+    "name": "BooleanSequence Exhibition",
+    "palette": [
+      "#0A0A0A",
+      "#9A9A9A",
+      "#FF2A1A",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-exhibition.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-footer.tsx, default export). No other files, no explanations. Build a footer: footer font-boolean overflow-hidden bg-[#E8E2D9] text-[#2E4BFF]. Top: marquee band overflow-hidden border-b border-[#2E4BFF]/30 py-6 md:py-8, flex w-max whitespace-nowrap track text-6xl md:text-8xl leading-none tracking-tight, local style-tag keyframes translating 0 to -50% over 18s linear infinite, two strips alternating bold wordmark, outlined '+ −' and '> <' (WebkitTextStroke 2px #2E4BFF, transparent fill), bold '0 1'. Below mx-auto max-w-7xl grid gap-12 px-6 py-16 md:grid-cols-2 md:px-10 md:py-24: left: max-w-xl statement text-3xl md:text-5xl leading-[1.15] tracking-tight font-light first half, font-bold second; right: mono table font-mono text-xs uppercase tracking-widest with four rows flex justify-between border-t border-[#2E4BFF]/30 py-4 (label left, bold value right), then mt-10 solid button bg-[#2E4BFF] px-8 py-4 font-mono text-xs uppercase tracking-widest text-[#FFFFFF] with an ArrowUp icon. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners. Props: marqueeWord (default 'booleanSequence'), statementLight (default 'Two signs are enough'), statementBold (default 'to say everything.'), rows (default four label/value pairs), buttonLabel (default 'start over'). State: none.",
+    "category": "booleansequence",
+    "description": "Warm grey footer with a giant scrolling sign marquee, statement and mono table in electric blue.",
+    "font": "Grotesque sans + monospace labels",
+    "id": "booleansequence-footer",
+    "name": "BooleanSequence Footer",
+    "palette": [
+      "#2E4BFF",
+      "#E8E2D9",
+      "#FFFFFF"
+    ],
+    "path": "components/booleansequence/booleansequence-footer.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-loader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a min-h-[640px] two-column grid split vertically, left cream #F1EEE4, right charcoal #1B1B1B, text #1B1B1B. Left flex-col justify-between p-6 md:p-10: top font-mono text-[11px] uppercase tracking-[0.25em] label #8A8578; bottom huge percent text-5xl md:text-7xl font-semibold leading-none, plus replay button mt-6 inline-flex gap-2 rounded-sm border-dotted px-4 py-2 font-mono text-[11px] uppercase tracking-widest, RotateCcw h-3.5 w-3.5, inverting on hover. Right centers an SVG of six concentric mono textPath rings (radii 54-214, 480 viewBox, fontSize 13, letterSpacing 3) alternating #F1EEE4/#8A8578, rotating via local keyframes (60s linear infinite), orange #FF7A00 center dot. Top-6 left-1/2 -translate-x-1/2: white #FFFFFF rounded-full border-dotted progress pill px-5 py-2 font-mono text-[11px] uppercase, orange dot, label, live percent. Props: label, spiralText, replayLabel — all optional, placeholder defaults. State: percent counting 0 to 100 by 2 every 40ms via interval, and a run counter the replay button increments to restart.",
+    "category": "content-architecture",
+    "description": "Split cream and charcoal loader with a rotating monospace text spiral and a dotted progress pill.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-loader",
+    "name": "Content Architecture Loader",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-loader.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a cream #F1EEE4 header px-4 pt-5. Center max-w-3xl mx-auto charcoal #1B1B1B pill: rounded-full border-dotted border-[#8A8578], flex justify-between gap-4, py-2 pl-5 pr-2, cream text. Left logo mark: relative h-6 w-6, diagonal hairline h-px w-7 rotate-[-35deg], orange #FF7A00 dot h-1.5 w-1.5 bottom-right. Center links hidden md:flex gap-6 font-mono text-[11px] uppercase tracking-widest, hover orange; the PRICING link carries a small orange dot. Right cream rounded-full CTA px-4 py-2 font-mono text-[11px] uppercase (hidden small) plus hamburger h-9 w-9 rounded-full border-dotted md:hidden toggling Menu/X h-4 w-4; below, mobile dropdown rounded-md border-dotted bg-[#1B1B1B] p-4 listing links. Under it mt-3 max-w-3xl overflow-hidden rounded-sm border-dotted bg-[#E4DFD2] strip py-1.5: infinite 24s linear marquee (local keyframes) of repeated mono promo text-[11px] uppercase tracking-widest, duplicated for seamless loop. Props: links, promo, ctaLabel — all optional, placeholder defaults. State: open boolean toggling the mobile menu panel and hamburger icon.",
+    "category": "content-architecture",
+    "description": "Floating dark dotted pill navbar with mono links, an orange pricing dot, and a scrolling promo marquee strip.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-navbar",
+    "name": "Content Architecture Navbar",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#E4DFD2",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-navbar.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a grid md:grid-cols-2 overflow-hidden, cream #F1EEE4 left, charcoal #1B1B1B right, stacking on mobile. Left min-h-[560px] flex-col justify-between p-6 md:p-12: top font-mono text-[11px] uppercase tracking-[0.25em] eyebrow #8A8578; giant two-line headline text-6xl md:text-8xl font-semibold leading-[0.95] tracking-tight, lines block; mt-6 max-w-md paragraph leading-relaxed #8A8578; mt-8 flex flex-wrap gap-3: split black CTA rounded-md overflow-hidden font-mono text-[11px] uppercase tracking-widest, px-5 py-3.5 label with orange #FF7A00 dot plus w-11 arrow block after border-l border-dotted, and muted #E4DFD2 secondary px-5 py-3.5 rounded-md. Bottom-left a mono scroll link text-[11px] uppercase with an ArrowDown icon h-3.5 w-3.5. Right min-h-[420px] grid place-items-center: slowly rotating SVG, six concentric mono textPath rings alternating #F1EEE4/#8A8578, orange center dot. Props: eyebrow, titleLines, subtitle, primaryLabel, secondaryLabel, scrollLabel, spiralText — all optional, placeholder defaults. State: none; rotation is a local CSS keyframes animation.",
+    "category": "content-architecture",
+    "description": "Split hero with a giant two-line headline on cream and a rotating monospace text spiral on charcoal.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-hero",
+    "name": "Content Architecture Hero",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#E4DFD2",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-hero.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-cost.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a cream #F1EEE4 section px-6 py-20 md:px-12 md:py-28, inner max-w-6xl mx-auto. Max-w-3xl headline text-4xl md:text-6xl font-semibold leading-[1.02] tracking-tight #1B1B1B, mt-5 max-w-xl paragraph #8A8578. Mt-14 grid gap-12 md:grid-cols-2. Left giant counter text-[120px] md:text-[180px] font-semibold leading-none with tilde; mt-4 flex gap-3: font-mono text-[11px] uppercase tracking-[0.25em] unit label plus white #FFFFFF rounded-full border-dotted badge px-3 py-1 font-mono text-[10px] uppercase, Clock h-3 w-3 orange #FF7A00. Right receipt card rounded-md border-dotted bg-[#FFFFFF] p-6 font-mono text-[12px] uppercase tracking-wider: five day groups DAY 01-05 (labels orange, mb-5), items flex with flex-1 dotted leader (border-b border-dotted) to hours; closing row mt-6 border-t border-dashed pt-4, infinity symbol text-lg. Props: title, subtitle, totalHours, unitLabel, badge, days, closingLabel — all optional, placeholder defaults. State: count animating from 0 to totalHours by 1 every 30ms on mount.",
+    "category": "content-architecture",
+    "description": "Cream cost section with an animated giant hour counter beside a dotted monospace receipt table grouped by day.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-cost",
+    "name": "Content Architecture Cost",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-cost.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-features.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a charcoal #1B1B1B section px-6 py-20 md:px-12 md:py-28, cream #F1EEE4 text, inner max-w-6xl mx-auto. Header flex justify-between gap-8: max-w-2xl headline text-4xl md:text-6xl font-semibold leading-[1.02] tracking-tight, mt-5 max-w-xl paragraph #8A8578; right minimap hidden md:flex flex-col gap-1.5 rounded-sm border-dotted p-3, ten h-1 rounded-full bars alternating widths, open bar orange #FF7A00 w-10, others #8A8578/#E4DFD2. Mt-14 single-column list, ten items border-t border-dotted py-5, zig-zag indent (even md:pr-24, odd md:pl-24). Row button w-full flex items-baseline gap-5: font-mono text-[11px] tracking-widest orange number 001-010, flex-1 font-mono text-sm md:text-base uppercase tracking-widest title, Plus/Minus h-4 w-4. Open item: mt-3 max-w-xl pl-12 paragraph #8A8578. Props: title, subtitle, features — all optional, placeholder defaults. State: open index, first item open by default, clicking toggles so only one detail shows.",
+    "category": "content-architecture",
+    "description": "Charcoal feature index of ten numbered mono items with zig-zag indentation, expandable details, and a minimap.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-features",
+    "name": "Content Architecture Features",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#E4DFD2",
+      "#F1EEE4",
+      "#FF7A00"
+    ],
+    "path": "components/content-architecture/contentarch-features.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-repo.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a cream #F1EEE4 section px-6 py-20 md:px-12 md:py-28, inner max-w-6xl mx-auto, headline text-4xl md:text-6xl font-semibold tracking-tight in charcoal #1B1B1B. Below mt-12 an IDE panel rounded-md border border-dotted border-[#8A8578] bg-[#FFFFFF] overflow-hidden. Header bg-[#E4DFD2] px-4 py-2.5 flex justify-between: edition toggle rounded-sm border-dotted overflow-hidden font-mono text-[11px] uppercase, active bg-[#1B1B1B] cream, px-4 py-1.5; right hide-terminal button (Terminal icon) plus search button h-8 w-8. Body grid md:grid-cols-[220px_1fr_48px]: explorer p-4 font-mono text-[11px] uppercase tracking-widest, folder label, clickable file rows (ChevronRight/File icons, active bg-[#1B1B1B] text-[#F1EEE4] rounded-sm px-2 py-1.5); editor min-h-[300px] p-6 font-mono text-[13px] leading-7, active-file chip, placeholder markdown (heading bold, body #8A8578) switching per edition; minimap h-1 bars, first orange #FF7A00. Terminal strip bg-[#1B1B1B] px-5 py-4 font-mono text-[12px], orange prompt. Status bar bg-[#1B1B1B] px-5 py-2 font-mono text-[10px] uppercase: edition, file, orange ready dot. Props: title, files, editions — all optional, placeholder defaults. State: edition tab, activeFile selection, and showTerminal boolean.",
+    "category": "content-architecture",
+    "description": "IDE-style repository panel with edition tabs, a mono file explorer, markdown editor, minimap, and toggleable terminal.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-repo",
+    "name": "Content Architecture Repo",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#E4DFD2",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-repo.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-showcase.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a cream #F1EEE4 section px-6 py-20 md:px-12 md:py-28, inner max-w-6xl mx-auto. Headline text-4xl md:text-6xl font-semibold tracking-tight in charcoal #1B1B1B, mt-5 a max-w-xl paragraph in warm gray #8A8578. Below mt-12 a grid gap-x-8 gap-y-12 md:grid-cols-2 of six project cards. Card is a group link: thumbnail rounded-md border-dotted border-[#8A8578] bg-[#1B1B1B] p-4 overflow-hidden, pre of ASCII dither, 14 rows x 44 mono chars (ramp space .:-=+*#%@), font-mono text-[10px] leading-[1.15] text-[#F1EEE4], from sine/cosine of per-project seed; group-hover flips box to #FFFFFF, chars to charcoal. Mt-4 caption flex justify-between font-mono text-[11px] uppercase tracking-widest: name+year text-[13px], mt-1.5 studio/award #8A8578, ArrowUpRight h-4 w-4 orange #FF7A00 right. Props: title, subtitle, projects — all optional, placeholder defaults. State: none; hover inversion is pure CSS group-hover.",
+    "category": "content-architecture",
+    "description": "Two-column grid of six projects with monochrome ASCII dither thumbnails and mono captions.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-showcase",
+    "name": "Content Architecture Showcase",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-showcase.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-testimonials.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: relative overflow-hidden cream #F1EEE4 section px-6 py-20 md:px-12 md:py-28, absolute inset-0 micro mono text pattern font-mono text-[10px] leading-6 tracking-[0.3em] #E4DFD2, aria-hidden. Inner relative max-w-6xl mx-auto: headline text-4xl md:text-6xl font-semibold tracking-tight in charcoal #1B1B1B. Mt-12 relative slider: absolute right-0 inset-y-6 w-24 peek card (hidden below md) rounded-md border-dotted bg-[#E4DFD2] p-4, next name font-mono text-[10px] uppercase; main figure relative md:mr-16 rounded-md border-dotted border-[#8A8578] bg-[#1B1B1B] p-8 md:p-12 cream, quote max-w-3xl text-2xl md:text-4xl font-medium leading-snug; mt-10 figcaption flex gap-4: h-12 w-12 rounded-full orange #FF7A00 avatar, #FFFFFF mono initials, name/role font-mono text-[11px] uppercase tracking-widest, role #8A8578. Controls mt-8 flex gap-4: two h-11 w-11 rounded-full border-dotted bg-[#FFFFFF] buttons, ArrowLeft/ArrowRight h-4 w-4, inverting hover, font-mono text-[11px] counter 01 / 03. Props: title, items — all optional, placeholder defaults. State: index cycling through three testimonials with wrap-around prev and next.",
+    "category": "content-architecture",
+    "description": "Testimonial slider with a large charcoal dotted card, next-card peek, and mono prev/next controls.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-testimonials",
+    "name": "Content Architecture Testimonials",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#E4DFD2",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-testimonials.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-pricing.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: cream #F1EEE4 section px-6 py-20 md:px-12 md:py-28, max-w-6xl mx-auto. Font-mono text-[11px] uppercase tracking-[0.25em] label #8A8578; mt-4 headline text-4xl md:text-6xl font-semibold tracking-tight #1B1B1B. Mt-12 ticket relative grid md:grid-cols-2 overflow-hidden rounded-md border-dotted border-[#8A8578], absolute dashed perforation left-1/2 on md. Left bg-[#1B1B1B] p-8 md:p-12 cream: edition toggle flex rounded-sm border-dotted overflow-hidden font-mono text-[11px] uppercase, active bg-[#F1EEE4] charcoal; mt-8 flex items-end gap-4: giant price text-7xl md:text-8xl font-semibold leading-none, struck old price font-mono text-sm #8A8578, orange #FF7A00 rounded-full SAVE badge px-3 py-1 font-mono text-[10px] uppercase text-[#FFFFFF]; mt-8 five rows space-y-3 font-mono text-[12px] uppercase, Check h-4 w-4 orange; mt-10 cream button w-full rounded-md px-6 py-4 font-mono text-[11px] uppercase. Right bg-[#FFFFFF] flex-col items-center justify-center p-8 md:p-12: ASCII building font-mono text-[13px] leading-5; mt-8 max-w-xs centered terms font-mono text-[10px] uppercase leading-5 tracking-widest #8A8578. Props: title, label, features, ctaLabel, terms — all optional, placeholder defaults. State: edition toggling between NEXT.JS and ASTRO price sets.",
+    "category": "content-architecture",
+    "description": "Ticket-style pricing card with giant price, edition toggle, feature checklist, and ASCII building illustration.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-pricing",
+    "name": "Content Architecture Pricing",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#E4DFD2",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-pricing.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-faq.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a charcoal #1B1B1B section px-6 py-20 md:px-12 md:py-28, cream #F1EEE4 text. Inner max-w-6xl mx-auto grid gap-12 md:grid-cols-[1fr_1.4fr]. Left md:sticky md:top-10 md:self-start: headline text-4xl md:text-6xl font-semibold leading-[1.02] tracking-tight; mt-8 inline-flex cream button rounded-md px-5 py-3.5 font-mono text-[11px] uppercase tracking-widest text-[#1B1B1B], ArrowRight h-4 w-4, hover orange #FF7A00 white text. Right accordion, eight rows border-t border-[#8A8578]/40 py-5, last border-b. Button w-full flex justify-between gap-6 text-left: font-mono text-[12px] md:text-[13px] uppercase tracking-widest question, Plus/Minus h-4 w-4 shrink-0, open one orange. Open answer mt-3 max-w-xl leading-relaxed #8A8578. First open, single-open, stacks on mobile. Props: title, ctaLabel, items — all optional, placeholder defaults. State: open index with the first question open, single-open accordion toggling.",
+    "category": "content-architecture",
+    "description": "Charcoal two-column FAQ with a sticky headline and an eight-question hairline mono accordion.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-faq",
+    "name": "Content Architecture FAQ",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-faq.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-cta.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: an airy centered cream #F1EEE4 section px-6 py-28 md:py-40 text-center, charcoal #1B1B1B text. Inner mx-auto max-w-3xl flex flex-col items-center. Small rotating SVG spiral h-56 w-56: four concentric mono textPath rings (radii 36-102, 240 viewBox, fontSize 11, letterSpacing 2.5) alternating #1B1B1B/#8A8578, local keyframes 50s linear infinite, orange #FF7A00 center dot. Below mt-14 a big headline text-5xl md:text-7xl font-semibold leading-[0.98] tracking-tight. Mt-10 one black button inline-flex gap-3 rounded-md bg-[#1B1B1B] px-7 py-4 font-mono text-[11px] uppercase tracking-widest text-[#F1EEE4]: label, orange dot h-1.5 w-1.5 rounded-full, ArrowRight h-4 w-4; hover orange, white text. Generous whitespace, nothing else. Props: title, ctaLabel, spiralText — all optional, placeholder defaults. State: none; rotation is a local CSS keyframes animation.",
+    "category": "content-architecture",
+    "description": "Airy centered closing section with a small charcoal text spiral, big headline, and one black button.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-cta",
+    "name": "Content Architecture CTA",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-cta.tsx"
+  },
+  {
+    "added": "2026-12-19",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: cream #F1EEE4 footer border-t border-dotted border-[#8A8578] px-6 md:px-12 pt-16 pb-10, #1B1B1B text, max-w-6xl mx-auto. Grid gap-12 md:grid-cols-[1.6fr_1fr_1fr]. Left logo h-8 w-8 relative: diagonal hairline h-px w-9 rotate-[-35deg], orange #FF7A00 dot h-2 w-2; mt-6 max-w-sm headline text-2xl font-semibold leading-snug tracking-tight; mt-6 max-w-md form flex overflow-hidden rounded-md border-dotted bg-[#FFFFFF]: flex-1 min-w-0 input px-4 py-3.5 font-mono text-[11px] uppercase tracking-widest, placeholder #8A8578; black submit px-5 font-mono text-[11px] uppercase text-[#F1EEE4], ArrowRight h-3.5 w-3.5, hover orange. Submitted: chip replaces form, inline-flex gap-2 rounded-md border-dotted bg-[#FFFFFF] px-4 py-3 font-mono text-[11px] uppercase, Check h-4 w-4 orange. Middle/right headings Resources/Legal: font-mono text-[11px] uppercase tracking-[0.25em] #8A8578; mt-5 lists space-y-3 font-mono text-[12px] uppercase tracking-widest, hover orange. Bottom mt-16 border-t border-dotted pt-6 flex flex-wrap justify-between gap-4 font-mono text-[10px] uppercase tracking-widest #8A8578: copyright left, credit right. Props: newsletterTitle, placeholder, buttonLabel, resources, legal, copyright, credit — all optional, placeholder defaults. State: email value, sent boolean.",
+    "category": "content-architecture",
+    "description": "Cream footer with diagonal logo mark, newsletter form, Resources and Legal columns, and a mono bottom bar.",
+    "font": "Humanist sans + monospace labels",
+    "id": "contentarch-footer",
+    "name": "Content Architecture Footer",
+    "palette": [
+      "#1B1B1B",
+      "#8A8578",
+      "#F1EEE4",
+      "#FF7A00",
+      "#FFFFFF"
+    ],
+    "path": "components/content-architecture/contentarch-footer.tsx"
   }
 ]

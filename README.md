@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-36-111110)
+![Components](https://img.shields.io/badge/components-97-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -44,7 +44,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-36 components across 7 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+97 components across 20 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -150,6 +150,50 @@ Requires Node.js 20+ and npm.
 | Ethiack CTA | ethiack | Centered uppercase call to action over faint terminal text lines. | `components/ethiack/ethiack-cta.tsx` |
 
 | Ethiack Footer | ethiack | Neon footer with a giant pixel word, badge, socials, and legal row. | `components/ethiack/ethiack-footer.tsx` |
+
+| Content Architecture Loader | content-architecture | Split cream and charcoal loader with a rotating monospace text spiral and a dotted progress pill. | `components/content-architecture/contentarch-loader.tsx` |
+
+| Content Architecture Navbar | content-architecture | Floating dark dotted pill navbar with mono links, an orange pricing dot, and a scrolling promo marquee strip. | `components/content-architecture/contentarch-navbar.tsx` |
+
+| Content Architecture Hero | content-architecture | Split hero with a giant two-line headline on cream and a rotating monospace text spiral on charcoal. | `components/content-architecture/contentarch-hero.tsx` |
+
+| Content Architecture Cost | content-architecture | Cream cost section with an animated giant hour counter beside a dotted monospace receipt table grouped by day. | `components/content-architecture/contentarch-cost.tsx` |
+
+| Content Architecture Features | content-architecture | Charcoal feature index of ten numbered mono items with zig-zag indentation, expandable details, and a minimap. | `components/content-architecture/contentarch-features.tsx` |
+
+| Content Architecture Repo | content-architecture | IDE-style repository panel with edition tabs, a mono file explorer, markdown editor, minimap, and toggleable terminal. | `components/content-architecture/contentarch-repo.tsx` |
+
+| Content Architecture Showcase | content-architecture | Two-column grid of six projects with monochrome ASCII dither thumbnails and mono captions. | `components/content-architecture/contentarch-showcase.tsx` |
+
+| Content Architecture Testimonials | content-architecture | Testimonial slider with a large charcoal dotted card, next-card peek, and mono prev/next controls. | `components/content-architecture/contentarch-testimonials.tsx` |
+
+| Content Architecture Pricing | content-architecture | Ticket-style pricing card with giant price, edition toggle, feature checklist, and ASCII building illustration. | `components/content-architecture/contentarch-pricing.tsx` |
+
+| Content Architecture FAQ | content-architecture | Charcoal two-column FAQ with a sticky headline and an eight-question hairline mono accordion. | `components/content-architecture/contentarch-faq.tsx` |
+
+| Content Architecture CTA | content-architecture | Airy centered closing section with a small charcoal text spiral, big headline, and one black button. | `components/content-architecture/contentarch-cta.tsx` |
+
+| Content Architecture Footer | content-architecture | Cream footer with diagonal logo mark, newsletter form, Resources and Legal columns, and a mono bottom bar. | `components/content-architecture/contentarch-footer.tsx` |
+
+| BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
+
+| BooleanSequence Navbar | booleansequence | Transparent black navbar with a two-weight wordmark and segmented sign-mode controls. | `components/booleansequence/booleansequence-navbar.tsx` |
+
+| BooleanSequence Hero | booleansequence | Generative red plus/minus sign field behind a giant white headline; clicking reshapes the wave. | `components/booleansequence/booleansequence-hero.tsx` |
+
+| BooleanSequence Concept | booleansequence | Giant red three-line statement with inline sign chips and two red text columns on the right half. | `components/booleansequence/booleansequence-concept.tsx` |
+
+| BooleanSequence Society | booleansequence | Split panel with a distant sign crowd and an altitude slider that zooms the field. | `components/booleansequence/booleansequence-society.tsx` |
+
+| BooleanSequence Verbs | booleansequence | Numbered verb list beside a framed sign field that changes with the selected verb. | `components/booleansequence/booleansequence-verbs.tsx` |
+
+| BooleanSequence Alphabets | booleansequence | Sliding strip of three monitor cards, each showing a different sign alphabet and colour pairing. | `components/booleansequence/booleansequence-alphabets.tsx` |
+
+| BooleanSequence Playground | booleansequence | Pale pink playground with a live sign field driven by colour swatches, characters and sliders. | `components/booleansequence/booleansequence-playground.tsx` |
+
+| BooleanSequence Exhibition | booleansequence | Exhibition page section with a three-monitor panel, statement, metadata grids and gallery placeholders. | `components/booleansequence/booleansequence-exhibition.tsx` |
+
+| BooleanSequence Footer | booleansequence | Warm grey footer with a giant scrolling sign marquee, statement and mono table in electric blue. | `components/booleansequence/booleansequence-footer.tsx` |
 
 ## Use a component
 
