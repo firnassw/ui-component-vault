@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  ArrowLeft,
+  Moon, Sun,
   ArrowUpRight,
   Check,
   ClipboardCopy,
@@ -9,6 +9,8 @@ import {
   Search,
   X,
 } from "lucide-react";
+import { Dropdown, Inspector } from "./Inspector";
+import { getSource } from "./source";
 import registry from "../registry.json";
 import HeroSimple from "../components/hero/hero-simple";
 import NavbarSimple from "../components/navbar/navbar-simple";
@@ -18,14 +20,6 @@ import EcommerceHero from "../components/catalog/ecommerce-hero";
 import EcommerceFilterSidebar from "../components/catalog/ecommerce-filter-sidebar";
 import EcommerceProductCard from "../components/catalog/ecommerce-product-card";
 import EcommerceSortToolbar from "../components/catalog/ecommerce-sort-toolbar";
-import heroSource from "../components/hero/hero-simple.tsx?raw";
-import navbarSource from "../components/navbar/navbar-simple.tsx?raw";
-import catalogSource from "../components/catalog/ecommerce-catalog.tsx?raw";
-import ecommerceNavbarSource from "../components/catalog/ecommerce-navbar.tsx?raw";
-import ecommerceHeroSource from "../components/catalog/ecommerce-hero.tsx?raw";
-import ecommerceFilterSidebarSource from "../components/catalog/ecommerce-filter-sidebar.tsx?raw";
-import ecommerceProductCardSource from "../components/catalog/ecommerce-product-card.tsx?raw";
-import ecommerceSortToolbarSource from "../components/catalog/ecommerce-sort-toolbar.tsx?raw";
 import PortfolioNavbar from "../components/portfolio/portfolio-navbar";
 import PortfolioHero from "../components/portfolio/portfolio-hero";
 import PortfolioIntro from "../components/portfolio/portfolio-intro";
@@ -66,173 +60,84 @@ import OrangePandaCta from "../components/orangepanda/orangepanda-cta";
 import OrangePandaFooter from "../components/orangepanda/orangepanda-footer";
 import MentalEdgeHero from "../components/mentaledge/mentaledge-hero";
 import MentalEdgeNavbar from "../components/mentaledge/mentaledge-navbar";
-import maguguProductCardSource from "../components/magugu/magugu-product-card.tsx?raw";
-import maguguEditorialMosaicSource from "../components/magugu/magugu-editorial-mosaic.tsx?raw";
-import maguguCampaignBannerSource from "../components/magugu/magugu-campaign-banner.tsx?raw";
-import sixGStudioNavbarSource from "../components/6g-studio/6g-studio-navbar.tsx?raw";
-import sixGStudioHeroSource from "../components/6g-studio/6g-studio-hero.tsx?raw";
-import sixGStudioWorksListSource from "../components/6g-studio/6g-studio-works-list.tsx?raw";
-import sixGStudioClientsSource from "../components/6g-studio/6g-studio-clients.tsx?raw";
-import sixGStudioAboutSource from "../components/6g-studio/6g-studio-about.tsx?raw";
-import sixGStudioFooterSource from "../components/6g-studio/6g-studio-footer.tsx?raw";
-import sixGStudioLightboxSource from "../components/6g-studio/6g-studio-lightbox.tsx?raw";
-import orangepandaNavbarSource from "../components/orangepanda/orangepanda-navbar.tsx?raw";
-import orangepandaHeroSource from "../components/orangepanda/orangepanda-hero.tsx?raw";
-import orangepandaClientsSource from "../components/orangepanda/orangepanda-clients.tsx?raw";
-import orangepandaCollectionsSource from "../components/orangepanda/orangepanda-collections.tsx?raw";
-import orangepandaProjectsSource from "../components/orangepanda/orangepanda-projects.tsx?raw";
-import orangepandaAboutSource from "../components/orangepanda/orangepanda-about.tsx?raw";
-import orangepandaFormatsSource from "../components/orangepanda/orangepanda-formats.tsx?raw";
-import orangepandaVenuesSource from "../components/orangepanda/orangepanda-venues.tsx?raw";
-import orangepandaCtaSource from "../components/orangepanda/orangepanda-cta.tsx?raw";
-import orangepandaFooterSource from "../components/orangepanda/orangepanda-footer.tsx?raw";
-import mentaledgeHeroSource from "../components/mentaledge/mentaledge-hero.tsx?raw";
-import mentaledgeNavbarSource from "../components/mentaledge/mentaledge-navbar.tsx?raw";
-import agatsHeroSource from "../components/agats/agats-hero.tsx?raw";
-import agatsServicesAccordionSource from "../components/agats/agats-services-accordion.tsx?raw";
-import agatsFeaturedWorkSource from "../components/agats/agats-featured-work.tsx?raw";
-import portfolioNavbarSource from "../components/portfolio/portfolio-navbar.tsx?raw";
-import portfolioHeroSource from "../components/portfolio/portfolio-hero.tsx?raw";
-import portfolioIntroSource from "../components/portfolio/portfolio-intro.tsx?raw";
-import portfolioFeaturedSource from "../components/portfolio/portfolio-featured.tsx?raw";
-import portfolioWorkGridSource from "../components/portfolio/portfolio-work-grid.tsx?raw";
-import portfolioProjectDetailSource from "../components/portfolio/portfolio-project-detail.tsx?raw";
-import portfolioProcessSource from "../components/portfolio/portfolio-process.tsx?raw";
-import portfolioOutroSource from "../components/portfolio/portfolio-outro.tsx?raw";
-import portfolioFooterSource from "../components/portfolio/portfolio-footer.tsx?raw";
-import portfolioContactFormSource from "../components/portfolio/portfolio-contact-form.tsx?raw";
-import portfolioAboutSource from "../components/portfolio/portfolio-about.tsx?raw";
-import portfolioSelectedWorkSource from "../components/portfolio/portfolio-selected-work.tsx?raw";
-import portfolioServicesProcessSource from "../components/portfolio/portfolio-services-process.tsx?raw";
-import sjsPrimeCutsSource from "../components/portfolio/sjs-prime-cuts.tsx?raw";
-import sjsDeepDivesSource from "../components/portfolio/sjs-deep-dives.tsx?raw";
 
 import FineActsIntroLoader from "../components/fineacts/fineacts-intro-loader";
-import fineActsIntroLoaderSource from "../components/fineacts/fineacts-intro-loader.tsx?raw";
 
 import FineActsNavbar from "../components/fineacts/fineacts-navbar";
-import fineActsNavbarSource from "../components/fineacts/fineacts-navbar.tsx?raw";
 
 import FineActsHero from "../components/fineacts/fineacts-hero";
-import fineActsHeroSource from "../components/fineacts/fineacts-hero.tsx?raw";
 
 import FineActsWork from "../components/fineacts/fineacts-work";
-import fineActsWorkSource from "../components/fineacts/fineacts-work.tsx?raw";
 
 import FineActsServices from "../components/fineacts/fineacts-services";
-import fineActsServicesSource from "../components/fineacts/fineacts-services.tsx?raw";
 
 import FineActsStats from "../components/fineacts/fineacts-stats";
-import fineActsStatsSource from "../components/fineacts/fineacts-stats.tsx?raw";
 
 import FineActsJournal from "../components/fineacts/fineacts-journal";
-import fineActsJournalSource from "../components/fineacts/fineacts-journal.tsx?raw";
 
 import FineActsPartners from "../components/fineacts/fineacts-partners";
-import fineActsPartnersSource from "../components/fineacts/fineacts-partners.tsx?raw";
 
 import FineActsSpinWheels from "../components/fineacts/fineacts-spin-wheels";
-import fineActsSpinWheelsSource from "../components/fineacts/fineacts-spin-wheels.tsx?raw";
 
 import FineActsNewsletter from "../components/fineacts/fineacts-newsletter";
-import fineActsNewsletterSource from "../components/fineacts/fineacts-newsletter.tsx?raw";
 
 import FineActsFooter from "../components/fineacts/fineacts-footer";
-import fineActsFooterSource from "../components/fineacts/fineacts-footer.tsx?raw";
 
 import EthiackNavbar from "../components/ethiack/ethiack-navbar";
-import ethiackNavbarSource from "../components/ethiack/ethiack-navbar.tsx?raw";
 
 import EthiackHero from "../components/ethiack/ethiack-hero";
-import ethiackHeroSource from "../components/ethiack/ethiack-hero.tsx?raw";
 
 import EthiackLogoStrip from "../components/ethiack/ethiack-logo-strip";
-import ethiackLogoStripSource from "../components/ethiack/ethiack-logo-strip.tsx?raw";
 
 import EthiackIntroNewsletter from "../components/ethiack/ethiack-intro-newsletter";
-import ethiackIntroNewsletterSource from "../components/ethiack/ethiack-intro-newsletter.tsx?raw";
 
 import EthiackIssue from "../components/ethiack/ethiack-issue";
-import ethiackIssueSource from "../components/ethiack/ethiack-issue.tsx?raw";
 
 import EthiackSolution from "../components/ethiack/ethiack-solution";
-import ethiackSolutionSource from "../components/ethiack/ethiack-solution.tsx?raw";
 
 import EthiackHackian from "../components/ethiack/ethiack-hackian";
-import ethiackHackianSource from "../components/ethiack/ethiack-hackian.tsx?raw";
 
 import EthiackStats from "../components/ethiack/ethiack-stats";
-import ethiackStatsSource from "../components/ethiack/ethiack-stats.tsx?raw";
 
 import EthiackSeePanel from "../components/ethiack/ethiack-see-panel";
-import ethiackSeePanelSource from "../components/ethiack/ethiack-see-panel.tsx?raw";
 
 import EthiackTestPanel from "../components/ethiack/ethiack-test-panel";
-import ethiackTestPanelSource from "../components/ethiack/ethiack-test-panel.tsx?raw";
 
 import EthiackActPanel from "../components/ethiack/ethiack-act-panel";
-import ethiackActPanelSource from "../components/ethiack/ethiack-act-panel.tsx?raw";
 
 import EthiackPlatform from "../components/ethiack/ethiack-platform";
-import ethiackPlatformSource from "../components/ethiack/ethiack-platform.tsx?raw";
 
 import EthiackUseCases from "../components/ethiack/ethiack-use-cases";
-import ethiackUseCasesSource from "../components/ethiack/ethiack-use-cases.tsx?raw";
 
 import EthiackImpact from "../components/ethiack/ethiack-impact";
-import ethiackImpactSource from "../components/ethiack/ethiack-impact.tsx?raw";
 
 import EthiackCta from "../components/ethiack/ethiack-cta";
-import ethiackCtaSource from "../components/ethiack/ethiack-cta.tsx?raw";
 
 import EthiackFooter from "../components/ethiack/ethiack-footer";
-import ethiackFooterSource from "../components/ethiack/ethiack-footer.tsx?raw";
 
 import ContentarchLoader from "../components/content-architecture/contentarch-loader";
-import contentarchLoaderSource from "../components/content-architecture/contentarch-loader.tsx?raw";
 import ContentarchNavbar from "../components/content-architecture/contentarch-navbar";
-import contentarchNavbarSource from "../components/content-architecture/contentarch-navbar.tsx?raw";
 import ContentarchHero from "../components/content-architecture/contentarch-hero";
-import contentarchHeroSource from "../components/content-architecture/contentarch-hero.tsx?raw";
 import ContentarchCost from "../components/content-architecture/contentarch-cost";
-import contentarchCostSource from "../components/content-architecture/contentarch-cost.tsx?raw";
 import ContentarchFeatures from "../components/content-architecture/contentarch-features";
-import contentarchFeaturesSource from "../components/content-architecture/contentarch-features.tsx?raw";
 import ContentarchRepo from "../components/content-architecture/contentarch-repo";
-import contentarchRepoSource from "../components/content-architecture/contentarch-repo.tsx?raw";
 import ContentarchShowcase from "../components/content-architecture/contentarch-showcase";
-import contentarchShowcaseSource from "../components/content-architecture/contentarch-showcase.tsx?raw";
 import ContentarchTestimonials from "../components/content-architecture/contentarch-testimonials";
-import contentarchTestimonialsSource from "../components/content-architecture/contentarch-testimonials.tsx?raw";
 import ContentarchPricing from "../components/content-architecture/contentarch-pricing";
-import contentarchPricingSource from "../components/content-architecture/contentarch-pricing.tsx?raw";
 import ContentarchFaq from "../components/content-architecture/contentarch-faq";
-import contentarchFaqSource from "../components/content-architecture/contentarch-faq.tsx?raw";
 import ContentarchCta from "../components/content-architecture/contentarch-cta";
-import contentarchCtaSource from "../components/content-architecture/contentarch-cta.tsx?raw";
 import ContentarchFooter from "../components/content-architecture/contentarch-footer";
-import contentarchFooterSource from "../components/content-architecture/contentarch-footer.tsx?raw";
 
 import BooleansequenceLoader from "../components/booleansequence/booleansequence-loader";
-import booleansequenceLoaderSource from "../components/booleansequence/booleansequence-loader.tsx?raw";
 import BooleansequenceNavbar from "../components/booleansequence/booleansequence-navbar";
-import booleansequenceNavbarSource from "../components/booleansequence/booleansequence-navbar.tsx?raw";
 import BooleansequenceHero from "../components/booleansequence/booleansequence-hero";
-import booleansequenceHeroSource from "../components/booleansequence/booleansequence-hero.tsx?raw";
 import BooleansequenceConcept from "../components/booleansequence/booleansequence-concept";
-import booleansequenceConceptSource from "../components/booleansequence/booleansequence-concept.tsx?raw";
 import BooleansequenceSociety from "../components/booleansequence/booleansequence-society";
-import booleansequenceSocietySource from "../components/booleansequence/booleansequence-society.tsx?raw";
 import BooleansequenceVerbs from "../components/booleansequence/booleansequence-verbs";
-import booleansequenceVerbsSource from "../components/booleansequence/booleansequence-verbs.tsx?raw";
 import BooleansequenceAlphabets from "../components/booleansequence/booleansequence-alphabets";
-import booleansequenceAlphabetsSource from "../components/booleansequence/booleansequence-alphabets.tsx?raw";
 import BooleansequencePlayground from "../components/booleansequence/booleansequence-playground";
-import booleansequencePlaygroundSource from "../components/booleansequence/booleansequence-playground.tsx?raw";
 import BooleansequenceExhibition from "../components/booleansequence/booleansequence-exhibition";
-import booleansequenceExhibitionSource from "../components/booleansequence/booleansequence-exhibition.tsx?raw";
 import BooleansequenceFooter from "../components/booleansequence/booleansequence-footer";
-import booleansequenceFooterSource from "../components/booleansequence/booleansequence-footer.tsx?raw";
 
 type RegistryEntry = {
   id: string;
@@ -246,7 +151,10 @@ type RegistryEntry = {
   aiPrompt?: string;
 };
 
-const ENTRIES = registry as RegistryEntry[];
+const ENTRIES = (registry as RegistryEntry[]).map((entry) => ({
+  ...entry,
+  category: entry.category.charAt(0).toUpperCase() + entry.category.slice(1),
+}));
 
 const PREVIEW: Record<string, React.ComponentType> = {
   "hero-simple": HeroSimple,
@@ -355,106 +263,6 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "booleansequence-playground": BooleansequencePlayground,
   "booleansequence-exhibition": BooleansequenceExhibition,
   "booleansequence-footer": BooleansequenceFooter,
-};
-
-const SOURCE: Record<string, string> = {
-  "hero-simple": heroSource,
-  "navbar-simple": navbarSource,
-  "ecommerce-catalog": catalogSource,
-  "ecommerce-navbar": ecommerceNavbarSource,
-  "ecommerce-hero": ecommerceHeroSource,
-  "ecommerce-filter-sidebar": ecommerceFilterSidebarSource,
-  "ecommerce-product-card": ecommerceProductCardSource,
-  "ecommerce-sort-toolbar": ecommerceSortToolbarSource,
-  "portfolio-navbar": portfolioNavbarSource,
-  "portfolio-hero": portfolioHeroSource,
-  "portfolio-intro": portfolioIntroSource,
-  "portfolio-featured": portfolioFeaturedSource,
-  "portfolio-work-grid": portfolioWorkGridSource,
-  "portfolio-project-detail": portfolioProjectDetailSource,
-  "portfolio-process": portfolioProcessSource,
-  "portfolio-outro": portfolioOutroSource,
-  "portfolio-footer": portfolioFooterSource,
-  "portfolio-contact-form": portfolioContactFormSource,
-  "portfolio-about": portfolioAboutSource,
-  "portfolio-selected-work": portfolioSelectedWorkSource,
-  "portfolio-services-process": portfolioServicesProcessSource,
-  "sjs-prime-cuts": sjsPrimeCutsSource,
-  "sjs-deep-dives": sjsDeepDivesSource,
-  "agats-hero": agatsHeroSource,
-  "agats-services-accordion": agatsServicesAccordionSource,
-  "agats-featured-work": agatsFeaturedWorkSource,
-  "magugu-product-card": maguguProductCardSource,
-  "magugu-editorial-mosaic": maguguEditorialMosaicSource,
-  "magugu-campaign-banner": maguguCampaignBannerSource,
-  "6g-studio-navbar": sixGStudioNavbarSource,
-  "6g-studio-hero": sixGStudioHeroSource,
-  "6g-studio-works-list": sixGStudioWorksListSource,
-  "6g-studio-clients": sixGStudioClientsSource,
-  "6g-studio-about": sixGStudioAboutSource,
-  "6g-studio-footer": sixGStudioFooterSource,
-  "6g-studio-lightbox": sixGStudioLightboxSource,
-  "orangepanda-navbar": orangepandaNavbarSource,
-  "orangepanda-hero": orangepandaHeroSource,
-  "orangepanda-clients": orangepandaClientsSource,
-  "orangepanda-collections": orangepandaCollectionsSource,
-  "orangepanda-projects": orangepandaProjectsSource,
-  "orangepanda-about": orangepandaAboutSource,
-  "orangepanda-formats": orangepandaFormatsSource,
-  "orangepanda-venues": orangepandaVenuesSource,
-  "orangepanda-cta": orangepandaCtaSource,
-  "orangepanda-footer": orangepandaFooterSource,
-  "mentaledge-hero": mentaledgeHeroSource,
-  "mentaledge-navbar": mentaledgeNavbarSource,
-  "ethiack-footer": ethiackFooterSource,
-  "ethiack-cta": ethiackCtaSource,
-  "ethiack-impact": ethiackImpactSource,
-  "ethiack-use-cases": ethiackUseCasesSource,
-  "ethiack-platform": ethiackPlatformSource,
-  "ethiack-act-panel": ethiackActPanelSource,
-  "ethiack-test-panel": ethiackTestPanelSource,
-  "ethiack-see-panel": ethiackSeePanelSource,
-  "ethiack-stats": ethiackStatsSource,
-  "ethiack-hackian": ethiackHackianSource,
-  "ethiack-solution": ethiackSolutionSource,
-  "ethiack-issue": ethiackIssueSource,
-  "ethiack-intro-newsletter": ethiackIntroNewsletterSource,
-  "ethiack-logo-strip": ethiackLogoStripSource,
-  "ethiack-hero": ethiackHeroSource,
-  "ethiack-navbar": ethiackNavbarSource,
-  "fineacts-footer": fineActsFooterSource,
-  "fineacts-newsletter": fineActsNewsletterSource,
-  "fineacts-spin-wheels": fineActsSpinWheelsSource,
-  "fineacts-partners": fineActsPartnersSource,
-  "fineacts-journal": fineActsJournalSource,
-  "fineacts-stats": fineActsStatsSource,
-  "fineacts-services": fineActsServicesSource,
-  "fineacts-work": fineActsWorkSource,
-  "fineacts-hero": fineActsHeroSource,
-  "fineacts-navbar": fineActsNavbarSource,
-  "fineacts-intro-loader": fineActsIntroLoaderSource,
-  "contentarch-loader": contentarchLoaderSource,
-  "contentarch-navbar": contentarchNavbarSource,
-  "contentarch-hero": contentarchHeroSource,
-  "contentarch-cost": contentarchCostSource,
-  "contentarch-features": contentarchFeaturesSource,
-  "contentarch-repo": contentarchRepoSource,
-  "contentarch-showcase": contentarchShowcaseSource,
-  "contentarch-testimonials": contentarchTestimonialsSource,
-  "contentarch-pricing": contentarchPricingSource,
-  "contentarch-faq": contentarchFaqSource,
-  "contentarch-cta": contentarchCtaSource,
-  "contentarch-footer": contentarchFooterSource,
-  "booleansequence-loader": booleansequenceLoaderSource,
-  "booleansequence-navbar": booleansequenceNavbarSource,
-  "booleansequence-hero": booleansequenceHeroSource,
-  "booleansequence-concept": booleansequenceConceptSource,
-  "booleansequence-society": booleansequenceSocietySource,
-  "booleansequence-verbs": booleansequenceVerbsSource,
-  "booleansequence-alphabets": booleansequenceAlphabetsSource,
-  "booleansequence-playground": booleansequencePlaygroundSource,
-  "booleansequence-exhibition": booleansequenceExhibitionSource,
-  "booleansequence-footer": booleansequenceFooterSource,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -726,14 +534,14 @@ function PaletteSwatches({
   onCopied: (text: string) => void;
 }) {
   return (
-    <div className="flex items-center gap-1.5" aria-label="Palet warna">
+    <div className="relative z-20 flex shrink-0 items-center gap-1" aria-label="Palet warna">
       {palette.map((hex) => (
         <button
           key={hex}
           type="button"
           title={`Salin ${hex}`}
           aria-label={`Salin warna ${hex}`}
-          className="h-5 w-5 rounded-full border border-black/10 transition hover:scale-110"
+          className="h-6 w-6 rounded-full border border-black/10 transition hover:scale-110"
           style={{ backgroundColor: hex }}
           onClick={async (e) => {
             e.stopPropagation();
@@ -741,7 +549,6 @@ function PaletteSwatches({
           }}
         />
       ))}
-      <span className="ml-1 font-mono text-[11px] text-ink/50">{palette[0]}</span>
     </div>
   );
 }
@@ -888,6 +695,17 @@ function ScaledPreview({
 }) {
   const frameRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setVisible(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: "500px" });
+    observer.observe(frameRef.current!);
+    return () => observer.disconnect();
+  }, []);
   const [frameSize, setFrameSize] = useState({ width: 0, height: 0 });
   const [contentHeight, setContentHeight] = useState(0);
 
@@ -920,8 +738,9 @@ function ScaledPreview({
   return (
     <div
       ref={frameRef}
-      className="relative aspect-[4/3] w-full overflow-hidden bg-[#ECEAE4]"
+      className="vault-frame vault-dots relative aspect-[4/3] w-full overflow-hidden"
     >
+      {!scale && <div className="vault-loading absolute inset-0" />}
       <div
         ref={contentRef}
         className="pointer-events-none absolute top-0 left-0 select-none"
@@ -931,18 +750,33 @@ function ScaledPreview({
           transformOrigin: "top left",
         }}
       >
-        {children}
+        {visible && children}
       </div>
     </div>
   );
 }
 
-export default function App() {
+function Catalog() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Semua");
   const [view, setView] = useState<"grid" | "index">("grid");
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
+
+  const search = useRef<HTMLInputElement>(null);
+  const [order, setOrder] = useState("Terbaru");
+  const [dark, setDark] = useState(() => localStorage.getItem("vault-theme") === "dark");
+  useEffect(() => {
+    function shortcut(event: KeyboardEvent) {
+      if (!selectedId && (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        search.current?.focus();
+        search.current?.select();
+      }
+    }
+    window.addEventListener("keydown", shortcut);
+    return () => window.removeEventListener("keydown", shortcut);
+  }, [selectedId]);
 
   const categories = useMemo(
     () => ["Semua", ...Array.from(new Set(ENTRIES.map((e) => e.category))).sort()],
@@ -969,16 +803,32 @@ export default function App() {
         .join(" ")
         .toLowerCase()
         .includes(q);
+    }).sort((a, b) => {
+      if (order === "A–Z") return a.name.localeCompare(b.name);
+      const difference = a.added.localeCompare(b.added);
+      return order === "Terbaru" ? -difference : difference;
     });
-  }, [query, category]);
+  }, [query, category, order]);
 
   const isFiltering = query.trim() !== "" || category !== "Semua";
   const selected = ENTRIES.find((e) => e.id === selectedId) ?? null;
-  const SelectedPreview = selected ? PREVIEW[selected.id] : null;
+
 
   const flashCopied = (label: string) => {
     setCopied(label);
     window.setTimeout(() => setCopied((c) => (c === label ? null : c)), 1800);
+  };
+
+  const copy = async (content: string | Promise<string>, label: string) => {
+    try {
+      if (await copyText(await content)) {
+        flashCopied(label + " disalin");
+        return;
+      }
+    } catch {
+      // A source module can fail to load while offline.
+    }
+    flashCopied("Gagal menyalin. Coba lagi.");
   };
 
   const resetFilters = () => {
@@ -987,7 +837,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-paper font-sans text-ink">
+    <div data-theme={dark ? "dark" : "light"} className="vault min-h-screen bg-paper font-sans text-ink">
       {/* Top bar */}
       <header className="sticky top-0 z-40 border-b border-hairline bg-paper">
         <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between gap-4 px-5 lg:px-10">
@@ -1031,18 +881,22 @@ export default function App() {
             >
               GitHub ↗
             </a>
-            <a
-              href="https://ui-component-vault.vercel.app/"
-              target="_blank"
-              rel="noreferrer"
-              className="text-[11px] font-semibold tracking-[0.18em] text-ink/60 uppercase hover:text-ink hover:underline"
-            >
-              Live ↗
+            <a href="#untuk-ai" className="text-xs font-bold uppercase tracking-widest hover:underline">
+              Untuk AI
             </a>
           </nav>
+          <div className="flex items-center gap-3">
+          <button className="vault-tool" aria-label={dark ? "Mode terang" : "Mode gelap"}
+            onClick={() => {
+              setDark(!dark);
+              localStorage.setItem("vault-theme", dark ? "light" : "dark");
+            }}>
+            {dark ? <Sun size={18}/> : <Moon size={18}/>}
+          </button>
           <p className="font-mono text-xs font-medium tabular-nums">
             {String(ENTRIES.length).padStart(2, "0")} KOMPONEN
           </p>
+          </div>
         </div>
       </header>
 
@@ -1104,17 +958,20 @@ export default function App() {
         id="katalog"
         className="sticky top-14 z-30 border-y border-hairline bg-paper"
       >
-        <div className="mx-auto flex max-w-[1440px] flex-col gap-4 px-5 py-4 lg:flex-row lg:items-center lg:justify-between lg:px-10">
-          <label className="flex min-w-[220px] flex-1 items-center gap-3 border-b border-ink/25 pb-2 focus-within:border-ink">
+        <div className="mx-auto grid max-w-[1440px] vault-controls gap-2 px-4 py-3 sm:gap-3 lg:px-10">
+          <label className="flex h-11 min-w-0 items-center gap-3 rounded-xl border border-hairline bg-white px-4 focus-within:border-ink sm:col-span-1">
             <span className="sr-only">Cari komponen</span>
             <Search className="h-4 w-4 shrink-0 text-ink/40" aria-hidden="true" />
             <input
+              ref={search}
+              aria-keyshortcuts="Control+k Meta+k"
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Cari nama, kategori, atau path…"
-              className="w-full bg-transparent text-[15px] outline-none placeholder:text-ink/40"
+              placeholder="Cari komponen…"
+              className="min-w-0 flex-1 bg-transparent text-base [&::-webkit-search-cancel-button]:hidden outline-none placeholder:text-ink/40"
             />
+            {!query && <kbd className="hidden shrink-0 rounded border border-hairline px-2 py-1 text-xs text-ink/60 lg:block">Ctrl K</kbd>}
             {query && (
               <button
                 type="button"
@@ -1127,44 +984,15 @@ export default function App() {
             )}
           </label>
 
-          <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter kategori">
-            {categories.map((cat) => {
-              const count =
-                cat === "Semua" ? ENTRIES.length : (categoryCounts.get(cat) ?? 0);
-              const active = category === cat;
-              return (
-                <button
-                  key={cat}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => setCategory(cat)}
-                  className={`rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition duration-200 ${
-                    active
-                      ? "border-transparent font-bold"
-                      : "border-hairline bg-white text-ink/70 hover:border-ink"
-                  }`}
-                  style={active ? { backgroundColor: ACCENT } : undefined}
-                >
-                  {cat}{" "}
-                  <span className="font-mono text-[11px] tabular-nums opacity-70">
-                    {count}
-                  </span>
-                </button>
-              );
-            })}
-            {isFiltering && (
-              <button
-                type="button"
-                onClick={resetFilters}
-                className="inline-flex items-center gap-1 rounded-full border border-hairline bg-white px-3.5 py-1.5 text-[13px] font-medium hover:border-ink"
-              >
-                Reset <X className="h-3.5 w-3.5" aria-hidden="true" />
-              </button>
-            )}
-          </div>
-
+          <Dropdown label="Filter kategori" value={category} onChange={setCategory}
+            options={categories.map(cat => ({
+              value: cat, text: cat === "Semua" ? "Semua kategori" : cat,
+              count: cat === "Semua" ? ENTRIES.length : categoryCounts.get(cat),
+            }))}/>
+          <Dropdown label="Urutkan" value={order} onChange={setOrder}
+            options={["Terbaru", "Terlama", "A–Z"].map(value => ({ value, text: value }))}/>
           <div
-            className="flex shrink-0 overflow-hidden rounded-full border border-hairline"
+            className="flex h-11 overflow-hidden rounded-xl border border-hairline"
             role="group"
             aria-label="Tampilan katalog"
           >
@@ -1174,32 +1002,37 @@ export default function App() {
               aria-label="Tampilan grid"
               onClick={() => setView("grid")}
               className={`flex items-center gap-1.5 px-3.5 py-1.5 text-[13px] font-medium transition ${
-                view === "grid" ? "bg-ink text-white" : "bg-white text-ink/70 hover:text-ink"
+                view === "grid" ? "bg-ink text-paper" : "bg-white text-ink/70 hover:text-ink"
               }`}
             >
-              <LayoutGrid className="h-4 w-4" aria-hidden="true" /> Grid
+              <LayoutGrid className="h-4 w-4" aria-hidden="true" /> <span className="hidden lg:inline">Grid</span>
             </button>
             <button
               type="button"
               aria-pressed={view === "index"}
-              aria-label="Tampilan index"
+              aria-label="Tampilan daftar"
               onClick={() => setView("index")}
               className={`flex items-center gap-1.5 border-l border-hairline px-3.5 py-1.5 text-[13px] font-medium transition ${
-                view === "index" ? "bg-ink text-white" : "bg-white text-ink/70 hover:text-ink"
+                view === "index" ? "bg-ink text-paper" : "bg-white text-ink/70 hover:text-ink"
               }`}
             >
-              <List className="h-4 w-4" aria-hidden="true" /> Index
+              <List className="h-4 w-4" aria-hidden="true" /> <span className="hidden lg:inline">Daftar</span>
             </button>
           </div>
         </div>
       </div>
 
-      <main className="mx-auto max-w-[1440px] px-5 py-10 lg:px-10">
-        <p className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase" aria-live="polite">
-          Menampilkan {filtered.length} dari {ENTRIES.length} komponen
-          {category !== "Semua" ? ` · ${category}` : ""}
-          {query.trim() ? ` · “${query.trim()}”` : ""}
-        </p>
+      <main className="mx-auto max-w-[1440px] px-5 py-5 lg:px-10">
+        <div className="flex min-h-8 items-center justify-between gap-3 text-sm text-ink/65">
+          <p aria-live="polite">
+            <strong className="text-ink">{filtered.length}</strong> {isFiltering && <>dari {ENTRIES.length} </>}komponen
+          </p>
+          {isFiltering ? (
+            <button type="button" onClick={resetFilters} className="flex items-center gap-1 text-ink hover:underline">
+              Reset filter <X size={14} aria-hidden="true" />
+            </button>
+          ) : null}
+        </div>
 
         {/* Empty state */}
         {filtered.length === 0 ? (
@@ -1226,17 +1059,12 @@ export default function App() {
           </div>
         ) : view === "grid" ? (
           /* Grid view */
-          <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {filtered.map((entry) => {
               const Preview = PREVIEW[entry.id];
               return (
-                <li key={entry.id}>
-                  <button
-                    type="button"
-                    onClick={() => setSelectedId(entry.id)}
-                    className="group flex h-full w-full flex-col overflow-hidden border border-hairline bg-white text-left transition duration-200 hover:border-ink focus:outline-2 focus:outline-offset-2 focus:outline-ink"
-                  >
-                    <div className="relative overflow-hidden border-b border-hairline bg-[#ECEAE4]">
+                <li key={entry.id} className="vault-card group relative isolate flex min-w-0 flex-col overflow-hidden rounded-2xl border border-hairline bg-white transition hover:border-ink/40 hover:shadow-md focus-within:border-ink">
+                    <div inert className="vault-sample relative w-full overflow-hidden border-b border-hairline">
                       {Preview ? (
                         <ScaledPreview
                           designWidth={
@@ -1257,42 +1085,48 @@ export default function App() {
                         Buka <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                       </span>
                     </div>
-                    <div className="flex flex-1 flex-col p-5">
-                      <div className="flex items-baseline gap-3">
-                        <span className="font-mono text-xs font-medium tabular-nums transition duration-200 group-hover:bg-[#D9F24F] group-hover:px-1">
-                          {indexOf(entry)}
-                        </span>
-                        <h2 className="font-display text-xl font-bold tracking-tight">
-                          {entry.name}
-                        </h2>
+                    <button className="vault-quick absolute top-3 left-3 z-20 flex items-center gap-2 rounded-full border border-hairline bg-white px-3 py-2 text-xs font-bold shadow-sm"
+                      aria-label={"Salin kode " + entry.name}
+                      onClick={() => copy(getSource(entry.path), "Kode")}>
+                      <ClipboardCopy size={14}/> Salin
+                    </button>
+                    <div className="flex flex-1 flex-col p-4">
+                      <div className="flex items-center justify-between gap-2 font-mono text-xs text-ink/65">
+                        <span>{entry.category}</span>
+                        <span>#{indexOf(entry)}</span>
                       </div>
-                      <p className="mt-1 pl-8 text-[11px] font-semibold tracking-[0.18em] whitespace-nowrap text-ink/50 uppercase">
-                        {entry.category} · {entry.added}
-                      </p>
-                      <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/60">
+                      <h2 className="mt-2 text-xl leading-tight font-bold tracking-tight [overflow-wrap:anywhere]">
+                        <button
+                          type="button"
+                          onClick={() => setSelectedId(entry.id)}
+                          className="text-left after:absolute after:inset-0 after:z-10 focus-visible:underline"
+                        >
+                          {entry.name}
+                        </button>
+                      </h2>
+                      <p className="mt-2 line-clamp-1 text-sm leading-relaxed text-ink/70">
                         {entry.description}
                       </p>
-                      <div className="mt-4 flex items-center justify-between gap-3 border-t border-hairline pt-4">
+                      <div className="mt-auto flex items-center justify-between gap-3 pt-4">
                         <PaletteSwatches
                           palette={entry.palette}
                           onCopied={(hex) => flashCopied(`Warna ${hex} disalin`)}
                         />
                         <code
                           title={entry.path}
-                          className="min-w-0 font-mono text-[11px] text-ink/50"
+                          className="min-w-0 truncate font-mono text-[11px] text-ink/50"
                         >
                           {entry.path.split("/").pop()}
                         </code>
                       </div>
                     </div>
-                  </button>
                 </li>
               );
             })}
           </ul>
         ) : (
           /* Index view */
-          <div className="mt-8 overflow-x-auto border border-hairline bg-white">
+          <div className="mt-4 overflow-x-auto rounded-xl border border-hairline bg-white">
             <table className="w-full min-w-[760px] text-left">
               <thead>
                 <tr className="border-b border-hairline">
@@ -1352,7 +1186,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-hairline">
+      <footer id="untuk-ai" className="border-t border-hairline">
         <div className="mx-auto max-w-[1440px] px-5 py-8 lg:px-10">
           {/* Untuk AI */}
           <div className="flex flex-col gap-4 border border-hairline bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
@@ -1417,315 +1251,30 @@ export default function App() {
         </div>
       </footer>
 
-      {/* Detail full-screen */}
+      {!selected && copied && copied !== "Instruksi untuk AI disalin" && (
+        <p role="status" className="vault-notice">
+          {copied}
+        </p>
+      )}
+
       {selected && (
-        <div
-          className="fixed inset-0 z-50 overflow-y-auto bg-paper"
-          role="dialog"
-          aria-modal="true"
-          aria-label={`Detail ${selected.name}`}
-        >
-          <div className="flex min-h-full w-full flex-col bg-paper">
-            <div className="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-b border-hairline bg-paper px-5 py-4 lg:px-10">
-              <div className="min-w-0">
-                <button
-                  type="button"
-                  onClick={() => setSelectedId(null)}
-                  className="inline-flex items-center gap-1.5 text-sm font-medium text-ink/60 hover:text-ink"
-                >
-                  <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-                  Kembali ke katalog
-                </button>
-                <div className="mt-2 flex flex-wrap items-center gap-2.5">
-                  <span
-                    className="rounded-full px-2.5 py-1 font-mono text-xs font-bold tabular-nums"
-                    style={{ backgroundColor: ACCENT }}
-                  >
-                    {indexOf(selected)}
-                  </span>
-                  <h2 className="font-display text-xl font-bold tracking-tight sm:text-2xl">
-                    {selected.name}
-                  </h2>
-                </div>
-                <p className="mt-1.5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                  {selected.category} · Ditambahkan {selected.added}
-                </p>
-              </div>
-              <div className="flex shrink-0 flex-wrap items-center gap-2">
-                <button
-                  type="button"
-                  onClick={async () => {
-                    const source = SOURCE[selected.id];
-                    if (source && (await copyText(source)))
-                      flashCopied("Kode komponen disalin");
-                  }}
-                  disabled={!SOURCE[selected.id]}
-                  className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold text-ink disabled:opacity-40"
-                  style={{ backgroundColor: ACCENT }}
-                >
-                  <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
-                  Salin Kode
-                </button>
-                {selected.aiPrompt && (
-                  <button
-                    type="button"
-                    onClick={async () => {
-                      if (await copyText(selected.aiPrompt ?? ""))
-                        flashCopied("Prompt AI disalin");
-                    }}
-                    className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white px-4 py-2 text-sm font-medium hover:border-ink"
-                  >
-                    <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
-                    Salin Prompt AI
-                  </button>
-                )}
-                <button
-                  type="button"
-                  aria-label="Tutup detail"
-                  onClick={() => setSelectedId(null)}
-                  className="rounded-full border border-hairline bg-white p-2 hover:border-ink"
-                >
-                  <X className="h-4 w-4" aria-hidden="true" />
-                </button>
-                {copied && (
-                  <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
-                    <Check className="h-4 w-4" aria-hidden="true" />
-                    {copied}
-                  </span>
-                )}
-              </div>
-            </div>
-
-            {/* Cara pakai — 3 langkah */}
-            <div className="border-b border-hairline px-5 py-3 lg:px-10">
-              <ol className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[13px] text-ink/70">
-                <li className="flex items-center gap-2">
-                  <span
-                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
-                    style={{ backgroundColor: ACCENT }}
-                  >
-                    1
-                  </span>
-                  Salin kode
-                </li>
-                <li aria-hidden="true" className="text-ink/30">
-                  →
-                </li>
-                <li className="flex items-center gap-2">
-                  <span
-                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
-                    style={{ backgroundColor: ACCENT }}
-                  >
-                    2
-                  </span>
-                  Tempel ke{" "}
-                  <code className="font-mono text-[12px] text-ink">
-                    {selected.path}
-                  </code>{" "}
-                  di proyekmu
-                </li>
-                <li aria-hidden="true" className="text-ink/30">
-                  →
-                </li>
-                <li className="flex items-center gap-2">
-                  <span
-                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
-                    style={{ backgroundColor: ACCENT }}
-                  >
-                    3
-                  </span>
-                  Import &amp; pakai{" "}
-                  <span className="text-ink/50">
-                    (butuh React + Tailwind + lucide-react)
-                  </span>
-                </li>
-              </ol>
-            </div>
-
-            {/* Scorecard */}
-            <dl className="grid grid-cols-2 gap-6 border-b border-hairline px-5 py-6 md:grid-cols-5 lg:px-10">
-              <div>
-                <dd className="font-display text-3xl font-extrabold tabular-nums">
-                  {indexOf(selected)}
-                </dd>
-                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                  No.
-                </dt>
-              </div>
-              <div>
-                <dd className="font-display text-3xl font-extrabold">{selected.category}</dd>
-                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                  Kategori
-                </dt>
-              </div>
-              <div>
-                <dd className="font-display text-xl leading-9 font-extrabold break-words">
-                  {selected.font}
-                </dd>
-                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                  Font
-                </dt>
-              </div>
-              <div>
-                <dd className="font-display text-3xl font-extrabold tabular-nums">
-                  {selected.palette.length} warna
-                </dd>
-                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                  Palet
-                </dt>
-              </div>
-              <div>
-                <dd className="font-display text-3xl font-extrabold tabular-nums">
-                  {selected.added}
-                </dd>
-                <dt className="mt-1 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                  Ditambahkan
-                </dt>
-              </div>
-            </dl>
-
-            <div className="border-b border-hairline">
-              {SelectedPreview ? (
-                SMALL_DETAIL_IDS.has(selected.id) ? (
-                  <div
-                    className={`mx-auto w-full ${DETAIL_PREVIEW_WIDTH[selected.id] ?? "max-w-5xl"} px-5 py-8 lg:px-10`}
-                  >
-                    <SelectedPreview />
-                  </div>
-                ) : (
-                  <SelectedPreview />
-                )
-              ) : (
-                <p className="px-6 py-10 text-sm text-ink/50">
-                  Preview belum terdaftar untuk komponen ini.
-                </p>
-              )}
-            </div>
-
-            <div className="mx-auto w-full max-w-3xl space-y-6 px-5 py-8 lg:px-10">
-              <p className="text-[15px] leading-relaxed text-ink/70">
-                {selected.description}
-              </p>
-
-              {selected.aiPrompt && (
-                <section>
-                  <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    Prompt AI
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-ink/60">
-                    Tempel ke v0 / ChatGPT / Claude / Cursor untuk membuat
-                    ulang komponen ini.
-                  </p>
-                  <div className="mt-3 max-h-72 overflow-x-auto overflow-y-auto rounded-lg border border-hairline bg-white px-5 py-5 font-mono text-xs leading-[1.75] break-words whitespace-pre-wrap text-ink/80">
-                    {selected.aiPrompt?.trim()}
-                  </div>
-                  <button
-                    type="button"
-                    onClick={async () => {
-                      if (await copyText(selected.aiPrompt ?? ""))
-                        flashCopied("Prompt AI disalin");
-                    }}
-                    className="mt-3 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink"
-                    style={{ backgroundColor: ACCENT }}
-                  >
-                    <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
-                    Salin prompt AI
-                  </button>
-                  {copied === "Prompt AI disalin" && (
-                    <span className="ml-3 inline-flex items-center gap-1.5 text-sm text-ink/70">
-                      <Check className="h-4 w-4" aria-hidden="true" />
-                      {copied}
-                    </span>
-                  )}
-                </section>
-              )}
-
-              <section>
-                <h3 className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                  Palet warna
-                </h3>
-                <ul className="mt-3 space-y-2">
-                  {selected.palette.map((hex) => (
-                    <li key={hex} className="flex items-center gap-3 text-sm">
-                      <span
-                        className="h-6 w-6 rounded border border-black/10"
-                        style={{ backgroundColor: hex }}
-                        aria-hidden="true"
-                      />
-                      <code className="font-mono">{hex}</code>
-                      <button
-                        type="button"
-                        className="text-ink/50 underline underline-offset-2 hover:text-ink"
-                        onClick={async () => {
-                          if (await copyText(hex)) flashCopied(`Warna ${hex} disalin`);
-                        }}
-                      >
-                        Salin
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-
-              <dl className="grid gap-4 text-sm sm:grid-cols-2">
-                <div>
-                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    Font
-                  </dt>
-                  <dd className="mt-1">{selected.font}</dd>
-                </div>
-                <div>
-                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    Struktur layout
-                  </dt>
-                  <dd className="mt-1 leading-relaxed">
-                    {LAYOUT_BY_ID[selected.id] ?? "Lihat file komponen untuk detail layout."}
-                  </dd>
-                </div>
-                <div className="sm:col-span-2">
-                  <dt className="text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">
-                    Path file
-                  </dt>
-                  <dd className="mt-1 font-mono text-[13px]">{selected.path}</dd>
-                </div>
-              </dl>
-
-              <div className="flex flex-wrap gap-3">
-                <button
-                  type="button"
-                  onClick={async () => {
-                    const source = SOURCE[selected.id];
-                    if (source && (await copyText(source)))
-                      flashCopied("Kode komponen disalin");
-                  }}
-                  disabled={!SOURCE[selected.id]}
-                  className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-ink disabled:opacity-40"
-                  style={{ backgroundColor: ACCENT }}
-                >
-                  <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
-                  Salin kode
-                </button>
-                <button
-                  type="button"
-                  onClick={async () => {
-                    if (await copyText(selected.path)) flashCopied("Path disalin");
-                  }}
-                  className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white px-5 py-2.5 text-sm font-medium hover:border-ink"
-                >
-                  <ClipboardCopy className="h-4 w-4" aria-hidden="true" />
-                  Salin path
-                </button>
-                {copied && (
-                  <span className="inline-flex items-center gap-1.5 text-sm text-ink/70">
-                    <Check className="h-4 w-4" aria-hidden="true" />
-                    {copied}
-                  </span>
-                )}
-              </div>
-            </div>
-          </div>
-        </div>
+        <Inspector entry={selected} layout={LAYOUT_BY_ID[selected.id]}
+          position={filtered.indexOf(selected)} total={filtered.length}
+          move={index => setSelectedId(filtered[index].id)}
+          close={() => setSelectedId(null)} copy={copy} notice={copied}/>
       )}
     </div>
   );
+}
+
+export default function App() {
+  const id = new URLSearchParams(location.search).get("preview");
+  if (!id || window.self === window.top) return <Catalog />;
+  const Preview = PREVIEW[id];
+  if (!Object.hasOwn(PREVIEW, id)) return <p>Komponen tidak ditemukan.</p>;
+  return SMALL_DETAIL_IDS.has(id) ? (
+    <div className={"mx-auto w-full px-5 py-8 " + (DETAIL_PREVIEW_WIDTH[id] ?? "max-w-5xl")}>
+      <Preview />
+    </div>
+  ) : <Preview />;
 }

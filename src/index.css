@@ -350,3 +350,147 @@ button:disabled {
   font-family: "Inter", "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
   letter-spacing: -0.01em;
 }
+
+/* Catalog theme stays outside the component examples. */
+.vault {
+  --surface: #fff;
+  --dots: #17171521;
+  --stage: #eeede8;
+  scrollbar-color: #888780 var(--color-paper);
+}
+.vault[data-theme="dark"] {
+  --color-paper: #161715;
+  --color-ink: #f6f5ef;
+  --color-hairline: #383934;
+  --surface: #222320;
+  --dots: #ffffff24;
+  --stage: #1b1c19;
+  color-scheme: dark;
+}
+.vault[data-theme="dark"] .bg-white:not(.vault-sample *, iframe) { background-color: var(--surface); }
+.vault[data-theme="dark"] header a[href="#"] svg { filter: invert(1); }
+.vault[data-theme="dark"] [style*="background-color: rgb(217, 242, 79)"]:not(.vault-sample *) { color:#111110; }
+.vault[data-theme="dark"] main tbody tr:hover { background: #30312b; }
+.vault-sample {
+  --color-paper: #f4f3ef;
+  --color-ink: #111110;
+  --color-hairline: #e3e1da;
+  color: #111110;
+  color-scheme: light;
+}
+.vault-controls { grid-template-columns: minmax(0,1fr) 13rem 8rem auto; }
+.vault-menu { position:relative; min-width:0; }
+.vault-menu summary, .vault-menu button, .vault-tool {
+  display:flex;
+  align-items:center;
+  gap: .45rem;
+  font-size: .84rem;
+  font-weight: 600;
+  cursor:pointer;
+  border-radius: .65rem;
+  min-height: 2.5rem;
+  padding: .5rem .7rem;
+  transition: background-color .2s, color .2s;
+}
+.vault-menu summary {
+  justify-content:space-between;
+  border:1px solid var(--color-hairline);
+  background:var(--surface);
+  height: 2.75rem;
+}
+.vault-menu summary::-webkit-details-marker { display:none; }
+.vault-menu[open] summary { border-color:var(--color-ink); }
+.vault-menu[open] summary svg { transform:rotate(180deg); }
+.vault-menu > div {
+  position:absolute;
+  z-index: 5;
+  margin-top:.35rem;
+  background:var(--surface);
+  border:1px solid var(--color-hairline);
+  box-shadow:0 14px 40px #0002;
+  padding:.3rem;
+  border-radius:.85rem;
+  width:max-content;
+  min-width:100%;
+  max-height:min(45dvh,22rem);
+  overflow:auto;
+  overscroll-behavior:contain;
+}
+.vault-menu button { width:100%; }
+.vault-menu button:hover, .vault-tool:hover:not(:disabled) { background-color:var(--color-hairline); color:var(--color-ink); }
+.vault-menu button[aria-pressed=true], .vault-tool[aria-pressed=true] { background:#d9f24f; color:#111110; }
+.vault-tool:disabled { opacity:.35; }
+.vault-dots {
+  background-color:var(--stage);
+  background-image:radial-gradient(var(--dots) .85px,transparent 1px);
+  background-size:14px 14px;
+}
+.vault-frame { transition: transform .28s var(--ease-out-expo); }
+.vault-quick { transition:opacity .2s,transform .2s; }
+@media (hover:hover) {
+  .vault-card:hover .vault-frame { transform:scale(1.035); }
+  .vault-card:not(:hover,:focus-within) .vault-quick { opacity:0; pointer-events:none; transform:translateY(-4px); }
+}
+.vault-loading {
+  min-height:8rem;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(105deg,var(--stage) 30%,var(--surface) 48%,var(--stage) 65%) 0 0 / 250% 100%;
+  animation:vault-load 1.5s infinite linear;
+}
+@keyframes vault-load { to { background-position: 170% 0; } }
+.vault-dialog {
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100dvh;
+  max-width:none;
+  max-height:none;
+  overflow:auto;
+  overscroll-behavior:contain;
+  scrollbar-color:#888780 var(--color-paper);
+}
+html:has(.vault-dialog[open]) { overflow:hidden; }
+.vault-stage { display:flex; flex-direction:column; height:clamp(25rem, calc(100dvh - 134px), 64rem); }
+.vault-screen { height: 100%; overflow: auto; overscroll-behavior: contain; }
+.vault-screen:fullscreen .vault-stage { height:calc(100dvh - 121px); }
+.vault-notice {
+  position:fixed;
+  bottom:1.25rem;
+  left:50%;
+  transform:translateX(-50%);
+  border-radius:2rem;
+  background:var(--color-ink);
+  color:var(--color-paper);
+  padding:.75rem 1.25rem;
+  width:max-content;
+  max-width:90%;
+  z-index:45;
+  font-size:.875rem;
+}
+@media(max-width: 49rem) {
+  .vault-controls { grid-template-columns:minmax(0,1fr) 6.25rem auto; }
+  .vault-controls label { grid-column:1/-1; }
+  .vault-controls [role=group] button { padding-inline:.65rem; }
+  .vault-menu summary { padding-inline:.45rem; gap:.2rem; font-size:.8rem; }
+  .vault-tool { padding-inline:.52rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .vault-loading { animation:none; }
+  .vault-frame, .vault-quick, .vault-tool { transition:none; }
+  .vault-card:hover .vault-frame { transform:none; }
+}
+.vault-screen[data-focus=true] > header > div:first-child > :not(:last-child),
+.vault-screen[data-focus=true] > header > div:nth-child(2),
+.vault-screen[data-focus=true] > div > section { display:none; }
+.vault-screen[data-focus=true] > header {
+  position:absolute;
+  top:.45rem;
+  right:.5rem;
+  border:0;
+  border-radius:.65rem;
+}
+.vault-screen[data-focus=true] > header > div { padding:0; }
+.vault-screen[data-focus=true] .vault-stage { height:100dvh; }
+.vault-screen[data-focus=true] pre { height:100dvh; max-height:none; }
+.vault-screen[data-focus=true] article { padding-top:4rem; }
