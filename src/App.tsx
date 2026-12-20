@@ -149,6 +149,15 @@ import DwellRegister from "../components/dwell/dwell-register";
 import DwellFaq from "../components/dwell/dwell-faq";
 import DwellFooter from "../components/dwell/dwell-footer";
 
+import KoesiaNavbar from "../components/koesia/koesia-navbar";
+import KoesiaHero from "../components/koesia/koesia-hero";
+import KoesiaCollections from "../components/koesia/koesia-collections";
+import KoesiaEssence from "../components/koesia/koesia-essence";
+import KoesiaFeatured from "../components/koesia/koesia-featured";
+import KoesiaManifesto from "../components/koesia/koesia-manifesto";
+import KoesiaContact from "../components/koesia/koesia-contact";
+import KoesiaFooter from "../components/koesia/koesia-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -281,6 +290,14 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "dwell-register": DwellRegister,
   "dwell-faq": DwellFaq,
   "dwell-footer": DwellFooter,
+  "koesia-navbar": KoesiaNavbar,
+  "koesia-hero": KoesiaHero,
+  "koesia-collections": KoesiaCollections,
+  "koesia-essence": KoesiaEssence,
+  "koesia-featured": KoesiaFeatured,
+  "koesia-manifesto": KoesiaManifesto,
+  "koesia-contact": KoesiaContact,
+  "koesia-footer": KoesiaFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -493,6 +510,22 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Daftar pertanyaan serif raksasa, jawaban terbuka di panel olive + label video.",
   "dwell-footer":
     "Judul serif langit raksasa di malam olive, grid tautan mono, jam Melbourne, bar legal.",
+  "koesia-navbar":
+    "Bar gading h-[72px], wordmark lowercase kiri, tautan mono tengah, bahasa + pill katalog kanan.",
+  "koesia-hero":
+    "Gading, sofa cincin bersegmen cokelat tengah, headline lowercase raksasa kiri bawah, pill CTA tinta.",
+  "koesia-collections":
+    "Wordmark abu raksasa di belakang sofa cincin, miniatur kiri-kanan, strip nama koleksi berborder dengan aktif tinta.",
+  "koesia-essence":
+    "Statement lowercase besar kiri, kata Forma/Comfort/Emozione, dua paragraf material berhairline kanan.",
+  "koesia-featured":
+    "4 baris koleksi bernomor 01-04, nama raksasa + tagline, visual sofa bersegmen, hover aktif.",
+  "koesia-manifesto":
+    "Bg cacao gelap, headline raksasa dua frasa aksen pasir, paragraf + pill CTA gading, dekor segmen kanan.",
+  "koesia-contact":
+    "Headline lowercase kiri + dekor segmen, form garis bawah 2 kolom kanan, panel sukses tinta.",
+  "koesia-footer":
+    "Bg tinta, alamat + tautan mono + pill Instagram, wordmark gading raksasa, bar legal bawah.",
 };
 
 const ACCENT = "#D9F24F";

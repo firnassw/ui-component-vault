@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-105-111110)
+![Components](https://img.shields.io/badge/components-113-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (10 styles so far, latest: Dwell)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (11 styles so far, latest: Koèsia)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-105 components across 21 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+113 components across 22 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -183,6 +183,14 @@ Requires Node.js 20+ and npm.
 | Dwell Register | dwell | Sky-blue register section with serif interest tabs, pill inputs and a dark thank-you panel after submit. | `components/dwell/dwell-register.tsx` |
 | Dwell FAQ | dwell | Chalk FAQ list of giant serif questions; the open one reveals a dark olive answer panel with video label. | `components/dwell/dwell-faq.tsx` |
 | Dwell Footer | dwell | Night-olive footer with giant sky serif headline, mono link grid, live Melbourne clock and legal row. | `components/dwell/dwell-footer.tsx` |
+| Koèsia Navbar | koesia | Ivory bar with lowercase wordmark, mono uppercase links, language switch and outlined catalogue pill. | `components/koesia/koesia-navbar.tsx` |
+| Koèsia Hero | koesia | Ivory hero with a segmented cocoa ring sofa centred above a giant lowercase headline and dark pill CTA. | `components/koesia/koesia-hero.tsx` |
+| Koèsia Collections | koesia | Collection finder with giant grey wordmark behind a ring sofa, side miniatures and a bordered name strip. | `components/koesia/koesia-collections.tsx` |
+| Koèsia Essence | koesia | Essence statement with giant lowercase lead, Forma Comfort Emozione words and material paragraphs. | `components/koesia/koesia-essence.tsx` |
+| Koèsia Featured | koesia | Four numbered collection rows with giant names, English taglines and segmented sofa visuals. | `components/koesia/koesia-featured.tsx` |
+| Koèsia Manifesto | koesia | Dark cocoa manifesto with giant two-phrase headline, sand accent phrase and ivory pill CTA. | `components/koesia/koesia-manifesto.tsx` |
+| Koèsia Contact | koesia | Dialogue contact section with lowercase headline left and underline form fields right, dark success panel. | `components/koesia/koesia-contact.tsx` |
+| Koèsia Footer | koesia | Ink footer with address, mono links, Instagram pill and a giant ivory lowercase wordmark. | `components/koesia/koesia-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

@@ -237,3 +237,19 @@
   Chalk FAQ list of giant serif questions; the open one reveals a dark olive answer panel with video label.
 - Dwell Footer (dwell) — components/dwell/dwell-footer.tsx
   Night-olive footer with giant sky serif headline, mono link grid, live Melbourne clock and legal row.
+- Koèsia Navbar (koesia) — components/koesia/koesia-navbar.tsx
+  Ivory bar with lowercase wordmark, mono uppercase links, language switch and outlined catalogue pill.
+- Koèsia Hero (koesia) — components/koesia/koesia-hero.tsx
+  Ivory hero with a segmented cocoa ring sofa centred above a giant lowercase headline and dark pill CTA.
+- Koèsia Collections (koesia) — components/koesia/koesia-collections.tsx
+  Collection finder with giant grey wordmark behind a ring sofa, side miniatures and a bordered name strip.
+- Koèsia Essence (koesia) — components/koesia/koesia-essence.tsx
+  Essence statement with giant lowercase lead, Forma Comfort Emozione words and material paragraphs.
+- Koèsia Featured (koesia) — components/koesia/koesia-featured.tsx
+  Four numbered collection rows with giant names, English taglines and segmented sofa visuals.
+- Koèsia Manifesto (koesia) — components/koesia/koesia-manifesto.tsx
+  Dark cocoa manifesto with giant two-phrase headline, sand accent phrase and ivory pill CTA.
+- Koèsia Contact (koesia) — components/koesia/koesia-contact.tsx
+  Dialogue contact section with lowercase headline left and underline form fields right, dark success panel.
+- Koèsia Footer (koesia) — components/koesia/koesia-footer.tsx
+  Ink footer with address, mono links, Instagram pill and a giant ivory lowercase wordmark.

@@ -13,6 +13,8 @@ import OrangeNav from "../components/orangepanda/orangepanda-navbar";
 import StudioHero from "../components/6g-studio/6g-studio-hero";
 import DwellNav from "../components/dwell/dwell-navbar";
 import DwellHero from "../components/dwell/dwell-hero";
+import KoesiaNav from "../components/koesia/koesia-navbar";
+import KoesiaCollections from "../components/koesia/koesia-collections";
 
 const examples = {
   agats: <AgatsHero/>,
@@ -25,6 +27,7 @@ const examples = {
   "6g-studio": <StudioHero/>,
   ecommerce: <Store/>,
   dwell: <><DwellNav/><DwellHero/></>,
+  koesia: <><KoesiaNav/><KoesiaCollections/></>,
 };
 
 export default function SitePreview() {
@@ -40,6 +43,9 @@ export default function SitePreview() {
         .site-booleansequence section {padding-block:64px}
         .site-booleansequence section > div:last-child {min-height:530px}
         .site-portfolio h1 {font-size:175px !important}
+        .site-koesia section > div {padding-top:18px; padding-bottom:18px}
+        .site-koesia section {margin-left:-285px; width:1200px}
+        .site-koesia h2 {font-size:150px !important}
       `}</style>
       {Object.hasOwn(examples, site) && <div className={"site-" + site}>{examples[site as keyof typeof examples]}</div>}
     </>
