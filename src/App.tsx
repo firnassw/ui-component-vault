@@ -158,6 +158,17 @@ import KoesiaManifesto from "../components/koesia/koesia-manifesto";
 import KoesiaContact from "../components/koesia/koesia-contact";
 import KoesiaFooter from "../components/koesia/koesia-footer";
 
+import SlateNavbar from "../components/slate/slate-navbar";
+import SlateHero from "../components/slate/slate-hero";
+import SlateTrusted from "../components/slate/slate-trusted";
+import SlateShowcase from "../components/slate/slate-showcase";
+import SlateStatement from "../components/slate/slate-statement";
+import SlateTestimonials from "../components/slate/slate-testimonials";
+import SlateSolutions from "../components/slate/slate-solutions";
+import SlateProducts from "../components/slate/slate-products";
+import SlateCta from "../components/slate/slate-cta";
+import SlateFooter from "../components/slate/slate-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -298,6 +309,16 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "koesia-manifesto": KoesiaManifesto,
   "koesia-contact": KoesiaContact,
   "koesia-footer": KoesiaFooter,
+  "slate-navbar": SlateNavbar,
+  "slate-hero": SlateHero,
+  "slate-trusted": SlateTrusted,
+  "slate-showcase": SlateShowcase,
+  "slate-statement": SlateStatement,
+  "slate-testimonials": SlateTestimonials,
+  "slate-solutions": SlateSolutions,
+  "slate-products": SlateProducts,
+  "slate-cta": SlateCta,
+  "slate-footer": SlateFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -526,6 +547,26 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Headline lowercase kiri + dekor segmen, form garis bawah 2 kolom kanan, panel sukses tinta.",
   "koesia-footer":
     "Bg tinta, alamat + tautan mono + pill Instagram, wordmark gading raksasa, bar legal bawah.",
+  "slate-navbar":
+    "Bar offwhite, logo garis hijau + SLATE, nav pill abu tengah aktif putih, Log in + pill forest kanan.",
+  "slate-hero":
+    "Headline forest kiri, 3 kartu vertikal (tengah sky teks lime), pill prompt melayang, chip Define/Create/Collaborate.",
+  "slate-trusted":
+    "Judul trusted-by 400+ brands, grid 12 nama brand placeholder berhairline 2/3/6 kolom.",
+  "slate-showcase":
+    "List 7 produk kiri, panel kanan berubah warna per tab, tombol Discover.",
+  "slate-statement":
+    "Bg forest, kata raksasa bertumpuk aksen sky/lime, paragraf + CTA lime.",
+  "slate-testimonials":
+    "Judul daily workflow, grid 6 kartu kutipan, bintang hijau, avatar inisial berwarna.",
+  "slate-solutions":
+    "5 baris solusi raksasa, hover terisi warna palet, panah ArrowUpRight berputar.",
+  "slate-products":
+    "Judul everything in one place, grid 7 kartu produk ikon lucide + sel pengisi lime.",
+  "slate-cta":
+    "Gradasi lime-hijau, headline forest raksasa, pill CTA forest, dekor kartu sky/pink.",
+  "slate-footer":
+    "Bg forest, logo + tagline + sosial, 5 kolom tautan, bar legal bawah.",
 };
 
 const ACCENT = "#D9F24F";

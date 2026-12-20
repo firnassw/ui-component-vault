@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-113-111110)
+![Components](https://img.shields.io/badge/components-123-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (11 styles so far, latest: Koèsia)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (12 styles so far, latest: Slate)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-113 components across 22 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+123 components across 23 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -191,6 +191,16 @@ Requires Node.js 20+ and npm.
 | Koèsia Manifesto | koesia | Dark cocoa manifesto with giant two-phrase headline, sand accent phrase and ivory pill CTA. | `components/koesia/koesia-manifesto.tsx` |
 | Koèsia Contact | koesia | Dialogue contact section with lowercase headline left and underline form fields right, dark success panel. | `components/koesia/koesia-contact.tsx` |
 | Koèsia Footer | koesia | Ink footer with address, mono links, Instagram pill and a giant ivory lowercase wordmark. | `components/koesia/koesia-footer.tsx` |
+| Slate Navbar | slate | Offwhite bar with green slash logo, centred grey pill nav, log in and dark Start for free pill. | `components/slate/slate-navbar.tsx` |
+| Slate Hero | slate | Offwhite hero with forest headline, three vertical media cards and a floating on-brand prompt pill. | `components/slate/slate-hero.tsx` |
+| Slate Trusted | slate | Trusted-by statement over a hairline grid of twelve placeholder brand names. | `components/slate/slate-trusted.tsx` |
+| Slate Showcase | slate | Interactive product showcase: seven-product list left, colour-changing panel right. | `components/slate/slate-showcase.tsx` |
+| Slate Statement | slate | Forest statement with stacked giant One home for all things social lines in sky and lime. | `components/slate/slate-statement.tsx` |
+| Slate Testimonials | slate | Daily-workflow headline over a grid of six quote cards with green stars and initial avatars. | `components/slate/slate-testimonials.tsx` |
+| Slate Solutions | slate | Five giant solution rows that fill with palette colours on hover, with rotating arrows. | `components/slate/slate-solutions.tsx` |
+| Slate Products | slate | Everything-in-one-place headline over seven product cards plus a lime filler cell. | `components/slate/slate-products.tsx` |
+| Slate CTA | slate | Lime-to-green closing section with giant forest headline and dark Start for free pill. | `components/slate/slate-cta.tsx` |
+| Slate Footer | slate | Forest footer with logo, tagline, five link columns and a legal bottom bar. | `components/slate/slate-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

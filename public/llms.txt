@@ -253,3 +253,23 @@
   Dialogue contact section with lowercase headline left and underline form fields right, dark success panel.
 - Koèsia Footer (koesia) — components/koesia/koesia-footer.tsx
   Ink footer with address, mono links, Instagram pill and a giant ivory lowercase wordmark.
+- Slate Navbar (slate) — components/slate/slate-navbar.tsx
+  Offwhite bar with green slash logo, centred grey pill nav, log in and dark Start for free pill.
+- Slate Hero (slate) — components/slate/slate-hero.tsx
+  Offwhite hero with forest headline, three vertical media cards and a floating on-brand prompt pill.
+- Slate Trusted (slate) — components/slate/slate-trusted.tsx
+  Trusted-by statement over a hairline grid of twelve placeholder brand names.
+- Slate Showcase (slate) — components/slate/slate-showcase.tsx
+  Interactive product showcase: seven-product list left, colour-changing panel right.
+- Slate Statement (slate) — components/slate/slate-statement.tsx
+  Forest statement with stacked giant One home for all things social lines in sky and lime.
+- Slate Testimonials (slate) — components/slate/slate-testimonials.tsx
+  Daily-workflow headline over a grid of six quote cards with green stars and initial avatars.
+- Slate Solutions (slate) — components/slate/slate-solutions.tsx
+  Five giant solution rows that fill with palette colours on hover, with rotating arrows.
+- Slate Products (slate) — components/slate/slate-products.tsx
+  Everything-in-one-place headline over seven product cards plus a lime filler cell.
+- Slate CTA (slate) — components/slate/slate-cta.tsx
+  Lime-to-green closing section with giant forest headline and dark Start for free pill.
+- Slate Footer (slate) — components/slate/slate-footer.tsx
+  Forest footer with logo, tagline, five link columns and a legal bottom bar.

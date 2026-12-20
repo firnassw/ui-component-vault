@@ -1858,5 +1858,187 @@
       "#B8B3AB"
     ],
     "path": "components/koesia/koesia-footer.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: an offwhite #F5F5F4 header with a green #00B72B three-slash SVG logo and SLATE wordmark tracking-[0.32em] left, a centred grey rounded-full pill nav where the active link is white, Log in text link and dark forest #0D2E30 rounded-full Start for free pill right, collapsing to a mobile menu button and stacked panel below md. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, links, activeLink, loginLabel, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Offwhite bar with green slash logo, centred grey pill nav, log in and dark Start for free pill.",
+    "font": "Outfit",
+    "id": "slate-navbar",
+    "name": "Slate Navbar",
+    "palette": [
+      "#00B72B",
+      "#0D2E30",
+      "#F5F5F4",
+      "#E9E9E7"
+    ],
+    "path": "components/slate/slate-navbar.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: an offwhite #F5F5F4 hero with a large forest #0D2E30 headline left, subtext with Start for free and Request a demo buttons, Define Create Collaborate chips in #E1FF04 #14C8FF and #E4C3FF, three vertical rounded-[28px] media cards below (shorter forest gradient left, taller sky #14C8FF centre with big lime #E1FF04 text, lilac #E4C3FF to pink #FF91FB right) and a floating white prompt pill with colour chips over the centre card. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: headline, subtext, promptLabel, chips, ctaLabel, demoLabel, cardTitle, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Offwhite hero with forest headline, three vertical media cards and a floating on-brand prompt pill.",
+    "font": "Outfit",
+    "id": "slate-hero",
+    "name": "Slate Hero",
+    "palette": [
+      "#F5F5F4",
+      "#0D2E30",
+      "#00B72B",
+      "#E1FF04",
+      "#14C8FF",
+      "#E4C3FF",
+      "#14454A",
+      "#061A1C"
+    ],
+    "path": "components/slate/slate-hero.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-trusted.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: an offwhite #F5F5F4 section with a forest #0D2E30 trusted-by headline and a hairline-bordered grid of twelve placeholder brand names in two, three then six columns, each cell centred semibold text with green hover, keeping generous vertical padding px-5 md:px-10. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, brands, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Trusted-by statement over a hairline grid of twelve placeholder brand names.",
+    "font": "Outfit",
+    "id": "slate-trusted",
+    "name": "Slate Trusted",
+    "palette": [
+      "#F5F5F4",
+      "#0D2E30"
+    ],
+    "path": "components/slate/slate-trusted.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-showcase.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: an offwhite #F5F5F4 section with an eyebrow, a left list of seven products (Brand Hub, Branded Templates, Rio, Podcast Clips, Creation Studio, Media Hub, Collaboration) acting as tabs, and a right rounded panel whose abstract gradient visual, title and description change per tab using #14C8FF #E1FF04 #E4C3FF #FF91FB #F8ED34 and #00B72B accents on forest #0D2E30, plus a Discover pill; the list scrolls horizontally on mobile. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, items, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Interactive product showcase: seven-product list left, colour-changing panel right.",
+    "font": "Outfit",
+    "id": "slate-showcase",
+    "name": "Slate Showcase",
+    "palette": [
+      "#E1FF04",
+      "#0D2E30",
+      "#14C8FF",
+      "#00B72B",
+      "#E4C3FF",
+      "#FF91FB",
+      "#F8ED34",
+      "#F5F5F4"
+    ],
+    "path": "components/slate/slate-showcase.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-statement.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: a forest #0D2E30 section px-5 md:px-10 with stacked giant headline lines One home, for all things in sky #14C8FF and social in lime #E1FF04, a supporting paragraph in offwhite #F5F5F4 and a lime pill Request a demo CTA, with large vertical padding. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: lines, color, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Forest statement with stacked giant One home for all things social lines in sky and lime.",
+    "font": "Outfit",
+    "id": "slate-statement",
+    "name": "Slate Statement",
+    "palette": [
+      "#14C8FF",
+      "#E1FF04",
+      "#0D2E30",
+      "#F5F5F4",
+      "#00B72B"
+    ],
+    "path": "components/slate/slate-statement.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-testimonials.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: an offwhite #F5F5F4 section with a forest #0D2E30 headline and a responsive grid of six white quote cards, each with five green #00B72B stars, quote text, and an initial avatar chip coloured from #14C8FF #E1FF04 #E4C3FF #FF91FB #F8ED34 with name, role and company. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, testimonials, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Daily-workflow headline over a grid of six quote cards with green stars and initial avatars.",
+    "font": "Outfit",
+    "id": "slate-testimonials",
+    "name": "Slate Testimonials",
+    "palette": [
+      "#14C8FF",
+      "#E1FF04",
+      "#E4C3FF",
+      "#FF91FB",
+      "#F8ED34",
+      "#00B72B",
+      "#F5F5F4",
+      "#0D2E30"
+    ],
+    "path": "components/slate/slate-testimonials.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-solutions.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: an offwhite #F5F5F4 section with a forest #0D2E30 headline and five full-width giant solution rows separated by hairlines, each row filling with a palette colour (#14C8FF, #E1FF04, #E4C3FF, #FF91FB, #F8ED34) on hover or focus, description beside the name and an ArrowUpRight icon that rotates. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, solutions, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Five giant solution rows that fill with palette colours on hover, with rotating arrows.",
+    "font": "Outfit",
+    "id": "slate-solutions",
+    "name": "Slate Solutions",
+    "palette": [
+      "#14C8FF",
+      "#E1FF04",
+      "#E4C3FF",
+      "#FF91FB",
+      "#F8ED34",
+      "#F5F5F4",
+      "#0D2E30"
+    ],
+    "path": "components/slate/slate-solutions.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-products.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: an offwhite #F5F5F4 section with a forest #0D2E30 headline and a grid of seven product cards with lucide icons, names, one-line descriptions and a New badge on Media Hub, cards turning forest #0D2E30 with offwhite text on hover, finished by a lime #E1FF04 filler cell so the four-column grid stays even. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, products, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Everything-in-one-place headline over seven product cards plus a lime filler cell.",
+    "font": "Outfit",
+    "id": "slate-products",
+    "name": "Slate Products",
+    "palette": [
+      "#00B72B",
+      "#E1FF04",
+      "#14C8FF",
+      "#F8ED34",
+      "#FF91FB",
+      "#E4C3FF",
+      "#0D2E30",
+      "#F5F5F4"
+    ],
+    "path": "components/slate/slate-products.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-cta.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: a lime #E1FF04 to green #00B72B gradient section with a giant forest #0D2E30 headline, subtext, dark forest rounded-full Start for free pill and a no-credit-card note, abstract sky #14C8FF and pink #FF91FB cards decorating the sides on desktop, centred text on mobile. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: headline, subtext, ctaLabel, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Lime-to-green closing section with giant forest headline and dark Start for free pill.",
+    "font": "Outfit",
+    "id": "slate-cta",
+    "name": "Slate CTA",
+    "palette": [
+      "#E1FF04",
+      "#7BE382",
+      "#00B72B",
+      "#0D2E30",
+      "#14C8FF",
+      "#FF91FB",
+      "#F8ED34",
+      "#061A1C"
+    ],
+    "path": "components/slate/slate-cta.tsx"
+  },
+  {
+    "added": "2026-12-20",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (slate-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Outfit via inline fontFamily with system-ui fallback. Layout: a forest #0D2E30 footer text-[#F5F5F4] with green #00B72B slash logo and SLATE wordmark, tagline and social icons left, five link columns (Products, Solutions, Industries, Resources, Company) right, and a bottom hairline bar with copyright, Privacy, Terms and Security links. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, tagline, columns, copyright, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "slate",
+    "description": "Forest footer with logo, tagline, five link columns and a legal bottom bar.",
+    "font": "Outfit",
+    "id": "slate-footer",
+    "name": "Slate Footer",
+    "palette": [
+      "#0D2E30",
+      "#F5F5F4",
+      "#00B72B",
+      "#E1FF04"
+    ],
+    "path": "components/slate/slate-footer.tsx"
   }
 ]

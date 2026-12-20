@@ -15,6 +15,8 @@ import DwellNav from "../components/dwell/dwell-navbar";
 import DwellHero from "../components/dwell/dwell-hero";
 import KoesiaNav from "../components/koesia/koesia-navbar";
 import KoesiaCollections from "../components/koesia/koesia-collections";
+import SlateNav from "../components/slate/slate-navbar";
+import SlateHero from "../components/slate/slate-hero";
 
 const examples = {
   agats: <AgatsHero/>,
@@ -28,6 +30,7 @@ const examples = {
   ecommerce: <Store/>,
   dwell: <><DwellNav/><DwellHero/></>,
   koesia: <><KoesiaNav/><KoesiaCollections/></>,
+  slate: <><SlateNav/><SlateHero/></>,
 };
 
 export default function SitePreview() {
