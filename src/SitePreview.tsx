@@ -18,6 +18,7 @@ import KoesiaCollections from "../components/koesia/koesia-collections";
 import SlateNav from "../components/slate/slate-navbar";
 import SlateHero from "../components/slate/slate-hero";
 import BaselineHero from "../components/baseline/baseline-hero";
+import BushHero from "../components/bushkoppies/bushkoppies-hero";
 
 const examples = {
   agats: <AgatsHero/>,
@@ -33,6 +34,7 @@ const examples = {
   koesia: <><KoesiaNav/><KoesiaCollections/></>,
   slate: <><SlateNav/><SlateHero/></>,
   baseline: <BaselineHero/>,
+  bushkoppies: <BushHero/>,
 };
 
 export default function SitePreview() {
@@ -52,6 +54,7 @@ export default function SitePreview() {
         .site-koesia section {margin-left:-285px; width:1200px}
         .site-koesia h2 {font-size:150px !important}
         .site-baseline {transform:translate(-370px,-150px)}
+        .site-bushkoppies {transform:translate(-560px,-280px)}
       `}</style>
       {Object.hasOwn(examples, site) && <div className={"site-" + site}>{examples[site as keyof typeof examples]}</div>}
     </>

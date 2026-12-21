@@ -179,6 +179,17 @@ import BaselineProcess from "../components/baseline/baseline-process";
 import BaselineFaq from "../components/baseline/baseline-faq";
 import BaselineFooter from "../components/baseline/baseline-footer";
 
+import BushkoppiesLoader from "../components/bushkoppies/bushkoppies-loader";
+import BushkoppiesNavbar from "../components/bushkoppies/bushkoppies-navbar";
+import BushkoppiesHero from "../components/bushkoppies/bushkoppies-hero";
+import BushkoppiesTicker from "../components/bushkoppies/bushkoppies-ticker";
+import BushkoppiesBelief from "../components/bushkoppies/bushkoppies-belief";
+import BushkoppiesFixtures from "../components/bushkoppies/bushkoppies-fixtures";
+import BushkoppiesLens from "../components/bushkoppies/bushkoppies-lens";
+import BushkoppiesLineup from "../components/bushkoppies/bushkoppies-lineup";
+import BushkoppiesClients from "../components/bushkoppies/bushkoppies-clients";
+import BushkoppiesWall from "../components/bushkoppies/bushkoppies-wall";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -338,6 +349,16 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "baseline-process": BaselineProcess,
   "baseline-faq": BaselineFaq,
   "baseline-footer": BaselineFooter,
+  "bushkoppies-loader": BushkoppiesLoader,
+  "bushkoppies-navbar": BushkoppiesNavbar,
+  "bushkoppies-hero": BushkoppiesHero,
+  "bushkoppies-ticker": BushkoppiesTicker,
+  "bushkoppies-belief": BushkoppiesBelief,
+  "bushkoppies-fixtures": BushkoppiesFixtures,
+  "bushkoppies-lens": BushkoppiesLens,
+  "bushkoppies-lineup": BushkoppiesLineup,
+  "bushkoppies-clients": BushkoppiesClients,
+  "bushkoppies-wall": BushkoppiesWall,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -604,6 +625,26 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "FAQ tab kategori General/Scope/Pricing/Progress/Timelines/Legal + accordion.",
   "baseline-footer":
     "CTA penutup + footer #101010, kolom tautan label mono, paragraf philosophy, wordmark bar hitam.",
+  "bushkoppies-loader":
+    "Layar ink, counter condensed raksasa, Sports is culture, progress bar flare.",
+  "bushkoppies-navbar":
+    "Bar broadcast, wordmark condensed, nav uppercase tengah, indikator ON AIR berdenyut.",
+  "bushkoppies-hero":
+    "Hero siaran langsung, headline condensed cream raksasa kanan, blok Now showing + progress kiri bawah, pill Sound off.",
+  "bushkoppies-ticker":
+    "Bar ink, blok LIVE oranye, marquee nama klien segitiga gold, jam SAST live.",
+  "bushkoppies-belief":
+    "(01) The belief, headline condensed raksasa aksen flare di cream.",
+  "bushkoppies-fixtures":
+    "(02) The fixtures, tabel No./Client/Project/Discipline, panel preview hover.",
+  "bushkoppies-lens":
+    "(03) The lens, 4 kartu print bernomor label Live/Campaign/Design/Film.",
+  "bushkoppies-lineup":
+    "(04) The line-up, 6 posisi bola dipetakan ke layanan, baris interaktif.",
+  "bushkoppies-clients":
+    "(05) Played with, grid nama brand condensed raksasa hover flare.",
+  "bushkoppies-wall":
+    "(06) The wall penutup, headline Proof is in the play, dinding tile bisa digeser.",
 };
 
 const ACCENT = "#D9F24F";

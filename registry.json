@@ -2197,5 +2197,182 @@
       "#9E9E9E"
     ],
     "path": "components/baseline/baseline-footer.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-loader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: an ink #161615 loading screen text-[#FFFEE2] min-h-[480px] flex flex-col justify-between p-5 md:p-10 with a small uppercase Warming up label, a giant condensed uppercase counter text-[26vw] md:text-[220px] leading-none counting from 000 to 100, the line Sports is culture in condensed uppercase with a flare #F96D3D full stop, a thin progress track bg-[#FFFEE2]/15 with a #F96D3D fill matching the counter, and a small replay button. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: tagline, statusLabel, replayLabel, durationMs, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "bushkoppies",
+    "description": "Ink loading screen with giant condensed counter, Sports is culture line and flare progress bar.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-loader",
+    "name": "Bushkoppies Loader",
+    "palette": [
+      "#161615",
+      "#FFFEE2",
+      "#F96D3D",
+      "#E4B21F",
+      "#8A8A7E"
+    ],
+    "path": "components/bushkoppies/bushkoppies-loader.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: a cream #FFFEE2 header text-[#161615] px-4 md:px-10 py-4 flex items-center justify-between with a condensed uppercase BUSHKOPPIES. wordmark with flare #F96D3D full stop left, centred uppercase text-[12px] tracking-[0.18em] nav links (Home, Work, Services, Contact) with the active link underlined, an ON AIR label with a pulsing #F96D3D dot right, and a mobile menu button opening stacked condensed links. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: wordmark, links, onAirLabel, dark, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "bushkoppies",
+    "description": "Broadcast bar with condensed wordmark, centred uppercase nav and pulsing ON AIR indicator.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-navbar",
+    "name": "Bushkoppies Navbar",
+    "palette": [
+      "#161615",
+      "#FFFEE2",
+      "#F96D3D"
+    ],
+    "path": "components/bushkoppies/bushkoppies-navbar.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: a full-bleed broadcast hero min-h-[640px] with a dark ink #161615 to cream #FFFEE2 CSS gradient backdrop and abstract court-line SVG, a top bar with condensed wordmark, uppercase nav and ON AIR dot, a giant condensed uppercase cream #FFFEE2 headline right in two lines text-[18vw] md:text-[170px] leading-[0.85], a Now showing block bottom left with gold #E4B21F eyebrow, condensed title and thin progress bar, and an outlined rounded-full Sound off pill bottom right toggling to Sound on. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: wordmark, links, headlineLines, nowShowingLabel, nowShowingTitle, progress, all optional with the placeholder defaults described above.",
+    "category": "bushkoppies",
+    "description": "Live-broadcast hero: giant condensed cream headline right, Now showing block with progress left, Sound off pill.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-hero",
+    "name": "Bushkoppies Hero",
+    "palette": [
+      "#161615",
+      "#FFFEE2",
+      "#23231F",
+      "#5C5A44",
+      "#C9C39A",
+      "#E4B21F",
+      "#F96D3D"
+    ],
+    "path": "components/bushkoppies/bushkoppies-hero.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-ticker.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: an ink #161615 ticker bar text-[#FFFEE2] flex items-stretch overflow-hidden with a flare #F96D3D LIVE block with pulsing dot left, a horizontally scrolling marquee of uppercase client names separated by small gold #E4B21F triangles animated with inline keyframes, and a SAST label with a live clock in condensed type right, pausing the marquee on hover. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: liveLabel, names, timezoneLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "bushkoppies",
+    "description": "Ink ticker bar with orange LIVE block, scrolling client marquee with gold triangles and live SAST clock.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-ticker",
+    "name": "Bushkoppies Ticker",
+    "palette": [
+      "#161615",
+      "#FFFEE2",
+      "#F96D3D",
+      "#E4B21F",
+      "#8A8A7E"
+    ],
+    "path": "components/bushkoppies/bushkoppies-ticker.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-belief.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: a cream #FFFEE2 section text-[#161615] px-4 md:px-10 py-20 md:py-28 with a mono-style (01) The belief label, a giant condensed uppercase headline text-[13vw] md:text-[110px] leading-[0.9] with one phrase in flare #F96D3D, and two supporting paragraphs in a two-column grid with a gold #E4B21F rule above them. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: index, sectionLabel, headline, paragraphs, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "bushkoppies",
+    "description": "(01) The belief manifesto with giant condensed headline and flare accents on cream.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-belief",
+    "name": "Bushkoppies Belief",
+    "palette": [
+      "#FFFEE2",
+      "#161615",
+      "#F96D3D",
+      "#8A8A7E",
+      "#2E64F8",
+      "#E4B21F"
+    ],
+    "path": "components/bushkoppies/bushkoppies-belief.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-fixtures.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: a cream #FFFEE2 section text-[#161615] px-4 md:px-10 py-20 md:py-24 with (02) Highlights label, condensed The fixtures headline and 01 / 05 counter, a table-like list headed No. Client Project Discipline with hairline rows that activate on hover or focus showing a gradient preview panel in blue #2E64F8, flare #F96D3D or gold #E4B21F beside the list, and a Full archive link with ArrowRight icon. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: index, sectionLabel, title, fixtures, archiveLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "bushkoppies",
+    "description": "(02) Highlights fixtures table: No. Client Project Discipline rows with hover preview panel.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-fixtures",
+    "name": "Bushkoppies Fixtures",
+    "palette": [
+      "#2E64F8",
+      "#161615",
+      "#F96D3D",
+      "#E4B21F",
+      "#8A8A7E",
+      "#E9E8CF",
+      "#FFFEE2"
+    ],
+    "path": "components/bushkoppies/bushkoppies-fixtures.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-lens.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: an ink #161615 section text-[#FFFEE2] px-4 md:px-10 py-20 md:py-28 with (03) The lens label, condensed Look closer at the work headline, and four numbered print-style cards in a responsive grid, each a gradient visual in #2E64F8 #F96D3D #E4B21F or #8A8A7E with a cream border frame, Live Campaign Design or Film label chip and condensed title, scaling the visual on hover, plus a move-to-look hint line. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: index, sectionLabel, title, cards, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing",
+    "category": "bushkoppies",
+    "description": "(03) The lens: four numbered print-style project cards with Live/Campaign/Design/Film labels.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-lens",
+    "name": "Bushkoppies Lens",
+    "palette": [
+      "#2E64F8",
+      "#161615",
+      "#F96D3D",
+      "#E4B21F",
+      "#E9E8CF",
+      "#8A8A7E",
+      "#FFFEE2"
+    ],
+    "path": "components/bushkoppies/bushkoppies-lens.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-lineup.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: a cream #FFFEE2 section text-[#161615] px-4 md:px-10 py-20 md:py-24 with (04) Services label and condensed The line-up headline, six interactive rows mapping football positions (Captain, Playmaker, Winger, Number 10, Striker, Box-to-box) to services (Strategy, Creative development, Animation, Design, Videography, Digital and social), each row numbered with position chip and description, the active row filled ink #161615 with cream text and a flare #F96D3D index. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: index, sectionLabel, title, positions, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "bushkoppies",
+    "description": "(04) Services The line-up: six football positions mapped to agency services, interactive rows.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-lineup",
+    "name": "Bushkoppies Lineup",
+    "palette": [
+      "#FFFEE2",
+      "#161615",
+      "#F96D3D",
+      "#8A8A7E",
+      "#E4B21F",
+      "#2E64F8"
+    ],
+    "path": "components/bushkoppies/bushkoppies-lineup.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-clients.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: a paper #E9E8CF section text-[#161615] px-4 md:px-10 py-20 md:py-24 with (05) Played with label and 2024 to now range, a grid of giant condensed uppercase placeholder brand names text-4xl md:text-6xl leading-none separated by hairlines, each name turning flare #F96D3D on hover with a small flare triangle marker. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: index, sectionLabel, period, clients, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "bushkoppies",
+    "description": "(05) Played with: giant condensed placeholder brand names grid with flare hover.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-clients",
+    "name": "Bushkoppies Clients",
+    "palette": [
+      "#E9E8CF",
+      "#161615",
+      "#F96D3D",
+      "#8A8A7E"
+    ],
+    "path": "components/bushkoppies/bushkoppies-clients.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (bushkoppies-wall.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Nudge condensed display and Nudge Wide body via inline fontFamily with Arial Narrow and Helvetica fallbacks. Layout: an ink #161615 closing section text-[#FFFEE2] px-4 md:px-10 py-20 md:py-28 with (06) The wall drag to explore label, a giant condensed uppercase Proof is in the play headline with play in flare #F96D3D, and a horizontally scrollable wall of gradient tiles in #2E64F8 #F96D3D #E4B21F #FFFEE2 and #8A8A7E at varied heights with condensed captions, snap scrolling on mobile. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: index, sectionLabel, headline, dragLabel, tiles, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "bushkoppies",
+    "description": "(06) The wall closing section: Proof is in the play headline over a draggable tile wall.",
+    "font": "Nudge / Nudge Wide",
+    "id": "bushkoppies-wall",
+    "name": "Bushkoppies Wall",
+    "palette": [
+      "#F96D3D",
+      "#E4B21F",
+      "#2E64F8",
+      "#161615",
+      "#E9E8CF",
+      "#8A8A7E",
+      "#FFFEE2"
+    ],
+    "path": "components/bushkoppies/bushkoppies-wall.tsx"
   }
 ]

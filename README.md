@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-132-111110)
+![Components](https://img.shields.io/badge/components-142-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (13 styles so far, latest: Baseline)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (14 styles so far, latest: Bushkoppies)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-132 components across 24 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+142 components across 25 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -210,6 +210,16 @@ Requires Node.js 20+ and npm.
 | Baseline Process | baseline | Three steps process with numbered rows, durations and The words / The look / The rules sub-blocks. | `components/baseline/baseline-process.tsx` |
 | Baseline FAQ | baseline | FAQ with category tabs (General, Scope, Pricing, Progress, Timelines, Legal) and an accordion. | `components/baseline/baseline-faq.tsx` |
 | Baseline Footer | baseline | Closing CTA over a near-black footer with mono link columns, philosophy paragraph and redaction-bar wordmark. | `components/baseline/baseline-footer.tsx` |
+| Bushkoppies Loader | bushkoppies | Ink loading screen with giant condensed counter, Sports is culture line and flare progress bar. | `components/bushkoppies/bushkoppies-loader.tsx` |
+| Bushkoppies Navbar | bushkoppies | Broadcast bar with condensed wordmark, centred uppercase nav and pulsing ON AIR indicator. | `components/bushkoppies/bushkoppies-navbar.tsx` |
+| Bushkoppies Hero | bushkoppies | Live-broadcast hero: giant condensed cream headline right, Now showing block with progress left, Sound off pill. | `components/bushkoppies/bushkoppies-hero.tsx` |
+| Bushkoppies Ticker | bushkoppies | Ink ticker bar with orange LIVE block, scrolling client marquee with gold triangles and live SAST clock. | `components/bushkoppies/bushkoppies-ticker.tsx` |
+| Bushkoppies Belief | bushkoppies | (01) The belief manifesto with giant condensed headline and flare accents on cream. | `components/bushkoppies/bushkoppies-belief.tsx` |
+| Bushkoppies Fixtures | bushkoppies | (02) Highlights fixtures table: No. Client Project Discipline rows with hover preview panel. | `components/bushkoppies/bushkoppies-fixtures.tsx` |
+| Bushkoppies Lens | bushkoppies | (03) The lens: four numbered print-style project cards with Live/Campaign/Design/Film labels. | `components/bushkoppies/bushkoppies-lens.tsx` |
+| Bushkoppies Lineup | bushkoppies | (04) Services The line-up: six football positions mapped to agency services, interactive rows. | `components/bushkoppies/bushkoppies-lineup.tsx` |
+| Bushkoppies Clients | bushkoppies | (05) Played with: giant condensed placeholder brand names grid with flare hover. | `components/bushkoppies/bushkoppies-clients.tsx` |
+| Bushkoppies Wall | bushkoppies | (06) The wall closing section: Proof is in the play headline over a draggable tile wall. | `components/bushkoppies/bushkoppies-wall.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

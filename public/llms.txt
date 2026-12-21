@@ -291,3 +291,23 @@
   FAQ with category tabs (General, Scope, Pricing, Progress, Timelines, Legal) and an accordion.
 - Baseline Footer (baseline) — components/baseline/baseline-footer.tsx
   Closing CTA over a near-black footer with mono link columns, philosophy paragraph and redaction-bar wordmark.
+- Bushkoppies Loader (bushkoppies) — components/bushkoppies/bushkoppies-loader.tsx
+  Ink loading screen with giant condensed counter, Sports is culture line and flare progress bar.
+- Bushkoppies Navbar (bushkoppies) — components/bushkoppies/bushkoppies-navbar.tsx
+  Broadcast bar with condensed wordmark, centred uppercase nav and pulsing ON AIR indicator.
+- Bushkoppies Hero (bushkoppies) — components/bushkoppies/bushkoppies-hero.tsx
+  Live-broadcast hero: giant condensed cream headline right, Now showing block with progress left, Sound off pill.
+- Bushkoppies Ticker (bushkoppies) — components/bushkoppies/bushkoppies-ticker.tsx
+  Ink ticker bar with orange LIVE block, scrolling client marquee with gold triangles and live SAST clock.
+- Bushkoppies Belief (bushkoppies) — components/bushkoppies/bushkoppies-belief.tsx
+  (01) The belief manifesto with giant condensed headline and flare accents on cream.
+- Bushkoppies Fixtures (bushkoppies) — components/bushkoppies/bushkoppies-fixtures.tsx
+  (02) Highlights fixtures table: No. Client Project Discipline rows with hover preview panel.
+- Bushkoppies Lens (bushkoppies) — components/bushkoppies/bushkoppies-lens.tsx
+  (03) The lens: four numbered print-style project cards with Live/Campaign/Design/Film labels.
+- Bushkoppies Lineup (bushkoppies) — components/bushkoppies/bushkoppies-lineup.tsx
+  (04) Services The line-up: six football positions mapped to agency services, interactive rows.
+- Bushkoppies Clients (bushkoppies) — components/bushkoppies/bushkoppies-clients.tsx
+  (05) Played with: giant condensed placeholder brand names grid with flare hover.
+- Bushkoppies Wall (bushkoppies) — components/bushkoppies/bushkoppies-wall.tsx
+  (06) The wall closing section: Proof is in the play headline over a draggable tile wall.
