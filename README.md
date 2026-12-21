@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-123-111110)
+![Components](https://img.shields.io/badge/components-132-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (12 styles so far, latest: Slate)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (13 styles so far, latest: Baseline)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-123 components across 23 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+132 components across 24 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -201,6 +201,15 @@ Requires Node.js 20+ and npm.
 | Slate Products | slate | Everything-in-one-place headline over seven product cards plus a lime filler cell. | `components/slate/slate-products.tsx` |
 | Slate CTA | slate | Lime-to-green closing section with giant forest headline and dark Start for free pill. | `components/slate/slate-cta.tsx` |
 | Slate Footer | slate | Forest footer with logo, tagline, five link columns and a legal bottom bar. | `components/slate/slate-footer.tsx` |
+| Baseline Navbar | baseline | Light bar with two-line wordmark and black redaction bars, partner label, stacked vertical nav and Let's Talk link. | `components/baseline/baseline-navbar.tsx` |
+| Baseline Hero | baseline | Hairline grid hero: square black and grey CTAs with small copy left, giant grey-to-black headline and black glitch panel right, serif stats below. | `components/baseline/baseline-hero.tsx` |
+| Baseline Manifesto | baseline | Dark section with a large word-by-word statement in graded white opacity and serif italic accents. | `components/baseline/baseline-manifesto.tsx` |
+| Baseline Cases | baseline | Three case-study rows with mono service tags, abstract black-grey visuals and serif result metrics, hover to activate. | `components/baseline/baseline-cases.tsx` |
+| Baseline Clients | baseline | Brands-we-worked-with hairline name grid with serif 1M+ and $100M+ proof stats. | `components/baseline/baseline-clients.tsx` |
+| Baseline About | baseline | White about section with giant 75+ brands statement and three quote cards. | `components/baseline/baseline-about.tsx` |
+| Baseline Process | baseline | Three steps process with numbered rows, durations and The words / The look / The rules sub-blocks. | `components/baseline/baseline-process.tsx` |
+| Baseline FAQ | baseline | FAQ with category tabs (General, Scope, Pricing, Progress, Timelines, Legal) and an accordion. | `components/baseline/baseline-faq.tsx` |
+| Baseline Footer | baseline | Closing CTA over a near-black footer with mono link columns, philosophy paragraph and redaction-bar wordmark. | `components/baseline/baseline-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

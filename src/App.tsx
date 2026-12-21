@@ -169,6 +169,16 @@ import SlateProducts from "../components/slate/slate-products";
 import SlateCta from "../components/slate/slate-cta";
 import SlateFooter from "../components/slate/slate-footer";
 
+import BaselineNavbar from "../components/baseline/baseline-navbar";
+import BaselineHero from "../components/baseline/baseline-hero";
+import BaselineManifesto from "../components/baseline/baseline-manifesto";
+import BaselineCases from "../components/baseline/baseline-cases";
+import BaselineClients from "../components/baseline/baseline-clients";
+import BaselineAbout from "../components/baseline/baseline-about";
+import BaselineProcess from "../components/baseline/baseline-process";
+import BaselineFaq from "../components/baseline/baseline-faq";
+import BaselineFooter from "../components/baseline/baseline-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -319,6 +329,15 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "slate-products": SlateProducts,
   "slate-cta": SlateCta,
   "slate-footer": SlateFooter,
+  "baseline-navbar": BaselineNavbar,
+  "baseline-hero": BaselineHero,
+  "baseline-manifesto": BaselineManifesto,
+  "baseline-cases": BaselineCases,
+  "baseline-clients": BaselineClients,
+  "baseline-about": BaselineAbout,
+  "baseline-process": BaselineProcess,
+  "baseline-faq": BaselineFaq,
+  "baseline-footer": BaselineFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -567,6 +586,24 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Gradasi lime-hijau, headline forest raksasa, pill CTA forest, dekor kartu sky/pink.",
   "slate-footer":
     "Bg forest, logo + tagline + sosial, 5 kolom tautan, bar legal bawah.",
+  "baseline-navbar":
+    "Bar terang, logo dua baris + bar hitam, label partner, nav vertikal bertumpuk kanan, Let's Talk.",
+  "baseline-hero":
+    "Grid hairline 2 kolom, tombol persegi hitam+abu kiri bawah, headline raksasa abu ke hitam + panel glitch hitam kanan, statistik serif bawah.",
+  "baseline-manifesto":
+    "Bg gelap #131313, statement besar kata per kata opacity bertingkat, aksen serif italic.",
+  "baseline-cases":
+    "3 baris case study, tag mono layanan, visual abstrak hitam-abu, metrik serif, hover aktif.",
+  "baseline-clients":
+    "Grid nama brand berhairline, statistik bukti serif 1M+ dan $100M+.",
+  "baseline-about":
+    "Statement raksasa 75+ brands, 3 kartu kutipan testimoni.",
+  "baseline-process":
+    "Proses 3 langkah bernomor 01-03, durasi, sub-blok The words/The look/The rules.",
+  "baseline-faq":
+    "FAQ tab kategori General/Scope/Pricing/Progress/Timelines/Legal + accordion.",
+  "baseline-footer":
+    "CTA penutup + footer #101010, kolom tautan label mono, paragraf philosophy, wordmark bar hitam.",
 };
 
 const ACCENT = "#D9F24F";

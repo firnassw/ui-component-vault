@@ -273,3 +273,21 @@
   Lime-to-green closing section with giant forest headline and dark Start for free pill.
 - Slate Footer (slate) — components/slate/slate-footer.tsx
   Forest footer with logo, tagline, five link columns and a legal bottom bar.
+- Baseline Navbar (baseline) — components/baseline/baseline-navbar.tsx
+  Light bar with two-line wordmark and black redaction bars, partner label, stacked vertical nav and Let's Talk link.
+- Baseline Hero (baseline) — components/baseline/baseline-hero.tsx
+  Hairline grid hero: square black and grey CTAs with small copy left, giant grey-to-black headline and black glitch panel right, serif stats below.
+- Baseline Manifesto (baseline) — components/baseline/baseline-manifesto.tsx
+  Dark section with a large word-by-word statement in graded white opacity and serif italic accents.
+- Baseline Cases (baseline) — components/baseline/baseline-cases.tsx
+  Three case-study rows with mono service tags, abstract black-grey visuals and serif result metrics, hover to activate.
+- Baseline Clients (baseline) — components/baseline/baseline-clients.tsx
+  Brands-we-worked-with hairline name grid with serif 1M+ and $100M+ proof stats.
+- Baseline About (baseline) — components/baseline/baseline-about.tsx
+  White about section with giant 75+ brands statement and three quote cards.
+- Baseline Process (baseline) — components/baseline/baseline-process.tsx
+  Three steps process with numbered rows, durations and The words / The look / The rules sub-blocks.
+- Baseline FAQ (baseline) — components/baseline/baseline-faq.tsx
+  FAQ with category tabs (General, Scope, Pricing, Progress, Timelines, Legal) and an accordion.
+- Baseline Footer (baseline) — components/baseline/baseline-footer.tsx
+  Closing CTA over a near-black footer with mono link columns, philosophy paragraph and redaction-bar wordmark.

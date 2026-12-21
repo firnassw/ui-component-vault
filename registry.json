@@ -2040,5 +2040,162 @@
       "#E1FF04"
     ],
     "path": "components/slate/slate-footer.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a light #F6F6F6 header text-[#040404] px-4 md:px-6 py-4 with a two-line Baseline Studio wordmark where each word sits beside a thick black bar, a small (Brand partner for growing companies) label, a stacked vertical nav of small links (Home, Services, Gallery, Case Studies, About) on the right, a Let's Talk link with ArrowUpRight icon in the top corner, hairline border-[#D9D9D9] bottom rule and a mobile menu button opening stacked links. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brandTop, brandBottom, partnerLabel, links, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the",
+    "category": "baseline",
+    "description": "Light bar with two-line wordmark and black redaction bars, partner label, stacked vertical nav and Let's Talk link.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-navbar",
+    "name": "Baseline Navbar",
+    "palette": [
+      "#D9D9D9",
+      "#F6F6F6",
+      "#040404",
+      "#6B6B6B",
+      "#D2D2D2"
+    ],
+    "path": "components/baseline/baseline-navbar.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a #F6F6F6 hero text-[#040404] split by hairline border-[#B8B8B8] rules into two columns: left bottom square (not pill) black Schedule an intro call and grey #D2D2D2 Send a message buttons with ArrowUpRight icons above small grey #6B6B6B paragraphs, right a giant headline with two lines in #6B6B6B and the last line in #040404, below it a black #040404 glitch panel with small white pixel blocks and a large Aa, and a serif stats row (75+, 3-4 weeks, 100%) along the bottom left. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: partnerLabel, headlineLines, intro, primaryCta, secondaryCta, stats, panelMark, all optional with the placeholder",
+    "category": "baseline",
+    "description": "Hairline grid hero: square black and grey CTAs with small copy left, giant grey-to-black headline and black glitch panel right, serif stats below.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-hero",
+    "name": "Baseline Hero",
+    "palette": [
+      "#CDCDCD",
+      "#040404",
+      "#D2D2D2",
+      "#B8B8B8",
+      "#131313",
+      "#AFAFAF",
+      "#9E9E9E",
+      "#F6F6F6"
+    ],
+    "path": "components/baseline/baseline-hero.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-manifesto.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a dark #131313 section text-white px-4 md:px-6 py-20 md:py-28 with a small mono uppercase label, a large statement paragraph where each word renders at graded opacity from white/30 to white, serif italic accent words, and a hairline border-white/15 rule with small white/50 supporting copy below. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: label, indexLabel, text, footnote, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "baseline",
+    "description": "Dark section with a large word-by-word statement in graded white opacity and serif italic accents.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-manifesto",
+    "name": "Baseline Manifesto",
+    "palette": [
+      "#131313"
+    ],
+    "path": "components/baseline/baseline-manifesto.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-cases.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a #F6F6F6 section text-[#040404] px-4 md:px-6 py-16 md:py-24 with a heading row and three case-study rows separated by border-[#D9D9D9] hairlines, each row a client name, mono uppercase service tags (branding, web design, 2d animations, development), description in #6B6B6B, an abstract black #040404 and grey #D2D2D2 CSS visual panel and serif result metrics, the active row at full opacity and inactive rows dimmed on hover or focus. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: label, heading, cases, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "baseline",
+    "description": "Three case-study rows with mono service tags, abstract black-grey visuals and serif result metrics, hover to activate.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-cases",
+    "name": "Baseline Cases",
+    "palette": [
+      "#040404",
+      "#131313",
+      "#CDCDCD",
+      "#B8B8B8",
+      "#6B6B6B",
+      "#F6F6F6",
+      "#D2D2D2",
+      "#D9D9D9"
+    ],
+    "path": "components/baseline/baseline-cases.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-clients.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a white section text-[#040404] px-4 md:px-6 py-16 md:py-20 with a small mono label, a hairline border-[#D9D9D9] grid of placeholder brand names in two then four columns with #6B6B6B hover to #040404, and a serif stats row showing 1M+ people using the products and $100M+ raised by clients. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: label, heading, brands, stats, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "baseline",
+    "description": "Brands-we-worked-with hairline name grid with serif 1M+ and $100M+ proof stats.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-clients",
+    "name": "Baseline Clients",
+    "palette": [
+      "#F6F6F6",
+      "#040404",
+      "#D9D9D9",
+      "#6B6B6B"
+    ],
+    "path": "components/baseline/baseline-clients.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-about.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a white section text-[#040404] px-4 md:px-6 py-20 md:py-28 with a mono label, a giant statement built around a serif 75+ figure and brands websites and products wording with #6B6B6B secondary lines, then three quote cards bordered border-[#D9D9D9] with quote text, name and role in small mono uppercase. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: label, statement, statementAccent, intro, testimonials, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "baseline",
+    "description": "White about section with giant 75+ brands statement and three quote cards.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-about",
+    "name": "Baseline About",
+    "palette": [
+      "#040404",
+      "#D9D9D9",
+      "#6B6B6B",
+      "#131313",
+      "#F6F6F6"
+    ],
+    "path": "components/baseline/baseline-about.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-process.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a #F6F6F6 section text-[#040404] px-4 md:px-6 py-16 md:py-24 headed Three steps with the second line in #6B6B6B, three numbered 01 02 03 rows separated by border-[#D9D9D9] hairlines each with a large title, paragraph and duration label (30 minutes Free, 3-4 weeks), and inside step two three sub-blocks The words, The look and The rules in a three-column grid. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: label, heading, headingAccent, steps, blocks, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "baseline",
+    "description": "Three steps process with numbered rows, durations and The words / The look / The rules sub-blocks.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-process",
+    "name": "Baseline Process",
+    "palette": [
+      "#F6F6F6",
+      "#040404",
+      "#D9D9D9",
+      "#6B6B6B",
+      "#CDCDCD",
+      "#131313"
+    ],
+    "path": "components/baseline/baseline-process.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-faq.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a white section text-[#040404] px-4 md:px-6 py-16 md:py-24 with a large heading, a row of category tabs (General, Scope, Pricing, Progress, Timelines, Legal) where the active tab is bg-[#040404] text-white, and an accordion of questions separated by border-[#D9D9D9] hairlines with Plus/Minus icons, answers in #6B6B6B, only one answer open at a time. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: label, heading, categories, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "baseline",
+    "description": "FAQ with category tabs (General, Scope, Pricing, Progress, Timelines, Legal) and an accordion.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-faq",
+    "name": "Baseline FAQ",
+    "palette": [
+      "#040404",
+      "#D9D9D9",
+      "#6B6B6B",
+      "#F6F6F6"
+    ],
+    "path": "components/baseline/baseline-faq.tsx"
+  },
+  {
+    "added": "2026-12-21",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (baseline-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist with Hedvig Letters Serif accents via inline fontFamily and system fallbacks. Layout: a closing block with a #CDCDCD CTA area (large headline with #6B6B6B first line, square black #040404 Schedule an intro call button, small note) above a #101010 footer text-white px-4 md:px-6 pt-16 with five mono-labelled link columns (navigation, socials, address, legal, contact), a Philosophy paragraph in white/70, and a large Baseline Studio wordmark with thick white bars beside each word plus a hairline border-white/15 legal bar. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: ctaLabel, ctaHeading, ctaAccent, primaryCta, secondaryCta, columns, philosophyLabel, philosophy, brandTop, brandBottom, copyright, all optional with the placeholder defaults described above. State: only the small local interactive state described",
+    "category": "baseline",
+    "description": "Closing CTA over a near-black footer with mono link columns, philosophy paragraph and redaction-bar wordmark.",
+    "font": "Geist / Hedvig Letters Serif",
+    "id": "baseline-footer",
+    "name": "Baseline Footer",
+    "palette": [
+      "#101010",
+      "#040404",
+      "#CDCDCD",
+      "#B8B8B8",
+      "#6B6B6B",
+      "#131313",
+      "#AFAFAF",
+      "#9E9E9E"
+    ],
+    "path": "components/baseline/baseline-footer.tsx"
   }
 ]
