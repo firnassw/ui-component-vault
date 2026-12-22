@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-152-111110)
+![Components](https://img.shields.io/badge/components-161-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (15 styles so far, latest: Autopilot)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (16 styles so far, latest: Vibe2Vibe)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-152 components across 26 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+161 components across 27 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -230,6 +230,15 @@ Requires Node.js 20+ and npm.
 | Autopilot Hall of Fame | autopilot | Investing Legends name rows with hover states and Hall of Fame link. | `components/autopilot/autopilot-halloffame.tsx` |
 | Autopilot FAQ | autopilot | Most Asked Questions accordion, showing 5 out of 20 items. | `components/autopilot/autopilot-faq.tsx` |
 | Autopilot Footer | autopilot | Tap-to-launch CTA over black footer with link columns, giant wordmark and legal bar. | `components/autopilot/autopilot-footer.tsx` |
+| Vibe2Vibe Loader | vibe2vibe | Dark studio loader with Accendo lo studio line, lime progress bar and credit. | `components/vibe2vibe/vibe2vibe-loader.tsx` |
+| Vibe2Vibe Navbar | vibe2vibe | OS title bar plus floating glass dock of six colourful room icons with labels. | `components/vibe2vibe/vibe2vibe-navbar.tsx` |
+| Vibe2Vibe Room | vibe2vibe | OS window framing a poster-collage bedroom: desk with speakers and laptop, bed, CRT and colourful dock. | `components/vibe2vibe/vibe2vibe-room.tsx` |
+| Vibe2Vibe Desk | vibe2vibe | Scrivania sampler: 4x4 glowing pads, waveform bars and Spotify track card. | `components/vibe2vibe/vibe2vibe-desk.tsx` |
+| Vibe2Vibe Race | vibe2vibe | CRT race minigame screen with scanlines, perspective road, HUD and leaderboard. | `components/vibe2vibe/vibe2vibe-race.tsx` |
+| Vibe2Vibe OS | vibe2vibe | Desktop OS emulation: blue gradient, icons, open window with traffic lights and taskbar clock. | `components/vibe2vibe/vibe2vibe-os.tsx` |
+| Vibe2Vibe Graffiti | vibe2vibe | Muro poster wall with red graffiti, spray colour picker and clickable tags. | `components/vibe2vibe/vibe2vibe-graffiti.tsx` |
+| Vibe2Vibe Basket | vibe2vibe | Canestro hoop minigame on the poster wall with score and streak. | `components/vibe2vibe/vibe2vibe-basket.tsx` |
+| Vibe2Vibe Footer | vibe2vibe | Dark closing block with pixel wordmark, room list, credit and mini dock. | `components/vibe2vibe/vibe2vibe-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

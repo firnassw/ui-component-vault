@@ -201,6 +201,16 @@ import AutopilotHalloffame from "../components/autopilot/autopilot-halloffame";
 import AutopilotFaq from "../components/autopilot/autopilot-faq";
 import AutopilotFooter from "../components/autopilot/autopilot-footer";
 
+import Vibe2vibeLoader from "../components/vibe2vibe/vibe2vibe-loader";
+import Vibe2vibeNavbar from "../components/vibe2vibe/vibe2vibe-navbar";
+import Vibe2vibeRoom from "../components/vibe2vibe/vibe2vibe-room";
+import Vibe2vibeDesk from "../components/vibe2vibe/vibe2vibe-desk";
+import Vibe2vibeRace from "../components/vibe2vibe/vibe2vibe-race";
+import Vibe2vibeOs from "../components/vibe2vibe/vibe2vibe-os";
+import Vibe2vibeGraffiti from "../components/vibe2vibe/vibe2vibe-graffiti";
+import Vibe2vibeBasket from "../components/vibe2vibe/vibe2vibe-basket";
+import Vibe2vibeFooter from "../components/vibe2vibe/vibe2vibe-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -380,6 +390,15 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "autopilot-halloffame": AutopilotHalloffame,
   "autopilot-faq": AutopilotFaq,
   "autopilot-footer": AutopilotFooter,
+  "vibe2vibe-loader": Vibe2vibeLoader,
+  "vibe2vibe-navbar": Vibe2vibeNavbar,
+  "vibe2vibe-room": Vibe2vibeRoom,
+  "vibe2vibe-desk": Vibe2vibeDesk,
+  "vibe2vibe-race": Vibe2vibeRace,
+  "vibe2vibe-os": Vibe2vibeOs,
+  "vibe2vibe-graffiti": Vibe2vibeGraffiti,
+  "vibe2vibe-basket": Vibe2vibeBasket,
+  "vibe2vibe-footer": Vibe2vibeFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -686,6 +705,24 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "Accordion Most Asked Questions, 5 dari 20 item.",
   "autopilot-footer":
     "CTA tap + footer hitam, kolom tautan, wordmark raksasa, bar legal.",
+  "vibe2vibe-loader":
+    "Loader gelap, Accendo lo studio, progress lime, kredit dverso.",
+  "vibe2vibe-navbar":
+    "Title bar OS + dock kaca 6 ikon ruangan warna-warni berlabel.",
+  "vibe2vibe-room":
+    "Jendela OS, kamar kolase poster, meja speaker+laptop, kasur, CRT, dock warna-warni.",
+  "vibe2vibe-desk":
+    "Sampler Scrivania, pad 4x4 menyala, waveform, kartu track Spotify.",
+  "vibe2vibe-race":
+    "CRT balap scanline, jalan perspektif, HUD, leaderboard.",
+  "vibe2vibe-os":
+    "Emulasi OS desktop biru, ikon, jendela traffic-light, taskbar jam.",
+  "vibe2vibe-graffiti":
+    "Muro kolase poster, graffiti merah, pemilih warna semprot, tag klik.",
+  "vibe2vibe-basket":
+    "Canestro ring di dinding poster, skor dan streak.",
+  "vibe2vibe-footer":
+    "Penutup gelap, wordmark pixel, daftar ruangan, kredit, dock mini.",
 };
 
 const ACCENT = "#D9F24F";

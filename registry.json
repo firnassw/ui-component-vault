@@ -2561,5 +2561,182 @@
       "#151515"
     ],
     "path": "components/autopilot/autopilot-footer.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-loader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a dark #121418 loading screen text-[#EDF0F2] min-h-[520px] flex flex-col items-center justify-center gap-6 p-6 with a Silkscreen pixel wordmark, the line Accendo lo studio, a thin progress track bg-[#1E2125] with a lime #C6F432 fill and percentage, small #AEB6C2 credit text and a replay button. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, loadingLabel, credit, initialProgress, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "vibe2vibe",
+    "description": "Dark studio loader with Accendo lo studio line, lime progress bar and credit.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-loader",
+    "name": "Vibe2Vibe Loader",
+    "palette": [
+      "#121418",
+      "#EDF0F2",
+      "#C6F432",
+      "#AEB6C2",
+      "#1E2125"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-loader.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a dark #121418 header text-[#EDF0F2] with a light bg-[#DFE5EC] text-[#121418] title bar holding a logo mark, Vibe2Vibe title and Volume2 icon, below it a centred floating glass dock bg-[#1E2125] rounded-3xl p-2 flex gap-2 with six colourful rounded-2xl icon tiles in #EDF0F2 #2F6FE0 #FFB040 #FF5F57 #FF7EB6 and #C6F432 labelled Stanza Scrivania Canestro Muro TV Armadio, the active tile lifted with its label shown. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, rooms, initialActive, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "vibe2vibe",
+    "description": "OS title bar plus floating glass dock of six colourful room icons with labels.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-navbar",
+    "name": "Vibe2Vibe Navbar",
+    "palette": [
+      "#DFE5EC",
+      "#2F6FE0",
+      "#FFB040",
+      "#FF5F57",
+      "#FF7EB6",
+      "#C6F432",
+      "#121418",
+      "#EDF0F2"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-navbar.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-room.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a dark #121418 OS window text-[#EDF0F2] rounded-2xl overflow-hidden with a light bg-[#DFE5EC] text-[#121418] title bar (Vibe2Vibe plus Volume2 icon), inside a min-h-[640px] bedroom scene built from CSS: a right wall of tilted poster-collage tiles with a large red #D7262E graffiti word, a white desk left with two black speakers and a blue-screen laptop, a blue #2F6FE0 chair, a bed with a yellow #FFB040 blanket, a grey CRT bottom right, clickable hotspot labels (Scrivania, Muro, TV) and the colourful six-icon dock floating bottom centre. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, spots, initialSpot, graffiti, all optional with the placeholder defaults",
+    "category": "vibe2vibe",
+    "description": "OS window framing a poster-collage bedroom: desk with speakers and laptop, bed, CRT and colourful dock.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-room",
+    "name": "Vibe2Vibe Room",
+    "palette": [
+      "#DFE5EC",
+      "#2F6FE0",
+      "#FFB040",
+      "#FF5F57",
+      "#FF7EB6",
+      "#C6F432",
+      "#D7262E",
+      "#7EB6FF"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-room.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-desk.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a dark #121418 section text-[#EDF0F2] px-4 md:px-10 py-16 md:py-24 with a Silkscreen Scrivania label, a 4x4 grid of sampler pads in #C6F432 #FF5F57 #2F6FE0 and #FFB040 that glow when triggered, CSS waveform bars, a round play pause button with Play Pause icons, and a track card reading Vibe2Vibe#001 with Fuori ora su Spotify. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: roomLabel, trackTitle, trackNote, padLabels, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "vibe2vibe",
+    "description": "Scrivania sampler: 4x4 glowing pads, waveform bars and Spotify track card.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-desk",
+    "name": "Vibe2Vibe Desk",
+    "palette": [
+      "#C6F432",
+      "#FF5F57",
+      "#2F6FE0",
+      "#FFB040",
+      "#121418",
+      "#EDF0F2",
+      "#1E2125",
+      "#AEB6C2"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-desk.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-race.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a dark #121418 section text-[#EDF0F2] px-4 md:px-10 py-16 md:py-24 with a Silkscreen TV label, a thick grey rounded-[36px] CRT frame holding a scanlined screen with a CSS perspective road, a pixel car, speed and score HUD in #C6F432, a small leaderboard panel bg-[#1E2125] listing placeholder racers, and Gas and Brake pill buttons that change the speed state. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: roomLabel, title, leaderboard, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "vibe2vibe",
+    "description": "CRT race minigame screen with scanlines, perspective road, HUD and leaderboard.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-race",
+    "name": "Vibe2Vibe Race",
+    "palette": [
+      "#121418",
+      "#EDF0F2",
+      "#FF5F57",
+      "#1E2125",
+      "#AEB6C2",
+      "#C6F432",
+      "#6E7681",
+      "#111318"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-race.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-os.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a blue #2F6FE0 gradient desktop text-[#EDF0F2] min-h-[600px] p-4 md:p-8 with a column of desktop icons, a centred open window bg-[#1E2125] rounded-xl with a title bar and red #FF5F57 yellow #FFB040 green #C6F432 traffic-light dots, placeholder window content, and a bottom taskbar bg-[#111318] with app tiles and a live clock, clicking an icon switching the active window. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, clock, windows, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "vibe2vibe",
+    "description": "Desktop OS emulation: blue gradient, icons, open window with traffic lights and taskbar clock.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-os",
+    "name": "Vibe2Vibe OS",
+    "palette": [
+      "#C6F432",
+      "#FFB040",
+      "#FF7EB6",
+      "#FF5F57",
+      "#EDF0F2",
+      "#2F6FE0",
+      "#1D4FA3",
+      "#121418"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-os.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-graffiti.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a dark #121418 section text-[#EDF0F2] px-4 md:px-10 py-16 md:py-24 with a Silkscreen Muro label, a poster-collage wall of tilted gradient tiles under a giant red #D7262E graffiti word, a spray colour picker in #C6F432 #FF5F57 #2F6FE0 and #FFB040, and a tag button that stamps tilted Silkscreen tags onto the wall in the chosen colour, with a clear-wall reset. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: roomLabel, title, bigTag, tagWords, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "vibe2vibe",
+    "description": "Muro poster wall with red graffiti, spray colour picker and clickable tags.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-graffiti",
+    "name": "Vibe2Vibe Graffiti",
+    "palette": [
+      "#C6F432",
+      "#D7262E",
+      "#2F6FE0",
+      "#FFB040",
+      "#FF5F57",
+      "#7EB6FF",
+      "#FF7EB6",
+      "#DFE5EC"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-graffiti.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-basket.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a dark #121418 section text-[#EDF0F2] px-4 md:px-10 py-16 md:py-24 with a Silkscreen Canestro label, a poster-collage wall backdrop, a CSS basketball hoop with orange #FFB040 rim and net lines, an orange ball that arcs on Shoot, and score plus streak counters in #C6F432 with a reset button. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: roomLabel, title, hint, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "vibe2vibe",
+    "description": "Canestro hoop minigame on the poster wall with score and streak.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-basket",
+    "name": "Vibe2Vibe Basket",
+    "palette": [
+      "#2F6FE0",
+      "#7EB6FF",
+      "#FFB040",
+      "#FF7EB6",
+      "#DFE5EC",
+      "#AEB6C2",
+      "#C6F432",
+      "#FF5F57"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-basket.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vibe2vibe-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Inter body with Silkscreen pixel labels via inline fontFamily and system fallbacks. Layout: a dark #121418 footer text-[#EDF0F2] px-4 md:px-10 py-16 md:py-20 with a giant Silkscreen Vibe2Vibe wordmark, the line Chill and play in his room, a room list (Stanza, Scrivania, Canestro, Muro, TV, Armadio) with #AEB6C2 links, the credit Crafted w/ love by dverso studio, a mini colourful dock in #EDF0F2 #2F6FE0 #FFB040 #FF5F57 #FF7EB6 #C6F432, and a legal bottom bar. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: wordmark, tagline, rooms, credit, year, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "vibe2vibe",
+    "description": "Dark closing block with pixel wordmark, room list, credit and mini dock.",
+    "font": "Inter / Silkscreen",
+    "id": "vibe2vibe-footer",
+    "name": "Vibe2Vibe Footer",
+    "palette": [
+      "#DFE5EC",
+      "#2F6FE0",
+      "#FFB040",
+      "#FF5F57",
+      "#FF7EB6",
+      "#C6F432",
+      "#121418",
+      "#EDF0F2"
+    ],
+    "path": "components/vibe2vibe/vibe2vibe-footer.tsx"
   }
 ]

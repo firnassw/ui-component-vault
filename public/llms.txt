@@ -331,3 +331,21 @@
   Most Asked Questions accordion, showing 5 out of 20 items.
 - Autopilot Footer (autopilot) — components/autopilot/autopilot-footer.tsx
   Tap-to-launch CTA over black footer with link columns, giant wordmark and legal bar.
+- Vibe2Vibe Loader (vibe2vibe) — components/vibe2vibe/vibe2vibe-loader.tsx
+  Dark studio loader with Accendo lo studio line, lime progress bar and credit.
+- Vibe2Vibe Navbar (vibe2vibe) — components/vibe2vibe/vibe2vibe-navbar.tsx
+  OS title bar plus floating glass dock of six colourful room icons with labels.
+- Vibe2Vibe Room (vibe2vibe) — components/vibe2vibe/vibe2vibe-room.tsx
+  OS window framing a poster-collage bedroom: desk with speakers and laptop, bed, CRT and colourful dock.
+- Vibe2Vibe Desk (vibe2vibe) — components/vibe2vibe/vibe2vibe-desk.tsx
+  Scrivania sampler: 4x4 glowing pads, waveform bars and Spotify track card.
+- Vibe2Vibe Race (vibe2vibe) — components/vibe2vibe/vibe2vibe-race.tsx
+  CRT race minigame screen with scanlines, perspective road, HUD and leaderboard.
+- Vibe2Vibe OS (vibe2vibe) — components/vibe2vibe/vibe2vibe-os.tsx
+  Desktop OS emulation: blue gradient, icons, open window with traffic lights and taskbar clock.
+- Vibe2Vibe Graffiti (vibe2vibe) — components/vibe2vibe/vibe2vibe-graffiti.tsx
+  Muro poster wall with red graffiti, spray colour picker and clickable tags.
+- Vibe2Vibe Basket (vibe2vibe) — components/vibe2vibe/vibe2vibe-basket.tsx
+  Canestro hoop minigame on the poster wall with score and streak.
+- Vibe2Vibe Footer (vibe2vibe) — components/vibe2vibe/vibe2vibe-footer.tsx
+  Dark closing block with pixel wordmark, room list, credit and mini dock.
