@@ -19,6 +19,8 @@ import SlateNav from "../components/slate/slate-navbar";
 import SlateHero from "../components/slate/slate-hero";
 import BaselineHero from "../components/baseline/baseline-hero";
 import BushHero from "../components/bushkoppies/bushkoppies-hero";
+import AutopilotNav from "../components/autopilot/autopilot-navbar";
+import AutopilotHero from "../components/autopilot/autopilot-hero";
 
 const examples = {
   agats: <AgatsHero/>,
@@ -35,6 +37,7 @@ const examples = {
   slate: <><SlateNav/><SlateHero/></>,
   baseline: <BaselineHero/>,
   bushkoppies: <BushHero/>,
+  autopilot: <><AutopilotNav/><AutopilotHero/></>,
 };
 
 export default function SitePreview() {

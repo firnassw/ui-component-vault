@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-142-111110)
+![Components](https://img.shields.io/badge/components-152-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (14 styles so far, latest: Bushkoppies)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (15 styles so far, latest: Autopilot)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-142 components across 25 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+152 components across 26 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -220,6 +220,16 @@ Requires Node.js 20+ and npm.
 | Bushkoppies Lineup | bushkoppies | (04) Services The line-up: six football positions mapped to agency services, interactive rows. | `components/bushkoppies/bushkoppies-lineup.tsx` |
 | Bushkoppies Clients | bushkoppies | (05) Played with: giant condensed placeholder brand names grid with flare hover. | `components/bushkoppies/bushkoppies-clients.tsx` |
 | Bushkoppies Wall | bushkoppies | (06) The wall closing section: Proof is in the play headline over a draggable tile wall. | `components/bushkoppies/bushkoppies-wall.tsx` |
+| Autopilot Preloader | autopilot | Black preloader with circular logo, giant 0 to 100 counter and thin progress bar. | `components/autopilot/autopilot-preloader.tsx` |
+| Autopilot Navbar | autopilot | Black bar with circular logo, Menu pill, illustrative note and white Launch a Fund pill; full menu overlay. | `components/autopilot/autopilot-navbar.tsx` |
+| Autopilot Hero | autopilot | Black hero: ticker chips and headline left, tilted glass chart cards centre, giant Autopilot wordmark bottom left. | `components/autopilot/autopilot-hero.tsx` |
+| Autopilot Steps | autopilot | Launch steps 01-03 interactive tabs beside a CSS phone mockup with stock allocations. | `components/autopilot/autopilot-steps.tsx` |
+| Autopilot Takeoff | autopilot | It's your time to take off comparison: 10 years $56M versus $1B in under a year, CSS bars. | `components/autopilot/autopilot-takeoff.tsx` |
+| Autopilot Stories | autopilot | Pilot Stories carousel with AUM, subscribers and piloting-since stats per card. | `components/autopilot/autopilot-stories.tsx` |
+| Autopilot Stats | autopilot | Three giant totals: $12.4B connected, $8.9M payouts, $2B invested. | `components/autopilot/autopilot-stats.tsx` |
+| Autopilot Hall of Fame | autopilot | Investing Legends name rows with hover states and Hall of Fame link. | `components/autopilot/autopilot-halloffame.tsx` |
+| Autopilot FAQ | autopilot | Most Asked Questions accordion, showing 5 out of 20 items. | `components/autopilot/autopilot-faq.tsx` |
+| Autopilot Footer | autopilot | Tap-to-launch CTA over black footer with link columns, giant wordmark and legal bar. | `components/autopilot/autopilot-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

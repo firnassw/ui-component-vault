@@ -190,6 +190,17 @@ import BushkoppiesLineup from "../components/bushkoppies/bushkoppies-lineup";
 import BushkoppiesClients from "../components/bushkoppies/bushkoppies-clients";
 import BushkoppiesWall from "../components/bushkoppies/bushkoppies-wall";
 
+import AutopilotPreloader from "../components/autopilot/autopilot-preloader";
+import AutopilotNavbar from "../components/autopilot/autopilot-navbar";
+import AutopilotHero from "../components/autopilot/autopilot-hero";
+import AutopilotSteps from "../components/autopilot/autopilot-steps";
+import AutopilotTakeoff from "../components/autopilot/autopilot-takeoff";
+import AutopilotStories from "../components/autopilot/autopilot-stories";
+import AutopilotStats from "../components/autopilot/autopilot-stats";
+import AutopilotHalloffame from "../components/autopilot/autopilot-halloffame";
+import AutopilotFaq from "../components/autopilot/autopilot-faq";
+import AutopilotFooter from "../components/autopilot/autopilot-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -359,6 +370,16 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "bushkoppies-lineup": BushkoppiesLineup,
   "bushkoppies-clients": BushkoppiesClients,
   "bushkoppies-wall": BushkoppiesWall,
+  "autopilot-preloader": AutopilotPreloader,
+  "autopilot-navbar": AutopilotNavbar,
+  "autopilot-hero": AutopilotHero,
+  "autopilot-steps": AutopilotSteps,
+  "autopilot-takeoff": AutopilotTakeoff,
+  "autopilot-stories": AutopilotStories,
+  "autopilot-stats": AutopilotStats,
+  "autopilot-halloffame": AutopilotHalloffame,
+  "autopilot-faq": AutopilotFaq,
+  "autopilot-footer": AutopilotFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {
@@ -645,6 +666,26 @@ const LAYOUT_BY_ID: Record<string, string> = {
     "(05) Played with, grid nama brand condensed raksasa hover flare.",
   "bushkoppies-wall":
     "(06) The wall penutup, headline Proof is in the play, dinding tile bisa digeser.",
+  "autopilot-preloader":
+    "Layar hitam, logo lingkaran, counter raksasa 0-100, progress bar tipis.",
+  "autopilot-navbar":
+    "Bar hitam, logo lingkaran + pill Menu, catatan illustrative, pill putih Launch a Fund, overlay menu.",
+  "autopilot-hero":
+    "Hero hitam, chip ticker + headline kiri, kartu chart kaca miring tengah, wordmark raksasa bawah kiri.",
+  "autopilot-steps":
+    "Step 01-03 tab interaktif, mockup ponsel CSS daftar saham + alokasi.",
+  "autopilot-takeoff":
+    "Perbandingan 10 tahun $56M vs $1B kurang dari setahun, bar CSS.",
+  "autopilot-stories":
+    "Carousel Pilot Stories, statistik AUM/subscribers/piloting since per kartu.",
+  "autopilot-stats":
+    "Tiga total raksasa $12.4B, $8.9M, $2B dengan label as of.",
+  "autopilot-halloffame":
+    "Baris nama Investing Legends hover, tautan Hall of Fame.",
+  "autopilot-faq":
+    "Accordion Most Asked Questions, 5 dari 20 item.",
+  "autopilot-footer":
+    "CTA tap + footer hitam, kolom tautan, wordmark raksasa, bar legal.",
 };
 
 const ACCENT = "#D9F24F";

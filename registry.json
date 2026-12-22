@@ -2374,5 +2374,192 @@
       "#FFFEE2"
     ],
     "path": "components/bushkoppies/bushkoppies-wall.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-preloader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D loading screen text-[#F1F2F3] min-h-[560px] flex flex-col justify-between p-5 md:p-10 with a circular logo mark and wordmark top left, the line Instant access to the world's capital, a giant tracking-tight counter counting from 0% to 100%, a thin progress track bg-[#222222] with a #F1F2F3 fill matching the counter, small #DCDDE0 status text and a replay pill button. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: wordmark, tagline, durationMs, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "Black preloader with circular logo, giant 0 to 100 counter and thin progress bar.",
+    "font": "FK Grotesk",
+    "id": "autopilot-preloader",
+    "name": "Autopilot Preloader",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#222222",
+      "#141414",
+      "#DCDDE0",
+      "#3CBE69"
+    ],
+    "path": "components/autopilot/autopilot-preloader.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D header text-[#F1F2F3] px-4 md:px-10 py-4 flex items-center justify-between with a circular logo mark and an outlined rounded-full Menu pill left, small #DCDDE0 illustrative-only note and a white bg-[#F1F2F3] text-[#0D0D0D] rounded-full Launch a Fund pill right, opening a dark #141414 menu overlay with large Hall of Fame Monetization News FAQ Careers Contact links and a Close button. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: wordmark, note, ctaLabel, links, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "Black bar with circular logo, Menu pill, illustrative note and white Launch a Fund pill; full menu overlay.",
+    "font": "FK Grotesk",
+    "id": "autopilot-navbar",
+    "name": "Autopilot Navbar",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#222222",
+      "#141414",
+      "#DCDDE0",
+      "#151515"
+    ],
+    "path": "components/autopilot/autopilot-navbar.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D hero text-[#F1F2F3] min-h-[720px] px-4 md:px-10 py-10 flex flex-col justify-between overflow-hidden with small uppercase ticker chips (NVDA AAPL GOOG AMZN TSLA META MSFT) and the headline Instant access to the world's capital with a #DCDDE0 subline top left, tilted dark glass chart cards bg-[#151515] border-[#222222] floating centre with green #3CBE69 and red #EA384C SVG sparklines and prices, and a giant tracking-tight Autopilot wordmark bottom left beside an outlined rounded-full Launch pill with ArrowRight icon. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: tickers, headline, subline, wordmark, ctaLabel, cards, all optional with the placeholder defaults described above. State: only the small local",
+    "category": "autopilot",
+    "description": "Black hero: ticker chips and headline left, tilted glass chart cards centre, giant Autopilot wordmark bottom left.",
+    "font": "FK Grotesk",
+    "id": "autopilot-hero",
+    "name": "Autopilot Hero",
+    "palette": [
+      "#3CBE69",
+      "#EA384C",
+      "#222222",
+      "#141414",
+      "#0D0D0D",
+      "#F1F2F3",
+      "#DCDDE0",
+      "#2A2A2A"
+    ],
+    "path": "components/autopilot/autopilot-hero.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-steps.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D section text-[#F1F2F3] px-4 md:px-10 py-20 md:py-28 headed This is where it gets fun with three numbered Step 01 02 03 tabs (Pick your stocks, Tell your story, Launch your fund) where the active tab is bg-[#F1F2F3] text-[#0D0D0D], supporting copy in #DCDDE0, and a CSS phone mockup bg-[#141414] border-[#222222] rounded-[36px] listing placeholder stocks with allocation bars in #3CBE69. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, headline, steps, holdings, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "Launch steps 01-03 interactive tabs beside a CSS phone mockup with stock allocations.",
+    "font": "FK Grotesk",
+    "id": "autopilot-steps",
+    "name": "Autopilot Steps",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#3CBE69",
+      "#222222",
+      "#DCDDE0",
+      "#141414",
+      "#151515"
+    ],
+    "path": "components/autopilot/autopilot-steps.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-takeoff.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D section text-[#F1F2F3] px-4 md:px-10 py-20 md:py-28 with the headline It's your time to take off and Become a Pilot today pill, a two-column comparison of Bill Ackman took 10 years to raise $56M against $1B allocated to Pilots in less than a year with proportional CSS bars in #222222 and #3CBE69, and a small #DCDDE0 footnote about internal pilot data. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: headline, ctaLabel, oldWay, newWay, footnote, bars, highlight, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "It's your time to take off comparison: 10 years $56M versus $1B in under a year, CSS bars.",
+    "font": "FK Grotesk",
+    "id": "autopilot-takeoff",
+    "name": "Autopilot Takeoff",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#222222",
+      "#141414",
+      "#EA384C",
+      "#DCDDE0",
+      "#151515",
+      "#3CBE69"
+    ],
+    "path": "components/autopilot/autopilot-takeoff.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-stories.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D section text-[#F1F2F3] px-4 md:px-10 py-20 md:py-28 with a Pilot Stories label, the headline The next Warren Buffett will be found on Autopilot, a carousel of dark bg-[#141414] border-[#222222] rounded-3xl pilot cards with placeholder name and bio plus Assets under management, Subscribers and Piloting since stats, prev and next round buttons with ArrowLeft ArrowRight icons and dot indicators, and an Inspired by these stories Become a Pilot link. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, headline, pilots, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "Pilot Stories carousel with AUM, subscribers and piloting-since stats per card.",
+    "font": "FK Grotesk",
+    "id": "autopilot-stories",
+    "name": "Autopilot Stories",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#3CBE69",
+      "#222222",
+      "#141414",
+      "#333333",
+      "#151515",
+      "#DCDDE0"
+    ],
+    "path": "components/autopilot/autopilot-stories.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-stats.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D section text-[#F1F2F3] px-4 md:px-10 py-20 md:py-24 with three giant tracking-tight totals ($12.4B total assets connected, $8.9M total payouts to Pilots, $2B amount invested) separated by border-[#222222] hairlines, each with a #DCDDE0 label above and a small as-of note below, stacking on mobile. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: stats, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "Three giant totals: $12.4B connected, $8.9M payouts, $2B invested.",
+    "font": "FK Grotesk",
+    "id": "autopilot-stats",
+    "name": "Autopilot Stats",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#222222",
+      "#DCDDE0",
+      "#3CBE69"
+    ],
+    "path": "components/autopilot/autopilot-stats.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-halloffame.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D section text-[#F1F2F3] px-4 md:px-10 py-20 md:py-28 with an Investing Legends label, five large legend name rows (Warren Buffett, Ken Griffin, Jim Simons, Benjamin Graham, John Neff) separated by border-[#222222] hairlines that brighten from #DCDDE0 to #F1F2F3 on hover with an ArrowUpRight icon, the line about honoring legendary investors, and an Explore investor Hall of Fame pill link. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, headline, body, linkLabel, legends, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "Investing Legends name rows with hover states and Hall of Fame link.",
+    "font": "FK Grotesk",
+    "id": "autopilot-halloffame",
+    "name": "Autopilot Hall of Fame",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#3CBE69",
+      "#DCDDE0",
+      "#222222",
+      "#141414"
+    ],
+    "path": "components/autopilot/autopilot-halloffame.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-faq.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D section text-[#F1F2F3] px-4 md:px-10 py-20 md:py-24 headed Most Asked Questions with a Showing 5 out of 20 items note and View all link, and an accordion of five questions separated by border-[#222222] hairlines with Plus Minus icons, answers in #DCDDE0, only one answer open at a time. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: headline, showingLabel, viewAllLabel, items, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "Most Asked Questions accordion, showing 5 out of 20 items.",
+    "font": "FK Grotesk",
+    "id": "autopilot-faq",
+    "name": "Autopilot FAQ",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#DCDDE0",
+      "#222222",
+      "#141414",
+      "#3CBE69"
+    ],
+    "path": "components/autopilot/autopilot-faq.tsx"
+  },
+  {
+    "added": "2026-12-22",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (autopilot-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, FK Grotesk via inline fontFamily with Inter and Helvetica fallbacks. Layout: a black #0D0D0D closing block text-[#F1F2F3] px-4 md:px-10 pt-20 with the CTA headline Access the world's capital with a tap and a white bg-[#F1F2F3] text-[#0D0D0D] rounded-full Launch your fund pill, three link columns (Company, Get in touch, Legal) with #DCDDE0 links, a giant tracking-tight Autopilot wordmark, and a border-[#222222] legal bar with copyright and a short risk disclaimer. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: ctaHeadline, ctaLabel, wordmark, columns, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "autopilot",
+    "description": "Tap-to-launch CTA over black footer with link columns, giant wordmark and legal bar.",
+    "font": "FK Grotesk",
+    "id": "autopilot-footer",
+    "name": "Autopilot Footer",
+    "palette": [
+      "#0D0D0D",
+      "#F1F2F3",
+      "#222222",
+      "#141414",
+      "#DCDDE0",
+      "#3CBE69",
+      "#151515"
+    ],
+    "path": "components/autopilot/autopilot-footer.tsx"
   }
 ]

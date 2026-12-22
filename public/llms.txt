@@ -311,3 +311,23 @@
   (05) Played with: giant condensed placeholder brand names grid with flare hover.
 - Bushkoppies Wall (bushkoppies) — components/bushkoppies/bushkoppies-wall.tsx
   (06) The wall closing section: Proof is in the play headline over a draggable tile wall.
+- Autopilot Preloader (autopilot) — components/autopilot/autopilot-preloader.tsx
+  Black preloader with circular logo, giant 0 to 100 counter and thin progress bar.
+- Autopilot Navbar (autopilot) — components/autopilot/autopilot-navbar.tsx
+  Black bar with circular logo, Menu pill, illustrative note and white Launch a Fund pill; full menu overlay.
+- Autopilot Hero (autopilot) — components/autopilot/autopilot-hero.tsx
+  Black hero: ticker chips and headline left, tilted glass chart cards centre, giant Autopilot wordmark bottom left.
+- Autopilot Steps (autopilot) — components/autopilot/autopilot-steps.tsx
+  Launch steps 01-03 interactive tabs beside a CSS phone mockup with stock allocations.
+- Autopilot Takeoff (autopilot) — components/autopilot/autopilot-takeoff.tsx
+  It's your time to take off comparison: 10 years $56M versus $1B in under a year, CSS bars.
+- Autopilot Stories (autopilot) — components/autopilot/autopilot-stories.tsx
+  Pilot Stories carousel with AUM, subscribers and piloting-since stats per card.
+- Autopilot Stats (autopilot) — components/autopilot/autopilot-stats.tsx
+  Three giant totals: $12.4B connected, $8.9M payouts, $2B invested.
+- Autopilot Hall of Fame (autopilot) — components/autopilot/autopilot-halloffame.tsx
+  Investing Legends name rows with hover states and Hall of Fame link.
+- Autopilot FAQ (autopilot) — components/autopilot/autopilot-faq.tsx
+  Most Asked Questions accordion, showing 5 out of 20 items.
+- Autopilot Footer (autopilot) — components/autopilot/autopilot-footer.tsx
+  Tap-to-launch CTA over black footer with link columns, giant wordmark and legal bar.
