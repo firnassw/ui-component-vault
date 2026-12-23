@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-161-111110)
+![Components](https://img.shields.io/badge/components-175-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (16 styles so far, latest: Vibe2Vibe)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (17 styles so far, latest: Loopsii)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-161 components across 27 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+175 components across 28 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -239,6 +239,20 @@ Requires Node.js 20+ and npm.
 | Vibe2Vibe Graffiti | vibe2vibe | Muro poster wall with red graffiti, spray colour picker and clickable tags. | `components/vibe2vibe/vibe2vibe-graffiti.tsx` |
 | Vibe2Vibe Basket | vibe2vibe | Canestro hoop minigame on the poster wall with score and streak. | `components/vibe2vibe/vibe2vibe-basket.tsx` |
 | Vibe2Vibe Footer | vibe2vibe | Dark closing block with pixel wordmark, room list, credit and mini dock. | `components/vibe2vibe/vibe2vibe-footer.tsx` |
+| Loopsii Loader | loopsii | Dark intro loader with an animated 000–100% counter, lime progress bar and cycling workflow words. | `components/loopsii/loopsii-loader.tsx` |
+| Loopsii Navbar | loopsii | Floating pill navbar with lime logo tile, Why/Features/Pricing links, lime sign-up pill and mobile menu. | `components/loopsii/loopsii-navbar.tsx` |
+| Loopsii Hero | loopsii | Centred hero with rotating lime-highlighted word, CTA, tilted feature chips and a dashboard mockup. | `components/loopsii/loopsii-hero.tsx` |
+| Loopsii Intro | loopsii | "What is Loopsii" split section with clickable project-loop diagram of six pastel step nodes. | `components/loopsii/loopsii-intro.tsx` |
+| Loopsii Pain Points | loopsii | Scattered tilted sticky notes of freelancer pain points around an ink centre mark, tap to clear. | `components/loopsii/loopsii-pain.tsx` |
+| Loopsii Dashboard | loopsii | Dark section with a full app-window mockup: sidebar, scope, feedback, money and invoice panels. | `components/loopsii/loopsii-dashboard.tsx` |
+| Loopsii Cost Comparison | loopsii | "Your workflow shouldn't cost this much" — six-tool $948/yr stack versus one lime $120/yr card. | `components/loopsii/loopsii-cost.tsx` |
+| Loopsii Features Carousel | loopsii | Interactive 1/6–6/6 feature carousel, each slide pairing copy and checklist with a mini UI mock. | `components/loopsii/loopsii-features.tsx` |
+| Loopsii What's Included | loopsii | Four project-stage cards (Negotiation, Working, Closure, Planning) with icon feature grids. | `components/loopsii/loopsii-included.tsx` |
+| Loopsii Testimonials | loopsii | Dark testimonial carousel 1/5 with oversized quote card, star row and numbered selectors. | `components/loopsii/loopsii-testimonials.tsx` |
+| Loopsii Pricing | loopsii | "One Plan. Everything included." with Monthly/Yearly toggle, $12/$10 pricing and included list. | `components/loopsii/loopsii-pricing.tsx` |
+| Loopsii Roadmap | loopsii | "No fake launch dates" LOOP 01–04 roadmap cards, Live in ink, Up Next in paper, with progress track. | `components/loopsii/loopsii-roadmap.tsx` |
+| Loopsii FAQ | loopsii | "Good questions, straight answers." numbered accordion with sticky intro column. | `components/loopsii/loopsii-faq.tsx` |
+| Loopsii Footer | loopsii | Closing CTA with email capture, lime "Shipped weekly" strip, link columns and legal row. | `components/loopsii/loopsii-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

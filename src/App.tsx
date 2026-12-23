@@ -211,6 +211,21 @@ import Vibe2vibeGraffiti from "../components/vibe2vibe/vibe2vibe-graffiti";
 import Vibe2vibeBasket from "../components/vibe2vibe/vibe2vibe-basket";
 import Vibe2vibeFooter from "../components/vibe2vibe/vibe2vibe-footer";
 
+import LoopsiiLoader from "../components/loopsii/loopsii-loader";
+import LoopsiiNavbar from "../components/loopsii/loopsii-navbar";
+import LoopsiiHero from "../components/loopsii/loopsii-hero";
+import LoopsiiIntro from "../components/loopsii/loopsii-intro";
+import LoopsiiPain from "../components/loopsii/loopsii-pain";
+import LoopsiiDashboard from "../components/loopsii/loopsii-dashboard";
+import LoopsiiCost from "../components/loopsii/loopsii-cost";
+import LoopsiiFeatures from "../components/loopsii/loopsii-features";
+import LoopsiiIncluded from "../components/loopsii/loopsii-included";
+import LoopsiiTestimonials from "../components/loopsii/loopsii-testimonials";
+import LoopsiiPricing from "../components/loopsii/loopsii-pricing";
+import LoopsiiRoadmap from "../components/loopsii/loopsii-roadmap";
+import LoopsiiFaq from "../components/loopsii/loopsii-faq";
+import LoopsiiFooter from "../components/loopsii/loopsii-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -399,6 +414,20 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "vibe2vibe-graffiti": Vibe2vibeGraffiti,
   "vibe2vibe-basket": Vibe2vibeBasket,
   "vibe2vibe-footer": Vibe2vibeFooter,
+  "loopsii-loader": LoopsiiLoader,
+  "loopsii-navbar": LoopsiiNavbar,
+  "loopsii-hero": LoopsiiHero,
+  "loopsii-intro": LoopsiiIntro,
+  "loopsii-pain": LoopsiiPain,
+  "loopsii-dashboard": LoopsiiDashboard,
+  "loopsii-cost": LoopsiiCost,
+  "loopsii-features": LoopsiiFeatures,
+  "loopsii-included": LoopsiiIncluded,
+  "loopsii-testimonials": LoopsiiTestimonials,
+  "loopsii-pricing": LoopsiiPricing,
+  "loopsii-roadmap": LoopsiiRoadmap,
+  "loopsii-faq": LoopsiiFaq,
+  "loopsii-footer": LoopsiiFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {

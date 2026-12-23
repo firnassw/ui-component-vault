@@ -2738,5 +2738,283 @@
       "#EDF0F2"
     ],
     "path": "components/vibe2vibe/vibe2vibe-footer.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-loader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Min-h-[560px] rounded-[28px] ink #1C1C1A panel, px-6 py-8 (sm:px-10 sm:py-10), paper #F6F6F4 text, faint loop rings in the corners. Top: 36px lime #C4F041 rounded-[11px] logo tile, wordmark, mono uppercase #9E9E96 tagline. Bottom block: Caveat lime status line, Geist Mono counter clamp(88px,18vw,190px) with lime %, 240px muted explainer, h-2 track bg-[#F6F6F4]/12 with #C4F041 fill, mono word list (#73736E idle), pill button turning lime. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, tagline, words, durationMs, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Dark intro loader with an animated 000–100% counter, lime progress bar and cycling workflow words.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-loader",
+    "name": "Loopsii Loader",
+    "palette": [
+      "#1C1C1A",
+      "#F6F6F4",
+      "#C4F041",
+      "#9E9E96",
+      "#73736E",
+      "#E2F298"
+    ],
+    "path": "components/loopsii/loopsii-loader.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Paper #F6F6F4 wrapper px-4 py-4 (sm:px-6) with a max-w-[1120px] white #FFFFFF rounded-full pill, ink/10 border, py-2 pl-3 pr-2. Left: 36px lime #C4F041 rounded-[11px] logo tile, 19px wordmark, #E2F298 mono badge with #0F6E57 text (lg+). Centre md+ links px-4 py-2 rounded-full: active ink #1C1C1A/paper, idle #73736E with #E8E8E3 hover. Right: Log in, lime sign-up pill px-5 py-2.5 (#E2F298 hover), 40px. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, links, ctaLabel, activeLink, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Floating pill navbar with lime logo tile, Why/Features/Pricing links, lime sign-up pill and mobile menu.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-navbar",
+    "name": "Loopsii Navbar",
+    "palette": [
+      "#F6F6F4",
+      "#1C1C1A",
+      "#FFFFFF",
+      "#C4F041",
+      "#E2F298",
+      "#0F6E57",
+      "#73736E",
+      "#E8E8E3"
+    ],
+    "path": "components/loopsii/loopsii-navbar.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Paper #F6F6F4 section px-6 pb-10 pt-14 (sm:px-10 sm:pt-20), ink #1C1C1A, centred max-w-[920px] column: white mono eyebrow pill with #0F6E57 dot, headline clamp(44px,8.5vw,96px) tracking-[-0.035em] with rotating word on lime #C4F041 highlight, 560px #73736E subline, ink CTA px-7 py-3.5 (#0F6E57 hover), mono #9E9E96 note, tilted chips #F6D0C7/#D0E5F2/#E2F298/#E8E8E3. Below: max-w-[980px] white rounded-[24px] dashboard mockup with window dots, live timer pill, ink money. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: words, subline, ctaLabel, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Centred hero with rotating lime-highlighted word, CTA, tilted feature chips and a dashboard mockup.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-hero",
+    "name": "Loopsii Hero",
+    "palette": [
+      "#F6D0C7",
+      "#D0E5F2",
+      "#E2F298",
+      "#E8E8E3",
+      "#F6F6F4",
+      "#1C1C1A",
+      "#FFFFFF",
+      "#73736E"
+    ],
+    "path": "components/loopsii/loopsii-hero.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-intro.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: White #FFFFFF section px-6 py-14 (sm:px-10 sm:py-20), lg two-column grid gap-14, ink #1C1C1A. Left: #E2F298 mono eyebrow with #0F6E57 text, heading clamp(34px,5vw,56px), #73736E body max-w-[480px], step pills gap-2 (active ink/lime #C4F041, idle #F6F6F4), rounded-[18px] bg-[#F6F6F4] detail card border #E8E8E3 p-5. Right: aspect-square max-w-[460px] SVG loop — dashed #E8E8E3 circle, lime arc, #F6F6F4 centre disc, Caveat #0F6E57 label — ringed by six pastel. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, heading, body, steps, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "\"What is Loopsii\" split section with clickable project-loop diagram of six pastel step nodes.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-intro",
+    "name": "Loopsii Intro",
+    "palette": [
+      "#E2F298",
+      "#D0E5F2",
+      "#F6D0C7",
+      "#E8E8E3",
+      "#C4F041",
+      "#FFFFFF",
+      "#1C1C1A",
+      "#0F6E57"
+    ],
+    "path": "components/loopsii/loopsii-intro.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-pain.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Mist #E8E8E3 section px-6 py-14 (sm:px-10 sm:py-20), ink #1C1C1A, centred max-w-[760px] header: mono #73736E eyebrow, heading clamp(34px,5.5vw,60px) with grey tail, Caveat #0F6E57 hint. Max-w-[980px] grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 of min-h-[118px] sticky notes rounded-[6px] p-4 rotated -5deg..5deg in #F6D0C7, #D0E5F2, #E2F298, #FFFFFF, Caveat 24px, mono status; cleared notes fade with #0F6E57 strikethrough. Ink ( ) circle centred md+, ink counter card with. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, subheading, notes, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Scattered tilted sticky notes of freelancer pain points around an ink centre mark, tap to clear.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-pain",
+    "name": "Loopsii Pain Points",
+    "palette": [
+      "#F6D0C7",
+      "#D0E5F2",
+      "#E2F298",
+      "#FFFFFF",
+      "#E8E8E3",
+      "#1C1C1A",
+      "#73736E",
+      "#0F6E57"
+    ],
+    "path": "components/loopsii/loopsii-pain.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-dashboard.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Ink #1C1C1A section px-6 py-14 (sm:px-10 sm:py-20), paper #F6F6F4 text, Caveat lime #C4F041 kicker, heading clamp(36px,5.5vw,64px), lime CTA. Rounded-[24px] window bg-[#F6F6F4]: white top bar px-4 py-3 sm:px-6, #E2F298/#0F6E57 badge, ink Timer and lime New pills. Body lg:grid-cols-[196px_1fr]: white sidebar (active ink/lime, idle #73736E, #E8E8E3 hover) plus #E2F298 rate card; panels grid gap-4 p-4 sm:p-6 xl:grid-cols-2 — scope card #F6D0C7 tag,. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, ctaLabel, clientName, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Dark section with a full app-window mockup: sidebar, scope, feedback, money and invoice panels.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-dashboard",
+    "name": "Loopsii Dashboard",
+    "palette": [
+      "#F6D0C7",
+      "#D0E5F2",
+      "#E2F298",
+      "#1C1C1A",
+      "#F6F6F4",
+      "#C4F041",
+      "#E8E8E3",
+      "#FFFFFF"
+    ],
+    "path": "components/loopsii/loopsii-dashboard.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-cost.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Paper #F6F6F4 section px-6 py-14 (sm:px-10 sm:py-20), ink #1C1C1A, centred header: #F6D0C7 mono tax pill, heading clamp(34px,5.5vw,60px). Grid lg:grid-cols-[1.25fr_auto_1fr] gap-5: white rounded-[24px] stack card p-5 sm:p-7, six tools with 44px #E8E8E3 icon tiles, divide-y #E8E8E3, dropped tools struck through (#E2F298 tile, #0F6E57 price), ink total bar with lime accent, #9E9E96 meta; rotated #F6D0C7 Caveat tax notes (lg:w-[190px]); lime #C4F041 card p-6 sm:p-8, ink. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, tools, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "\"Your workflow shouldn't cost this much\" — six-tool $948/yr stack versus one lime $120/yr card.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-cost",
+    "name": "Loopsii Cost Comparison",
+    "palette": [
+      "#F6F6F4",
+      "#1C1C1A",
+      "#F6D0C7",
+      "#73736E",
+      "#FFFFFF",
+      "#E8E8E3",
+      "#E2F298",
+      "#0F6E57"
+    ],
+    "path": "components/loopsii/loopsii-cost.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-features.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: White #FFFFFF section px-6 py-14 (sm:px-10 sm:py-20), ink #1C1C1A. Header: heading clamp(34px,5.5vw,60px), mono 1/6 counter (#9E9E96 fraction), 44px arrows (next ink/lime #C4F041, #0F6E57 hover). Segmented bars h-1.5 gap-1.5, active ink, idle #E8E8E3. Slide grid gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-14 mt-10: accent chip rotating #C4F041/#D0E5F2/#E2F298/#F6D0C7/#E8E8E3, title clamp(28px,4vw,42px), #73736E body, checklist #E2F298 circles with #0F6E57 checks; min-h-[320px] white mock card rounded-[22px] border #E8E8E3 p-6 sm:p-8 with per-feature mini. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, initialIndex, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Interactive 1/6–6/6 feature carousel, each slide pairing copy and checklist with a mini UI mock.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-features",
+    "name": "Loopsii Features Carousel",
+    "palette": [
+      "#C4F041",
+      "#D0E5F2",
+      "#E2F298",
+      "#F6D0C7",
+      "#E8E8E3",
+      "#73736E",
+      "#F6F6F4",
+      "#0F6E57"
+    ],
+    "path": "components/loopsii/loopsii-features.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-included.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Paper #F6F6F4 section px-6 py-14 (sm:px-10 sm:py-20), ink #1C1C1A, mono #73736E eyebrow, heading clamp(34px,5.5vw,60px) max-w-[720px]. Stage tabs gap-2 mt-9: active ink #1C1C1A/lime #C4F041, idle white, #73736E text, mono 01–04 prefixes. Cards grid lg:grid-cols-2 gap-5 mt-8: white rounded-[24px] p-6 sm:p-8, active ink border plus shadow, tool-count chip, sm:grid-cols-2 feature list gap-x-6 gap-y-5, 40px rounded-[12px] icon tiles in stage pastels #E2F298, #D0E5F2, #F6D0C7, #E8E8E3, ink Up-next. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, initialStage, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Four project-stage cards (Negotiation, Working, Closure, Planning) with icon feature grids.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-included",
+    "name": "Loopsii What's Included",
+    "palette": [
+      "#E2F298",
+      "#D0E5F2",
+      "#F6D0C7",
+      "#E8E8E3",
+      "#F6F6F4",
+      "#1C1C1A",
+      "#73736E",
+      "#C4F041"
+    ],
+    "path": "components/loopsii/loopsii-included.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-testimonials.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Ink #1C1C1A section px-6 py-14 (sm:px-10 sm:py-20), paper #F6F6F4, Caveat lime #C4F041 kicker, heading clamp(34px,5.5vw,60px), mono 01 / 05 counter (#73736E fraction), 44px arrows (next lime, #E2F298 hover). Quote card mt-12 rounded-[24px] bg-[#F6F6F4] text ink p-7 sm:p-10, grid gap-8 lg:grid-cols-[auto_1fr] lg:gap-12: 56px rounded-[16px] quote tile rotating #E2F298/#F6D0C7/#D0E5F2/#E8E8E3/#C4F041, five #0F6E57 stars, headline clamp(26px,4vw,40px), #73736E body max-w-[680px], initials avatar. Numbered 36px selectors (active. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, quotes, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Dark testimonial carousel 1/5 with oversized quote card, star row and numbered selectors.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-testimonials",
+    "name": "Loopsii Testimonials",
+    "palette": [
+      "#E2F298",
+      "#F6D0C7",
+      "#D0E5F2",
+      "#E8E8E3",
+      "#C4F041",
+      "#1C1C1A",
+      "#F6F6F4",
+      "#73736E"
+    ],
+    "path": "components/loopsii/loopsii-testimonials.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-pricing.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Paper #F6F6F4 section px-6 py-14 (sm:px-10 sm:py-20), ink #1C1C1A, centred max-w-[720px] header: #E2F298 mono badge, #0F6E57 text, heading clamp(34px,5.5vw,60px), #73736E subline. Toggle mt-9: white rounded-full p-1.5, active ink/paper, Save 17% chip lime #C4F041 (yearly) or #E2F298/#0F6E57. Card max-w-[860px] mt-12 rounded-[26px] white, md:grid-cols-[1fr_1.15fr], Caveat #0F6E57 overlap note: ink panel p-8 sm:p-10, mono #9E9E96 label, 84px price, lime dollar, lime. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, monthlyPrice, yearlyPrice, included, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "\"One Plan. Everything included.\" with Monthly/Yearly toggle, $12/$10 pricing and included list.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-pricing",
+    "name": "Loopsii Pricing",
+    "palette": [
+      "#F6F6F4",
+      "#1C1C1A",
+      "#E2F298",
+      "#0F6E57",
+      "#73736E",
+      "#FFFFFF",
+      "#C4F041",
+      "#9E9E96"
+    ],
+    "path": "components/loopsii/loopsii-pricing.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-roadmap.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: White #FFFFFF section px-6 py-14 (sm:px-10 sm:py-20), ink #1C1C1A, mono #73736E eyebrow, heading clamp(34px,5.5vw,60px) max-w-[640px], Caveat #0F6E57 note. Track mt-14 md+: h-1 #E8E8E3 rail, lime #C4F041 fill, 44px nodes (reached lime/ink border, upcoming white, #9E9E96 numbers). Cards grid sm:grid-cols-2 xl:grid-cols-4 gap-5 mt-8 rounded-[24px] p-6 sm:p-7, active ring-2 ring-[#C4F041]: Live ink/paper, Up Next bg-[#F6F6F4] border #E8E8E3; 52px number, mono LOOP label, status pill (lime /. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, loops, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "\"No fake launch dates\" LOOP 01–04 roadmap cards, Live in ink, Up Next in paper, with progress track.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-roadmap",
+    "name": "Loopsii Roadmap",
+    "palette": [
+      "#FFFFFF",
+      "#1C1C1A",
+      "#73736E",
+      "#0F6E57",
+      "#E8E8E3",
+      "#C4F041",
+      "#9E9E96",
+      "#F6F6F4"
+    ],
+    "path": "components/loopsii/loopsii-roadmap.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-faq.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Paper #F6F6F4 section px-6 py-14 (sm:px-10 sm:py-20), ink #1C1C1A, grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-16. Left: #D0E5F2 mono FAQ badge, heading clamp(34px,5vw,56px), #73736E copy max-w-[360px], ink pill px-6 py-3 with lime #C4F041 arrow (#0F6E57 hover). Right: divide-y divide-[#E8E8E3] border-y accordion; rows px-4 py-5 sm:px-6 gap-4, mono number (#0F6E57 open, #9E9E96 closed), 17–19px question, 36px toggle (lime minus open, #E8E8E3 outline plus closed); open row. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, items, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "\"Good questions, straight answers.\" numbered accordion with sticky intro column.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-faq",
+    "name": "Loopsii FAQ",
+    "palette": [
+      "#F6F6F4",
+      "#1C1C1A",
+      "#D0E5F2",
+      "#73736E",
+      "#0F6E57",
+      "#C4F041",
+      "#E8E8E3",
+      "#FFFFFF"
+    ],
+    "path": "components/loopsii/loopsii-faq.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loopsii-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Saans via inline fontFamily with Inter and Helvetica fallbacks, Geist Mono labels and Caveat hand accents. Layout: Ink #1C1C1A footer rounded-[28px], paper #F6F6F4 text. Centred CTA px-6 pb-14 pt-16 sm:px-10 sm:pt-20 over faint rings (lime #C4F041/20, paper/10): 56px lime rounded-[17px] tile, heading clamp(38px,6.5vw,72px) max-w-[680px], #9E9E96 subline, max-w-[520px] email form, lime submit px-6 py-3.5 (#E2F298 hover), success #0F6E57 with white #FFFFFF text, avatar stack #C4F041/#F6D0C7/#D0E5F2/#E2F298. Lime strip px-6 py-5 sm:px-10, Caveat #0F6E57 accent. Links grid px-6 py-12. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: ctaHeading, ctaLabel, freelancers, brand, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "loopsii",
+    "description": "Closing CTA with email capture, lime \"Shipped weekly\" strip, link columns and legal row.",
+    "font": "Saans / Geist Mono / Caveat",
+    "id": "loopsii-footer",
+    "name": "Loopsii Footer",
+    "palette": [
+      "#1C1C1A",
+      "#F6F6F4",
+      "#C4F041",
+      "#9E9E96",
+      "#0F6E57",
+      "#FFFFFF",
+      "#73736E",
+      "#E2F298"
+    ],
+    "path": "components/loopsii/loopsii-footer.tsx"
   }
 ]

@@ -349,3 +349,31 @@
   Canestro hoop minigame on the poster wall with score and streak.
 - Vibe2Vibe Footer (vibe2vibe) — components/vibe2vibe/vibe2vibe-footer.tsx
   Dark closing block with pixel wordmark, room list, credit and mini dock.
+- Loopsii Loader (loopsii) — components/loopsii/loopsii-loader.tsx
+  Dark intro loader with an animated 000–100% counter, lime progress bar and cycling workflow words.
+- Loopsii Navbar (loopsii) — components/loopsii/loopsii-navbar.tsx
+  Floating pill navbar with lime logo tile, Why/Features/Pricing links, lime sign-up pill and mobile menu.
+- Loopsii Hero (loopsii) — components/loopsii/loopsii-hero.tsx
+  Centred hero with rotating lime-highlighted word, CTA, tilted feature chips and a dashboard mockup.
+- Loopsii Intro (loopsii) — components/loopsii/loopsii-intro.tsx
+  "What is Loopsii" split section with clickable project-loop diagram of six pastel step nodes.
+- Loopsii Pain Points (loopsii) — components/loopsii/loopsii-pain.tsx
+  Scattered tilted sticky notes of freelancer pain points around an ink centre mark, tap to clear.
+- Loopsii Dashboard (loopsii) — components/loopsii/loopsii-dashboard.tsx
+  Dark section with a full app-window mockup: sidebar, scope, feedback, money and invoice panels.
+- Loopsii Cost Comparison (loopsii) — components/loopsii/loopsii-cost.tsx
+  "Your workflow shouldn't cost this much" — six-tool $948/yr stack versus one lime $120/yr card.
+- Loopsii Features Carousel (loopsii) — components/loopsii/loopsii-features.tsx
+  Interactive 1/6–6/6 feature carousel, each slide pairing copy and checklist with a mini UI mock.
+- Loopsii What's Included (loopsii) — components/loopsii/loopsii-included.tsx
+  Four project-stage cards (Negotiation, Working, Closure, Planning) with icon feature grids.
+- Loopsii Testimonials (loopsii) — components/loopsii/loopsii-testimonials.tsx
+  Dark testimonial carousel 1/5 with oversized quote card, star row and numbered selectors.
+- Loopsii Pricing (loopsii) — components/loopsii/loopsii-pricing.tsx
+  "One Plan. Everything included." with Monthly/Yearly toggle, $12/$10 pricing and included list.
+- Loopsii Roadmap (loopsii) — components/loopsii/loopsii-roadmap.tsx
+  "No fake launch dates" LOOP 01–04 roadmap cards, Live in ink, Up Next in paper, with progress track.
+- Loopsii FAQ (loopsii) — components/loopsii/loopsii-faq.tsx
+  "Good questions, straight answers." numbered accordion with sticky intro column.
+- Loopsii Footer (loopsii) — components/loopsii/loopsii-footer.tsx
+  Closing CTA with email capture, lime "Shipped weekly" strip, link columns and legal row.
