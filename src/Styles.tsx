@@ -32,13 +32,25 @@ const filters = ["Semua", ...new Set(collection.map(item => item.category))];
 
 function Specimen({ item }: { item: Style }) {
   const {ref, visible} = useNearViewport();
+  const printRef = useRef<HTMLDivElement>(null);
+  const [scale, setScale] = useState(0);
+  useEffect(() => {
+    const el = printRef.current;
+    if (!el) return;
+    const update = () => setScale(el.clientWidth / 1200);
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
   return (
     <div ref={ref} inert aria-hidden="true">
-      <div className="style-print" style={{ backgroundColor: item.colors[0] }}>
-        {visible && <iframe
+      <div ref={printRef} className="style-print" style={{ backgroundColor: item.colors[0] }}>
+        {visible && scale > 0 && <iframe
           src={"/styles?specimen=" + item.site}
           title={"Pratinjau web " + item.name}
           tabIndex={-1}
+          style={{ transform: `scale(${scale})` }}
         />}
       </div>
       <div className="flex h-8 border-t border-black/10">

@@ -14,7 +14,6 @@
 .style-card { transition:border-color .2s; }
 .style-card:hover { border-color:var(--color-ink); }
 .style-print {
-  container-type:inline-size;
   aspect-ratio: 16/10;
   overflow:hidden;
   pointer-events:none;
@@ -25,7 +24,9 @@
   max-width:none;
   border:0;
   transform-origin:top left;
-  transform:scale(calc(100cqw / 1200px));
+  /* Scale is set inline from the measured container width (Styles.tsx):
+     scale(calc(100cqw / 1200px)) is invalid where calc division is unsupported,
+     which left the iframe unscaled and cropped to its top-left corner. */
 }
 .style-detail { margin:auto; width:min(92vw,700px); max-height:90dvh; overflow:auto; overscroll-behavior:contain; }
 .style-detail::backdrop { background:#11111088; backdrop-filter:blur(4px); }

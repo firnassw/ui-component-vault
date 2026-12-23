@@ -62,13 +62,10 @@ export default function SitePreview() {
         .site-booleansequence section > div:last-child {min-height:530px}
         .site-portfolio h1 {font-size:175px !important}
         .site-koesia section > div {padding-top:18px; padding-bottom:18px}
-        .site-koesia section {margin-left:-285px; width:1200px}
         .site-koesia h2 {font-size:150px !important}
-        .site-baseline {transform:translate(-370px,-150px)}
-        .site-bushkoppies {transform:translate(-560px,-280px)}
-        .site-vibe2vibe {transform:translate(-300px,-185px) scale(0.62); transform-origin:top left; width:150%}
-        .site-norry {transform:translate(-40px,-95px) scale(0.82); transform-origin:top left; width:125%}
-        .site-loopsii {transform:translate(-365px,-60px) scale(0.55); transform-origin:top left; width:180%}
+        /* No per-site translate/scale offsets: they compensated for the broken
+           card scaling and pushed heroes into the top-left corner once the
+           iframe is scaled to fill the preview (Styles.tsx). */
       `}</style>
       {Object.hasOwn(examples, site) && <div className={"site-" + site}>{examples[site as keyof typeof examples]}</div>}
     </>
