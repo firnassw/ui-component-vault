@@ -3016,5 +3016,149 @@
       "#E2F298"
     ],
     "path": "components/loopsii/loopsii-footer.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (norry-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Overused Grotesk via inline fontFamily with Arial and Helvetica fallbacks and Instrument Serif italic accent words. Layout: Full-width header on #FFF1E9 cream, inner max-width 1440px, min-height 76px, padding 16px vertical and 20px horizontal rising to 48px on desktop. Left 34px bold #570000 wordmark with #D6022D dot and serif italic accent. Center pill links with 16px padding; open state fills #570000. Right location chip, #D6022D contact pill, mobile menu button and numbered 28px links below.. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, contactLabel, links, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "norry",
+    "description": "Cream agency header with dropdown expertise menu, red contact pill and mobile menu.",
+    "font": "Overused Grotesk / Instrument Serif",
+    "id": "norry-navbar",
+    "name": "Norry Navbar",
+    "palette": [
+      "#FFF1E9",
+      "#210000",
+      "#570000",
+      "#D6022D",
+      "#E9C9BC",
+      "#FFFFFF"
+    ],
+    "path": "components/norry/norry-navbar.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (norry-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Overused Grotesk via inline fontFamily with Arial and Helvetica fallbacks and Instrument Serif italic accent words. Layout: Cream #FFF1E9 section, max-width 1440px, padding 40px top and 56px bottom rising to 64px and 80px on desktop, horizontal padding 20px to 48px. Badge row gap 12px, then clamp 44px to 118px bold #570000 headline with #D6022D serif italic words. Below, five-column intro beside seven-column min-height 460px gradient panel from #570000 through #D6022D to #E9C9BC with showreel pill.. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: badge, ctaLabel, secondaryLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "norry",
+    "description": "Giant grotesk agency headline with serif italic accents, partner badges and gradient showreel panel.",
+    "font": "Overused Grotesk / Instrument Serif",
+    "id": "norry-hero",
+    "name": "Norry Hero",
+    "palette": [
+      "#FFF1E9",
+      "#210000",
+      "#570000",
+      "#E9C9BC",
+      "#D6022D",
+      "#FFFFFF"
+    ],
+    "path": "components/norry/norry-hero.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (norry-projects.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Overused Grotesk via inline fontFamily with Arial and Helvetica fallbacks and Instrument Serif italic accent words. Layout: Cream #FFF1E9 section, max-width 1440px, padding 64px vertical rising to 96px, horizontal padding 20px to 48px. Header row wraps heading clamp 36px to 68px in #570000 with #D6022D serif accent beside 48px round arrow buttons. Four white #FFFFFF cards, gap 20px, min-height 460px, 150px gradient headers, 24px body padding, quote text, author and red stat footer, progress dots below.. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "norry",
+    "description": "Client testimonial card grid with gradient headers, engagement stats and carousel controls.",
+    "font": "Overused Grotesk / Instrument Serif",
+    "id": "norry-projects",
+    "name": "Norry Projects",
+    "palette": [
+      "#D6022D",
+      "#570000",
+      "#210000",
+      "#E9C9BC",
+      "#FFF1E9",
+      "#FFFFFF"
+    ],
+    "path": "components/norry/norry-projects.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (norry-team.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Overused Grotesk via inline fontFamily with Arial and Helvetica fallbacks and Instrument Serif italic accent words. Layout: Cream #FFF1E9 outer padding 12px to 20px wrapping a max-width 1400px rounded 32px #570000 band, padding 64px vertical rising to 96px, horizontal 24px to 64px. Seven-column uppercase clamp 40px to 84px headline with #E9C9BC serif italic word, paragraph and #D6022D method pill. Five-column role chips gap 10px, min-height 190px #210000 detail card, three Think Build Run tiles below.. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "norry",
+    "description": "Oxblood rounded band with passionate-team headline, selectable role chips and Think Build Run steps.",
+    "font": "Overused Grotesk / Instrument Serif",
+    "id": "norry-team",
+    "name": "Norry Team",
+    "palette": [
+      "#FFF1E9",
+      "#210000",
+      "#570000",
+      "#D6022D",
+      "#E9C9BC",
+      "#FFFFFF"
+    ],
+    "path": "components/norry/norry-team.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (norry-services.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Overused Grotesk via inline fontFamily with Arial and Helvetica fallbacks and Instrument Serif italic accent words. Layout: Cream #FFF1E9 section, max-width 1440px, padding 64px vertical rising to 96px, horizontal padding 20px to 48px. Heading clamp 36px to 66px in #570000 with serif italic accents including #D6022D croissance. Twelve-column grid gap 40px: seven-column service rows, 28px vertical padding, 48px icon circles, clamp 24px to 40px titles; five-column sticky white #FFFFFF preview card with min-height 220px gradient header and checklist.. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "norry",
+    "description": "Interactive expertise rows paired with a sticky gradient preview card and checklist.",
+    "font": "Overused Grotesk / Instrument Serif",
+    "id": "norry-services",
+    "name": "Norry Services",
+    "palette": [
+      "#570000",
+      "#D6022D",
+      "#E9C9BC",
+      "#210000",
+      "#FFF1E9",
+      "#FFFFFF"
+    ],
+    "path": "components/norry/norry-services.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (norry-faq.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Overused Grotesk via inline fontFamily with Arial and Helvetica fallbacks and Instrument Serif italic accent words. Layout: Cream #FFF1E9 section, max-width 1440px, padding 64px vertical rising to 96px, horizontal padding 20px to 48px. Twelve-column grid gap 48px: four-column sticky intro with clamp 38px to 60px #570000 heading, #D6022D serif accent and #570000 booking card padded 24px. Eight-column accordion rows, 24px vertical padding, numbered clamp 20px to 30px questions, 44px toggle circles, open answers in white #FFFFFF rounded cards.. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, intro, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "norry",
+    "description": "Two-column FAQ accordion with sticky intro, booking card and six pre-project questions.",
+    "font": "Overused Grotesk / Instrument Serif",
+    "id": "norry-faq",
+    "name": "Norry FAQ",
+    "palette": [
+      "#FFF1E9",
+      "#210000",
+      "#D6022D",
+      "#570000",
+      "#E9C9BC",
+      "#FFFFFF"
+    ],
+    "path": "components/norry/norry-faq.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (norry-cta.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Overused Grotesk via inline fontFamily with Arial and Helvetica fallbacks and Instrument Serif italic accent words. Layout: Cream #FFF1E9 outer padding 12px to 20px wrapping a max-width 1400px rounded 32px gradient band from #D6022D to #570000, padding 64px vertical rising to 96px, horizontal 24px to 40px, centered text. Partner badge pill, clamp 40px to 88px bold headline with #E9C9BC serif italic marque, 19px note, cream appointment pill padded 18px by 36px, uppercase proof row gap 32px below.. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, ctaLabel, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "norry",
+    "description": "Red-to-oxblood closing band aligning brand with growth, with appointment button and proof row.",
+    "font": "Overused Grotesk / Instrument Serif",
+    "id": "norry-cta",
+    "name": "Norry CTA",
+    "palette": [
+      "#FFF1E9",
+      "#210000",
+      "#D6022D",
+      "#570000",
+      "#E9C9BC",
+      "#FFFFFF"
+    ],
+    "path": "components/norry/norry-cta.tsx"
+  },
+  {
+    "added": "2026-12-23",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (norry-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Overused Grotesk via inline fontFamily with Arial and Helvetica fallbacks and Instrument Serif italic accent words. Layout: Near-black #210000 footer, max-width 1440px, padding 64px top rising to 80px, horizontal padding 20px to 48px, bottom padding 40px. Top row pairs partner badge and clamp 24px to 36px tagline with cream showreel pill and #D6022D play circle. Twelve-column grid gap 48px holds three link columns and newsletter pill; centered clamp 96px to 290px #FFF1E9 wordmark, then #E9C9BC legal bar.. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, tagline, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "norry",
+    "description": "Near-black footer with giant wordmark, showreel button, link columns, newsletter and legal bar.",
+    "font": "Overused Grotesk / Instrument Serif",
+    "id": "norry-footer",
+    "name": "Norry Footer",
+    "palette": [
+      "#210000",
+      "#FFF1E9",
+      "#E9C9BC",
+      "#570000",
+      "#FFFFFF",
+      "#D6022D"
+    ],
+    "path": "components/norry/norry-footer.tsx"
   }
 ]

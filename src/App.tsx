@@ -226,6 +226,15 @@ import LoopsiiRoadmap from "../components/loopsii/loopsii-roadmap";
 import LoopsiiFaq from "../components/loopsii/loopsii-faq";
 import LoopsiiFooter from "../components/loopsii/loopsii-footer";
 
+import NorryNavbar from "../components/norry/norry-navbar";
+import NorryHero from "../components/norry/norry-hero";
+import NorryProjects from "../components/norry/norry-projects";
+import NorryTeam from "../components/norry/norry-team";
+import NorryServices from "../components/norry/norry-services";
+import NorryFaq from "../components/norry/norry-faq";
+import NorryCta from "../components/norry/norry-cta";
+import NorryFooter from "../components/norry/norry-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -428,6 +437,14 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "loopsii-roadmap": LoopsiiRoadmap,
   "loopsii-faq": LoopsiiFaq,
   "loopsii-footer": LoopsiiFooter,
+  "norry-navbar": NorryNavbar,
+  "norry-hero": NorryHero,
+  "norry-projects": NorryProjects,
+  "norry-team": NorryTeam,
+  "norry-services": NorryServices,
+  "norry-faq": NorryFaq,
+  "norry-cta": NorryCta,
+  "norry-footer": NorryFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {

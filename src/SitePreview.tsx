@@ -24,6 +24,8 @@ import AutopilotHero from "../components/autopilot/autopilot-hero";
 import VibeRoom from "../components/vibe2vibe/vibe2vibe-room";
 import LoopsiiNav from "../components/loopsii/loopsii-navbar";
 import LoopsiiHero from "../components/loopsii/loopsii-hero";
+import NorryNav from "../components/norry/norry-navbar";
+import NorryHero from "../components/norry/norry-hero";
 
 const examples = {
   agats: <AgatsHero/>,
@@ -43,6 +45,7 @@ const examples = {
   autopilot: <><AutopilotNav/><AutopilotHero/></>,
   vibe2vibe: <VibeRoom/>,
   loopsii: <><LoopsiiNav/><LoopsiiHero/></>,
+  norry: <><NorryNav/><NorryHero/></>,
 };
 
 export default function SitePreview() {
@@ -64,6 +67,7 @@ export default function SitePreview() {
         .site-baseline {transform:translate(-370px,-150px)}
         .site-bushkoppies {transform:translate(-560px,-280px)}
         .site-vibe2vibe {transform:translate(-300px,-185px) scale(0.62); transform-origin:top left; width:150%}
+        .site-norry {transform:translate(-40px,-95px) scale(0.82); transform-origin:top left; width:125%}
         .site-loopsii {transform:translate(-365px,-60px) scale(0.55); transform-origin:top left; width:180%}
       `}</style>
       {Object.hasOwn(examples, site) && <div className={"site-" + site}>{examples[site as keyof typeof examples]}</div>}

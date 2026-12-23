@@ -377,3 +377,19 @@
   "Good questions, straight answers." numbered accordion with sticky intro column.
 - Loopsii Footer (loopsii) — components/loopsii/loopsii-footer.tsx
   Closing CTA with email capture, lime "Shipped weekly" strip, link columns and legal row.
+- Norry Navbar (norry) — components/norry/norry-navbar.tsx
+  Cream agency header with dropdown expertise menu, red contact pill and mobile menu.
+- Norry Hero (norry) — components/norry/norry-hero.tsx
+  Giant grotesk agency headline with serif italic accents, partner badges and gradient showreel panel.
+- Norry Projects (norry) — components/norry/norry-projects.tsx
+  Client testimonial card grid with gradient headers, engagement stats and carousel controls.
+- Norry Team (norry) — components/norry/norry-team.tsx
+  Oxblood rounded band with passionate-team headline, selectable role chips and Think Build Run steps.
+- Norry Services (norry) — components/norry/norry-services.tsx
+  Interactive expertise rows paired with a sticky gradient preview card and checklist.
+- Norry FAQ (norry) — components/norry/norry-faq.tsx
+  Two-column FAQ accordion with sticky intro, booking card and six pre-project questions.
+- Norry CTA (norry) — components/norry/norry-cta.tsx
+  Red-to-oxblood closing band aligning brand with growth, with appointment button and proof row.
+- Norry Footer (norry) — components/norry/norry-footer.tsx
+  Near-black footer with giant wordmark, showreel button, link columns, newsletter and legal bar.

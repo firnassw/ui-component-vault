@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-175-111110)
+![Components](https://img.shields.io/badge/components-183-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (17 styles so far, latest: Loopsii)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (18 styles so far, latest: Agence Norry)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-175 components across 28 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+183 components across 29 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -253,6 +253,14 @@ Requires Node.js 20+ and npm.
 | Loopsii Roadmap | loopsii | "No fake launch dates" LOOP 01–04 roadmap cards, Live in ink, Up Next in paper, with progress track. | `components/loopsii/loopsii-roadmap.tsx` |
 | Loopsii FAQ | loopsii | "Good questions, straight answers." numbered accordion with sticky intro column. | `components/loopsii/loopsii-faq.tsx` |
 | Loopsii Footer | loopsii | Closing CTA with email capture, lime "Shipped weekly" strip, link columns and legal row. | `components/loopsii/loopsii-footer.tsx` |
+| Norry Navbar | norry | Cream agency header with dropdown expertise menu, red contact pill and mobile menu. | `components/norry/norry-navbar.tsx` |
+| Norry Hero | norry | Giant grotesk agency headline with serif italic accents, partner badges and gradient showreel panel. | `components/norry/norry-hero.tsx` |
+| Norry Projects | norry | Client testimonial card grid with gradient headers, engagement stats and carousel controls. | `components/norry/norry-projects.tsx` |
+| Norry Team | norry | Oxblood rounded band with passionate-team headline, selectable role chips and Think Build Run steps. | `components/norry/norry-team.tsx` |
+| Norry Services | norry | Interactive expertise rows paired with a sticky gradient preview card and checklist. | `components/norry/norry-services.tsx` |
+| Norry FAQ | norry | Two-column FAQ accordion with sticky intro, booking card and six pre-project questions. | `components/norry/norry-faq.tsx` |
+| Norry CTA | norry | Red-to-oxblood closing band aligning brand with growth, with appointment button and proof row. | `components/norry/norry-cta.tsx` |
+| Norry Footer | norry | Near-black footer with giant wordmark, showreel button, link columns, newsletter and legal bar. | `components/norry/norry-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
