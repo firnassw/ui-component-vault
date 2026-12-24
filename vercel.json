@@ -1,4 +1,5 @@
 {
+  "trailingSlash": false,
   "rewrites": [
     { "source": "/panduan-ai", "destination": "/index.html" },
     { "source": "/library", "destination": "/index.html" },

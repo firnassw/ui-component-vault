@@ -1,57 +1,28 @@
-import Store from "../components/catalog/ecommerce-catalog";
-import AgatsHero from "../components/agats/agats-hero";
-import MentalHero from "../components/mentaledge/mentaledge-hero";
-import BooleanHero from "../components/booleansequence/booleansequence-hero";
-import BooleanNav from "../components/booleansequence/booleansequence-navbar";
-import PortfolioHero from "../components/portfolio/portfolio-hero";
-import PortfolioNav from "../components/portfolio/portfolio-navbar";
-import FineHero from "../components/fineacts/fineacts-hero";
-import FineNav from "../components/fineacts/fineacts-navbar";
-import EthiackHero from "../components/ethiack/ethiack-hero";
-import OrangeHero from "../components/orangepanda/orangepanda-hero";
-import OrangeNav from "../components/orangepanda/orangepanda-navbar";
-import StudioHero from "../components/6g-studio/6g-studio-hero";
-import DwellNav from "../components/dwell/dwell-navbar";
-import DwellHero from "../components/dwell/dwell-hero";
-import KoesiaNav from "../components/koesia/koesia-navbar";
-import KoesiaCollections from "../components/koesia/koesia-collections";
-import SlateNav from "../components/slate/slate-navbar";
-import SlateHero from "../components/slate/slate-hero";
-import BaselineHero from "../components/baseline/baseline-hero";
-import BushHero from "../components/bushkoppies/bushkoppies-hero";
-import AutopilotNav from "../components/autopilot/autopilot-navbar";
-import AutopilotHero from "../components/autopilot/autopilot-hero";
-import VibeRoom from "../components/vibe2vibe/vibe2vibe-room";
-import LoopsiiNav from "../components/loopsii/loopsii-navbar";
-import LoopsiiHero from "../components/loopsii/loopsii-hero";
-import NorryNav from "../components/norry/norry-navbar";
-import NorryHero from "../components/norry/norry-hero";
-import AvelionNav from "../components/avelion/avelion-navbar";
-import AvelionHero from "../components/avelion/avelion-hero";
-import RoveNav from "../components/rove/rove-navbar";
-import RoveHero from "../components/rove/rove-hero";
+import "./previewFonts";
+import PreviewBoundary from "./PreviewBoundary";
+import { previews } from "./previews";
 
-const examples = {
-  agats: <AgatsHero/>,
-  mentaledge: <MentalHero/>,
-  booleansequence: <><BooleanNav/><BooleanHero/></>,
-  portfolio: <><PortfolioNav/><PortfolioHero/></>,
-  fineacts: <><FineNav/><FineHero/></>,
-  ethiack: <EthiackHero/>,
-  orangepanda: <><OrangeNav/><OrangeHero/></>,
-  "6g-studio": <StudioHero/>,
-  ecommerce: <Store/>,
-  dwell: <><DwellNav/><DwellHero/></>,
-  koesia: <><KoesiaNav/><KoesiaCollections/></>,
-  slate: <><SlateNav/><SlateHero/></>,
-  baseline: <BaselineHero/>,
-  bushkoppies: <BushHero/>,
-  autopilot: <><AutopilotNav/><AutopilotHero/></>,
-  vibe2vibe: <VibeRoom/>,
-  loopsii: <><LoopsiiNav/><LoopsiiHero/></>,
-  norry: <><NorryNav/><NorryHero/></>,
-  avelion: <><AvelionNav/><AvelionHero/></>,
-  rove: <><RoveNav/><RoveHero/></>,
+const examples: Record<string, string[]> = {
+  agats: ["components/agats/agats-hero.tsx"],
+  mentaledge: ["components/mentaledge/mentaledge-hero.tsx"],
+  booleansequence: ["components/booleansequence/booleansequence-navbar.tsx", "components/booleansequence/booleansequence-hero.tsx"],
+  portfolio: ["components/portfolio/portfolio-navbar.tsx", "components/portfolio/portfolio-hero.tsx"],
+  fineacts: ["components/fineacts/fineacts-navbar.tsx", "components/fineacts/fineacts-hero.tsx"],
+  ethiack: ["components/ethiack/ethiack-hero.tsx"],
+  orangepanda: ["components/orangepanda/orangepanda-navbar.tsx", "components/orangepanda/orangepanda-hero.tsx"],
+  "6g-studio": ["components/6g-studio/6g-studio-hero.tsx"],
+  ecommerce: ["components/catalog/ecommerce-catalog.tsx"],
+  dwell: ["components/dwell/dwell-navbar.tsx", "components/dwell/dwell-hero.tsx"],
+  koesia: ["components/koesia/koesia-navbar.tsx", "components/koesia/koesia-collections.tsx"],
+  slate: ["components/slate/slate-navbar.tsx", "components/slate/slate-hero.tsx"],
+  baseline: ["components/baseline/baseline-hero.tsx"],
+  bushkoppies: ["components/bushkoppies/bushkoppies-hero.tsx"],
+  autopilot: ["components/autopilot/autopilot-navbar.tsx", "components/autopilot/autopilot-hero.tsx"],
+  vibe2vibe: ["components/vibe2vibe/vibe2vibe-room.tsx"],
+  loopsii: ["components/loopsii/loopsii-navbar.tsx", "components/loopsii/loopsii-hero.tsx"],
+  norry: ["components/norry/norry-navbar.tsx", "components/norry/norry-hero.tsx"],
+  avelion: ["components/avelion/avelion-navbar.tsx", "components/avelion/avelion-hero.tsx"],
+  rove: ["components/rove/rove-navbar.tsx", "components/rove/rove-hero.tsx"],
 };
 
 export default function SitePreview() {
@@ -73,7 +44,16 @@ export default function SitePreview() {
            card scaling and pushed heroes into the top-left corner once the
            iframe is scaled to fill the preview (Styles.tsx). */
       `}</style>
-      {Object.hasOwn(examples, site) && <div className={"site-" + site}>{examples[site as keyof typeof examples]}</div>}
+      {Object.hasOwn(examples, site) && (
+        <PreviewBoundary>
+          <div className={"site-" + site}>
+            {examples[site].map(path => {
+              const Preview = previews[path];
+              return <Preview key={path}/>;
+            })}
+          </div>
+        </PreviewBoundary>
+      )}
     </>
   );
 }

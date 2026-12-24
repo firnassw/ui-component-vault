@@ -4,8 +4,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (hero-simple.tsx, default export). No other files, no navbar, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white section, px-6 py-16 (sm:py-20), one centered container (mx-auto, max-w-3xl, text-center). Top: a small eyebrow (text-xs, font-semibold, tracking-[0.18em], uppercase, blue-700). Below it (mt-4), a headline (text-3xl on mobile, sm:text-5xl, leading-tight, font-semibold, tracking-tight, gray-900). Then a subtitle (mx-auto, mt-5, max-w-xl, text-base, sm:text-lg, leading-relaxed, gray-600). Below that (mt-8), two CTAs stacked on mobile, in a centered row from sm up (flex-col sm:flex-row, gap-3): a solid primary button (rounded-md, bg-gray-900, px-5 py-2.5, text-sm, font-medium, white text, hover bg-gray-800) with an ArrowRight icon (h-4 w-4, gap-2), and an outline secondary button (rounded-md, border gray-300, px-5 py-2.5, hover border-gray-400). At the bottom (mt-8), a proof row (flex-wrap, gap-x-6, gap-y-2, text-sm, gray-600) of three items, each with a blue Check icon (h-4 w-4, gap-1.5). System-ui, weights 400/500/600/700. Props: eyebrow, title, subtitle, primaryLabel, secondaryLabel — all optional with placeholder defaults.",
     "category": "Hero",
     "description": "Hero satu kolom dengan headline, sub-headline, dua CTA, dan baris bukti singkat. Contoh komponen — ganti teks dan tautan dengan konten asli.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Inter / system-ui",
     "id": "hero-simple",
+    "layout": "Satu kolom terpusat · max-w-3xl · headline → sub-headline → 2 CTA → baris bukti singkat",
     "name": "Hero Simple",
     "palette": [
       "#111827",
@@ -20,8 +23,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (navbar-simple.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a white header with a bottom border (gray-200); inner bar (mx-auto, flex, h-16, max-w-7xl, items-center, justify-between, px-4, sm:px-6). Left: a wordmark (text-base, font-semibold, tracking-tight, gray-900). Center: four links (Beranda, Fitur, Harga, Tentang; hidden md:flex, gap-8; text-sm; gray-600, hover gray-900). Right (hidden md:flex, gap-3): a 'Masuk' text link (text-sm, font-medium) and a solid CTA (rounded-md, bg-gray-900, px-4 py-2, text-sm, font-medium, white text, hover bg-gray-800). Below md, hide center nav and right group; show a square hamburger button (inline-flex, rounded-md, border gray-200, p-2, md:hidden; Menu/X h-5 w-5) toggling a dropdown (border-t gray-200, px-4 py-3, md:hidden) with stacked links (space-y-1; block, rounded-md, px-2 py-2, text-sm, gray-700, hover bg-gray-50) plus a full-width dark CTA (mt-2, px-3 py-2, text-center). System-ui, 400/500/600. No props; links are an in-file constant; mobile menu via useState (aria-expanded, aria-label).",
     "category": "Navbar",
     "description": "Navbar responsif dengan logo, tautan navigasi, CTA, dan menu mobile. Contoh komponen — ganti tautan dan label dengan navigasi asli.",
+    "designWidth": 768,
+    "detailWidth": 1024,
     "font": "Inter / system-ui",
     "id": "navbar-simple",
+    "layout": "Bar horizontal h-16 · logo kiri · tautan tengah · CTA kanan · menu mobile di bawah 768px",
     "name": "Navbar Simple",
     "palette": [
       "#111827",
@@ -38,6 +44,7 @@
     "description": "Katalog body care dengan filter format, scent, harga dan stok, sorting, dan kartu produk dengan tombol tambah ke tas. Data placeholder 24 produk.",
     "font": "Inter / system-ui",
     "id": "ecommerce-catalog",
+    "layout": "Header + hero → sidebar filter kiri · grid produk 2/3/4 kolom · toolbar sort di atas grid · filter mobile di balik tombol",
     "name": "Ecommerce Catalog",
     "palette": [
       "#E6E5E1",
@@ -52,8 +59,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ecommerce-navbar.tsx, default export). No other files, no hero, no search bar. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Header, bg #E6E5E1, text #090809, px-4 py-5 (sm:px-6, lg:px-10), one flex row (items-center, justify-between, gap-4). Left: bold 'Velora' wordmark with orange-red dot (#C84A30), text-2xl. Center: pill nav (rounded-full, bg-white, p-1, gap-1, shadow-sm, hidden below md) with four links — Shop, Body Care, Daily Essentials, Accessories — each shrink-0, whitespace-nowrap, rounded-full, px-4 py-2, text-sm, font-medium; active link: black pill (bg #090809, white text), others #46383D, hover #090809. Right: Bag pill (rounded-full, bg-white, py-2, pl-4, pr-2, gap-2, text-sm, shadow-sm) with ShoppingBag icon (h-4 w-4), 'Bag', and a black count badge (h-6 w-6, rounded-full, bg #090809, white text-xs, tabular-nums). Below md, replace the center nav with a round white hamburger button (h-10 w-10, md:hidden) toggling a white dropdown (mt-3, rounded-[24px], p-2, shadow-sm) with the same links (block, px-4 py-2.5, active as black pill). System-ui, weights 400/500/700. Props: bagCount (default 0), activeItem (default 'Body Care'); mobile menu via useState (Menu/X swap).",
     "category": "Catalog",
     "description": "Navbar toko Velora: logo, nav pill tengah dengan item aktif hitam, tombol Bag dengan jumlah item. Responsif dengan menu mobile.",
+    "designWidth": 768,
+    "detailWidth": 1024,
     "font": "Inter / system-ui",
     "id": "ecommerce-navbar",
+    "layout": "Bar horizontal · logo kiri · nav pill tengah · tombol Bag kanan · menu mobile di bawah 768px",
     "name": "Ecommerce Navbar",
     "palette": [
       "#E6E5E1",
@@ -68,8 +78,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ecommerce-hero.tsx, default export). No other files, no navbar, no product grid, no filters. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a section (bg #E6E5E1, px-4 py-8, sm:px-6, lg:px-10, text #090809) with one flex row (flex-col, gap-6; lg:flex-row, lg:items-end, lg:justify-between). Left: a breadcrumb (text-sm, #8A8780; slash mx-1 #C5C1B7; current font-medium #46383D), a giant title below it (mt-3, text-5xl sm:text-6xl lg:text-7xl, leading-none, font-bold, tracking-tight), and a subtitle (mt-4, max-w-md, text-base, leading-relaxed, #656363). Right: a floating featured-product card (flex, w-full, max-w-sm, items-center, gap-4, rounded-[24px], bg-white, p-3, shadow-sm) with a 64px tile (rounded-[18px], bg #C5C1B7, Droplets h-7 w-7 #46383D), a name (truncate, text-sm, font-semibold), a detail line (mt-0.5, text-xs, #8A8780), a price (mt-1, text-sm, font-bold, tabular-nums), and a round orange arrow button (h-11 w-11, rounded-full, bg #C84A30, hover #a93e28, ArrowUpRight h-5 w-5). System-ui, 400/500/600/700. Props: title ('Body Care'), subtitle, breadcrumbParent ('Shop'), breadcrumbCurrent ('Body Care'), featured {name, detail, price} (Daily Body Cream, Cream 200 ml, $28), onFeaturedClick.",
     "category": "Catalog",
     "description": "Hero katalog Body Care: breadcrumb, judul raksasa, subjudul, dan kartu produk unggulan mengambang dengan tombol panah oranye.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Inter / system-ui",
     "id": "ecommerce-hero",
+    "layout": "Breadcrumb → judul raksasa · subjudul · kartu produk unggulan mengambang di kanan",
     "name": "Ecommerce Hero",
     "palette": [
       "#E6E5E1",
@@ -84,8 +97,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ecommerce-filter-sidebar.tsx, default export). No other files, no product grid, no navbar, no sorting. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. White card (w-full, rounded-[24px], bg-white, p-5, shadow-sm, text #090809) titled 'Filters' with a match line (mt-1, text-xs, tabular-nums, #8A8780). Active filters: dark removable chips (mt-3, flex-wrap, gap-2; py-1.5, pl-3, pr-2, text-xs) plus 'Clear all' (text-xs, #656363). Groups (mt-5, space-y-7; headings text-xs, font-semibold, tracking-[0.14em], uppercase, #656363): Format/Scent chips (flex-wrap, gap-2; rounded-full, border, px-3 py-1.5, text-sm; active black pill) with computed counts; Price rows with a label, a tabular count, and a meter (h-1.5, bg #E6E5E1; fill #46383D, active #C84A30); Availability row (border-t, pt-5) with an 'In stock {count}' label and a switch (h-6 w-11; knob h-5 w-5; on #090809, off #C5C1B7). Logic: 24 placeholder products (format, scent, price, inStock), four price buckets (Under $20, $20–$30, $30–$40, Over $40); counts via useMemo, never hardcoded; OR within a group, AND across groups. State: format/scent/price Sets, inStockOnly; onChange reports {formats, scents, prices, inStockOnly, matchCount, totalCount}. System-ui, 400/500/600/700. Only prop: onChange.",
     "category": "Catalog",
     "description": "Sidebar filter katalog: chips Format dan Scent dengan jumlah, bar harga dengan meter bar, toggle In stock, dan chip filter aktif.",
+    "designWidth": 480,
+    "detailWidth": 448,
     "font": "Inter / system-ui",
     "id": "ecommerce-filter-sidebar",
+    "layout": "Kartu putih sudut membulat · chips Format/Scent · bar harga bermeter · toggle In stock",
     "name": "Ecommerce Filter Sidebar",
     "palette": [
       "#E6E5E1",
@@ -100,8 +116,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ecommerce-product-card.tsx, default export). No other files, no grid, no filters. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a white card (rounded-[24px], bg-white, p-3, shadow-sm, hover:shadow-md, text #090809). Top: a 4/3 image tile (rounded-[18px], bg #C5C1B7) with an icon circle (h-14 w-14, sm:h-16 sm:w-16, bg-white/70; icon h-7 w-7, #46383D) — droplet, shield, citrus, or cloud via the icon prop. Below it (mt-3): a name (text-[15px], font-semibold, leading-snug) and a meta line (mt-1, text-xs, #8A8780) reading '{format}, {scent}, {size}'. Bottom row (mt-3, flex, items-end, justify-between, gap-2): a price (text-[15px], font-bold, tabular-nums, '$n') above a stock line (mt-0.5, text-xs; in stock #656363, out of stock font-medium #C84A30), and a round add button (h-9 w-9; black, hover #2a2a2a; orange with Check for 1200ms after adding; disabled, #C5C1B7 border, when out of stock). System-ui, 400/500/600/700. Props: name, format, scent, size, price, inStock (required); icon (default 'droplet'), onAdd (only when in stock). Internal justAdded state, 1200ms timeout.",
     "category": "Catalog",
     "description": "Satu kartu produk katalog: area gambar beige dengan ikon, nama, atribut, harga, status stok, dan tombol tambah ke tas.",
+    "designWidth": 480,
+    "detailWidth": 448,
     "font": "Inter / system-ui",
     "id": "ecommerce-product-card",
+    "layout": "Area gambar 4:3 · nama → atribut → harga + status stok · tombol + bundar",
     "name": "Ecommerce Product Card",
     "palette": [
       "#E6E5E1",
@@ -109,15 +128,26 @@
       "#C84A30",
       "#8A8780"
     ],
-    "path": "components/catalog/ecommerce-product-card.tsx"
+    "path": "components/catalog/ecommerce-product-card.tsx",
+    "previewProps": {
+      "name": "Daily Body Cream",
+      "format": "Cream",
+      "scent": "Fragrance-free",
+      "size": "200 ml",
+      "price": 28,
+      "inStock": true
+    }
   },
   {
     "added": "2026-12-01",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ecommerce-sort-toolbar.tsx, default export). No other files, no product grid, no filters. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: one row (flex, flex-wrap, items-center, justify-between, gap-3, text #090809). Left: a product count (text-sm, font-medium, tabular-nums, aria-live polite) reading '{total} products'. Right: a Sort by pill (relative, inline-flex, items-center, gap-2, rounded-full, bg-white, py-2, pl-4, pr-3, text-sm, shadow-sm) with a gray 'Sort by' label (#8A8780), a native select (appearance-none, bg-transparent, pr-5, text-sm, font-medium, outline-none, cursor-pointer) and a ChevronDown icon (h-4 w-4, absolute right-3, pointer-events-none, #8A8780). Sort options: Featured, Price: Low to High, Price: High to Low, Name A–Z. System-ui, weights 400/500. Props: total (default 24), defaultSort (default 'featured'), onSortChange callback fired on every change; the selected sort is kept in useState.",
     "category": "Catalog",
     "description": "Toolbar sorting katalog: jumlah produk di kiri dan dropdown Sort by (Featured, harga, nama) di kanan.",
+    "designWidth": 480,
+    "detailWidth": 1024,
     "font": "Inter / system-ui",
     "id": "ecommerce-sort-toolbar",
+    "layout": "Bar horizontal · jumlah produk kiri · dropdown Sort by kanan",
     "name": "Ecommerce Sort Toolbar",
     "palette": [
       "#E6E5E1",
@@ -132,8 +162,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-navbar.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: sticky header (top-0, z-50, border-b rgba(18,18,18,0.14), bg rgba(243,240,231,0.84), backdrop-blur-md); inner bar (flex, h-16, items-center, justify-between, px clamp(16px,3vw,40px)). Left: lowercase wordmark (text-lg, font-bold, tracking-tight, #121212), Bricolage Grotesque. Center: four links (Home, Work, About, Contact; hidden md:flex, gap-8; text-sm; active font-bold #121212, others font-medium #55524B, hover #121212). Right (flex, gap-2): a theme pill (rounded-full, border, px-3 py-1.5, hover bg #E8E3D6) with Sun/Moon (h-4 w-4) and a mono Light/Dark label (text-[11px], tracking-[0.14em], uppercase, hidden sm:inline), plus a round hamburger (p-2, md:hidden; Menu/X h-5 w-5) opening a mobile menu (border-t, bg #F3F0E7, px clamp, py-3, md:hidden) with stacked links (space-y-1; block, rounded-lg, px-3 py-2.5, text-sm; active bg #E8E3D6, font-bold). The theme button only swaps its own icon and label (useState); it does not recolor the page. Fonts: Bricolage Grotesque, JetBrains Mono. Props: activeItem ('Home'), items {label, href}, wordmark ('wahid firnas').",
     "category": "Portfolio",
     "description": "Navbar sticky portfolio Wahid Firnas: wordmark lowercase, tautan navigasi dengan item aktif, toggle tema visual, dan menu mobile.",
+    "designWidth": 768,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-navbar",
+    "layout": "Bar sticky h-16 · wordmark kiri · nav tengah · toggle tema kanan · menu mobile di bawah 768px",
     "name": "Portfolio Navbar",
     "palette": [
       "#F3F0E7",
@@ -148,8 +181,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-hero.tsx, default export). No other files, no navbar, no buttons. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a full-height section (flex, min-h-[600px], sm:min-h-[100svh], flex-col, justify-between, bg #F3F0E7, px clamp(16px,3vw,40px), py-6). Top row (flex, items-start, justify-between, gap-4): two mono kickers (text-[11px], font-medium, uppercase, leading-relaxed, tracking-[0.14em], #55524B) — left always visible, right hidden on mobile (sm:block) and replaced by a short 'Yogyakarta, ID' on small screens. Middle: a centered two-line name (font-extrabold, blue #3A1FFF, font-size clamp(110px,29.5vw,226px), line-height 0.86, letter-spacing -0.065em), each name on its own block line, with an aria-label holding the full portfolio title. Bottom row (flex, items-end, justify-between, gap-6): a claim (max-w-[22ch], font-bold, leading-[1.05], tracking-tight, #121212, font-size clamp(26px,4vw,52px)) and a scroll cue (inline-flex, gap-1.5, mono text-[11px], uppercase, tracking-[0.14em], orange-red #C2390F) with a bouncing ArrowDown icon (h-3.5 w-3.5, animate-bounce). Fonts: Bricolage Grotesque for display, JetBrains Mono for kickers. Props: firstName (default 'wahid'), lastName (default 'firnas'), claim, kickerLeft, kickerRight, scrollLabel (default 'Scroll').",
     "category": "Portfolio",
     "description": "Hero full-viewport dengan nama raksasa dua baris berwarna biru, kicker mono di atas, dan klaim plus petunjuk scroll di bawah.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-hero",
+    "layout": "Hero full-viewport · kicker mono atas · nama raksasa dua baris biru · klaim + Scroll di bawah",
     "name": "Portfolio Hero",
     "palette": [
       "#F3F0E7",
@@ -164,8 +200,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-intro.tsx, default export). No other files, no cards, no images. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a section (bg #F3F0E7, px clamp(16px,3vw,40px), py-24, sm:py-32, lg:py-40). Top: a mono eyebrow (text-[11px], font-medium, uppercase, tracking-[0.14em], #55524B). Below it (mt-8): one large statement paragraph (max-w-5xl, font-size clamp(28px,4vw,56px), leading-[1.35], tracking-[-0.02em]) with a bold dark lead span (#121212) and a lighter gray body span (#55524B). Below that (mt-10): a text link (inline-flex, gap-2, text-base, font-bold, #121212, underline with a faint decoration rgba(18,18,18,0.14), underline-offset-8, hover text blue #3A1FFF and matching decoration) with an ArrowRight icon (h-4 w-4) that slides right on hover (group-hover:translate-x-1). Fonts: Bricolage Grotesque for the statement and link, JetBrains Mono for the eyebrow. Props: eyebrow (default 'About Me · 00 / 05'), lead, body, linkLabel (default 'About Me'), linkHref (default '#').",
     "category": "Portfolio",
     "description": "Pernyataan intro About Me dengan eyebrow bernomor, paragraf display dua warna, dan tautan About Me.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-intro",
+    "layout": "Eyebrow About Me · paragraf display dua warna · tautan About Me",
     "name": "Portfolio Intro",
     "palette": [
       "#F3F0E7",
@@ -182,6 +221,7 @@
     "description": "Bagian proyek unggulan portofolio: judul besar 'Featured projects.' dengan tiga kartu proyek besar berisi mockup placeholder, deskripsi, chip teknologi, dan tautan lihat proyek.",
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-featured",
+    "layout": "Judul Featured projects. · 3 kartu proyek besar, kartu pertama lebar ganda di desktop",
     "name": "Portfolio Featured",
     "palette": [
       "#F3F0E7",
@@ -196,8 +236,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-work-grid.tsx, default export). No other files, no images, no cards. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Section (bg #F3F0E7, text #121212, Bricolage Grotesque), container (mx-auto, max-w-[1024px], px clamp(16px,3vw,40px), py clamp(48px,8vw,96px)). Header: blue mono label (text-[11px], tracking-[0.18em], uppercase, #3A1FFF), heading (mt-4, clamp(40px,7vw,72px), font-bold, leading-[0.95]). Rows (mt-12, border-t rgba(18,18,18,0.14)): each row a full-width link (group, flex-col, sm:flex-row, sm:items-center, gap-3 sm:gap-6, border-b, py-6, sm:px-4, hover bg #E8E3D6) with a name (text-[24px] sm:text-[28px], font-bold, sm:w-[220px] shrink-0), mono tag pills in the middle (flex-1, flex-wrap, gap-2; rounded-full, border, px-2.5 py-1, text-[11px], #55524B), and a right group (flex, gap-3, shrink-0) with a mono year (text-[13px], #8D897E) and an ArrowUpRight (h-5 w-5) turning blue (#3A1FFF) and nudging up-right on hover. Below the list (mt-10, flex justify-end): blue 'View all projects' link (inline-flex, gap-2, text-[15px], font-semibold, #3A1FFF, hover:underline) with an ArrowRight (h-4 w-4) sliding right on hover. Default data: five projects with tag lists and year 2026. Props: label ('Recently built'), heading ('Latest projects.'), viewAllLabel, viewAllHref, projects {id, name, tags, year, href}.",
     "category": "Portfolio",
     "description": "Daftar proyek terbaru bergaya editorial: baris-baris proyek dipisah garis halus, nama proyek tebal di kiri, chip teknologi di tengah, dan tahun plus panah di kanan.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-work-grid",
+    "layout": "Judul Latest projects. · daftar baris proyek: nama · chip stack · tahun + panah",
     "name": "Portfolio Work Grid",
     "palette": [
       "#F3F0E7",
@@ -212,8 +255,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-project-detail.tsx, default export). No other files, no navbar, no form. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images; gallery visuals are beige tiles with icons. Article (bg #F3F0E7, text #121212, Bricolage Grotesque), container (mx-auto, max-w-[1024px], px clamp(16px,3vw,40px), py clamp(48px,8vw,96px)). Top: a back link with an ArrowLeft. Title (mt-8, clamp(40px,8vw,88px), font-bold, leading-[0.95]). Meta row with '·' separators (#8D897E) and dark values (#121212) for Year, Role, and Stack (comma-joined). Description (max-w-[640px], leading-relaxed, #55524B). Gallery (mt-12, space-y-8): two figures — a 16/10 tile captioned 'Dashboard overview' and a 4/3 tile captioned 'Schedule view' — each a beige tile (rounded-[4px], bg #E8E3D6, ring-1) with a white icon circle and a mono caption below. Bottom: a 'Next project' block (mt-16, border-t, pt-8) with a mono label (text-[11px], uppercase, tracking-[0.18em], #8D897E), a large next name (mt-2, clamp(28px,5vw,48px), font-bold, leading-none, hover #3A1FFF), and a round arrow button with an ArrowRight (h-5 w-5). Props: title ('Student Command Center'), year ('2026'), role ('UI/UX & Frontend'), stack array, description, nextName ('Stayo'), nextHref, backLabel ('All projects'), backHref.",
     "category": "Portfolio",
     "description": "Halaman studi kasus proyek tunggal: tautan kembali, judul besar, baris meta tahun/peran/stack, paragraf deskripsi, dua galeri placeholder, dan navigasi proyek berikutnya.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-project-detail",
+    "layout": "Tautan kembali · judul besar · baris meta · deskripsi · 2 galeri · proyek berikutnya",
     "name": "Portfolio Project Detail",
     "palette": [
       "#F3F0E7",
@@ -228,8 +274,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-process.tsx, default export). No other files, no images, no cards. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a section (bg #F3F0E7, text #121212, Bricolage Grotesque, padding clamp(16px,3vw,40px)). Header (mb-10, sm:mb-14): a mono label (text-[11px] sm:text-xs, font-medium, tracking-[0.18em], uppercase, #55524B) and a heading below it (mt-4, font-size clamp(2.25rem,6vw,4.5rem), leading-[0.95], font-bold, tracking-tight). Steps: an ordered list where each row (flex, items-start, gap-5 sm:gap-10, border-t, last:border-b, py-6 sm:py-8) has a blue mono number (shrink-0, text-sm sm:text-base, font-medium, #3A1FFF, tabular-nums), a title (text-xl sm:text-3xl, font-bold, leading-tight) followed by an orange period (#FF5B2E), a one-sentence description below it (mt-2, max-w-xl, text-sm sm:text-base, leading-relaxed, #55524B), and a right-aligned counter (ml-auto, hidden sm:block, mono text-xs, #8D897E, tabular-nums) reading '01 / 05'. Default data: five steps — Understand, Define, Design, Build, Improve — each with a number ('01'–'05') and a one-sentence description. Fonts: Bricolage Grotesque for display, JetBrains Mono for labels and numbers. Props: label (default 'From idea to launch'), heading (default 'The process.'), steps array {number, title, description}.",
     "category": "Portfolio",
     "description": "Section 'The process' dengan 5 langkah bernomor (Understand, Define, Design, Build, Improve), nomor mono biru di kiri dan judul + deskripsi di kanan, dipisah garis hairline di atas latar kertas.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-process",
+    "layout": "Judul The process. · 5 langkah bernomor dipisah garis hairline",
     "name": "Portfolio Process",
     "palette": [
       "#F3F0E7",
@@ -244,8 +293,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-outro.tsx, default export). No other files, no form, no footer links. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a section (overflow-hidden, bg #F3F0E7, text #121212, Bricolage Grotesque). Top: a single static marquee row (flex, w-max, items-center, gap-6 sm:gap-10, py-8 sm:py-12, whitespace-nowrap) repeating the same text five times, each item a flex row (gap-6 sm:gap-10) with the text (font-size clamp(2.5rem,7vw,5.5rem), leading-none, font-bold, tracking-tight) followed by an orange Asterisk icon (h/w clamp(2rem,5vw,4rem), shrink-0, #FF5B2E, strokeWidth 2.5). The marquee does not animate — it is one fixed row. Below it: a centered circular CTA (flex justify-center, pb-16 sm:pb-24) — a black circle link (h-[160px] w-[160px], sm:h-[194px] sm:w-[194px], rounded-full, bg #121212, text #F3F0E7, flex-col, gap-1, hover scale-[1.04]) with an ArrowUpRight icon (h-6 w-6, sm:h-7 sm:w-7) that nudges up-right on hover and a label (max-w-[120px] sm:max-w-[140px], text-base sm:text-lg, font-semibold, leading-tight, text-center). Props: marqueeText (default \"Let's talk\"), repeats (default 5), ctaLabel (default 'Start a project'), href (default '/contact').",
     "category": "Portfolio",
     "description": "Penutup 'Let's talk' dengan baris marquee berulang dan tombol CTA lingkaran besar 194px berisi 'Start a project' dengan ikon panah.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-outro",
+    "layout": "Marquee Let's talk · tombol CTA lingkaran 194px Start a project",
     "name": "Portfolio Outro",
     "palette": [
       "#F3F0E7",
@@ -260,8 +312,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-footer.tsx, default export). No other files, no form, no hero. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Dark footer (bg #121212, text #F3F0E7, Bricolage Grotesque, padding clamp(16px,3vw,40px)). Top block (flex, flex-wrap, items-start, justify-between, gap-6, border-b rgba(243,240,231,0.16), pb-10 sm:pb-14): a mono label above a giant email link (mt-4, block, clamp(1.5rem,5.5vw,3.75rem), leading-[1.05], font-bold, tracking-tight, break-all, hover #FF5B2E, mailto:), plus a 'Back to top' link with a round outline button (h-9 w-9, border rgba(243,240,231,0.3); ArrowUp h-4 w-4). Link columns (grid-cols-2, sm:grid-cols-3, gap-10, py-10 sm:py-14): Pages, Social, Legal — each with a mono heading (text-[11px], tracking-[0.18em], uppercase, #8D897E) and a list (mt-4, space-y-3) of text-base font-medium links (hover #FF5B2E); social links open in a new tab with an ArrowUpRight (h-4 w-4). Bottom bar (flex, flex-wrap, items-end, justify-between, gap-4, border-t rgba(243,240,231,0.16), pt-6): a copyright line (text-sm, #8D897E) and a lowercase bold wordmark (text-xl sm:text-2xl, leading-none, tracking-tight). Default data: pages Home/Work/About/Contact, social LinkedIn/GitHub/Instagram, legal Imprint/Privacy Policy/Terms. Fonts: Bricolage Grotesque, JetBrains Mono. Props: email, label, pages, social, legal {label, href}, copyright, wordmark.",
     "category": "Portfolio",
     "description": "Footer gelap dengan email besar 'firnaswahid@gmail.com', tautan Back to top, tiga kolom Pages, Social, dan Legal, serta copyright dan wordmark di baris bawah.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-footer",
+    "layout": "Footer gelap · email besar · Back to top · kolom Pages / Social / Legal",
     "name": "Portfolio Footer",
     "palette": [
       "#121212",
@@ -276,8 +331,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-contact-form.tsx, default export). No other files, no server submit, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Section (bg #F3F0E7, text #121212, Bricolage Grotesque), two-column grid (max-w-6xl, lg:grid-cols-2). Left: label, heading (text-5xl sm:text-6xl lg:text-7xl, font-bold) reading 'Say hello.', intro, info list: email (mailto link), location, social links. Right: form card (rounded-2xl, border, bg #E8E3D6, p-6 sm:p-8) with one sentence and underlined inline inputs (border-b-2, focus:border #3A1FFF): name and company text inputs, project-type select (four options; default Website), budget select (five options; default Not sure yet), date input, email input. Below: 'Anything else?' textarea (rows 3) and a pill 'Send inquiry →' button (bg #121212). Behavior: the form never submits to a server; typing builds a sentence with bracket placeholders for empty fields ('[your name]', '[your company]', '[your target date]', '[your email]'), and the button is a mailto: link with subject 'Project inquiry — {name}' and a URL-encoded body. State: name, company, projectType, budget, deadline, replyEmail, extra; sentence/mailto via useMemo. Props: email, linkedinUrl, githubUrl, instagramUrl, location.",
     "category": "Portfolio",
     "description": "Bagian kontak dengan form pembangun kalimat: pengunjung mengisi nama, perusahaan, jenis proyek, budget, dan tanggal target dalam satu kalimat mengalir, lalu tombolnya membuka draft email yang sudah terisi lewat mailto — tanpa data tersimpan di server.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-contact-form",
+    "layout": "Dua kolom: info kontak kiri · form pembangun kalimat mailto kanan",
     "name": "Portfolio Contact Form",
     "palette": [
       "#F3F0E7",
@@ -292,8 +350,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-about.tsx, default export). No other files, no images, no form. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Section (bg #F3F0E7, px clamp(16px,3vw,40px), py-16 sm:py-20, Bricolage Grotesque, text #121212), container (mx-auto, max-w-6xl). Header: a mono label (text-xs, tracking-[0.18em], uppercase, #55524B) reading \"Who's behind\", a huge heading (mt-4, text-5xl sm:text-6xl lg:text-7xl, leading-[0.95], font-bold, tracking-tight) reading 'About me.' ('me.' italic medium), and tag chips below: beige pills (mono text-xs, #2B2B2A). Intro (mt-12, grid, gap-10, lg:grid-cols-2, lg:gap-16): two columns with mono headings (text-xs, tracking-[0.18em], uppercase, #8D897E) — 'Who I am' with a larger medium paragraph and 'My story' with a body paragraph. Beliefs (mt-16): a mono heading (text-xs, tracking-[0.18em], uppercase, #8D897E) reading 'What I believe' and a card grid (mt-6, gap-4, sm:grid-cols-2) of five cards (rounded-2xl, border, bg #E8E3D6, p-6), each with a blue mono number, a title, and one-sentence text. Default data: five beliefs (Understand before building, Clarity over complexity, Design for people, Build then improve, Learn by doing) and four tag chips. Props: whoIAm, myStory, beliefs {title, text}.",
     "category": "Portfolio",
     "description": "Bagian tentang diri: label mono, judul besar 'About me.', chip tag fokus, dua paragraf perkenalan dan cerita, lalu lima kartu keyakinan bernomor dalam grid responsif di atas latar kertas hangat.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Bricolage Grotesque / JetBrains Mono",
     "id": "portfolio-about",
+    "layout": "Judul About me. · chip tag · 2 paragraf · 5 kartu keyakinan bernomor",
     "name": "Portfolio About",
     "palette": [
       "#F3F0E7",
@@ -308,8 +369,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (agats-hero.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Section: green #0F7A55, text #F3F0EA, Anton display, Archivo fallback. Navbar: brand link with a spiral mark and a lowercase bold wordmark, plus a cream menu button opening a full-screen overlay. Label: two small lines reading 'Crafted from Papua, / bold motion DNA'. Headline (clamp(3.5rem,11vw,8rem), leading-[0.9], uppercase) in three block lines: 'Your', a rotating word, and 'Agency' with a pink Asterisk (#FF9EC4). The middle word crossfades every 2200ms through CREATIVE, BRANDING, MOTION — the previous word stays stacked underneath so the line never goes blank. Pink blob (absolute -bottom-12, h-36 w-36 sm:h-44 sm:w-44, rounded-full, bg #FF9EC4) with \"Let's bond\" in Anton (#1D2B25), 40% cut off at the bottom. Overlay menu (absolute inset-0, z-20, bg #0C6244): the same header with an X close button, giant nav links (Anton, text-5xl sm:text-6xl, uppercase, hover #FF9EC4) for About, Work, Blog, Contact. Props: brand ('agats.'), words array, intervalMs (default 2200); useState/useRef, timers cleaned up.",
     "category": "Hero",
     "description": "Hero agensi kreatif hijau pekat dengan headline raksasa, kata berputar, menu overlay, dan blob pink LET'S BOND.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Anton / Archivo",
     "id": "agats-hero",
+    "layout": "Hero hijau full-bleed · navbar + menu overlay · headline 3 baris dengan kata berputar · blob pink LET'S BOND · baris Watch the reel",
     "name": "Agats Hero",
     "palette": [
       "#0F7A55",
@@ -324,8 +388,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (agats-services-accordion.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Section (bg cream #F3F0EA, px-5 py-16, sm:px-8 sm:py-24, lg:px-12, text dark green #1D2B25). Top: small label (text-[11px], font-semibold, tracking-[0.25em], uppercase, #1D2B25/60) reading 'Services'. Rows (mt-10): each row has a top border (border-t, #1D2B25/15; last row also a bottom border) with a full-width button (flex, items-center, justify-between, gap-4, py-6 sm:py-8, text-left) holding a giant title in Anton (clamp(1.6rem,4.5vw,3.25rem), leading-none, tracking-wide, uppercase) and a Plus icon rotating 45 degrees when open. The open panel (pb-8 sm:pb-10) shows a description (max-w-2xl, text-base, leading-relaxed, #1D2B25/75) and an item grid (mt-8, grid-cols-1, sm:grid-cols-3, gap-x-8) where each item is a row. Behavior: single-open accordion via useState openIndex (default 0, first row open); clicking the open row closes it. Default data: three services — 'Performance & Growth' with a real description and seven items, plus 'Creative Solutions' and 'Digital Presence' with placeholder text. Fonts: Anton for titles, Archivo for body. Props: services {title, description, items}.",
     "category": "Accordion",
     "description": "Akordion layanan dengan judul raksasa, ikon Plus berputar, deskripsi, dan grid item 3 kolom.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Anton / Archivo",
     "id": "agats-services-accordion",
+    "layout": "Label SERVICES · 3 baris akordion single-open · Plus berputar 45° · deskripsi + grid item 3 kolom",
     "name": "Agats Services Accordion",
     "palette": [
       "#F3F0EA",
@@ -340,8 +407,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (agats-featured-work.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Section (bg cream #F3F0EA). Top: small label reading 'Featured Work'. Rows: each row is a full-width button with a top border (last row also a bottom border); closed rows are sage gray (#9AA59F, hover #1D2B25), the open row dark green (#1D2B25). Each holds a giant client name in Anton and a ChevronDown rotating 180 degrees when open. The open panel has a visual block (aspect-video, bg green #0F7A55) with a faint spiral and a pink Asterisk, plus a text column with a tag and a description. Below the list: a closing statement in Anton reading 'When the connection is real, it shows', with a green spiral as the O in CONNECTION. Behavior: single-expand via useState expandedIndex (default 0, first row open). Default data: three placeholder clients (Client One/Two/Three) with tags (Brand Identity, Motion Campaign, Digital Experience) and placeholder descriptions. Props: clients {name, tag, description}, defaultExpandedIndex (default 0).",
     "category": "Portfolio",
     "description": "Daftar klien raksasa yang bisa diperluas dengan blok visual placeholder dan pernyataan penutup berspiral.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Anton / Archivo",
     "id": "agats-featured-work",
+    "layout": "Label FEATURED WORK · 3 baris klien raksasa · baris terbuka: blok visual placeholder + deskripsi · pernyataan penutup berspiral",
     "name": "Agats Featured Work",
     "palette": [
       "#F3F0EA",
@@ -356,8 +426,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (magugu-product-card.tsx, default export). No other files, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Card: white background, sharp corners, no shadow. Image area: aspect-[3/4], background from the active slide color, with a centered \"Slide n / N\" label (text-[11px], tracking-[0.2em], uppercase, #111111 at 40% opacity). On hover, square white arrow buttons (h-10 w-10, bg-white, text #111111, absolute top-1/2, -translate-y-1/2, left-3 / right-3, ChevronLeft / ChevronRight icons h-5 w-5) appear; Previous disabled at 40% opacity on the first slide, Next on the last. Below the image, square dots (h-1.5 w-1.5, gap-2, pt-3, centered): active dot solid #111111, inactive dots #111111 at 25% opacity; clicking a dot jumps to that slide. Below the dots (mt-3, gap-4), the product name (font-magugu-display, text-base, uppercase, leading-snug) left and the price (text-sm, shrink-0) right. A \"Quick View\" link (text-xs, tracking-[0.18em], uppercase, underline, underline-offset-4, mt-2) appears on card hover. Props: name (default 'KIWI KNITTED FRINGE DRESS'), price (default '€744,00'), slides (default ['#EDEDEA', '#E4E2DD', '#D8D5CE']), onQuickView (optional); slide index via useState.",
     "category": "Magugu",
     "description": "Luxury product card with a hover carousel, square dots, serif name and price.",
+    "designWidth": 480,
+    "detailWidth": 448,
     "font": "Playfair Display",
     "id": "magugu-product-card",
+    "layout": "Kartu produk luxury · area gambar 3:4 carousel hover · dot persegi · nama serif + harga · Quick View saat hover",
     "name": "Magugu Product Card",
     "palette": [
       "#EDEDEA",
@@ -374,6 +447,7 @@
     "description": "Uneven 12-column mosaic of four full-bleed color tiles with serif titles and underlined CTAs.",
     "font": "Playfair Display",
     "id": "magugu-editorial-mosaic",
+    "layout": "Mosaik editorial 4 ubin warna penuh · grid 12 kolom tak beraturan 7/5/5/7 · judul serif + CTA bergaris bawah",
     "name": "Magugu Editorial Mosaic",
     "palette": [
       "#C7D0D6",
@@ -390,6 +464,7 @@
     "description": "Full-width red campaign banner with a giant serif title, two underlined CTAs and a dark film placeholder.",
     "font": "Playfair Display",
     "id": "magugu-campaign-banner",
+    "layout": "Banner kampanye merah full-width · judul serif raksasa · 2 CTA berdampingan · blok visual gelap dengan tombol Play",
     "name": "Magugu Campaign Banner",
     "palette": [
       "#B02608",
@@ -403,8 +478,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-selected-work.tsx, default export). No other files or sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons. A dark section (bg #0E0E0E, text #ECEAE7, px-6 sm:px-8 lg:px-12, py-16 sm:py-20 lg:py-24). A periwinkle label (text-xs, font-medium, tracking-[0.2em], uppercase, #A0A1E3), a heading (mt-4, text-[clamp(36px,3.3vw,48px)], leading-none, font-medium, tracking-[-0.02em]). Rows (mt-12, border-t #2A2A2A; each row border-b): each link (flex, items-center, gap-4 sm:gap-6, py-6 lg:py-8) with a number (w-8, text-sm, #6E6E6E), a middle column (flex-1), a big title (text-[clamp(28px,3.3vw,48px)], font-medium, tracking-[-0.02em], #6E6E6E; #ECEAE7 on the hovered row) and a description (mt-2, truncate, text-base, #6E6E6E), a right meta column (hidden sm:block, text-sm, text-right), an arrow (ArrowRight h-6 w-6, #6E6E6E; ArrowUpRight #ECEAE7 on the hovered row). On hover (fine pointer only), a floating preview follows the cursor: fixed, w-[345px] h-[266px], rotate-[-7deg], rounded-2xl, gradient placeholder, domain pill bottom-left, blue button (h-[75px] w-[75px], bg #5B5FE0) centered. System-ui, weights 400/500. Props: label, heading, projects {id, number, title, description, category, platform, builtAt, domain, href, previewFrom, previewTo}, accent (default #5B5FE0); state: hoveredIndex, cursor position (useState), driving title color, arrow swap and preview.",
     "category": "Portfolio",
     "description": "Daftar proyek pilihan di latar gelap: baris besar dengan judul abu-abu yang memutih saat hover dan pratinjau mengambang mengikuti kursor.",
+    "detailWidth": 1024,
     "font": "Archivo / Inter",
     "id": "portfolio-selected-work",
+    "layout": "Judul Selected work. · daftar baris proyek gelap: nomor · judul besar · deskripsi · meta kanan + panah · pratinjau mengambang saat hover",
     "name": "Portfolio Selected Work",
     "palette": [
       "#0E0E0E",
@@ -419,8 +496,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (portfolio-services-process.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a light section (bg #EDEBE7, text #0E0E0E, px-6 sm:px-8 lg:px-12, py-16 sm:py-20 lg:py-24). Top: a label row (flex, gap-2, text-xs, font-medium, tracking-[0.2em], uppercase, #6B6B66) with a blue dot (h-2 w-2, bg #5B5FE0), then a heading (mt-4, max-w-3xl, text-[clamp(28px,2.8vw,40px)], leading-[1.1], font-medium, tracking-[-0.01em]). Grid (mt-12, grid-cols-1 sm:grid-cols-2 lg:grid-cols-3, gap-x-8, gap-y-12 sm:gap-y-16): each card: only a 1px top border (border-t #D8D5CF, pt-6), a number (text-sm, #6B6B66), a title (mt-4, text-[clamp(28px,2.5vw,36px)], font-medium, tracking-[-0.01em]) and a description (mt-3, max-w-md, text-base, leading-relaxed, #6B6B66). No hover, no card background, no radius, no shadow. Process (mt-20 sm:mt-24): a heading (text-[clamp(24px,2vw,32px)], font-medium) and a 6-step grid (mt-10, grid-cols-2 sm:grid-cols-3 lg:grid-cols-5, gap-x-6, gap-y-10); each step: a 1px top border (border-t #D8D5CF, pt-5), a number (text-sm, #6B6B66), a title (mt-3, text-xl, font-medium) and a description (mt-2, text-sm, leading-relaxed, #6B6B66). System-ui, weights 400/500. Props: label, heading, services {number, title, description}, processHeading, steps {number, title, description}; no interactive state.",
     "category": "Portfolio",
     "description": "Layanan dan proses di latar terang: grid 3x2 kartu editorial bergaris atas dan enam langkah proses bernomor.",
+    "detailWidth": 1024,
     "font": "Archivo / Inter",
     "id": "portfolio-services-process",
+    "layout": "Label What I Do · grid layanan 3×2 bergaris atas · proses 6 langkah bernomor",
     "name": "Portfolio Services Process",
     "palette": [
       "#EDEBE7",
@@ -437,6 +516,7 @@
     "description": "Tabel karya studio audio game: 10 kolaborasi fiktif dengan filter tipe yang meredupkan baris tak cocok, plus pratinjau poster mengambang saat hover.",
     "font": "Archivo / Inter",
     "id": "sjs-prime-cuts",
+    "layout": "Label Prime Cuts · 4 filter tipe (baris tak cocok meredup) · tabel baris merah saat hover + pratinjau poster mengambang",
     "name": "SJS Prime Cuts",
     "palette": [
       "#FFFFFF",
@@ -453,6 +533,7 @@
     "description": "Korsel studi kasus horizontal: dua kartu terbit dan satu Coming soon, panel hitam persegi dengan poster placeholder dan tombol panah melingkar.",
     "font": "Archivo / Inter",
     "id": "sjs-deep-dives",
+    "layout": "Label Deep Dives · korsel horizontal 2 kartu + 1 Coming soon · panel hitam persegi dengan poster · panah melingkar",
     "name": "SJS Deep Dives",
     "palette": [
       "#FFFFFF",
@@ -467,8 +548,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-navbar.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a sticky header (top-0, z-30, text-white, mix-blend-difference); inner bar (flex, items-center, justify-between, gap-8, px-6 py-6). Left: a wordmark (font-6g-display, text-base, font-bold, tracking-[0.08em], uppercase, whitespace-nowrap) plus two live clocks (hidden lg:flex, gap-6; each a 10px uppercase label with a grey city name #7F7F7F and a tabular-nums time). Right: four nav links (hidden md:flex, gap-8, lg:gap-24; text-[10px], uppercase, tracking-[0.14em]; active link font-bold) and a Sound toggle (hidden md:flex, gap-2, Volume2/VolumeX h-3.5 w-3.5) swapping 'Sound on' and 'Sound off'. Below md, a hamburger (Menu/X h-5 w-5) opens a black mobile menu (bg #000000, px-6 py-4) with stacked links and a sound button. Eurostile display font. Props: wordmark ('6G STUDIO'), links, activeItem ('Works'), showClocks (default true), soundOn (default true); state via useState, live clocks via useEffect interval.",
     "category": "Navbar",
     "description": "Navbar fixed 6G Studio dengan mix-blend difference, jam live Paris dan Seoul, tautan navigasi, toggle suara, dan menu mobile.",
+    "designWidth": 768,
+    "detailWidth": 1024,
     "font": "Eurostile / Arial Narrow",
     "id": "6g-studio-navbar",
+    "layout": "Bar atas fixed · wordmark + jam live Paris / Seoul · tautan + toggle suara · menu mobile",
     "name": "6G Studio Navbar",
     "palette": [
       "#FFFFFF",
@@ -485,6 +569,7 @@
     "description": "Hero full-viewport hitam dengan blok visual placeholder, headline Eurostile raksasa beraksen pink, dan bar bawah berisi lokasi, petunjuk scroll, dan tahun.",
     "font": "Eurostile / Arial Narrow",
     "id": "6g-studio-hero",
+    "layout": "Hero full-viewport hitam · blok visual placeholder · headline raksasa beraksen pink · bar bawah lokasi + Scroll",
     "name": "6G Studio Hero",
     "palette": [
       "#000000",
@@ -501,6 +586,7 @@
     "description": "Daftar karya raksasa Eurostile uppercase dengan filter kategori, baris abu-abu yang menghitam saat hover, dan on-pink state saat baris dipilih.",
     "font": "Eurostile / Arial Narrow",
     "id": "6g-studio-works-list",
+    "layout": "Daftar karya Eurostile raksasa · filter kategori · baris abu-abu menghitam saat hover · on-pink saat dipilih",
     "name": "6G Studio Works List",
     "palette": [
       "#FFFFFF",
@@ -515,8 +601,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-clients.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a white section (bg #FFFFFF, text #000000), container (mx-auto, max-w-[1024px], px-6 py-16, sm:py-20). Top: a grey micro label (text-[8px], tracking-[0.2em], uppercase, #7F7F7F). Below it (mt-8): a logo strip (flex, flex-wrap, items-center) of bordered white boxes (flex, h-14, items-center, border #E5E5E5, bg #FFFFFF, px-5) holding Eurostile uppercase wordmarks (text-sm, font-bold, tracking-[0.06em]), each overlapping the previous by -ml-3. Below that (mt-14): a client count (text-[10px], tracking-[0.14em], uppercase, #7F7F7F, tabular-nums) and a name grid (mt-4, grid-cols-2, sm:grid-cols-3, lg:grid-cols-4, gap-x-6) where each name is a hairline-topped row (border-t black/10, py-2.5, text-[10px], tracking-[0.14em], uppercase, #555555). Default data: 9 logos and 44 client names. Props: label ('My clients include'), logos, clients; no interactive state.",
     "category": "6G Studio",
     "description": "Strip logo klien sebagai wordmark yang saling tumpang tindih dan daftar lengkap 44 nama klien.",
+    "designWidth": 1024,
     "font": "Eurostile / Arial Narrow",
     "id": "6g-studio-clients",
+    "layout": "Label My clients include · strip logo wordmark tumpang tindih · daftar 44 nama klien",
     "name": "6G Studio Clients",
     "palette": [
       "#FFFFFF",
@@ -531,8 +619,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-about.tsx, default export). No other files, no images, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a white section (bg #FFFFFF, text #000000), container (mx-auto, max-w-6xl, px-6 py-16, sm:py-20). Top: a grey micro label (text-[8px], tracking-[0.2em], uppercase, #7F7F7F) and a giant Eurostile heading below it (mt-4, clamp(22px,2.93vw,40px), leading-[1.075], font-bold, uppercase). Bio (mt-10, grid, gap-8, lg:grid-cols-2, lg:gap-16): the first paragraph is medium (text-base, leading-relaxed, font-medium), the rest are grey body text (text-sm, leading-relaxed, #555555). Services (mt-16): a grey micro label and a two-column list (mt-6, grid, gap-x-12, sm:grid-cols-2) where each service is a hairline-topped row (border-t black/10, py-3) with a medium name (text-sm) and a grey two-digit number right (text-[10px], tabular-nums, #7F7F7F). Languages (mt-12): a grey micro label plus rounded-full bordered pills (border #E5E5E5, px-3 py-1.5, text-[10px], uppercase). Default data: 5 bio paragraphs, 8 services, 2 languages. Props: heading ('About 6G Studio'), bio, services, languages; no interactive state.",
     "category": "6G Studio",
     "description": "Section tentang studio: judul besar, paragraf bio dua kolom, 8 layanan bergaris hairline, dan bahasa yang dikuasai.",
+    "designWidth": 1024,
     "font": "Eurostile / Arial Narrow",
     "id": "6g-studio-about",
+    "layout": "Judul About 6G Studio · bio dua kolom · 8 layanan bergaris hairline · bahasa",
     "name": "6G Studio About",
     "palette": [
       "#FFFFFF",
@@ -547,8 +637,11 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (6g-studio-footer.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN), lucide-react icons, no external images. Layout: a black footer (bg #000000, text-white, px-6, pt-16, pb-6). Top: a giant Eurostile email link (clamp(24px,4vw,48px), leading-[1.05], font-bold, uppercase, break-all, hover #FF295E) beside a WhatsApp pill button (inline-flex, gap-2, rounded-full, border white/30, px-4 py-2, text-[10px], uppercase, MessageCircle h-3.5 w-3.5, hover border #FF295E). Below (mt-10): a grey socials row (flex-wrap, gap-x-6, text-[10px], tracking-[0.14em], uppercase, #7F7F7F) with white Instagram and X handles plus a tabular-nums phone number. Bottom bar (mt-10, flex-wrap, justify-between, gap-4, border-t white/15, pt-6): a copyright micro line, four nav links (gap-6, text-[10px], uppercase, ArrowUpRight h-3 w-3, hover #FF295E), and a Paris/Seoul worlds-switch (rounded-full, border white/30, p-1) whose active city is a white pill with black bold text. Props: email ('hi@6g-studio.com'), instagram ('@6g.studio'), xHandle ('@vdvisuals'), phone, year ('2026'), links; state: world via useState.",
     "category": "Footer",
     "description": "Footer hitam dengan email raksasa yang berubah pink saat hover, tombol WhatsApp, sosial, dan worlds-switch Paris / Seoul.",
+    "designWidth": 1024,
+    "detailWidth": 1024,
     "font": "Eurostile / Arial Narrow",
     "id": "6g-studio-footer",
+    "layout": "Footer hitam · email raksasa hover pink · tombol WhatsApp · sosial · worlds-switch Paris / Seoul",
     "name": "6G Studio Footer",
     "palette": [
       "#000000",
@@ -565,6 +658,7 @@
     "description": "Modal detail proyek: permukaan putih rounded 14px, kolom media bertint, judul besar, meta dt/dd, deskripsi, dan tombol kaca tutup serta prev/next.",
     "font": "Eurostile / Arial Narrow",
     "id": "6g-studio-lightbox",
+    "layout": "Modal detail proyek · kolom media bertint + kolom sisi · meta dt/dd · tombol kaca tutup dan prev/next",
     "name": "6G Studio Lightbox",
     "palette": [
       "#FFFFFF",
@@ -576,11 +670,13 @@
   },
   {
     "added": "2026-12-08",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-navbar.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white top bar (flex, items-center, justify-between, gap-1, whitespace-nowrap, px-4 sm:px-5, bg #FFFFFF, text #000000). Left: a logo box (max-w-[80px], rounded-[5px], bg #F5F5F5, p-[10px]) holding a 56px PawPrint icon and a 12px \"Orange Panda\" label. Right (hidden md:flex, gap-6): four text-roll links (Products, Where to Buy, About Orange Panda, Login as retailer) plus a \"Contact us\" button (rounded-[2px], px-[10px], py-[5px]). A Menu button (rounded-[4px]) animates its letters one by one (\"Menu\" to \"Close\", each letter transition-delay calc(i * 30ms), translateY(-100%) when open). The overlay menu (fixed inset-0, z-50, h-[100dvh], bg #FFFFFF, pt-16, opacity transition .4s) shows centered capitalized links (flex-col, gap-2.5, text-[32px], hover opacity-60) and a bottom black Contact button (h-[50px], rounded-[4px], p-2, bg #000000, text #FFFFFF) with an ArrowUpRight icon. Inter, weights 400/500/600/700. Props: logoLabel, links {label, href}, contactLabel, menuLabel, closeLabel, contactHref — all optional with placeholder defaults. State: open via useState (Menu/X swap, aria-expanded).",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-navbar.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white top bar (flex, items-center, justify-between, gap-1, whitespace-nowrap, px-4 sm:px-5, bg #FFFFFF, text #000000). Left: a logo box (max-w-[80px], rounded-[5px], bg #F5F5F5, p-[10px]) holding a 56px PawPrint icon and a 12px \"Orange Panda\" label. Right (hidden md:flex, gap-4 lg:gap-6): four text-roll links (Products, Where to Buy, About Orange Panda, Login as retailer) plus a \"Contact us\" button (rounded-[2px], px-[10px], py-[5px]). A Menu button (rounded-[4px]) animates its letters one by one (\"Menu\" to \"Close\", each letter transition-delay calc(i * 30ms), translateY(-100%) when open). The overlay menu (fixed inset-0, z-50, h-[100dvh], bg #FFFFFF, pt-16, opacity transition .4s) shows centered capitalized links (flex-col, gap-2.5, text-[32px], hover opacity-60) and a bottom black Contact button (h-[50px], rounded-[4px], p-2, bg #000000, text #FFFFFF) with an ArrowUpRight icon. Inter, weights 400/500/600/700. Props: logoLabel, links {label, href}, contactLabel, menuLabel, closeLabel, contactHref — all optional with placeholder defaults. State: open via useState (Menu/X swap, aria-expanded).",
     "category": "Navbar",
     "description": "Navbar Orange Panda dengan logo abu-abu, tautan navigasi, tombol Contact us, dan tombol Menu beranimasi huruf yang membuka overlay menu fullscreen.",
+    "designWidth": 768,
     "font": "Inter",
     "id": "orangepanda-navbar",
+    "layout": "Bar atas · logo kiri · tautan tengah · tombol Contact + Menu · overlay menu fullscreen",
     "name": "Orange Panda Navbar",
     "palette": [
       "#FFFFFF",
@@ -596,6 +692,7 @@
     "description": "Hero Orange Panda setinggi viewport dengan headline 'Flat becomes magic', tile kartu lenticular yang miring mengikuti mouse, dan wordmark raksasa yang terpotong di bawah.",
     "font": "Inter",
     "id": "orangepanda-hero",
+    "layout": "Full-viewport · headline raksasa → subcopy → CTA → kartu tilt → wordmark raksasa bawah",
     "name": "Orange Panda Hero",
     "palette": [
       "#FFFFFF",
@@ -611,6 +708,7 @@
     "description": "Section hitam dengan peta Eropa interaktif berisi 15 marker kota yang menampilkan pratinjau destinasi saat diklik.",
     "font": "Inter",
     "id": "orangepanda-clients",
+    "layout": "Section hitam · heading tengah · peta Eropa + 15 marker kota · preview destinasi",
     "name": "Orange Panda Clients",
     "palette": [
       "#000000",
@@ -627,6 +725,7 @@
     "description": "Section koleksi dengan empat kartu berselang-seling, efek tilt 3D ringan saat hover, dan slot escape bergaris putus-putus.",
     "font": "Inter",
     "id": "orangepanda-collections",
+    "layout": "Heading + intro → kartu koleksi selang-seling · slot escape garis putus-putus",
     "name": "Orange Panda Collections",
     "palette": [
       "#FFFFFF",
@@ -642,6 +741,7 @@
     "description": "Section proyek dengan dua baris marquee horizontal yang bisa di-drag berisi tile proyek lenticular.",
     "font": "Inter",
     "id": "orangepanda-projects",
+    "layout": "Heading + intro → dua baris marquee drag horizontal kartu proyek",
     "name": "Orange Panda Projects",
     "palette": [
       "#FFFFFF",
@@ -658,6 +758,7 @@
     "description": "Section tentang Orange Panda: heading dua baris, bio founders, dan tile foto placeholder dengan caption.",
     "font": "Inter",
     "id": "orangepanda-about",
+    "layout": "Heading dua baris · bio + media 1/1.5 dua kolom",
     "name": "Orange Panda About",
     "palette": [
       "#FFFFFF",
@@ -673,6 +774,7 @@
     "description": "Section gelap pemilih lima format koleksi dengan tab bernomor dan visual shop counter yang berganti sesuai format aktif.",
     "font": "Inter",
     "id": "orangepanda-formats",
+    "layout": "Section gelap · heading + intro → 5 tab format · visual shop counter",
     "name": "Orange Panda Formats",
     "palette": [
       "#080808",
@@ -688,6 +790,7 @@
     "description": "Daftar venue dengan counter 75, filter tipe dan negara, kartu venue, dan pagination.",
     "font": "Inter",
     "id": "orangepanda-venues",
+    "layout": "Heading + counter 75 · filter tipe + dropdown negara · grid kartu 3 kolom · pagination",
     "name": "Orange Panda Venues",
     "palette": [
       "#F5F5F5",
@@ -701,8 +804,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (orangepanda-cta.tsx, default export). No other files, no form, no modal, no banner, no footer. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a white centered section (id contact, bg #FFFFFF, text #000000, px-5, py-20 mobile, py-[8.75rem] desktop, overflow-hidden) with a flex column (gap-10 mobile, gap-20 desktop). Top block (flex column, gap-4 mobile, gap-6 desktop): a title (text-[30px] mobile, text-[48px] desktop, leading-[1.1], font-bold, tracking-[-0.02em] mobile, tracking-[-0.04em] desktop, max-w-3xl) reading \"Let's Build Your Next Iconic Product\", then two small lines (text-xs mobile, sm:text-sm, font-medium, leading-[1.4], tracking-[-0.01em]) reading \"Designed to engage visitors.\" and \"Crafted to be remembered.\". Bottom block (flex column, gap-3.5 mobile, gap-5 desktop): a black button (bg #000000, white text, rounded-[2px], px-[0.625rem] py-[0.3125rem], text-sm, font-medium, hover bg #F5F5F5 with black text) reading \"Start a Project\" with an ArrowUpRight icon (h-4 w-4), and a mailto email link (text-sm, font-medium, underline, hover opacity-60) with a Mail icon (h-4 w-4). Inter. Props: title, lineOne, lineTwo, buttonLabel (default 'Start a Project'), buttonHref (default '#contact'), email (default 'hello@orangepanda.nl'); no interactive state.",
     "category": "Orange Panda",
     "description": "Section kontak putih di tengah dengan judul 48px, dua baris kecil, tombol hitam Start a Project, dan tautan email.",
+    "designWidth": 1024,
     "font": "Inter",
     "id": "orangepanda-cta",
+    "layout": "Satu kolom tengah · judul 48px → dua baris kecil → tombol hitam + email",
     "name": "Orange Panda CTA",
     "palette": [
       "#FFFFFF",
@@ -718,6 +823,7 @@
     "description": "Footer putih dengan brand, lima kolom Follow Us, Location, Contacts, Legal, dan For retailers, plus copyright dan credit di baris bawah.",
     "font": "Inter",
     "id": "orangepanda-footer",
+    "layout": "Brand + 5 kolom tautan · bar bawah copyright dan credit",
     "name": "Orange Panda Footer",
     "palette": [
       "#FFFFFF",
@@ -731,8 +837,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (mentaledge-navbar.tsx, default export). No other files, no hero, no extra sections. Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons; no external images. Layout: a floating pill bar (sticky, top 14px, max-w-[1720px], centered, rounded-full, border 1px, shadow 0 12px 32px rgba(15,10,40,0.16), padding 14px 14px 14px clamp(28px,2.6vw,44px), bg #f7f3ea, ink #3f409e) in a 1fr auto 1fr grid. Left: serif wordmark 'MentalEdge' (27px, 21px mobile) plus script 'team'. Center (hidden below md): three links (Services, About, FAQS), 17px, gaps clamp(28px,4.4vw,64px), hover scale 1.08. Right: a script CTA 'Get in touch' (clamp(24px,1.85vw,29px), padding 15px 28px, rounded-full, bg #3f409e, white text). Below 760px hide links and CTA, show a 44px round menu button. The drawer (fixed inset-0, scrim rgba(20,18,50,0.5), midnight #23214f panel, amethyst radial glow, radius 36px, inset clamp(12px,2.4vw,28px)) shows serif 48px links with ArrowUpRight icons and a full-width white CTA (18px 24px, 17px). Props: theme (13 named themes, default cream), logoLabel, links {label, href}, ctaLabel, ctaHref — all optional with placeholder defaults. State: open via useState (Menu/X swap, aria-expanded, Escape closes).",
     "category": "Navbar",
     "description": "Navbar MentalEdge: pill mengambang dengan logo serif + 'team' script, tautan tengah, CTA script 'Get in touch', 13 tema warna, dan menu drawer midnight di mobile.",
+    "designWidth": 768,
     "font": "Silk Serif / Archivo",
     "id": "mentaledge-navbar",
+    "layout": "Pill mengambang · logo serif + script kiri · tautan tengah · CTA script kanan · drawer midnight di mobile",
     "name": "MentalEdge Navbar",
     "palette": [
       "#f7f3ea",
@@ -750,6 +858,7 @@
     "description": "Hero MentalEdge: kartu indigo sticky 230svh dengan pegunungan parallax, eyebrow berputar, judul raksasa 'matters.', dan badge 'learn more' yang berputar.",
     "font": "Silk Serif / Archivo",
     "id": "mentaledge-hero",
+    "layout": "Kartu indigo sticky · eyebrow berputar → judul raksasa 'matters.' → lead + badge 'Learn more'",
     "name": "MentalEdge Hero",
     "palette": [
       "#3f409e",
@@ -767,6 +876,7 @@
     "description": "Full-screen black intro loader with giant falling letters and replay button.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-intro-loader",
+    "layout": "Loader hitam · huruf raksasa jatuh berurutan · tombol replay",
     "name": "Fine Acts Intro Loader",
     "palette": [
       "#050505",
@@ -780,8 +890,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-navbar.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react Menu and X icons. Build a header bg-[#050505], px-6, py-5, text-[#FFFFFF], font-fineacts. Inside, a flex row items-center justify-between gap-6 holds a text-xl font-bold logo left, a hidden md:flex flex-1 row justify-between px-10 with text-sm uppercase links hovering to text-[#FFB7F5], and a hidden md:block rounded-full border px-4 py-2 text-sm call-to-action. On mobile show only logo and a 24px hamburger button toggling a stacked mt-6 flex-col gap-4 menu with text-2xl uppercase links and a pink call-to-action. Keep spacing exact and responsive without images. Props: logo default \"Fine Acts\", links default Work About Services Journal Contact, ctaLabel default \"Start a project\". State: open boolean for mobile menu.",
     "category": "navigation",
     "description": "Black top bar with spread uppercase links and mobile hamburger menu.",
+    "designWidth": 768,
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-navbar",
+    "layout": "Bar hitam · link uppercase menyebar · hamburger mobile",
     "name": "Fine Acts Navbar",
     "palette": [
       "#050505",
@@ -797,6 +909,7 @@
     "description": "Black hero with giant three-line title and rotating italic script phrase.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-hero",
+    "layout": "Judul raksasa 3 baris · frasa script berputar · baris bawah scroll",
     "name": "Fine Acts Hero",
     "palette": [
       "#050505",
@@ -814,6 +927,7 @@
     "description": "Black work index with giant heading, project list and changing media panel.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-work",
+    "layout": "WORK raksasa kanan · daftar proyek · panel media berganti",
     "name": "Fine Acts Work",
     "palette": [
       "#050505",
@@ -831,6 +945,7 @@
     "description": "White services section with narrow intro column and large phrase list.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-services",
+    "layout": "Kolom We sempit · tile media kecil · daftar frasa besar",
     "name": "Fine Acts Services",
     "palette": [
       "#FFFFFF",
@@ -842,11 +957,12 @@
   },
   {
     "added": "2026-12-18",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-stats.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react only if an icon is needed, otherwise none. Build a section bg-[#FFB7F5], px-6, py-16, text-[#050505], font-fineacts. Start with text-sm font-medium uppercase label. Below mt-10 grid gap-10 md:grid-cols-2 items-center: left clickable list gap-4 of five categories text-3xl md:text-4xl leading-tight, active color #050505 with a h-3 w-3 rounded-full bg-[#050505] dot, inactive color #B98AAE; right giant value text-[160px] md:text-[320px] font-bold leading-none with a plus suffix at text-[80px] md:text-[160px] align-top. Clicking a category swaps the number instantly, stacking cleanly on mobile. Props: label default \"We've been busy.\", items default five label and value pairs. State: active index number.",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fineacts-stats.tsx, default export). No other files, no external assets. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react only if an icon is needed, otherwise none. Build a section bg-[#FFB7F5], px-6, py-16, text-[#050505], font-fineacts. Start with text-sm font-medium uppercase label. Below mt-10 grid gap-10 md:grid-cols-2 items-center: left clickable list gap-4 of five categories text-3xl md:text-4xl leading-tight, active color #050505 with a h-3 w-3 rounded-full bg-[#050505] dot, inactive color #B98AAE; right an @container column whose giant value is text-[min(45cqw,320px)] font-bold leading-none with a plus suffix at text-[0.5em] align-top. Clicking a category swaps the number instantly, stacking cleanly on mobile. Props: label default \"We've been busy.\", items default five label and value pairs. State: active index number.",
     "category": "stats",
     "description": "Pink stats section with clickable categories and giant number.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-stats",
+    "layout": "Pink · daftar kategori klik · angka raksasa plus",
     "name": "Fine Acts Stats",
     "palette": [
       "#FFB7F5",
@@ -862,6 +978,7 @@
     "description": "Grey journal section with cropped giant heading and tabbed article.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-journal",
+    "layout": "JOURNAL raksasa terpotong · tab 01-03 · artikel dua kolom",
     "name": "Fine Acts Journal",
     "palette": [
       "#AFAFAF",
@@ -878,6 +995,7 @@
     "description": "Black partners section with cropped grey heading and logo grid.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-partners",
+    "layout": "Partners abu raksasa terpotong · grid logo berdivider tipis",
     "name": "Fine Acts Partners",
     "palette": [
       "#050505",
@@ -893,6 +1011,7 @@
     "description": "Yellow spin section with two overlapping wheels and center spin button.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-spin-wheels",
+    "layout": "Kuning · dua roda tumpang tindih · tombol Spin hitam",
     "name": "Fine Acts Spin Wheels",
     "palette": [
       "#FFFF4F",
@@ -909,6 +1028,7 @@
     "description": "Light blue newsletter with big title, yellow blob and underline email form.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-newsletter",
+    "layout": "Biru muda · judul besar · blob kuning senyum · form underline",
     "name": "Fine Acts Newsletter",
     "palette": [
       "#A9DEF7",
@@ -925,6 +1045,7 @@
     "description": "White footer with giant rotated letters and two link columns.",
     "font": "Grotesque sans (Archivo fallback) + italic script accent",
     "id": "fineacts-footer",
+    "layout": "Huruf raksasa miring bervariasi · dua kolom link · slogan",
     "name": "Fine Acts Footer",
     "palette": [
       "#FFFFFF",
@@ -937,8 +1058,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ethiack-navbar.tsx, default export). No other files, no explanations. Build a relative h-40 overflow-hidden demo on bg-[#041613] px-6: a top font-mono text-[11px] file-tab row whose active tab gets border-b-2 border-[#63F28A] text-[#63F28A], a hidden lg:block console aside w-56 rounded-[16px] bg-[#07110F] with line numbers and red, green, and white code spans, then a bottom-center floating rounded-full bg-[#CFF7D8] pill nav holding a dark logo pill, links with ChevronDown on the first three, and a dark call to action with a Plus icon inside a bg-[#63F28A] circle; collapse links behind a hamburger below lg. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, with an exported Props type and optional props with defaults. Root uses font-ethiack, pixel display text in font-ethiack-pixel, monospace labels in font-mono, and responsive stacking on mobile. Props: logo (default 'ethiack'), links (default seven labels from Platform to Login), ctaLabel (default 'Try'). State: open (boolean, toggles the mobile menu) and activeTab (string, default 'Index.page').",
     "category": "ethiack",
     "description": "Dark file-tab chrome with console panel and floating mint pill navigation.",
+    "designWidth": 768,
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-navbar",
+    "layout": "Tab file mono di atas, panel console kanan, pill nav mint melayang di tengah bawah.",
     "name": "Ethiack Navbar",
     "palette": [
       "#041613",
@@ -957,6 +1080,7 @@
     "description": "Dark pixel-grid hero with neon title, red labels, and a floating test card.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-hero",
+    "layout": "Judul neon kiri, paragraf kanan, label merah tersebar, kartu TEST melayang.",
     "name": "Ethiack Hero",
     "palette": [
       "#041613",
@@ -975,6 +1099,7 @@
     "description": "Dark marquee strip of placeholder wordmarks that pauses on hover.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-logo-strip",
+    "layout": "Baris wordmark placeholder berjalan marquee, berhenti saat hover.",
     "name": "Ethiack Logo Strip",
     "palette": [
       "#041613",
@@ -990,6 +1115,7 @@
     "description": "Mint two-column intro statement with an email capture form.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-intro-newsletter",
+    "layout": "Pernyataan besar kiri di latar mint, form email pill kanan.",
     "name": "Ethiack Intro Newsletter",
     "palette": [
       "#CFF7D8",
@@ -1006,6 +1132,7 @@
     "description": "Framed dark panel rotating giant pixel phrases with a red accent word.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-issue",
+    "layout": "Bingkai tipis plus di sudut, frasa pixel raksasa berganti otomatis.",
     "name": "Ethiack Issue",
     "palette": [
       "#041613",
@@ -1023,6 +1150,7 @@
     "description": "Minimal dark statement section with neon highlighted words.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-solution",
+    "layout": "Label mono kecil, pernyataan besar dengan kata neon, ruang kosong lega.",
     "name": "Ethiack Solution",
     "palette": [
       "#041613",
@@ -1039,6 +1167,7 @@
     "description": "Mint grid section with giant display words and a pixel robot placeholder.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-hackian",
+    "layout": "Kata raksasa memenuhi lebar, kartu hijau, kepala robot pixel dari div.",
     "name": "Ethiack Hackian",
     "palette": [
       "#CFF7D8",
@@ -1056,6 +1185,7 @@
     "description": "Dark asymmetric bento grid of five stat cards in white, dark, and green.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-stats",
+    "layout": "Judul kiri atas, bento lima kartu statistik asimetris tiga warna.",
     "name": "Ethiack Stats",
     "palette": [
       "#041613",
@@ -1073,6 +1203,7 @@
     "description": "Maroon rounded panel with giant SEE code and three feature columns.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-see-panel",
+    "layout": "Panel maroon membulat, kode SEE raksasa, tiga fitur berikon di bawah.",
     "name": "Ethiack See Panel",
     "palette": [
       "#041613",
@@ -1091,6 +1222,7 @@
     "description": "Purple rounded panel with giant TEST code and three feature columns.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-test-panel",
+    "layout": "Panel ungu membulat, kode TEST raksasa, tiga fitur berikon di bawah.",
     "name": "Ethiack Test Panel",
     "palette": [
       "#041613",
@@ -1109,6 +1241,7 @@
     "description": "Dark green rounded panel with giant ACT code and three feature columns.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-act-panel",
+    "layout": "Panel hijau gelap membulat, kode ACT raksasa, tiga fitur berikon di bawah.",
     "name": "Ethiack Act Panel",
     "palette": [
       "#041613",
@@ -1127,6 +1260,7 @@
     "description": "Black scanline section with a large div-built laptop dashboard mockup.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-platform",
+    "layout": "Judul neon tengah, mockup laptop besar berisi dashboard gelap.",
     "name": "Ethiack Platform",
     "palette": [
       "#07110F",
@@ -1145,6 +1279,7 @@
     "description": "Dark grid of six use-case cards that turn purple and reveal text.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-use-cases",
+    "layout": "Judul dua baris, grid enam kartu gelap yang ungu saat aktif.",
     "name": "Ethiack Use Cases",
     "palette": [
       "#041613",
@@ -1162,6 +1297,7 @@
     "description": "Customer tabs with a case card and two stacked percentage stat cards.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-impact",
+    "layout": "Tab pelanggan kiri, kartu kasus tengah, dua statistik persen kanan.",
     "name": "Ethiack Impact",
     "palette": [
       "#041613",
@@ -1181,6 +1317,7 @@
     "description": "Centered uppercase call to action over faint terminal text lines.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-cta",
+    "layout": "Judul uppercase tengah, baris kedua gradien neon, tombol hijau.",
     "name": "Ethiack CTA",
     "palette": [
       "#041613",
@@ -1197,6 +1334,7 @@
     "description": "Neon footer with a giant pixel word, badge, socials, and legal row.",
     "font": "Inter-like sans + pixel display + monospace labels",
     "id": "ethiack-footer",
+    "layout": "Latar neon, kata pixel raksasa, badge ISO, ikon sosial vertikal.",
     "name": "Ethiack Footer",
     "palette": [
       "#63F28A",
@@ -1212,6 +1350,7 @@
     "description": "Black loading screen with a dim binary sign field and a giant counting percent.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-loader",
+    "layout": "Layar hitam, field biner redup, persen raksasa di tengah, tombol replay.",
     "name": "BooleanSequence Loader",
     "palette": [
       "#0A0A0A",
@@ -1226,8 +1365,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (booleansequence-navbar.tsx, default export). No other files, no explanations. Build a sticky top-0 navbar: header font-boolean border-b border-[#FFFFFF]/15 bg-[#0A0A0A] px-6 md:px-10 text-[#FFFFFF], inner mx-auto max-w-7xl flex h-16 md:h-20 flex-wrap items-center justify-between gap-4. Left is a wordmark at text-xl md:text-2xl tracking-tight pairing a font-light first half with a font-bold second half, plus a hidden lg:inline mono tag in font-mono text-[10px] uppercase tracking-[0.25em] text-[#9A9A9A]. Right holds a segmented control, a flex row inside border border-[#FFFFFF]/25, with three mono buttons px-3 py-2 md:px-4 font-mono text-xs tracking-widest labelled '+ −', '0 1' and '> <'; the active button fills bg-[#FF2A1A] with text-[#0A0A0A], inactive ones hover to text-[#FF2A1A]. Beside it sits a square h-9 w-9 bordered pause/play toggle button switching Pause and Play icons. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only, square corners, wrapping on mobile. Props: wordLight (default 'boolean'), wordBold (default 'Sequence'), tag (default 'GENERATIVE SIGNS'). State: active mode and paused boolean.",
     "category": "booleansequence",
     "description": "Transparent black navbar with a two-weight wordmark and segmented sign-mode controls.",
+    "designWidth": 768,
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-navbar",
+    "layout": "Bar hitam hairline, wordmark kiri, grup tombol mode tanda + pause kanan.",
     "name": "BooleanSequence Navbar",
     "palette": [
       "#0A0A0A",
@@ -1244,6 +1385,7 @@
     "description": "Generative red plus/minus sign field behind a giant white headline; clicking reshapes the wave.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-hero",
+    "layout": "Field tanda +/− merah, label mono kiri-atas, headline raksasa, blok mono kanan-bawah.",
     "name": "BooleanSequence Hero",
     "palette": [
       "#0A0A0A",
@@ -1260,6 +1402,7 @@
     "description": "Giant red three-line statement with inline sign chips and two red text columns on the right half.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-concept",
+    "layout": "Headline merah 3 baris ber-chip, dua kolom teks merah di separuh kanan.",
     "name": "BooleanSequence Concept",
     "palette": [
       "#0A0A0A",
@@ -1276,6 +1419,7 @@
     "description": "Split panel with a distant sign crowd and an altitude slider that zooms the field.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-society",
+    "layout": "Panel hitam kiri 42%, field tanda kanan, slider altitude mengubah zoom.",
     "name": "BooleanSequence Society",
     "palette": [
       "#0A0A0A",
@@ -1292,6 +1436,7 @@
     "description": "Numbered verb list beside a framed sign field that changes with the selected verb.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-verbs",
+    "layout": "Daftar 4 kata kerja bernomor kiri, headline merah + panel field kanan.",
     "name": "BooleanSequence Verbs",
     "palette": [
       "#0A0A0A",
@@ -1308,6 +1453,7 @@
     "description": "Sliding strip of three monitor cards, each showing a different sign alphabet and colour pairing.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-alphabets",
+    "layout": "Headline raksasa + simbol, strip 3 kartu monitor geser prev/next.",
     "name": "BooleanSequence Alphabets",
     "palette": [
       "#0A0A0A",
@@ -1326,6 +1472,7 @@
     "description": "Pale pink playground with a live sign field driven by colour swatches, characters and sliders.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-playground",
+    "layout": "Bg pink pucat teks biru, panel field live kiri, form mono + 3 slider kanan.",
     "name": "BooleanSequence Playground",
     "palette": [
       "#006BFF",
@@ -1341,6 +1488,7 @@
     "description": "Exhibition page section with a three-monitor panel, statement, metadata grids and gallery placeholders.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-exhibition",
+    "layout": "Headline raksasa, panel 3 monitor, statement, grid metadata, galeri 3 panel.",
     "name": "BooleanSequence Exhibition",
     "palette": [
       "#0A0A0A",
@@ -1357,6 +1505,7 @@
     "description": "Warm grey footer with a giant scrolling sign marquee, statement and mono table in electric blue.",
     "font": "Grotesque sans + monospace labels",
     "id": "booleansequence-footer",
+    "layout": "Marquee raksasa berjalan, statement kiri, tabel mono + tombol biru kanan.",
     "name": "BooleanSequence Footer",
     "palette": [
       "#2E4BFF",
@@ -1372,6 +1521,7 @@
     "description": "Split cream and charcoal loader with a rotating monospace text spiral and a dotted progress pill.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-loader",
+    "layout": "Layar terbelah vertikal krem-charcoal, spiral teks mono, pill progress di tengah-atas.",
     "name": "Content Architecture Loader",
     "palette": [
       "#1B1B1B",
@@ -1387,8 +1537,10 @@
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (contentarch-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts. Layout: a cream #F1EEE4 header px-4 pt-5. Center max-w-3xl mx-auto charcoal #1B1B1B pill: rounded-full border-dotted border-[#8A8578], flex justify-between gap-4, py-2 pl-5 pr-2, cream text. Left logo mark: relative h-6 w-6, diagonal hairline h-px w-7 rotate-[-35deg], orange #FF7A00 dot h-1.5 w-1.5 bottom-right. Center links hidden md:flex gap-6 font-mono text-[11px] uppercase tracking-widest, hover orange; the PRICING link carries a small orange dot. Right cream rounded-full CTA px-4 py-2 font-mono text-[11px] uppercase (hidden small) plus hamburger h-9 w-9 rounded-full border-dotted md:hidden toggling Menu/X h-4 w-4; below, mobile dropdown rounded-md border-dotted bg-[#1B1B1B] p-4 listing links. Under it mt-3 max-w-3xl overflow-hidden rounded-sm border-dotted bg-[#E4DFD2] strip py-1.5: infinite 24s linear marquee (local keyframes) of repeated mono promo text-[11px] uppercase tracking-widest, duplicated for seamless loop. Props: links, promo, ctaLabel — all optional, placeholder defaults. State: open boolean toggling the mobile menu panel and hamburger icon.",
     "category": "content-architecture",
     "description": "Floating dark dotted pill navbar with mono links, an orange pricing dot, and a scrolling promo marquee strip.",
+    "designWidth": 768,
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-navbar",
+    "layout": "Pill gelap melayang di tengah plus strip marquee promo mono di bawahnya.",
     "name": "Content Architecture Navbar",
     "palette": [
       "#1B1B1B",
@@ -1407,6 +1559,7 @@
     "description": "Split hero with a giant two-line headline on cream and a rotating monospace text spiral on charcoal.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-hero",
+    "layout": "Split 50/50: teks krem kiri, spiral teks mono charcoal kanan; mobile tumpuk.",
     "name": "Content Architecture Hero",
     "palette": [
       "#1B1B1B",
@@ -1425,6 +1578,7 @@
     "description": "Cream cost section with an animated giant hour counter beside a dotted monospace receipt table grouped by day.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-cost",
+    "layout": "Headline besar, angka raksasa counter kiri, tabel struk mono DAY 01-05 kanan.",
     "name": "Content Architecture Cost",
     "palette": [
       "#1B1B1B",
@@ -1442,6 +1596,7 @@
     "description": "Charcoal feature index of ten numbered mono items with zig-zag indentation, expandable details, and a minimap.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-features",
+    "layout": "Bg charcoal, daftar 10 item bernomor zig-zag, minimap bar kanan-atas.",
     "name": "Content Architecture Features",
     "palette": [
       "#1B1B1B",
@@ -1459,6 +1614,7 @@
     "description": "IDE-style repository panel with edition tabs, a mono file explorer, markdown editor, minimap, and toggleable terminal.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-repo",
+    "layout": "Panel IDE: tab edisi, explorer kiri, editor tengah, minimap kanan, terminal bawah.",
     "name": "Content Architecture Repo",
     "palette": [
       "#1B1B1B",
@@ -1477,6 +1633,7 @@
     "description": "Two-column grid of six projects with monochrome ASCII dither thumbnails and mono captions.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-showcase",
+    "layout": "Grid 2 kolom 6 kartu, thumbnail dither karakter mono, caption mono kapital.",
     "name": "Content Architecture Showcase",
     "palette": [
       "#1B1B1B",
@@ -1494,6 +1651,7 @@
     "description": "Testimonial slider with a large charcoal dotted card, next-card peek, and mono prev/next controls.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-testimonials",
+    "layout": "Slider kartu charcoal besar, kartu berikut mengintip kanan, kontrol 01/03.",
     "name": "Content Architecture Testimonials",
     "palette": [
       "#1B1B1B",
@@ -1512,6 +1670,7 @@
     "description": "Ticket-style pricing card with giant price, edition toggle, feature checklist, and ASCII building illustration.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-pricing",
+    "layout": "Kartu tiket: harga raksasa charcoal kiri, ilustrasi ASCII krem kanan, perforasi dashed.",
     "name": "Content Architecture Pricing",
     "palette": [
       "#1B1B1B",
@@ -1530,6 +1689,7 @@
     "description": "Charcoal two-column FAQ with a sticky headline and an eight-question hairline mono accordion.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-faq",
+    "layout": "Bg charcoal 2 kolom: headline sticky kiri, accordion 8 pertanyaan kanan.",
     "name": "Content Architecture FAQ",
     "palette": [
       "#1B1B1B",
@@ -1547,6 +1707,7 @@
     "description": "Airy centered closing section with a small charcoal text spiral, big headline, and one black button.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-cta",
+    "layout": "Tengah lapang: spiral kecil charcoal di krem, headline besar, satu tombol hitam.",
     "name": "Content Architecture CTA",
     "palette": [
       "#1B1B1B",
@@ -1564,6 +1725,7 @@
     "description": "Cream footer with diagonal logo mark, newsletter form, Resources and Legal columns, and a mono bottom bar.",
     "font": "Humanist sans + monospace labels",
     "id": "contentarch-footer",
+    "layout": "Hairline atas, newsletter kiri, kolom Resources tengah, Legal kanan, bar mono bawah.",
     "name": "Content Architecture Footer",
     "palette": [
       "#1B1B1B",
@@ -1581,6 +1743,7 @@
     "description": "Olive bar with small serif wordmark, mono uppercase links and a round menu button opening giant serif menu rows.",
     "font": "Serif display (Georgia) + monospace labels",
     "id": "dwell-navbar",
+    "layout": "Bar olive, wordmark serif kiri, tautan mono + tombol menu bundar kanan, panel menu serif raksasa.",
     "name": "Dwell Navbar",
     "palette": [
       "#373710",
@@ -1600,6 +1763,7 @@
     "description": "Sky-to-olive gradient hero like the original: giant sky serif words scattered around a central dusk-landscape media card, inset frame, supporting text and Register pill.",
     "font": "Serif display (Georgia) + monospace labels",
     "id": "dwell-hero",
+    "layout": "Frame inset berborder langit di atas gradasi olive, kata serif raksasa tersebar, kartu video tengah, pill register.",
     "name": "Dwell Hero",
     "palette": [
       "#373710",
@@ -1618,6 +1782,7 @@
     "description": "Chalk statement section: giant serif lead, struck-through rent and buy, then the third-way question and meet Dwell.",
     "font": "Serif display (Georgia) + monospace labels",
     "id": "dwell-intro",
+    "layout": "Pernyataan serif di kapur, rent/buy tercoret langit, pertanyaan jalan ketiga + meet Dwell.",
     "name": "Dwell Intro",
     "palette": [
       "#F5F4ED",
@@ -1635,6 +1800,7 @@
     "description": "Three numbered promise panels; the active one turns dark olive with sky numbering while the rest stay stone.",
     "font": "Serif display (Georgia) + monospace labels",
     "id": "dwell-pillars",
+    "layout": "3 panel janji bernomor, panel aktif olive gelap, CTA outline di tengah bawah.",
     "name": "Dwell Pillars",
     "palette": [
       "#F5F4ED",
@@ -1653,6 +1819,7 @@
     "description": "Night-olive comparison with a year 5/7/10 pill toggle driving sky versus moss wealth bars.",
     "font": "Serif display (Georgia) + monospace labels",
     "id": "dwell-comparison",
+    "layout": "Bg malam olive, toggle tahun 5/7/10, bar kekayaan langit vs moss, catatan ilustrasi.",
     "name": "Dwell Comparison",
     "palette": [
       "#161605",
@@ -1671,6 +1838,7 @@
     "description": "Sky-blue register section with serif interest tabs, pill inputs and a dark thank-you panel after submit.",
     "font": "Serif display (Georgia) + monospace labels",
     "id": "dwell-register",
+    "layout": "Bg biru awan, tab serif living/trades/enquiry, input pill, panel terima kasih olive.",
     "name": "Dwell Register",
     "palette": [
       "#D1E5F4",
@@ -1690,6 +1858,7 @@
     "description": "Chalk FAQ list of giant serif questions; the open one reveals a dark olive answer panel with video label.",
     "font": "Serif display (Georgia) + monospace labels",
     "id": "dwell-faq",
+    "layout": "Daftar pertanyaan serif raksasa, jawaban terbuka di panel olive + label video.",
     "name": "Dwell FAQ",
     "palette": [
       "#F5F4ED",
@@ -1707,6 +1876,7 @@
     "description": "Night-olive footer with giant sky serif headline, mono link grid, live Melbourne clock and legal row.",
     "font": "Serif display (Georgia) + monospace labels",
     "id": "dwell-footer",
+    "layout": "Judul serif langit raksasa di malam olive, grid tautan mono, jam Melbourne, bar legal.",
     "name": "Dwell Footer",
     "palette": [
       "#161605",
@@ -1727,6 +1897,7 @@
     "description": "Ivory bar with lowercase wordmark, mono uppercase links, language switch and outlined catalogue pill.",
     "font": "Mundial / Saans sans",
     "id": "koesia-navbar",
+    "layout": "Bar gading h-[72px], wordmark lowercase kiri, tautan mono tengah, bahasa + pill katalog kanan.",
     "name": "Koèsia Navbar",
     "palette": [
       "#FAF5EB",
@@ -1743,6 +1914,7 @@
     "description": "Ivory hero with a segmented cocoa ring sofa centred above a giant lowercase headline and dark pill CTA.",
     "font": "Mundial / Saans sans",
     "id": "koesia-hero",
+    "layout": "Gading, sofa cincin bersegmen cokelat tengah, headline lowercase raksasa kiri bawah, pill CTA tinta.",
     "name": "Koèsia Hero",
     "palette": [
       "#37231B",
@@ -1762,6 +1934,7 @@
     "description": "Collection finder with giant grey wordmark behind a ring sofa, side miniatures and a bordered name strip.",
     "font": "Mundial / Saans sans",
     "id": "koesia-collections",
+    "layout": "Wordmark abu raksasa di belakang sofa cincin, miniatur kiri-kanan, strip nama koleksi berborder dengan aktif tinta.",
     "name": "Koèsia Collections",
     "palette": [
       "#37231B",
@@ -1782,6 +1955,7 @@
     "description": "Essence statement with giant lowercase lead, Forma Comfort Emozione words and material paragraphs.",
     "font": "Mundial / Saans sans",
     "id": "koesia-essence",
+    "layout": "Statement lowercase besar kiri, kata Forma/Comfort/Emozione, dua paragraf material berhairline kanan.",
     "name": "Koèsia Essence",
     "palette": [
       "#FAF5EB",
@@ -1798,6 +1972,7 @@
     "description": "Four numbered collection rows with giant names, English taglines and segmented sofa visuals.",
     "font": "Mundial / Saans sans",
     "id": "koesia-featured",
+    "layout": "4 baris koleksi bernomor 01-04, nama raksasa + tagline, visual sofa bersegmen, hover aktif.",
     "name": "Koèsia Featured",
     "palette": [
       "#37231B",
@@ -1816,6 +1991,7 @@
     "description": "Dark cocoa manifesto with giant two-phrase headline, sand accent phrase and ivory pill CTA.",
     "font": "Mundial / Saans sans",
     "id": "koesia-manifesto",
+    "layout": "Bg cacao gelap, headline raksasa dua frasa aksen pasir, paragraf + pill CTA gading, dekor segmen kanan.",
     "name": "Koèsia Manifesto",
     "palette": [
       "#37231B",
@@ -1832,6 +2008,7 @@
     "description": "Dialogue contact section with lowercase headline left and underline form fields right, dark success panel.",
     "font": "Mundial / Saans sans",
     "id": "koesia-contact",
+    "layout": "Headline lowercase kiri + dekor segmen, form garis bawah 2 kolom kanan, panel sukses tinta.",
     "name": "Koèsia Contact",
     "palette": [
       "#FAF5EB",
@@ -1850,6 +2027,7 @@
     "description": "Ink footer with address, mono links, Instagram pill and a giant ivory lowercase wordmark.",
     "font": "Mundial / Saans sans",
     "id": "koesia-footer",
+    "layout": "Bg tinta, alamat + tautan mono + pill Instagram, wordmark gading raksasa, bar legal bawah.",
     "name": "Koèsia Footer",
     "palette": [
       "#32322E",
@@ -1866,6 +2044,7 @@
     "description": "Offwhite bar with green slash logo, centred grey pill nav, log in and dark Start for free pill.",
     "font": "Outfit",
     "id": "slate-navbar",
+    "layout": "Bar offwhite, logo garis hijau + SLATE, nav pill abu tengah aktif putih, Log in + pill forest kanan.",
     "name": "Slate Navbar",
     "palette": [
       "#00B72B",
@@ -1882,6 +2061,7 @@
     "description": "Offwhite hero with forest headline, three vertical media cards and a floating on-brand prompt pill.",
     "font": "Outfit",
     "id": "slate-hero",
+    "layout": "Headline forest kiri, 3 kartu vertikal (tengah sky teks lime), pill prompt melayang, chip Define/Create/Collaborate.",
     "name": "Slate Hero",
     "palette": [
       "#F5F5F4",
@@ -1902,6 +2082,7 @@
     "description": "Trusted-by statement over a hairline grid of twelve placeholder brand names.",
     "font": "Outfit",
     "id": "slate-trusted",
+    "layout": "Judul trusted-by 400+ brands, grid 12 nama brand placeholder berhairline 2/3/6 kolom.",
     "name": "Slate Trusted",
     "palette": [
       "#F5F5F4",
@@ -1916,6 +2097,7 @@
     "description": "Interactive product showcase: seven-product list left, colour-changing panel right.",
     "font": "Outfit",
     "id": "slate-showcase",
+    "layout": "List 7 produk kiri, panel kanan berubah warna per tab, tombol Discover.",
     "name": "Slate Showcase",
     "palette": [
       "#E1FF04",
@@ -1936,6 +2118,7 @@
     "description": "Forest statement with stacked giant One home for all things social lines in sky and lime.",
     "font": "Outfit",
     "id": "slate-statement",
+    "layout": "Bg forest, kata raksasa bertumpuk aksen sky/lime, paragraf + CTA lime.",
     "name": "Slate Statement",
     "palette": [
       "#14C8FF",
@@ -1953,6 +2136,7 @@
     "description": "Daily-workflow headline over a grid of six quote cards with green stars and initial avatars.",
     "font": "Outfit",
     "id": "slate-testimonials",
+    "layout": "Judul daily workflow, grid 6 kartu kutipan, bintang hijau, avatar inisial berwarna.",
     "name": "Slate Testimonials",
     "palette": [
       "#14C8FF",
@@ -1973,6 +2157,7 @@
     "description": "Five giant solution rows that fill with palette colours on hover, with rotating arrows.",
     "font": "Outfit",
     "id": "slate-solutions",
+    "layout": "5 baris solusi raksasa, hover terisi warna palet, panah ArrowUpRight berputar.",
     "name": "Slate Solutions",
     "palette": [
       "#14C8FF",
@@ -1992,6 +2177,7 @@
     "description": "Everything-in-one-place headline over seven product cards plus a lime filler cell.",
     "font": "Outfit",
     "id": "slate-products",
+    "layout": "Judul everything in one place, grid 7 kartu produk ikon lucide + sel pengisi lime.",
     "name": "Slate Products",
     "palette": [
       "#00B72B",
@@ -2012,6 +2198,7 @@
     "description": "Lime-to-green closing section with giant forest headline and dark Start for free pill.",
     "font": "Outfit",
     "id": "slate-cta",
+    "layout": "Gradasi lime-hijau, headline forest raksasa, pill CTA forest, dekor kartu sky/pink.",
     "name": "Slate CTA",
     "palette": [
       "#E1FF04",
@@ -2032,6 +2219,7 @@
     "description": "Forest footer with logo, tagline, five link columns and a legal bottom bar.",
     "font": "Outfit",
     "id": "slate-footer",
+    "layout": "Bg forest, logo + tagline + sosial, 5 kolom tautan, bar legal bawah.",
     "name": "Slate Footer",
     "palette": [
       "#0D2E30",
@@ -2048,6 +2236,7 @@
     "description": "Light bar with two-line wordmark and black redaction bars, partner label, stacked vertical nav and Let's Talk link.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-navbar",
+    "layout": "Bar terang, logo dua baris + bar hitam, label partner, nav vertikal bertumpuk kanan, Let's Talk.",
     "name": "Baseline Navbar",
     "palette": [
       "#D9D9D9",
@@ -2065,6 +2254,7 @@
     "description": "Hairline grid hero: square black and grey CTAs with small copy left, giant grey-to-black headline and black glitch panel right, serif stats below.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-hero",
+    "layout": "Grid hairline 2 kolom, tombol persegi hitam+abu kiri bawah, headline raksasa abu ke hitam + panel glitch hitam kanan, statistik serif bawah.",
     "name": "Baseline Hero",
     "palette": [
       "#CDCDCD",
@@ -2085,6 +2275,7 @@
     "description": "Dark section with a large word-by-word statement in graded white opacity and serif italic accents.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-manifesto",
+    "layout": "Bg gelap #131313, statement besar kata per kata opacity bertingkat, aksen serif italic.",
     "name": "Baseline Manifesto",
     "palette": [
       "#131313"
@@ -2098,6 +2289,7 @@
     "description": "Three case-study rows with mono service tags, abstract black-grey visuals and serif result metrics, hover to activate.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-cases",
+    "layout": "3 baris case study, tag mono layanan, visual abstrak hitam-abu, metrik serif, hover aktif.",
     "name": "Baseline Cases",
     "palette": [
       "#040404",
@@ -2118,6 +2310,7 @@
     "description": "Brands-we-worked-with hairline name grid with serif 1M+ and $100M+ proof stats.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-clients",
+    "layout": "Grid nama brand berhairline, statistik bukti serif 1M+ dan $100M+.",
     "name": "Baseline Clients",
     "palette": [
       "#F6F6F6",
@@ -2134,6 +2327,7 @@
     "description": "White about section with giant 75+ brands statement and three quote cards.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-about",
+    "layout": "Statement raksasa 75+ brands, 3 kartu kutipan testimoni.",
     "name": "Baseline About",
     "palette": [
       "#040404",
@@ -2151,6 +2345,7 @@
     "description": "Three steps process with numbered rows, durations and The words / The look / The rules sub-blocks.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-process",
+    "layout": "Proses 3 langkah bernomor 01-03, durasi, sub-blok The words/The look/The rules.",
     "name": "Baseline Process",
     "palette": [
       "#F6F6F6",
@@ -2169,6 +2364,7 @@
     "description": "FAQ with category tabs (General, Scope, Pricing, Progress, Timelines, Legal) and an accordion.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-faq",
+    "layout": "FAQ tab kategori General/Scope/Pricing/Progress/Timelines/Legal + accordion.",
     "name": "Baseline FAQ",
     "palette": [
       "#040404",
@@ -2185,6 +2381,7 @@
     "description": "Closing CTA over a near-black footer with mono link columns, philosophy paragraph and redaction-bar wordmark.",
     "font": "Geist / Hedvig Letters Serif",
     "id": "baseline-footer",
+    "layout": "CTA penutup + footer #101010, kolom tautan label mono, paragraf philosophy, wordmark bar hitam.",
     "name": "Baseline Footer",
     "palette": [
       "#101010",
@@ -2205,6 +2402,7 @@
     "description": "Ink loading screen with giant condensed counter, Sports is culture line and flare progress bar.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-loader",
+    "layout": "Layar ink, counter condensed raksasa, Sports is culture, progress bar flare.",
     "name": "Bushkoppies Loader",
     "palette": [
       "#161615",
@@ -2222,6 +2420,7 @@
     "description": "Broadcast bar with condensed wordmark, centred uppercase nav and pulsing ON AIR indicator.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-navbar",
+    "layout": "Bar broadcast, wordmark condensed, nav uppercase tengah, indikator ON AIR berdenyut.",
     "name": "Bushkoppies Navbar",
     "palette": [
       "#161615",
@@ -2237,6 +2436,7 @@
     "description": "Live-broadcast hero: giant condensed cream headline right, Now showing block with progress left, Sound off pill.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-hero",
+    "layout": "Hero siaran langsung, headline condensed cream raksasa kanan, blok Now showing + progress kiri bawah, pill Sound off.",
     "name": "Bushkoppies Hero",
     "palette": [
       "#161615",
@@ -2256,6 +2456,7 @@
     "description": "Ink ticker bar with orange LIVE block, scrolling client marquee with gold triangles and live SAST clock.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-ticker",
+    "layout": "Bar ink, blok LIVE oranye, marquee nama klien segitiga gold, jam SAST live.",
     "name": "Bushkoppies Ticker",
     "palette": [
       "#161615",
@@ -2273,6 +2474,7 @@
     "description": "(01) The belief manifesto with giant condensed headline and flare accents on cream.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-belief",
+    "layout": "(01) The belief, headline condensed raksasa aksen flare di cream.",
     "name": "Bushkoppies Belief",
     "palette": [
       "#FFFEE2",
@@ -2291,6 +2493,7 @@
     "description": "(02) Highlights fixtures table: No. Client Project Discipline rows with hover preview panel.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-fixtures",
+    "layout": "(02) The fixtures, tabel No./Client/Project/Discipline, panel preview hover.",
     "name": "Bushkoppies Fixtures",
     "palette": [
       "#2E64F8",
@@ -2310,6 +2513,7 @@
     "description": "(03) The lens: four numbered print-style project cards with Live/Campaign/Design/Film labels.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-lens",
+    "layout": "(03) The lens, 4 kartu print bernomor label Live/Campaign/Design/Film.",
     "name": "Bushkoppies Lens",
     "palette": [
       "#2E64F8",
@@ -2329,6 +2533,7 @@
     "description": "(04) Services The line-up: six football positions mapped to agency services, interactive rows.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-lineup",
+    "layout": "(04) The line-up, 6 posisi bola dipetakan ke layanan, baris interaktif.",
     "name": "Bushkoppies Lineup",
     "palette": [
       "#FFFEE2",
@@ -2347,6 +2552,7 @@
     "description": "(05) Played with: giant condensed placeholder brand names grid with flare hover.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-clients",
+    "layout": "(05) Played with, grid nama brand condensed raksasa hover flare.",
     "name": "Bushkoppies Clients",
     "palette": [
       "#E9E8CF",
@@ -2363,6 +2569,7 @@
     "description": "(06) The wall closing section: Proof is in the play headline over a draggable tile wall.",
     "font": "Nudge / Nudge Wide",
     "id": "bushkoppies-wall",
+    "layout": "(06) The wall penutup, headline Proof is in the play, dinding tile bisa digeser.",
     "name": "Bushkoppies Wall",
     "palette": [
       "#F96D3D",
@@ -2382,6 +2589,7 @@
     "description": "Black preloader with circular logo, giant 0 to 100 counter and thin progress bar.",
     "font": "FK Grotesk",
     "id": "autopilot-preloader",
+    "layout": "Layar hitam, logo lingkaran, counter raksasa 0-100, progress bar tipis.",
     "name": "Autopilot Preloader",
     "palette": [
       "#0D0D0D",
@@ -2400,6 +2608,7 @@
     "description": "Black bar with circular logo, Menu pill, illustrative note and white Launch a Fund pill; full menu overlay.",
     "font": "FK Grotesk",
     "id": "autopilot-navbar",
+    "layout": "Bar hitam, logo lingkaran + pill Menu, catatan illustrative, pill putih Launch a Fund, overlay menu.",
     "name": "Autopilot Navbar",
     "palette": [
       "#0D0D0D",
@@ -2418,6 +2627,7 @@
     "description": "Black hero: ticker chips and headline left, tilted glass chart cards centre, giant Autopilot wordmark bottom left.",
     "font": "FK Grotesk",
     "id": "autopilot-hero",
+    "layout": "Hero hitam, chip ticker + headline kiri, kartu chart kaca miring tengah, wordmark raksasa bawah kiri.",
     "name": "Autopilot Hero",
     "palette": [
       "#3CBE69",
@@ -2438,6 +2648,7 @@
     "description": "Launch steps 01-03 interactive tabs beside a CSS phone mockup with stock allocations.",
     "font": "FK Grotesk",
     "id": "autopilot-steps",
+    "layout": "Step 01-03 tab interaktif, mockup ponsel CSS daftar saham + alokasi.",
     "name": "Autopilot Steps",
     "palette": [
       "#0D0D0D",
@@ -2457,6 +2668,7 @@
     "description": "It's your time to take off comparison: 10 years $56M versus $1B in under a year, CSS bars.",
     "font": "FK Grotesk",
     "id": "autopilot-takeoff",
+    "layout": "Perbandingan 10 tahun $56M vs $1B kurang dari setahun, bar CSS.",
     "name": "Autopilot Takeoff",
     "palette": [
       "#0D0D0D",
@@ -2477,6 +2689,7 @@
     "description": "Pilot Stories carousel with AUM, subscribers and piloting-since stats per card.",
     "font": "FK Grotesk",
     "id": "autopilot-stories",
+    "layout": "Carousel Pilot Stories, statistik AUM/subscribers/piloting since per kartu.",
     "name": "Autopilot Stories",
     "palette": [
       "#0D0D0D",
@@ -2497,6 +2710,7 @@
     "description": "Three giant totals: $12.4B connected, $8.9M payouts, $2B invested.",
     "font": "FK Grotesk",
     "id": "autopilot-stats",
+    "layout": "Tiga total raksasa $12.4B, $8.9M, $2B dengan label as of.",
     "name": "Autopilot Stats",
     "palette": [
       "#0D0D0D",
@@ -2514,6 +2728,7 @@
     "description": "Investing Legends name rows with hover states and Hall of Fame link.",
     "font": "FK Grotesk",
     "id": "autopilot-halloffame",
+    "layout": "Baris nama Investing Legends hover, tautan Hall of Fame.",
     "name": "Autopilot Hall of Fame",
     "palette": [
       "#0D0D0D",
@@ -2532,6 +2747,7 @@
     "description": "Most Asked Questions accordion, showing 5 out of 20 items.",
     "font": "FK Grotesk",
     "id": "autopilot-faq",
+    "layout": "Accordion Most Asked Questions, 5 dari 20 item.",
     "name": "Autopilot FAQ",
     "palette": [
       "#0D0D0D",
@@ -2550,6 +2766,7 @@
     "description": "Tap-to-launch CTA over black footer with link columns, giant wordmark and legal bar.",
     "font": "FK Grotesk",
     "id": "autopilot-footer",
+    "layout": "CTA tap + footer hitam, kolom tautan, wordmark raksasa, bar legal.",
     "name": "Autopilot Footer",
     "palette": [
       "#0D0D0D",
@@ -2569,6 +2786,7 @@
     "description": "Dark studio loader with Accendo lo studio line, lime progress bar and credit.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-loader",
+    "layout": "Loader gelap, Accendo lo studio, progress lime, kredit dverso.",
     "name": "Vibe2Vibe Loader",
     "palette": [
       "#121418",
@@ -2586,6 +2804,7 @@
     "description": "OS title bar plus floating glass dock of six colourful room icons with labels.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-navbar",
+    "layout": "Title bar OS + dock kaca 6 ikon ruangan warna-warni berlabel.",
     "name": "Vibe2Vibe Navbar",
     "palette": [
       "#DFE5EC",
@@ -2606,6 +2825,7 @@
     "description": "OS window framing a poster-collage bedroom: desk with speakers and laptop, bed, CRT and colourful dock.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-room",
+    "layout": "Jendela OS, kamar kolase poster, meja speaker+laptop, kasur, CRT, dock warna-warni.",
     "name": "Vibe2Vibe Room",
     "palette": [
       "#DFE5EC",
@@ -2626,6 +2846,7 @@
     "description": "Scrivania sampler: 4x4 glowing pads, waveform bars and Spotify track card.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-desk",
+    "layout": "Sampler Scrivania, pad 4x4 menyala, waveform, kartu track Spotify.",
     "name": "Vibe2Vibe Desk",
     "palette": [
       "#C6F432",
@@ -2646,6 +2867,7 @@
     "description": "CRT race minigame screen with scanlines, perspective road, HUD and leaderboard.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-race",
+    "layout": "CRT balap scanline, jalan perspektif, HUD, leaderboard.",
     "name": "Vibe2Vibe Race",
     "palette": [
       "#121418",
@@ -2666,6 +2888,7 @@
     "description": "Desktop OS emulation: blue gradient, icons, open window with traffic lights and taskbar clock.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-os",
+    "layout": "Emulasi OS desktop biru, ikon, jendela traffic-light, taskbar jam.",
     "name": "Vibe2Vibe OS",
     "palette": [
       "#C6F432",
@@ -2686,6 +2909,7 @@
     "description": "Muro poster wall with red graffiti, spray colour picker and clickable tags.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-graffiti",
+    "layout": "Muro kolase poster, graffiti merah, pemilih warna semprot, tag klik.",
     "name": "Vibe2Vibe Graffiti",
     "palette": [
       "#C6F432",
@@ -2706,6 +2930,7 @@
     "description": "Canestro hoop minigame on the poster wall with score and streak.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-basket",
+    "layout": "Canestro ring di dinding poster, skor dan streak.",
     "name": "Vibe2Vibe Basket",
     "palette": [
       "#2F6FE0",
@@ -2726,6 +2951,7 @@
     "description": "Dark closing block with pixel wordmark, room list, credit and mini dock.",
     "font": "Inter / Silkscreen",
     "id": "vibe2vibe-footer",
+    "layout": "Penutup gelap, wordmark pixel, daftar ruangan, kredit, dock mini.",
     "name": "Vibe2Vibe Footer",
     "palette": [
       "#DFE5EC",

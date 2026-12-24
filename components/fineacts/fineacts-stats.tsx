@@ -12,7 +12,9 @@ export default function FineActsStats({ label = "We've been busy.", items = [{ l
         <ul className="flex flex-col gap-4">
           {items.map((it, i) => <li key={it.label}><button onClick={() => setActive(i)} className="flex items-center gap-3 text-left text-3xl leading-tight md:text-4xl" style={{ color: active === i ? "#050505" : "#B98AAE" }}>{active === i && <span className="h-3 w-3 rounded-full bg-[#050505]" />}{it.label}</button></li>)}
         </ul>
-        <div className="text-[160px] font-bold leading-none md:text-[320px]">{items[active].value}<span className="align-top text-[80px] md:text-[160px]">+</span></div>
+        <div className="@container">
+          <div className="text-[min(45cqw,320px)] font-bold leading-none">{items[active].value}<span className="align-top text-[0.5em]">+</span></div>
+        </div>
       </div>
     </section>
   );

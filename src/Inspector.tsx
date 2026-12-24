@@ -4,7 +4,7 @@ import {
   Minimize, Monitor, Smartphone, Tablet, X,
 } from "lucide-react";
 
-import { getSource } from "./source";
+import { getPrompt, getSource } from "./source";
 
 const CodePanel = lazy(() => import("./CodePanel"));
 export function Dropdown({ label, value, options, onChange }: {
@@ -105,9 +105,24 @@ function DevicePreview({ id, name }: { id: string; name: string }) {
   );
 }
 
-export function Inspector({ entry, layout, position, total, move, close, copy, notice }: {
-  entry: { id: string; name: string; category: string; description: string; added: string; path: string; font: string; palette: string[]; aiPrompt?: string };
-  layout?: string;
+function PromptPanel({ id }: { id: string }) {
+  const [prompt, setPrompt] = useState("");
+  useEffect(() => {
+    let active = true;
+    getPrompt(id).then(text => { if (active) setPrompt(text); })
+      .catch(() => { if (active) setPrompt("Prompt gagal dimuat. Coba buka kembali tab AI Prompt."); });
+    return () => { active = false; };
+  }, [id]);
+  return prompt ? (
+    <article className="mx-auto max-w-3xl px-6 py-8">
+      <h3 className="mb-3 text-xl font-bold">Prompt AI</h3>
+      <p className="whitespace-pre-wrap leading-7 [overflow-wrap:anywhere]">{prompt}</p>
+    </article>
+  ) : <div className="vault-loading">Memuat prompt…</div>;
+}
+
+export function Inspector({ entry, position, total, move, close, copy, notice }: {
+  entry: { id: string; name: string; category: string; description: string; added: string; path: string; font: string; palette: string[]; layout?: string };
   position: number;
   total: number;
   move: (index: number) => void;
@@ -130,7 +145,6 @@ export function Inspector({ entry, layout, position, total, move, close, copy, n
       el.close();
     };
   }, []);
-  const prompt = entry.aiPrompt ?? "";
   return (
     <dialog ref={dialog} aria-label={"Detail " + entry.name} onCancel={event => {
       if (focusMode) { event.preventDefault(); setFocusMode(false); } else close();
@@ -165,7 +179,7 @@ export function Inspector({ entry, layout, position, total, move, close, copy, n
               onClick={() => { setTab(item); screen.current?.scrollTo(0, 0); }}>{item}</button>
           ))}
           <button className="vault-tool ml-auto bg-lime text-[#111110]" title={tab === "AI Prompt" ? "Salin prompt" : "Salin kode"}
-            onClick={() => tab === "AI Prompt" ? copy(prompt, "Prompt AI") : copy(getSource(entry.path), "Kode")}>
+            onClick={() => tab === "AI Prompt" ? copy(getPrompt(entry.id), "Prompt AI") : copy(getSource(entry.path), "Kode")}>
             <ClipboardCopy size={16}/><span className="hidden sm:inline">{tab === "AI Prompt" ? "Salin prompt" : "Salin kode"}</span>
           </button>
         </div>
@@ -178,16 +192,13 @@ export function Inspector({ entry, layout, position, total, move, close, copy, n
               <CodePanel path={entry.path}/>
             </Suspense>
           ) : (
-            <article className="mx-auto max-w-3xl px-6 py-8">
-              <h3 className="mb-3 text-xl font-bold">Prompt AI</h3>
-              <p className="whitespace-pre-wrap leading-7 [overflow-wrap:anywhere]">{prompt}</p>
-            </article>
+            <PromptPanel id={entry.id}/>
           )}
         <section className="mx-auto grid max-w-5xl gap-6 px-5 py-8 text-sm leading-relaxed md:grid-cols-2">
           <div>
             <p className="mb-2 font-mono text-xs">{entry.category} · {entry.added}</p>
             <p>{entry.description}</p>
-            <p className="mt-2 text-ink/70">{layout}</p>
+            <p className="mt-2 text-ink/70">{entry.layout}</p>
           </div>
           <div className="min-w-0">
             <p>Font · {entry.font}</p>

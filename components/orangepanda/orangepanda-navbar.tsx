@@ -59,7 +59,7 @@ export default function OrangePandaNavbar({
 
         {/* Nav kanan */}
         <nav
-          className="hidden items-center gap-6 md:flex"
+          className="hidden items-center gap-4 md:flex lg:gap-6"
           aria-label="Primary"
         >
           {links.map((link) => (
