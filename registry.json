@@ -3160,5 +3160,296 @@
       "#D6022D"
     ],
     "path": "components/norry/norry-footer.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-loader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Full-height section min-height 640px on #0D0906 near-black, padding 40px vertical and 20px horizontal rising to 40px. Top mono eyebrow in #C9A44D, centred 112px double-ring droplet mark, serif tracking-wide #F3DFA2 wordmark clamp 40px to 72px, 56px percentage counter and 280px progress hairline filling in #E8C874, sound note pinned at the bottom. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Dark loading screen with gold droplet ring, percentage counter and progress hairline.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-loader",
+    "name": "Avelion Loader",
+    "palette": [
+      "#0D0906",
+      "#F5F4F1",
+      "#C9A44D",
+      "#E8C874",
+      "#F3DFA2"
+    ],
+    "path": "components/avelion/avelion-loader.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Header on #0D0906, max-width 1440px, padding 20px vertical and 20px horizontal rising to 48px. Left rounded-full logo pill bordered #C9A44D with gold A and mono tracking 0.35em wordmark. Centre pill nav on #181109 with 11px uppercase mono links, active link filled #C9A44D. Right #E8C874 rounded-full talk button with arrow, mobile menu button and numbered Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Floating pill navigation with gold logo pill, centre menu pill and gold talk button.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-navbar",
+    "name": "Avelion Navbar",
+    "palette": [
+      "#0D0906",
+      "#F5F4F1",
+      "#C9A44D",
+      "#E8C874",
+      "#F3DFA2",
+      "#181109",
+      "#21170E"
+    ],
+    "path": "components/avelion/avelion-navbar.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #0D0906 with radial #8A6B25 glow, max-width 1440px, two columns on desktop, padding 64px top and 80px bottom rising to 96px and 112px, horizontal padding 20px to 48px. Left mono eyebrow in #E8C874, clamp 52px to 104px headline with #C9A44D droplet word, 19px subline and orbit selector pills. Right 520px SVG droplet gradient #E8C874 to #8A6B25 Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, subline, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Gold particle droplet with orbit rings beside a giant droplet headline on near-black.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-hero",
+    "name": "Avelion Hero",
+    "palette": [
+      "#0D0906",
+      "#F5F4F1",
+      "#8A6B25",
+      "#21170E",
+      "#E8C874",
+      "#C9A44D",
+      "#F3DFA2",
+      "#FFF6DC"
+    ],
+    "path": "components/avelion/avelion-hero.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-sequence.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #120D09, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Mono chapter label in #C9A44D, twelve-column grid with clamp 44px to 84px headline and serif italic #E8C874 accent beside 18px body copy. Below, four-column hairline grid of step buttons on #181109, active step on #21170E with 40px gold underline bar. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: chapter, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Chapter 02 science-to-daily-use statement with four selectable process steps.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-sequence",
+    "name": "Avelion Sequence",
+    "palette": [
+      "#120D09",
+      "#F5F4F1",
+      "#C9A44D",
+      "#E8C874",
+      "#F3DFA2",
+      "#21170E",
+      "#181109"
+    ],
+    "path": "components/avelion/avelion-sequence.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-format.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #0D0906, max-width 1440px, two columns on desktop, padding 80px vertical rising to 112px. Left 480px tall gradient glass bottle 240px wide from #21170E to #8A6B25 with pipette cap and mono label. Right mono chapter label, clamp 44px to 80px headline with serif italic accent, 18px body, three-column stat grid on #181109 with 40px Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: chapter, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Chapter 03 bottle format with 30 ml, 1 ml and servings stat grid.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-format",
+    "name": "Avelion Format",
+    "palette": [
+      "#0D0906",
+      "#F5F4F1",
+      "#C9A44D",
+      "#21170E",
+      "#120D09",
+      "#8A6B25",
+      "#181109",
+      "#E8C874"
+    ],
+    "path": "components/avelion/avelion-format.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-collections.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #120D09, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Mono chapter label, clamp 44px to 80px headline beside 380px intro copy. Four cards gap 16px, rounded 28px, on #181109 with dashed 96px orbit ring, gradient gold core and moving satellite dot; active card bordered #E8C874 on #21170E, 24px Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: chapter, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Chapter 04 four orbiting collection cards with selectable orbit marks.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-collections",
+    "name": "Avelion Collections",
+    "palette": [
+      "#120D09",
+      "#F5F4F1",
+      "#C9A44D",
+      "#E8C874",
+      "#21170E",
+      "#181109",
+      "#F3DFA2",
+      "#8A6B25"
+    ],
+    "path": "components/avelion/avelion-collections.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-swiss.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Light section on #F5F4F1 paper, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px, oversized serif italic CH watermark in #C9A44D at 15 percent opacity. Mono chapter label in #8A6B25, clamp 48px to 96px headline with serif italic accent, 18px body, four proof pills with check icons, active pill filled Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: chapter, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Chapter 05 Swiss-made light statement with oversized serif watermark.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-swiss",
+    "name": "Avelion Swiss",
+    "palette": [
+      "#F5F4F1",
+      "#0D0906",
+      "#C9A44D",
+      "#8A6B25",
+      "#F3DFA2"
+    ],
+    "path": "components/avelion/avelion-swiss.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-origin.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #0D0906, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Mono chapter label in #C9A44D, then three stacked statement buttons at clamp 42px to 96px, inactive lines at 30 percent paper opacity, middle line serif italic in #E8C874. Bottom hairline row pairs 16px origin note with mono St. Gallen label. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: chapter, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Chapter 06 three-line origin statement with hover emphasis.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-origin",
+    "name": "Avelion Origin",
+    "palette": [
+      "#0D0906",
+      "#F5F4F1",
+      "#C9A44D",
+      "#E8C874"
+    ],
+    "path": "components/avelion/avelion-origin.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-liquid.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #181109 with centred radial #8A6B25 glow, max-width 1100px centred, padding 80px vertical rising to 112px. Mono chapter label, clamp 44px to 88px headline with serif italic #E8C874 liquid word, row of seven growing droplet buttons from 22px to 52px filled #C9A44D when selected, 18px body copy and mono drop-count readout in #F3DFA2. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: chapter, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Chapter 07 turns-liquid centrepiece with selectable droplet scale.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-liquid",
+    "name": "Avelion Liquid",
+    "palette": [
+      "#181109",
+      "#F5F4F1",
+      "#8A6B25",
+      "#C9A44D",
+      "#E8C874",
+      "#F3DFA2"
+    ],
+    "path": "components/avelion/avelion-liquid.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-your-drop.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #0D0906, max-width 1440px, two columns on desktop, padding 80px vertical rising to 112px. Left mono chapter label, clamp 44px to 80px headline with serif italic accent, 18px body, three path pills with active pill filled #E8C874, paper rounded-full call to action and 12px supplement disclaimer. Right 520px gradient bottle 250px wide with Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: chapter, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Chapter 08 closing call with path selector and labelled bottle visual.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-your-drop",
+    "name": "Avelion Your Drop",
+    "palette": [
+      "#0D0906",
+      "#F5F4F1",
+      "#C9A44D",
+      "#E8C874",
+      "#F3DFA2",
+      "#21170E",
+      "#8A6B25",
+      "#181109"
+    ],
+    "path": "components/avelion/avelion-your-drop.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-ticker.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Full-width band on #C9A44D gold with #0D0906 text, bordered top and bottom, 16px vertical padding. Mono 12px uppercase claims tracking 0.25em separated by sparkle icons, duplicated row translating minus 50 percent over 22 seconds, round 36px near-black pause button pinned at the right edge. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: claims, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Gold claims marquee band with pause control.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-ticker",
+    "name": "Avelion Ticker",
+    "palette": [
+      "#C9A44D",
+      "#0D0906",
+      "#F3DFA2"
+    ],
+    "path": "components/avelion/avelion-ticker.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-different.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Light section on #F5F4F1, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Mono eyebrow in #8A6B25, twelve-column headline row clamp 42px to 76px with serif italic accent beside 17px body. Four-column hairline grid rounded 28px; each cell has mono number, gold icon, 23px title and 15px line; active cell inverts to Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Why-different numbered feature grid on paper with dark active cell.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-different",
+    "name": "Avelion Different",
+    "palette": [
+      "#F5F4F1",
+      "#0D0906",
+      "#8A6B25",
+      "#F3DFA2",
+      "#C9A44D"
+    ],
+    "path": "components/avelion/avelion-different.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-paths.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #120D09, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Clamp 42px to 80px headline with serif italic #E8C874 accent and 17px intro. Three cards gap 16px rounded 28px on #181109, mono number and arrow row, 44px serif italic #F3DFA2 path name, 18px line, hairline-separated mono product codes; active card Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Three daily-system path cards with serif names and product codes.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-paths",
+    "name": "Avelion Paths",
+    "palette": [
+      "#120D09",
+      "#F5F4F1",
+      "#E8C874",
+      "#21170E",
+      "#181109",
+      "#C9A44D",
+      "#F3DFA2"
+    ],
+    "path": "components/avelion/avelion-paths.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-story.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Light section on #F5F4F1, max-width 1440px, twelve-column grid, padding 80px vertical rising to 112px. Left five columns hold mono eyebrow, clamp 42px to 68px headline with serif italic accent and 300px radial gold visual from #F3DFA2 through #C9A44D to #21170E. Right seven columns hold three 20px paragraphs with 72px serif drop cap in #C9A44D and selectable proof chips, Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Editorial story column with drop cap, gold visual and proof chips.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-story",
+    "name": "Avelion Story",
+    "palette": [
+      "#F5F4F1",
+      "#0D0906",
+      "#8A6B25",
+      "#C9A44D",
+      "#F3DFA2",
+      "#21170E",
+      "#E8C874"
+    ],
+    "path": "components/avelion/avelion-story.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-connect.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Section on #0D0906 with radial #8A6B25 glow top right, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Mono partner eyebrow in #C9A44D, clamp 46px to 96px headline with serif italic #E8C874 conversation word, gold rounded-full email button and outlined phone pill, mono performance longevity access footer line. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: eyebrow, email, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Partner conversation closing call with gold email pill.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-connect",
+    "name": "Avelion Connect",
+    "palette": [
+      "#0D0906",
+      "#F5F4F1",
+      "#8A6B25",
+      "#C9A44D",
+      "#E8C874",
+      "#F3DFA2"
+    ],
+    "path": "components/avelion/avelion-connect.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (avelion-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Cormorant Garamond serif italic accents, IBM Plex Sans body and IBM Plex Mono labels via inline fontFamily with Georgia, Arial and monospace fallbacks. Layout: Footer on #120D09, max-width 1440px, padding 64px top rising to 80px and 40px bottom, horizontal padding 20px to 48px. Twelve-column grid: five-column brand block with gold A, mono wordmark and 30px serif italic tagline plus back-to-top pill; three-column explore links with #E8C874 active state; four-column find-us block with underlined #F3DFA2 email. Hairline legal bar with imprint, Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, email, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "avelion",
+    "description": "Dark footer with serif tagline, explore links and find-us column.",
+    "font": "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono",
+    "id": "avelion-footer",
+    "name": "Avelion Footer",
+    "palette": [
+      "#120D09",
+      "#F5F4F1",
+      "#E8C874",
+      "#F3DFA2",
+      "#C9A44D"
+    ],
+    "path": "components/avelion/avelion-footer.tsx"
   }
 ]

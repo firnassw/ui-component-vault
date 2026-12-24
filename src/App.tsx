@@ -235,6 +235,23 @@ import NorryFaq from "../components/norry/norry-faq";
 import NorryCta from "../components/norry/norry-cta";
 import NorryFooter from "../components/norry/norry-footer";
 
+import AvelionLoader from "../components/avelion/avelion-loader";
+import AvelionNavbar from "../components/avelion/avelion-navbar";
+import AvelionHero from "../components/avelion/avelion-hero";
+import AvelionSequence from "../components/avelion/avelion-sequence";
+import AvelionFormat from "../components/avelion/avelion-format";
+import AvelionCollections from "../components/avelion/avelion-collections";
+import AvelionSwiss from "../components/avelion/avelion-swiss";
+import AvelionOrigin from "../components/avelion/avelion-origin";
+import AvelionLiquid from "../components/avelion/avelion-liquid";
+import AvelionYourDrop from "../components/avelion/avelion-your-drop";
+import AvelionTicker from "../components/avelion/avelion-ticker";
+import AvelionDifferent from "../components/avelion/avelion-different";
+import AvelionPaths from "../components/avelion/avelion-paths";
+import AvelionStory from "../components/avelion/avelion-story";
+import AvelionConnect from "../components/avelion/avelion-connect";
+import AvelionFooter from "../components/avelion/avelion-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -445,6 +462,22 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "norry-faq": NorryFaq,
   "norry-cta": NorryCta,
   "norry-footer": NorryFooter,
+  "avelion-loader": AvelionLoader,
+  "avelion-navbar": AvelionNavbar,
+  "avelion-hero": AvelionHero,
+  "avelion-sequence": AvelionSequence,
+  "avelion-format": AvelionFormat,
+  "avelion-collections": AvelionCollections,
+  "avelion-swiss": AvelionSwiss,
+  "avelion-origin": AvelionOrigin,
+  "avelion-liquid": AvelionLiquid,
+  "avelion-your-drop": AvelionYourDrop,
+  "avelion-ticker": AvelionTicker,
+  "avelion-different": AvelionDifferent,
+  "avelion-paths": AvelionPaths,
+  "avelion-story": AvelionStory,
+  "avelion-connect": AvelionConnect,
+  "avelion-footer": AvelionFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {

@@ -393,3 +393,35 @@
   Red-to-oxblood closing band aligning brand with growth, with appointment button and proof row.
 - Norry Footer (norry) — components/norry/norry-footer.tsx
   Near-black footer with giant wordmark, showreel button, link columns, newsletter and legal bar.
+- Avelion Loader (avelion) — components/avelion/avelion-loader.tsx
+  Dark loading screen with gold droplet ring, percentage counter and progress hairline.
+- Avelion Navbar (avelion) — components/avelion/avelion-navbar.tsx
+  Floating pill navigation with gold logo pill, centre menu pill and gold talk button.
+- Avelion Hero (avelion) — components/avelion/avelion-hero.tsx
+  Gold particle droplet with orbit rings beside a giant droplet headline on near-black.
+- Avelion Sequence (avelion) — components/avelion/avelion-sequence.tsx
+  Chapter 02 science-to-daily-use statement with four selectable process steps.
+- Avelion Format (avelion) — components/avelion/avelion-format.tsx
+  Chapter 03 bottle format with 30 ml, 1 ml and servings stat grid.
+- Avelion Collections (avelion) — components/avelion/avelion-collections.tsx
+  Chapter 04 four orbiting collection cards with selectable orbit marks.
+- Avelion Swiss (avelion) — components/avelion/avelion-swiss.tsx
+  Chapter 05 Swiss-made light statement with oversized serif watermark.
+- Avelion Origin (avelion) — components/avelion/avelion-origin.tsx
+  Chapter 06 three-line origin statement with hover emphasis.
+- Avelion Liquid (avelion) — components/avelion/avelion-liquid.tsx
+  Chapter 07 turns-liquid centrepiece with selectable droplet scale.
+- Avelion Your Drop (avelion) — components/avelion/avelion-your-drop.tsx
+  Chapter 08 closing call with path selector and labelled bottle visual.
+- Avelion Ticker (avelion) — components/avelion/avelion-ticker.tsx
+  Gold claims marquee band with pause control.
+- Avelion Different (avelion) — components/avelion/avelion-different.tsx
+  Why-different numbered feature grid on paper with dark active cell.
+- Avelion Paths (avelion) — components/avelion/avelion-paths.tsx
+  Three daily-system path cards with serif names and product codes.
+- Avelion Story (avelion) — components/avelion/avelion-story.tsx
+  Editorial story column with drop cap, gold visual and proof chips.
+- Avelion Connect (avelion) — components/avelion/avelion-connect.tsx
+  Partner conversation closing call with gold email pill.
+- Avelion Footer (avelion) — components/avelion/avelion-footer.tsx
+  Dark footer with serif tagline, explore links and find-us column.

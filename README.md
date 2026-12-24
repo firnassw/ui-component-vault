@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-183-111110)
+![Components](https://img.shields.io/badge/components-199-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (18 styles so far, latest: Agence Norry)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (19 styles so far, latest: Avelion)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-183 components across 29 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+199 components across 30 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -261,6 +261,22 @@ Requires Node.js 20+ and npm.
 | Norry FAQ | norry | Two-column FAQ accordion with sticky intro, booking card and six pre-project questions. | `components/norry/norry-faq.tsx` |
 | Norry CTA | norry | Red-to-oxblood closing band aligning brand with growth, with appointment button and proof row. | `components/norry/norry-cta.tsx` |
 | Norry Footer | norry | Near-black footer with giant wordmark, showreel button, link columns, newsletter and legal bar. | `components/norry/norry-footer.tsx` |
+| Avelion Loader | avelion | Dark loading screen with gold droplet ring, percentage counter and progress hairline. | `components/avelion/avelion-loader.tsx` |
+| Avelion Navbar | avelion | Floating pill navigation with gold logo pill, centre menu pill and gold talk button. | `components/avelion/avelion-navbar.tsx` |
+| Avelion Hero | avelion | Gold particle droplet with orbit rings beside a giant droplet headline on near-black. | `components/avelion/avelion-hero.tsx` |
+| Avelion Sequence | avelion | Chapter 02 science-to-daily-use statement with four selectable process steps. | `components/avelion/avelion-sequence.tsx` |
+| Avelion Format | avelion | Chapter 03 bottle format with 30 ml, 1 ml and servings stat grid. | `components/avelion/avelion-format.tsx` |
+| Avelion Collections | avelion | Chapter 04 four orbiting collection cards with selectable orbit marks. | `components/avelion/avelion-collections.tsx` |
+| Avelion Swiss | avelion | Chapter 05 Swiss-made light statement with oversized serif watermark. | `components/avelion/avelion-swiss.tsx` |
+| Avelion Origin | avelion | Chapter 06 three-line origin statement with hover emphasis. | `components/avelion/avelion-origin.tsx` |
+| Avelion Liquid | avelion | Chapter 07 turns-liquid centrepiece with selectable droplet scale. | `components/avelion/avelion-liquid.tsx` |
+| Avelion Your Drop | avelion | Chapter 08 closing call with path selector and labelled bottle visual. | `components/avelion/avelion-your-drop.tsx` |
+| Avelion Ticker | avelion | Gold claims marquee band with pause control. | `components/avelion/avelion-ticker.tsx` |
+| Avelion Different | avelion | Why-different numbered feature grid on paper with dark active cell. | `components/avelion/avelion-different.tsx` |
+| Avelion Paths | avelion | Three daily-system path cards with serif names and product codes. | `components/avelion/avelion-paths.tsx` |
+| Avelion Story | avelion | Editorial story column with drop cap, gold visual and proof chips. | `components/avelion/avelion-story.tsx` |
+| Avelion Connect | avelion | Partner conversation closing call with gold email pill. | `components/avelion/avelion-connect.tsx` |
+| Avelion Footer | avelion | Dark footer with serif tagline, explore links and find-us column. | `components/avelion/avelion-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

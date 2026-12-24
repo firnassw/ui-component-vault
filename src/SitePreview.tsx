@@ -26,6 +26,8 @@ import LoopsiiNav from "../components/loopsii/loopsii-navbar";
 import LoopsiiHero from "../components/loopsii/loopsii-hero";
 import NorryNav from "../components/norry/norry-navbar";
 import NorryHero from "../components/norry/norry-hero";
+import AvelionNav from "../components/avelion/avelion-navbar";
+import AvelionHero from "../components/avelion/avelion-hero";
 
 const examples = {
   agats: <AgatsHero/>,
@@ -46,6 +48,7 @@ const examples = {
   vibe2vibe: <VibeRoom/>,
   loopsii: <><LoopsiiNav/><LoopsiiHero/></>,
   norry: <><NorryNav/><NorryHero/></>,
+  avelion: <><AvelionNav/><AvelionHero/></>,
 };
 
 export default function SitePreview() {
