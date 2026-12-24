@@ -28,6 +28,8 @@ import NorryNav from "../components/norry/norry-navbar";
 import NorryHero from "../components/norry/norry-hero";
 import AvelionNav from "../components/avelion/avelion-navbar";
 import AvelionHero from "../components/avelion/avelion-hero";
+import RoveNav from "../components/rove/rove-navbar";
+import RoveHero from "../components/rove/rove-hero";
 
 const examples = {
   agats: <AgatsHero/>,
@@ -49,6 +51,7 @@ const examples = {
   loopsii: <><LoopsiiNav/><LoopsiiHero/></>,
   norry: <><NorryNav/><NorryHero/></>,
   avelion: <><AvelionNav/><AvelionHero/></>,
+  rove: <><RoveNav/><RoveHero/></>,
 };
 
 export default function SitePreview() {

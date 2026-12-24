@@ -252,6 +252,16 @@ import AvelionStory from "../components/avelion/avelion-story";
 import AvelionConnect from "../components/avelion/avelion-connect";
 import AvelionFooter from "../components/avelion/avelion-footer";
 
+import RoveNavbar from "../components/rove/rove-navbar";
+import RoveHero from "../components/rove/rove-hero";
+import RoveWork from "../components/rove/rove-work";
+import RovePurpose from "../components/rove/rove-purpose";
+import RoveServices from "../components/rove/rove-services";
+import RovePartners from "../components/rove/rove-partners";
+import RovePeople from "../components/rove/rove-people";
+import RoveCta from "../components/rove/rove-cta";
+import RoveFooter from "../components/rove/rove-footer";
+
 type RegistryEntry = {
   id: string;
   name: string;
@@ -478,6 +488,15 @@ const PREVIEW: Record<string, React.ComponentType> = {
   "avelion-story": AvelionStory,
   "avelion-connect": AvelionConnect,
   "avelion-footer": AvelionFooter,
+  "rove-navbar": RoveNavbar,
+  "rove-hero": RoveHero,
+  "rove-work": RoveWork,
+  "rove-purpose": RovePurpose,
+  "rove-services": RoveServices,
+  "rove-partners": RovePartners,
+  "rove-people": RovePeople,
+  "rove-cta": RoveCta,
+  "rove-footer": RoveFooter,
 };
 
 const LAYOUT_BY_ID: Record<string, string> = {

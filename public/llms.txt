@@ -425,3 +425,21 @@
   Partner conversation closing call with gold email pill.
 - Avelion Footer (avelion) — components/avelion/avelion-footer.tsx
   Dark footer with serif tagline, explore links and find-us column.
+- Rove Navbar (rove) — components/rove/rove-navbar.tsx
+  Violet header with italic wordmark, pill links and cream menu button opening a giant menu.
+- Rove Hero (rove) — components/rove/rove-hero.tsx
+  Violet hero with giant beyond headline, switchable work/play word and play-reel pill.
+- Rove Work (rove) — components/rove/rove-work.tsx
+  Featured work grid of six saturated colour-block project cards.
+- Rove Purpose (rove) — components/rove/rove-purpose.tsx
+  Deep-violet roving-with-purpose statement with belief pills.
+- Rove Services (rove) — components/rove/rove-services.tsx
+  Services and capabilities accordion with colour-coded rows and tag chips.
+- Rove Partners (rove) — components/rove/rove-partners.tsx
+  Partner logo wall and testimonial switcher on violet.
+- Rove People (rove) — components/rove/rove-people.tsx
+  Pink just-good-people manifesto with playful shape accents.
+- Rove CTA (rove) — components/rove/rove-cta.tsx
+  Blue ready-to-rove closing call with giant headline and talk button.
+- Rove Footer (rove) — components/rove/rove-footer.tsx
+  Deep-violet footer with giant italic wordmark and newsletter pill.

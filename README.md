@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-199-111110)
+![Components](https://img.shields.io/badge/components-208-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -30,7 +30,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (19 styles so far, latest: Avelion)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (20 styles so far, latest: Rove)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-199 components across 30 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+208 components across 31 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -277,6 +277,15 @@ Requires Node.js 20+ and npm.
 | Avelion Story | avelion | Editorial story column with drop cap, gold visual and proof chips. | `components/avelion/avelion-story.tsx` |
 | Avelion Connect | avelion | Partner conversation closing call with gold email pill. | `components/avelion/avelion-connect.tsx` |
 | Avelion Footer | avelion | Dark footer with serif tagline, explore links and find-us column. | `components/avelion/avelion-footer.tsx` |
+| Rove Navbar | rove | Violet header with italic wordmark, pill links and cream menu button opening a giant menu. | `components/rove/rove-navbar.tsx` |
+| Rove Hero | rove | Violet hero with giant beyond headline, switchable work/play word and play-reel pill. | `components/rove/rove-hero.tsx` |
+| Rove Work | rove | Featured work grid of six saturated colour-block project cards. | `components/rove/rove-work.tsx` |
+| Rove Purpose | rove | Deep-violet roving-with-purpose statement with belief pills. | `components/rove/rove-purpose.tsx` |
+| Rove Services | rove | Services and capabilities accordion with colour-coded rows and tag chips. | `components/rove/rove-services.tsx` |
+| Rove Partners | rove | Partner logo wall and testimonial switcher on violet. | `components/rove/rove-partners.tsx` |
+| Rove People | rove | Pink just-good-people manifesto with playful shape accents. | `components/rove/rove-people.tsx` |
+| Rove CTA | rove | Blue ready-to-rove closing call with giant headline and talk button. | `components/rove/rove-cta.tsx` |
+| Rove Footer | rove | Deep-violet footer with giant italic wordmark and newsletter pill. | `components/rove/rove-footer.tsx` |
 
 | BooleanSequence Loader | booleansequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

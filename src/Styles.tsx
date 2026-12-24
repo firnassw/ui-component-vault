@@ -26,6 +26,7 @@ const collection = [
   { name: "Loopsii", category: "Playful", font: "Saans / Geist Mono / Caveat", site: "loopsii", colors: ["#1C1C1A", "#C4F041", "#E2F298", "#F6F6F4", "#73736E", "#F6D0C7", "#D0E5F2", "#0F6E57"] },
   { name: "Agence Norry", category: "Editorial", font: "Overused Grotesk / Instrument Serif", site: "norry", colors: ["#FFF1E9", "#570000", "#D6022D", "#210000", "#E9C9BC", "#FFFFFF"] },
   { name: "Avelion", category: "Editorial", font: "Cormorant Garamond / IBM Plex Sans / IBM Plex Mono", site: "avelion", colors: ["#0D0906", "#C9A44D", "#E8C874", "#F3DFA2", "#F5F4F1", "#8A6B25", "#181109", "#120D09"] },
+  { name: "Rove", category: "Playful", font: "RoveOrbitGallant / Inter / Fragment Mono", site: "rove", colors: ["#6B00FF", "#1F004B", "#FDFAE9", "#FFABFC", "#0099FF", "#FFC308", "#53E6D3"] },
 ];
 
 type Style = typeof collection[number];

@@ -3451,5 +3451,170 @@
       "#C9A44D"
     ],
     "path": "components/avelion/avelion-footer.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Header on #6B00FF violet, max-width 1440px, padding 20px vertical and 20px horizontal rising to 48px. Left 30px black italic #FDFAE9 wordmark with #FFC308 dot. Centre pill links, active link filled #FDFAE9 with #1F004B text. Right cream rounded-full menu button; open state reveals stacked clamp 32px to 56px uppercase links with mono numbers and #FFC308 arrows separated by hairlines. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, menuLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Violet header with italic wordmark, pill links and cream menu button opening a giant menu.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-navbar",
+    "name": "Rove Navbar",
+    "palette": [
+      "#6B00FF",
+      "#FDFAE9",
+      "#FFC308",
+      "#1F004B",
+      "#FFABFC"
+    ],
+    "path": "components/rove/rove-navbar.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Section on #6B00FF with #0099FF and #FFABFC blurred glows and #53E6D3 ring accent, max-width 1440px, padding 56px top and 80px bottom rising to 80px and 112px, horizontal padding 20px to 48px. Mono eyebrow in #FFABFC, clamp 56px to 148px black uppercase headline with #FFC308 switchable final word underlined in #FFABFC, 19px subline beside #1F004B play-reel pill with #FFABFC play circle, Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: subline, reelLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Violet hero with giant beyond headline, switchable work/play word and play-reel pill.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-hero",
+    "name": "Rove Hero",
+    "palette": [
+      "#6B00FF",
+      "#FDFAE9",
+      "#0099FF",
+      "#FFABFC",
+      "#53E6D3",
+      "#FFC308",
+      "#1F004B"
+    ],
+    "path": "components/rove/rove-hero.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-work.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Section on #FDFAE9 cream, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Clamp 44px to 96px black uppercase heading with #6B00FF dot beside mono want-more label. Three-column grid gap 16px of 240px colour-block cards in #1F004B, #0099FF, #FFABFC, #FFC308, #53E6D3 and #6B00FF with mono tags and clamp 34px to 52px project names; active card shows Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Featured work grid of six saturated colour-block project cards.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-work",
+    "name": "Rove Work",
+    "palette": [
+      "#1F004B",
+      "#FFC308",
+      "#0099FF",
+      "#FDFAE9",
+      "#FFABFC",
+      "#53E6D3",
+      "#6B00FF"
+    ],
+    "path": "components/rove/rove-work.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-purpose.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Section on #1F004B deep violet, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Mono studio label in #53E6D3, clamp 48px to 116px black uppercase headline with #FFABFC purpose word, two-column 20px statement copy with #FFC308 curiosity emphasis, selectable belief pills with active pill filled #FFC308, and #6B00FF sandbox call to action. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Deep-violet roving-with-purpose statement with belief pills.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-purpose",
+    "name": "Rove Purpose",
+    "palette": [
+      "#1F004B",
+      "#FDFAE9",
+      "#53E6D3",
+      "#FFABFC",
+      "#FFC308",
+      "#6B00FF",
+      "#0099FF"
+    ],
+    "path": "components/rove/rove-purpose.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-services.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Section on #FDFAE9 cream, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Twelve-column heading row with clamp 42px to 84px uppercase title beside 18px intro. Four accordion rows gap 12px, rounded 28px, two-pixel borders colour-coded #6B00FF, #0099FF, #FFABFC and #FFC308; open row turns white with 17px description, tag chips and see-more link, round 44px plus/minus button. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Services and capabilities accordion with colour-coded rows and tag chips.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-services",
+    "name": "Rove Services",
+    "palette": [
+      "#6B00FF",
+      "#0099FF",
+      "#FFABFC",
+      "#FFC308",
+      "#FDFAE9",
+      "#1F004B",
+      "#FFFFFF"
+    ],
+    "path": "components/rove/rove-services.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-partners.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Section on #6B00FF violet, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Mono partners label in #FFABFC, clamp 44px to 96px uppercase heading with #FFC308 dot. Four-column hairline logo wall of twelve 96px cells hovering to #1F004B. Below, #1F004B rounded 28px quote panel with #FFC308 quote mark, clamp 24px to 40px testimonial, mono attribution in #53E6D3 Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Partner logo wall and testimonial switcher on violet.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-partners",
+    "name": "Rove Partners",
+    "palette": [
+      "#6B00FF",
+      "#FDFAE9",
+      "#FFABFC",
+      "#FFC308",
+      "#1F004B",
+      "#53E6D3"
+    ],
+    "path": "components/rove/rove-partners.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-people.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Section on #FFABFC pink with #FFC308 circle and rotated #53E6D3 square accents, max-width 1440px, padding 80px vertical rising to 112px, horizontal padding 20px to 48px. Mono people label, clamp 52px to 132px black uppercase headline with #6B00FF great-work phrase, 20px manifesto copy, selectable value pills with active pill filled #1F004B and #FFC308 text, #6B00FF rounded-full get-to-know-us button. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Pink just-good-people manifesto with playful shape accents.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-people",
+    "name": "Rove People",
+    "palette": [
+      "#FFABFC",
+      "#1F004B",
+      "#FFC308",
+      "#53E6D3",
+      "#6B00FF",
+      "#FDFAE9"
+    ],
+    "path": "components/rove/rove-people.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-cta.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Centred section on #0099FF blue with #6B00FF blurred glow and #FFC308 asterisk accent, max-width 1200px, padding 80px vertical rising to 112px. Mono new-project label, clamp 52px to 128px black uppercase ready-to-rove headline, #1F004B rounded-full talk button padding 20px by 40px hovering to #FFC308 with #1F004B text, mono discipline footer line. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, ctaLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Blue ready-to-rove closing call with giant headline and talk button.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-cta",
+    "name": "Rove CTA",
+    "palette": [
+      "#0099FF",
+      "#FDFAE9",
+      "#6B00FF",
+      "#FFC308",
+      "#1F004B"
+    ],
+    "path": "components/rove/rove-cta.tsx"
+  },
+  {
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (rove-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, RoveOrbitGallant display type, Inter body and Fragment Mono labels via inline fontFamily with Arial Black, Helvetica and monospace fallbacks. Layout: Footer on #1F004B, max-width 1440px, padding 64px top rising to 80px and 40px bottom, horizontal padding 20px to 48px. Twelve-column grid: five-column clamp 56px to 104px italic wordmark with #FFC308 dot and studio line; menu and social link columns with mono labels in #FFABFC and #53E6D3; newsletter column with cream rounded-full email form and #6B00FF submit circle. Hairline legal bar below. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "rove",
+    "description": "Deep-violet footer with giant italic wordmark and newsletter pill.",
+    "font": "RoveOrbitGallant / Inter / Fragment Mono",
+    "id": "rove-footer",
+    "name": "Rove Footer",
+    "palette": [
+      "#1F004B",
+      "#FDFAE9",
+      "#FFC308",
+      "#FFABFC",
+      "#53E6D3",
+      "#6B00FF",
+      "#0099FF"
+    ],
+    "path": "components/rove/rove-footer.tsx"
   }
 ]
