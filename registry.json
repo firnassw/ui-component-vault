@@ -4087,5 +4087,209 @@
     "layout": "Bidang merah muda dengan nomor antrean raksasa; di bawahnya slip kertas berbaris menuju kotak loket.",
     "designWidth": 1080,
     "detailWidth": 1160
+  },
+  {
+    "id": "sanggar-cloth",
+    "name": "Sanggar Cloth",
+    "category": "Sanggar",
+    "description": "Hanging cloth simulated thread by thread in WebGL: grab it, open a clip, turn up the wind.",
+    "path": "components/sanggar/sanggar-cloth.tsx",
+    "palette": [
+      "#F7FBF8",
+      "#2A140C",
+      "#F4A91F",
+      "#B8281F"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-cloth.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 wall, 600px tall, with an #2A140C rail and six #F4A91F clip buttons; below, an #2A140C bar with motif names, a wind slider and a drop button. Simulate a 38 by 28 grid with Verlet steps, neighbour, diagonal and two-apart threads, six passes and gravity; clips sit closer than the cloth is wide so it folds. Render with WebGL 2: per-vertex normals, soft two-sided light, and the same mesh projected flat as a wall shadow. Paint kawung, parang, lurik and plain #B8281F motifs on canvas textures. Dragging pulls the nearest point, each clip opens and closes, and a fully dropped cloth heaps on the floor. Stop the loop when it settles, is off screen, or reduced motion is on. Props: motif, wind, imageUrl, all optional. State: motif, wind and open clips.",
+    "layout": "Kain bermotif tergantung di rel dengan enam penjepit, bayangan jatuh ke dinding putih, bilah kontrol cokelat di bawah.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-batik",
+    "name": "Sanggar Batik",
+    "category": "Sanggar",
+    "description": "Real wax-resist batik: draw with wax, dip in dye, watch it crackle, then boil to reveal.",
+    "path": "components/sanggar/sanggar-batik.tsx",
+    "palette": [
+      "#F7FBF8",
+      "#2A140C",
+      "#F4A91F",
+      "#8A4A18",
+      "#2C4A86",
+      "#B8281F"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-batik.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1180px: cloth canvas 620px tall on the left, a 340px panel with a status heading, advice and four round dye vats, and a #F4A91F toolbar for stamps, pen, symmetry and white cloth. Work on one repeating 256px tile. Wax is an alpha layer; dipping multiplies dye only into bare pixels plus a little through hairline cracks from a Voronoi border; boiling clears the wax. Strokes are mirrored eight ways, turned four ways or just repeated. Dyes: indigo #2C4A86, soga #8A4A18, morinda #B8281F, turmeric #F4A91F. Open on a finished kawung cloth. Stamps lay kawung, dots or lattice; undo steps back twelve stages with its status text. Props: dyes, onDip, both optional. State: symmetry, pen width, baths so far, waxed flag, undo depth.",
+    "layout": "Kain kawung memenuhi kiri, empat bak pewarna bundar di panel putih kanan, bilah alat kuning di bawah.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-clay",
+    "name": "Sanggar Clay",
+    "category": "Sanggar",
+    "description": "Pottery wheel in WebGL: drag the wall, keep the weight, read the volume, save a 3D model.",
+    "path": "components/sanggar/sanggar-clay.tsx",
+    "palette": [
+      "#F4A91F",
+      "#2A140C",
+      "#2F9C8C",
+      "#A4502C",
+      "#F7FBF8"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-clay.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F4A91F section, max-width 1180px, canvas 620px tall beside a 360px panel. A pot is 48 radii joined by a Catmull-Rom curve and drawn in WebGL 2 as a lathe with outer and inner walls, throwing rings, glaze that drips over raw #A4502C clay, and a turning wheel. Dragging the side pushes the wall with a Gaussian touch and smooths it; the clay keeps its weight, so a wider pot gets shorter. The panel shows litres at 72px from integrating the inside, height and width, four starting shapes that morph, sliders for rim, neck, shoulder, belly, foot and wheel speed, glaze swatches including #2F9C8C, and an OBJ download. Pause off screen. Props: initialShape, onChange, both optional. State: radii and height, glaze, wheel speed.",
+    "layout": "Pot berputar di roda kayu pada latar kuning, di kanan isi dalam liter besar, penggeser bentuk, dan glasir.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-loom",
+    "name": "Sanggar Loom",
+    "category": "Sanggar",
+    "description": "Working weaving draft that computes the cloth from threading, tie-up and treadling, and warns about loose threads.",
+    "path": "components/sanggar/sanggar-loom.tsx",
+    "palette": [
+      "#8FCFC0",
+      "#2A140C",
+      "#F7FBF8",
+      "#B8281F",
+      "#F4A91F",
+      "#2F7F73"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-loom.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #8FCFC0 half with a weaving draft and a cloth half with an #2A140C footer, max-width 1180px. The draft is one grid of square pegs up to 40px: eight warps on four shafts, a four by four tie-up, eight wefts on four treadles, and round dye pegs that cycle five dyes. A thread is on top when its shaft is tied to the pressed treadle. Paint one 8 by 8 repeat per pixel with rounded yarn shading and dips where threads go under, show it enlarged and aligned with the pegs, and tile it on the big cloth. A #F4A91F shuttle weaves it on demand. The footer rates the longest float and saves a PNG. Arrow keys move between pegs. Props: drafts, onChange, both optional. State: the draft and the focused peg.",
+    "layout": "Papan rancangan tenun di latar tosca kiri dengan satu ulangan diperbesar, kain jadi memenuhi kanan.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-kite",
+    "name": "Sanggar Kite",
+    "category": "Sanggar",
+    "description": "Kite on a physical line with wind, lift, drag and tension; too much wind snaps it.",
+    "path": "components/sanggar/sanggar-kite.tsx",
+    "palette": [
+      "#8FCFC0",
+      "#2A140C",
+      "#F4A91F",
+      "#B8281F",
+      "#2F7F73",
+      "#F7FBF8"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-kite.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: 620px canvas sky in #8FCFC0 with a white sun, layered hills down to #2F7F73 rice terraces and a small flyer; height in metres at clamp 56px to 120px top right; #2A140C control bar with wind, line length, a pull meter and pause. Simulate at 120 steps a second: wind rises with height and gusts, lift and drag act on a 0.3 kg kite, the line is 26 points that can pull but not push, and two ribbon tails follow. A slack line makes the kite flutter and fall. Too much pull for 0.35 seconds snaps the line. Drag or use arrow keys to move the hand. Stop off screen, paused, or under reduced motion. Props: wind, line, strength, onSnap, all optional. State: wind, line, flying flag and the current reading.",
+    "layout": "Langit tosca dengan sawah berundak, layangan merah kuning di ujung tali, tinggi dalam meter besar di kanan atas.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-print",
+    "name": "Sanggar Print",
+    "category": "Sanggar",
+    "description": "Four-plate halftone press on the GPU with plates you can misalign, a loupe and your own photo.",
+    "path": "components/sanggar/sanggar-print.tsx",
+    "palette": [
+      "#F7FBF8",
+      "#2A140C",
+      "#1B9A89",
+      "#D5332A",
+      "#F9BE2C",
+      "#8FCFC0"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-print.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1120px, a 4:5 print beside a panel with a 48px heading. A WebGL 2 fragment shader separates any picture into four plates, tosca #1B9A89 at 15 degrees, red #D5332A at 75, yellow #F9BE2C at 0 and dark #2A140C at 45, screens each with a cosine dot, multiplies the inks on grainy paper and magnifies four times inside a round loupe. The default picture is a papaya on a banana leaf painted with canvas gradients. Dragging the print slides the selected plate, the loupe drags or moves with arrow keys, plates switch off, dot size is a slider, buttons line plates up or turn all screens to 45 degrees for moiré, print a local photo and save PNG. Props: imageUrl, dotSize, both optional. State: offsets, plates, dot size, loupe, note.",
+    "layout": "Cetakan pepaya bertitik di kiri dengan kaca pembesar, daftar empat pelat dan ukuran titik di kanan.",
+    "designWidth": 1120,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-gamelan",
+    "name": "Sanggar Gamelan",
+    "category": "Sanggar",
+    "description": "Playable gong cycle with modelled bronze, a sixteen-beat melody ring and seven bars to strike.",
+    "path": "components/sanggar/sanggar-gamelan.tsx",
+    "palette": [
+      "#B8281F",
+      "#8E1B14",
+      "#F4A91F",
+      "#2A140C",
+      "#F7FBF8"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-gamelan.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #B8281F section, max-width 1180px. A 560px ring on #8E1B14 holds sixteen beats: #F4A91F rays show pitch by length, gongs on the rim show who marks time, great gong on sixteen, kenong every fourth, kempul and kethuk between; Play sits in the centre. Beside it a 42px heading, tempo, a doubling switch and gong buttons. Below, seven bronze bars in an #2A140C trough, shorter towards the right, with cipher numbers. Build sound with Web Audio only: stacks of inharmonic partials, two detuned tones for the gong's slow wave, generated room reverb, and notes booked ahead on the audio clock. Choose a beat and strike a bar, or press 1 to 7, to write the melody. Props: melody, tempo, onChange, all optional. State: melody, tempo, doubling, playing, current beat, beat being written.",
+    "layout": "Lingkaran enam belas ketukan di latar merah dengan tombol Play di tengah, tujuh bilah perunggu berjajar di bawah.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-pigment",
+    "name": "Sanggar Pigment",
+    "category": "Sanggar",
+    "description": "Paint that mixes like paint: Kubelka-Munk spectra, a dish you stir, and a colour to match.",
+    "path": "components/sanggar/sanggar-pigment.tsx",
+    "palette": [
+      "#2A140C",
+      "#F7FBF8",
+      "#F4A91F",
+      "#8FCFC0"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-pigment.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #2A140C section, max-width 1180px. A round dish up to 560px with a white rim, five paint buttons that count parts, and a 380px column where the target colour touches your mix with no gap. Describe white, yellow, red, blue and black as reflectance at sixteen wavelengths, combine absorption with Kubelka-Munk, and convert through CIE observer curves and D65 light, so blue and yellow make green. The dish is a 132 by 132 grid of paint amounts; dragging carries paint with the pointer and folds it towards the final mix. Show the Lab distance at 36px in #F4A91F, or #8FCFC0 when under 2.3, with a plain verdict. Buttons stir everything, wash the dish and give the next colour. Props: targets, onMatch, both optional. State: parts of each paint and the target round.",
+    "layout": "Piring adukan cat bundar besar di latar cokelat tua, lima cat di sampingnya, dua warna bersentuhan di kanan.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-congklak",
+    "name": "Sanggar Congklak",
+    "category": "Sanggar",
+    "description": "Indonesian mancala with 98 shells and an opponent that searches several turns ahead.",
+    "path": "components/sanggar/sanggar-congklak.tsx",
+    "palette": [
+      "#8FCFC0",
+      "#B8281F",
+      "#F4A91F",
+      "#5F100B",
+      "#2A140C",
+      "#F7FBF8"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-congklak.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #8FCFC0 section, max-width 1180px, a 36px message and both scores above a rounded #B8281F board with a #F4A91F rim. Seven dark #5F100B holes a side and two stores hold 98 small cowrie shells, each its own element that glides when sown. The board lies flat from 672px of container width and stands upright below that. Rules: sow one by one past your store but not theirs, keep going when the last shell lands in a filled hole, go again from your store, capture across the board from your own empty hole. The opponent uses alpha-beta search. Hovering or focusing a hole previews where it ends. Include faster sowing and new game. Props: level, seedsPerHole, onEnd, all optional. State: shells per hole, whose turn, moving, aimed hole, message, speed.",
+    "layout": "Papan merah berbingkai kuning di latar tosca dengan 14 lubang berisi cangkang, skor dan pesan besar di atas.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "sanggar-wrap",
+    "name": "Sanggar Wrap",
+    "category": "Sanggar",
+    "description": "Article text that reflows around an object while you drag it, justified across one to three columns.",
+    "path": "components/sanggar/sanggar-wrap.tsx",
+    "palette": [
+      "#F7FBF8",
+      "#2A140C",
+      "#F4A91F",
+      "#8A4A18",
+      "#B8281F",
+      "#2F7F73"
+    ],
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-wrap.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1180px, a clamp 38px to 84px heading beside object and size controls, then 17px text on 28px lines in three columns from 900px, two from 580px, otherwise one, with 40px gutters. Measure every word on a canvas, and for each line find where the object's outline crosses it, split the line into the free stretches of at least 96px, fill them greedily and justify with word spacing. Balance the columns, but keep the page as tall as the worst position needs so it never jumps. Objects are SVG: a #F4A91F gong with #8A4A18 rings, a #B8281F jar and a #2F7F73 leaf. Drag with a short glide or use arrow keys. Keep the plain text for screen readers. Props: title, paragraphs, object, size, all optional. State: object, size, position, width.",
+    "layout": "Judul raksasa di atas tiga kolom teks yang mengalir mengelilingi gong kuning yang bisa digeser.",
+    "designWidth": 1180,
+    "detailWidth": 1240
   }
 ]

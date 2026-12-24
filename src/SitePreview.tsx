@@ -24,6 +24,7 @@ const examples: Record<string, string[]> = {
   avelion: ["components/avelion/avelion-navbar.tsx", "components/avelion/avelion-hero.tsx"],
   rove: ["components/rove/rove-navbar.tsx", "components/rove/rove-hero.tsx"],
   loket: ["components/loket/loket-queue.tsx", "components/loket/loket-departures.tsx"],
+  sanggar: ["components/sanggar/sanggar-kite.tsx", "components/sanggar/sanggar-batik.tsx"],
 };
 
 export default function SitePreview() {

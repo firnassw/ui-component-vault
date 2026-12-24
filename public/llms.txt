@@ -463,3 +463,23 @@
   Wave height chart with a vessel limit, a scrubber, and a verdict for every sailing.
 - Loket Queue (Loket) — components/loket/loket-queue.tsx
   Queue ticket with a giant number, a line of paper slips moving to the counter and a spoken call.
+- Sanggar Cloth (Sanggar) — components/sanggar/sanggar-cloth.tsx
+  Hanging cloth simulated thread by thread in WebGL: grab it, open a clip, turn up the wind.
+- Sanggar Batik (Sanggar) — components/sanggar/sanggar-batik.tsx
+  Real wax-resist batik: draw with wax, dip in dye, watch it crackle, then boil to reveal.
+- Sanggar Clay (Sanggar) — components/sanggar/sanggar-clay.tsx
+  Pottery wheel in WebGL: drag the wall, keep the weight, read the volume, save a 3D model.
+- Sanggar Loom (Sanggar) — components/sanggar/sanggar-loom.tsx
+  Working weaving draft that computes the cloth from threading, tie-up and treadling, and warns about loose threads.
+- Sanggar Kite (Sanggar) — components/sanggar/sanggar-kite.tsx
+  Kite on a physical line with wind, lift, drag and tension; too much wind snaps it.
+- Sanggar Print (Sanggar) — components/sanggar/sanggar-print.tsx
+  Four-plate halftone press on the GPU with plates you can misalign, a loupe and your own photo.
+- Sanggar Gamelan (Sanggar) — components/sanggar/sanggar-gamelan.tsx
+  Playable gong cycle with modelled bronze, a sixteen-beat melody ring and seven bars to strike.
+- Sanggar Pigment (Sanggar) — components/sanggar/sanggar-pigment.tsx
+  Paint that mixes like paint: Kubelka-Munk spectra, a dish you stir, and a colour to match.
+- Sanggar Congklak (Sanggar) — components/sanggar/sanggar-congklak.tsx
+  Indonesian mancala with 98 shells and an opponent that searches several turns ahead.
+- Sanggar Wrap (Sanggar) — components/sanggar/sanggar-wrap.tsx
+  Article text that reflows around an object while you drag it, justified across one to three columns.

@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-218-111110)
+![Components](https://img.shields.io/badge/components-228-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -21,7 +21,7 @@
 
 Most component libraries start from a blank page. This one starts from designs that already exist in the wild — a Dribbble shot, an agency site, a portfolio section — and rebuilds the best parts as **self-contained React + TypeScript + Tailwind components**: one file per component, responsive, with `lucide-react` icons and clean placeholder content. No private assets, no copied code.
 
-The **Loket** collection is the exception: ten original components for a ferry booking flow, from picking a seat to waiting in the queue. They respond to their container instead of the viewport and need nothing beyond React and Tailwind.
+Two collections are original instead of dissected. **Loket** is a ferry booking flow, from picking a seat to waiting in the queue. **Sanggar** is a craft workshop where every component runs a real engine: a cloth simulation, a loom, wax-resist batik, a pottery wheel, modelled gamelan bronze. Both respond to their container instead of the viewport and need nothing beyond React and Tailwind.
 
 Each component ships with its design tokens (palette, typography), a live preview, and an **AI prompt** that can recreate it in v0, ChatGPT, Claude, or Cursor.
 
@@ -32,7 +32,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (21 styles so far, latest: Loket)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (22 styles so far, latest: Sanggar)
 
 ## Quick start
 
@@ -47,7 +47,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-218 components across 31 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+228 components across 32 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -298,6 +298,16 @@ Requires Node.js 20+ and npm.
 | Loket Payment | Loket | Virtual account payment slip with live deadline, steps per channel, expired state and an inked PAID stamp. | `components/loket/loket-payment.tsx` |
 | Loket Sea Chart | Loket | Wave height chart with a vessel limit, a scrubber, and a verdict for every sailing. | `components/loket/loket-sea-chart.tsx` |
 | Loket Queue | Loket | Queue ticket with a giant number, a line of paper slips moving to the counter and a spoken call. | `components/loket/loket-queue.tsx` |
+| Sanggar Cloth | Sanggar | Hanging cloth simulated thread by thread in WebGL: grab it, open a clip, turn up the wind. | `components/sanggar/sanggar-cloth.tsx` |
+| Sanggar Batik | Sanggar | Real wax-resist batik: draw with wax, dip in dye, watch it crackle, then boil to reveal. | `components/sanggar/sanggar-batik.tsx` |
+| Sanggar Clay | Sanggar | Pottery wheel in WebGL: drag the wall, keep the weight, read the volume, save a 3D model. | `components/sanggar/sanggar-clay.tsx` |
+| Sanggar Loom | Sanggar | Working weaving draft that computes the cloth from threading, tie-up and treadling, and warns about loose threads. | `components/sanggar/sanggar-loom.tsx` |
+| Sanggar Kite | Sanggar | Kite on a physical line with wind, lift, drag and tension; too much wind snaps it. | `components/sanggar/sanggar-kite.tsx` |
+| Sanggar Print | Sanggar | Four-plate halftone press on the GPU with plates you can misalign, a loupe and your own photo. | `components/sanggar/sanggar-print.tsx` |
+| Sanggar Gamelan | Sanggar | Playable gong cycle with modelled bronze, a sixteen-beat melody ring and seven bars to strike. | `components/sanggar/sanggar-gamelan.tsx` |
+| Sanggar Pigment | Sanggar | Paint that mixes like paint: Kubelka-Munk spectra, a dish you stir, and a colour to match. | `components/sanggar/sanggar-pigment.tsx` |
+| Sanggar Congklak | Sanggar | Indonesian mancala with 98 shells and an opponent that searches several turns ahead. | `components/sanggar/sanggar-congklak.tsx` |
+| Sanggar Wrap | Sanggar | Article text that reflows around an object while you drag it, justified across one to three columns. | `components/sanggar/sanggar-wrap.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
