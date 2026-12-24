@@ -22,7 +22,7 @@ export default function CatalogSearch({ value, change, placeholder }: {
       <Search size={17} className="shrink-0 text-ink/60"/>
       <input ref={input} type="search" aria-label={placeholder} aria-keyshortcuts="Control+k Meta+k"
         placeholder={placeholder} value={value} onChange={event => change(event.target.value)}
-        className="min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-ink/50 [&::-webkit-search-cancel-button]:hidden"/>
+        className="min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-ink/65 [&::-webkit-search-cancel-button]:hidden"/>
       {value ? (
         <button aria-label="Bersihkan pencarian" onClick={() => { change(""); input.current?.focus(); }} className="p-1">
           <X size={16}/>

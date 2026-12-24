@@ -123,323 +123,323 @@
   Navbar MentalEdge: pill mengambang dengan logo serif + 'team' script, tautan tengah, CTA script 'Get in touch', 13 tema warna, dan menu drawer midnight di mobile.
 - MentalEdge Hero (Hero) — components/mentaledge/mentaledge-hero.tsx
   Hero MentalEdge: kartu indigo sticky 230svh dengan pegunungan parallax, eyebrow berputar, judul raksasa 'matters.', dan badge 'learn more' yang berputar.
-- Fine Acts Intro Loader (loader) — components/fineacts/fineacts-intro-loader.tsx
+- Fine Acts Intro Loader (Loader) — components/fineacts/fineacts-intro-loader.tsx
   Full-screen black intro loader with giant falling letters and replay button.
-- Fine Acts Navbar (navigation) — components/fineacts/fineacts-navbar.tsx
+- Fine Acts Navbar (Navbar) — components/fineacts/fineacts-navbar.tsx
   Black top bar with spread uppercase links and mobile hamburger menu.
-- Fine Acts Hero (hero) — components/fineacts/fineacts-hero.tsx
+- Fine Acts Hero (Hero) — components/fineacts/fineacts-hero.tsx
   Black hero with giant three-line title and rotating italic script phrase.
-- Fine Acts Work (portfolio) — components/fineacts/fineacts-work.tsx
+- Fine Acts Work (Portfolio) — components/fineacts/fineacts-work.tsx
   Black work index with giant heading, project list and changing media panel.
-- Fine Acts Services (services) — components/fineacts/fineacts-services.tsx
+- Fine Acts Services (Services) — components/fineacts/fineacts-services.tsx
   White services section with narrow intro column and large phrase list.
-- Fine Acts Stats (stats) — components/fineacts/fineacts-stats.tsx
+- Fine Acts Stats (Stats) — components/fineacts/fineacts-stats.tsx
   Pink stats section with clickable categories and giant number.
-- Fine Acts Journal (journal) — components/fineacts/fineacts-journal.tsx
+- Fine Acts Journal (Journal) — components/fineacts/fineacts-journal.tsx
   Grey journal section with cropped giant heading and tabbed article.
-- Fine Acts Partners (partners) — components/fineacts/fineacts-partners.tsx
+- Fine Acts Partners (Partners) — components/fineacts/fineacts-partners.tsx
   Black partners section with cropped grey heading and logo grid.
-- Fine Acts Spin Wheels (interactive) — components/fineacts/fineacts-spin-wheels.tsx
+- Fine Acts Spin Wheels (Interactive) — components/fineacts/fineacts-spin-wheels.tsx
   Yellow spin section with two overlapping wheels and center spin button.
-- Fine Acts Newsletter (newsletter) — components/fineacts/fineacts-newsletter.tsx
+- Fine Acts Newsletter (Newsletter) — components/fineacts/fineacts-newsletter.tsx
   Light blue newsletter with big title, yellow blob and underline email form.
-- Fine Acts Footer (footer) — components/fineacts/fineacts-footer.tsx
+- Fine Acts Footer (Footer) — components/fineacts/fineacts-footer.tsx
   White footer with giant rotated letters and two link columns.
-- Ethiack Navbar (ethiack) — components/ethiack/ethiack-navbar.tsx
+- Ethiack Navbar (Ethiack) — components/ethiack/ethiack-navbar.tsx
   Dark file-tab chrome with console panel and floating mint pill navigation.
-- Ethiack Hero (ethiack) — components/ethiack/ethiack-hero.tsx
+- Ethiack Hero (Ethiack) — components/ethiack/ethiack-hero.tsx
   Dark pixel-grid hero with neon title, red labels, and a floating test card.
-- Ethiack Logo Strip (ethiack) — components/ethiack/ethiack-logo-strip.tsx
+- Ethiack Logo Strip (Ethiack) — components/ethiack/ethiack-logo-strip.tsx
   Dark marquee strip of placeholder wordmarks that pauses on hover.
-- Ethiack Intro Newsletter (ethiack) — components/ethiack/ethiack-intro-newsletter.tsx
+- Ethiack Intro Newsletter (Ethiack) — components/ethiack/ethiack-intro-newsletter.tsx
   Mint two-column intro statement with an email capture form.
-- Ethiack Issue (ethiack) — components/ethiack/ethiack-issue.tsx
+- Ethiack Issue (Ethiack) — components/ethiack/ethiack-issue.tsx
   Framed dark panel rotating giant pixel phrases with a red accent word.
-- Ethiack Solution (ethiack) — components/ethiack/ethiack-solution.tsx
+- Ethiack Solution (Ethiack) — components/ethiack/ethiack-solution.tsx
   Minimal dark statement section with neon highlighted words.
-- Ethiack Hackian (ethiack) — components/ethiack/ethiack-hackian.tsx
+- Ethiack Hackian (Ethiack) — components/ethiack/ethiack-hackian.tsx
   Mint grid section with giant display words and a pixel robot placeholder.
-- Ethiack Stats (ethiack) — components/ethiack/ethiack-stats.tsx
+- Ethiack Stats (Ethiack) — components/ethiack/ethiack-stats.tsx
   Dark asymmetric bento grid of five stat cards in white, dark, and green.
-- Ethiack See Panel (ethiack) — components/ethiack/ethiack-see-panel.tsx
+- Ethiack See Panel (Ethiack) — components/ethiack/ethiack-see-panel.tsx
   Maroon rounded panel with giant SEE code and three feature columns.
-- Ethiack Test Panel (ethiack) — components/ethiack/ethiack-test-panel.tsx
+- Ethiack Test Panel (Ethiack) — components/ethiack/ethiack-test-panel.tsx
   Purple rounded panel with giant TEST code and three feature columns.
-- Ethiack Act Panel (ethiack) — components/ethiack/ethiack-act-panel.tsx
+- Ethiack Act Panel (Ethiack) — components/ethiack/ethiack-act-panel.tsx
   Dark green rounded panel with giant ACT code and three feature columns.
-- Ethiack Platform (ethiack) — components/ethiack/ethiack-platform.tsx
+- Ethiack Platform (Ethiack) — components/ethiack/ethiack-platform.tsx
   Black scanline section with a large div-built laptop dashboard mockup.
-- Ethiack Use Cases (ethiack) — components/ethiack/ethiack-use-cases.tsx
+- Ethiack Use Cases (Ethiack) — components/ethiack/ethiack-use-cases.tsx
   Dark grid of six use-case cards that turn purple and reveal text.
-- Ethiack Impact (ethiack) — components/ethiack/ethiack-impact.tsx
+- Ethiack Impact (Ethiack) — components/ethiack/ethiack-impact.tsx
   Customer tabs with a case card and two stacked percentage stat cards.
-- Ethiack CTA (ethiack) — components/ethiack/ethiack-cta.tsx
+- Ethiack CTA (Ethiack) — components/ethiack/ethiack-cta.tsx
   Centered uppercase call to action over faint terminal text lines.
-- Ethiack Footer (ethiack) — components/ethiack/ethiack-footer.tsx
+- Ethiack Footer (Ethiack) — components/ethiack/ethiack-footer.tsx
   Neon footer with a giant pixel word, badge, socials, and legal row.
-- BooleanSequence Loader (booleansequence) — components/booleansequence/booleansequence-loader.tsx
+- BooleanSequence Loader (BooleanSequence) — components/booleansequence/booleansequence-loader.tsx
   Black loading screen with a dim binary sign field and a giant counting percent.
-- BooleanSequence Navbar (booleansequence) — components/booleansequence/booleansequence-navbar.tsx
+- BooleanSequence Navbar (BooleanSequence) — components/booleansequence/booleansequence-navbar.tsx
   Transparent black navbar with a two-weight wordmark and segmented sign-mode controls.
-- BooleanSequence Hero (booleansequence) — components/booleansequence/booleansequence-hero.tsx
+- BooleanSequence Hero (BooleanSequence) — components/booleansequence/booleansequence-hero.tsx
   Generative red plus/minus sign field behind a giant white headline; clicking reshapes the wave.
-- BooleanSequence Concept (booleansequence) — components/booleansequence/booleansequence-concept.tsx
+- BooleanSequence Concept (BooleanSequence) — components/booleansequence/booleansequence-concept.tsx
   Giant red three-line statement with inline sign chips and two red text columns on the right half.
-- BooleanSequence Society (booleansequence) — components/booleansequence/booleansequence-society.tsx
+- BooleanSequence Society (BooleanSequence) — components/booleansequence/booleansequence-society.tsx
   Split panel with a distant sign crowd and an altitude slider that zooms the field.
-- BooleanSequence Verbs (booleansequence) — components/booleansequence/booleansequence-verbs.tsx
+- BooleanSequence Verbs (BooleanSequence) — components/booleansequence/booleansequence-verbs.tsx
   Numbered verb list beside a framed sign field that changes with the selected verb.
-- BooleanSequence Alphabets (booleansequence) — components/booleansequence/booleansequence-alphabets.tsx
+- BooleanSequence Alphabets (BooleanSequence) — components/booleansequence/booleansequence-alphabets.tsx
   Sliding strip of three monitor cards, each showing a different sign alphabet and colour pairing.
-- BooleanSequence Playground (booleansequence) — components/booleansequence/booleansequence-playground.tsx
+- BooleanSequence Playground (BooleanSequence) — components/booleansequence/booleansequence-playground.tsx
   Pale pink playground with a live sign field driven by colour swatches, characters and sliders.
-- BooleanSequence Exhibition (booleansequence) — components/booleansequence/booleansequence-exhibition.tsx
+- BooleanSequence Exhibition (BooleanSequence) — components/booleansequence/booleansequence-exhibition.tsx
   Exhibition page section with a three-monitor panel, statement, metadata grids and gallery placeholders.
-- BooleanSequence Footer (booleansequence) — components/booleansequence/booleansequence-footer.tsx
+- BooleanSequence Footer (BooleanSequence) — components/booleansequence/booleansequence-footer.tsx
   Warm grey footer with a giant scrolling sign marquee, statement and mono table in electric blue.
-- Content Architecture Loader (content-architecture) — components/content-architecture/contentarch-loader.tsx
+- Content Architecture Loader (Content Architecture) — components/content-architecture/contentarch-loader.tsx
   Split cream and charcoal loader with a rotating monospace text spiral and a dotted progress pill.
-- Content Architecture Navbar (content-architecture) — components/content-architecture/contentarch-navbar.tsx
+- Content Architecture Navbar (Content Architecture) — components/content-architecture/contentarch-navbar.tsx
   Floating dark dotted pill navbar with mono links, an orange pricing dot, and a scrolling promo marquee strip.
-- Content Architecture Hero (content-architecture) — components/content-architecture/contentarch-hero.tsx
+- Content Architecture Hero (Content Architecture) — components/content-architecture/contentarch-hero.tsx
   Split hero with a giant two-line headline on cream and a rotating monospace text spiral on charcoal.
-- Content Architecture Cost (content-architecture) — components/content-architecture/contentarch-cost.tsx
+- Content Architecture Cost (Content Architecture) — components/content-architecture/contentarch-cost.tsx
   Cream cost section with an animated giant hour counter beside a dotted monospace receipt table grouped by day.
-- Content Architecture Features (content-architecture) — components/content-architecture/contentarch-features.tsx
+- Content Architecture Features (Content Architecture) — components/content-architecture/contentarch-features.tsx
   Charcoal feature index of ten numbered mono items with zig-zag indentation, expandable details, and a minimap.
-- Content Architecture Repo (content-architecture) — components/content-architecture/contentarch-repo.tsx
+- Content Architecture Repo (Content Architecture) — components/content-architecture/contentarch-repo.tsx
   IDE-style repository panel with edition tabs, a mono file explorer, markdown editor, minimap, and toggleable terminal.
-- Content Architecture Showcase (content-architecture) — components/content-architecture/contentarch-showcase.tsx
+- Content Architecture Showcase (Content Architecture) — components/content-architecture/contentarch-showcase.tsx
   Two-column grid of six projects with monochrome ASCII dither thumbnails and mono captions.
-- Content Architecture Testimonials (content-architecture) — components/content-architecture/contentarch-testimonials.tsx
+- Content Architecture Testimonials (Content Architecture) — components/content-architecture/contentarch-testimonials.tsx
   Testimonial slider with a large charcoal dotted card, next-card peek, and mono prev/next controls.
-- Content Architecture Pricing (content-architecture) — components/content-architecture/contentarch-pricing.tsx
+- Content Architecture Pricing (Content Architecture) — components/content-architecture/contentarch-pricing.tsx
   Ticket-style pricing card with giant price, edition toggle, feature checklist, and ASCII building illustration.
-- Content Architecture FAQ (content-architecture) — components/content-architecture/contentarch-faq.tsx
+- Content Architecture FAQ (Content Architecture) — components/content-architecture/contentarch-faq.tsx
   Charcoal two-column FAQ with a sticky headline and an eight-question hairline mono accordion.
-- Content Architecture CTA (content-architecture) — components/content-architecture/contentarch-cta.tsx
+- Content Architecture CTA (Content Architecture) — components/content-architecture/contentarch-cta.tsx
   Airy centered closing section with a small charcoal text spiral, big headline, and one black button.
-- Content Architecture Footer (content-architecture) — components/content-architecture/contentarch-footer.tsx
+- Content Architecture Footer (Content Architecture) — components/content-architecture/contentarch-footer.tsx
   Cream footer with diagonal logo mark, newsletter form, Resources and Legal columns, and a mono bottom bar.
-- Dwell Navbar (dwell) — components/dwell/dwell-navbar.tsx
+- Dwell Navbar (Dwell) — components/dwell/dwell-navbar.tsx
   Olive bar with small serif wordmark, mono uppercase links and a round menu button opening giant serif menu rows.
-- Dwell Hero (dwell) — components/dwell/dwell-hero.tsx
+- Dwell Hero (Dwell) — components/dwell/dwell-hero.tsx
   Sky-to-olive gradient hero like the original: giant sky serif words scattered around a central dusk-landscape media card, inset frame, supporting text and Register pill.
-- Dwell Intro (dwell) — components/dwell/dwell-intro.tsx
+- Dwell Intro (Dwell) — components/dwell/dwell-intro.tsx
   Chalk statement section: giant serif lead, struck-through rent and buy, then the third-way question and meet Dwell.
-- Dwell Pillars (dwell) — components/dwell/dwell-pillars.tsx
+- Dwell Pillars (Dwell) — components/dwell/dwell-pillars.tsx
   Three numbered promise panels; the active one turns dark olive with sky numbering while the rest stay stone.
-- Dwell Comparison (dwell) — components/dwell/dwell-comparison.tsx
+- Dwell Comparison (Dwell) — components/dwell/dwell-comparison.tsx
   Night-olive comparison with a year 5/7/10 pill toggle driving sky versus moss wealth bars.
-- Dwell Register (dwell) — components/dwell/dwell-register.tsx
+- Dwell Register (Dwell) — components/dwell/dwell-register.tsx
   Sky-blue register section with serif interest tabs, pill inputs and a dark thank-you panel after submit.
-- Dwell FAQ (dwell) — components/dwell/dwell-faq.tsx
+- Dwell FAQ (Dwell) — components/dwell/dwell-faq.tsx
   Chalk FAQ list of giant serif questions; the open one reveals a dark olive answer panel with video label.
-- Dwell Footer (dwell) — components/dwell/dwell-footer.tsx
+- Dwell Footer (Dwell) — components/dwell/dwell-footer.tsx
   Night-olive footer with giant sky serif headline, mono link grid, live Melbourne clock and legal row.
-- Koèsia Navbar (koesia) — components/koesia/koesia-navbar.tsx
+- Koèsia Navbar (Koèsia) — components/koesia/koesia-navbar.tsx
   Ivory bar with lowercase wordmark, mono uppercase links, language switch and outlined catalogue pill.
-- Koèsia Hero (koesia) — components/koesia/koesia-hero.tsx
+- Koèsia Hero (Koèsia) — components/koesia/koesia-hero.tsx
   Ivory hero with a segmented cocoa ring sofa centred above a giant lowercase headline and dark pill CTA.
-- Koèsia Collections (koesia) — components/koesia/koesia-collections.tsx
+- Koèsia Collections (Koèsia) — components/koesia/koesia-collections.tsx
   Collection finder with giant grey wordmark behind a ring sofa, side miniatures and a bordered name strip.
-- Koèsia Essence (koesia) — components/koesia/koesia-essence.tsx
+- Koèsia Essence (Koèsia) — components/koesia/koesia-essence.tsx
   Essence statement with giant lowercase lead, Forma Comfort Emozione words and material paragraphs.
-- Koèsia Featured (koesia) — components/koesia/koesia-featured.tsx
+- Koèsia Featured (Koèsia) — components/koesia/koesia-featured.tsx
   Four numbered collection rows with giant names, English taglines and segmented sofa visuals.
-- Koèsia Manifesto (koesia) — components/koesia/koesia-manifesto.tsx
+- Koèsia Manifesto (Koèsia) — components/koesia/koesia-manifesto.tsx
   Dark cocoa manifesto with giant two-phrase headline, sand accent phrase and ivory pill CTA.
-- Koèsia Contact (koesia) — components/koesia/koesia-contact.tsx
+- Koèsia Contact (Koèsia) — components/koesia/koesia-contact.tsx
   Dialogue contact section with lowercase headline left and underline form fields right, dark success panel.
-- Koèsia Footer (koesia) — components/koesia/koesia-footer.tsx
+- Koèsia Footer (Koèsia) — components/koesia/koesia-footer.tsx
   Ink footer with address, mono links, Instagram pill and a giant ivory lowercase wordmark.
-- Slate Navbar (slate) — components/slate/slate-navbar.tsx
+- Slate Navbar (Slate) — components/slate/slate-navbar.tsx
   Offwhite bar with green slash logo, centred grey pill nav, log in and dark Start for free pill.
-- Slate Hero (slate) — components/slate/slate-hero.tsx
+- Slate Hero (Slate) — components/slate/slate-hero.tsx
   Offwhite hero with forest headline, three vertical media cards and a floating on-brand prompt pill.
-- Slate Trusted (slate) — components/slate/slate-trusted.tsx
+- Slate Trusted (Slate) — components/slate/slate-trusted.tsx
   Trusted-by statement over a hairline grid of twelve placeholder brand names.
-- Slate Showcase (slate) — components/slate/slate-showcase.tsx
+- Slate Showcase (Slate) — components/slate/slate-showcase.tsx
   Interactive product showcase: seven-product list left, colour-changing panel right.
-- Slate Statement (slate) — components/slate/slate-statement.tsx
+- Slate Statement (Slate) — components/slate/slate-statement.tsx
   Forest statement with stacked giant One home for all things social lines in sky and lime.
-- Slate Testimonials (slate) — components/slate/slate-testimonials.tsx
+- Slate Testimonials (Slate) — components/slate/slate-testimonials.tsx
   Daily-workflow headline over a grid of six quote cards with green stars and initial avatars.
-- Slate Solutions (slate) — components/slate/slate-solutions.tsx
+- Slate Solutions (Slate) — components/slate/slate-solutions.tsx
   Five giant solution rows that fill with palette colours on hover, with rotating arrows.
-- Slate Products (slate) — components/slate/slate-products.tsx
+- Slate Products (Slate) — components/slate/slate-products.tsx
   Everything-in-one-place headline over seven product cards plus a lime filler cell.
-- Slate CTA (slate) — components/slate/slate-cta.tsx
+- Slate CTA (Slate) — components/slate/slate-cta.tsx
   Lime-to-green closing section with giant forest headline and dark Start for free pill.
-- Slate Footer (slate) — components/slate/slate-footer.tsx
+- Slate Footer (Slate) — components/slate/slate-footer.tsx
   Forest footer with logo, tagline, five link columns and a legal bottom bar.
-- Baseline Navbar (baseline) — components/baseline/baseline-navbar.tsx
+- Baseline Navbar (Baseline) — components/baseline/baseline-navbar.tsx
   Light bar with two-line wordmark and black redaction bars, partner label, stacked vertical nav and Let's Talk link.
-- Baseline Hero (baseline) — components/baseline/baseline-hero.tsx
+- Baseline Hero (Baseline) — components/baseline/baseline-hero.tsx
   Hairline grid hero: square black and grey CTAs with small copy left, giant grey-to-black headline and black glitch panel right, serif stats below.
-- Baseline Manifesto (baseline) — components/baseline/baseline-manifesto.tsx
+- Baseline Manifesto (Baseline) — components/baseline/baseline-manifesto.tsx
   Dark section with a large word-by-word statement in graded white opacity and serif italic accents.
-- Baseline Cases (baseline) — components/baseline/baseline-cases.tsx
+- Baseline Cases (Baseline) — components/baseline/baseline-cases.tsx
   Three case-study rows with mono service tags, abstract black-grey visuals and serif result metrics, hover to activate.
-- Baseline Clients (baseline) — components/baseline/baseline-clients.tsx
+- Baseline Clients (Baseline) — components/baseline/baseline-clients.tsx
   Brands-we-worked-with hairline name grid with serif 1M+ and $100M+ proof stats.
-- Baseline About (baseline) — components/baseline/baseline-about.tsx
+- Baseline About (Baseline) — components/baseline/baseline-about.tsx
   White about section with giant 75+ brands statement and three quote cards.
-- Baseline Process (baseline) — components/baseline/baseline-process.tsx
+- Baseline Process (Baseline) — components/baseline/baseline-process.tsx
   Three steps process with numbered rows, durations and The words / The look / The rules sub-blocks.
-- Baseline FAQ (baseline) — components/baseline/baseline-faq.tsx
+- Baseline FAQ (Baseline) — components/baseline/baseline-faq.tsx
   FAQ with category tabs (General, Scope, Pricing, Progress, Timelines, Legal) and an accordion.
-- Baseline Footer (baseline) — components/baseline/baseline-footer.tsx
+- Baseline Footer (Baseline) — components/baseline/baseline-footer.tsx
   Closing CTA over a near-black footer with mono link columns, philosophy paragraph and redaction-bar wordmark.
-- Bushkoppies Loader (bushkoppies) — components/bushkoppies/bushkoppies-loader.tsx
+- Bushkoppies Loader (Bushkoppies) — components/bushkoppies/bushkoppies-loader.tsx
   Ink loading screen with giant condensed counter, Sports is culture line and flare progress bar.
-- Bushkoppies Navbar (bushkoppies) — components/bushkoppies/bushkoppies-navbar.tsx
+- Bushkoppies Navbar (Bushkoppies) — components/bushkoppies/bushkoppies-navbar.tsx
   Broadcast bar with condensed wordmark, centred uppercase nav and pulsing ON AIR indicator.
-- Bushkoppies Hero (bushkoppies) — components/bushkoppies/bushkoppies-hero.tsx
+- Bushkoppies Hero (Bushkoppies) — components/bushkoppies/bushkoppies-hero.tsx
   Live-broadcast hero: giant condensed cream headline right, Now showing block with progress left, Sound off pill.
-- Bushkoppies Ticker (bushkoppies) — components/bushkoppies/bushkoppies-ticker.tsx
+- Bushkoppies Ticker (Bushkoppies) — components/bushkoppies/bushkoppies-ticker.tsx
   Ink ticker bar with orange LIVE block, scrolling client marquee with gold triangles and live SAST clock.
-- Bushkoppies Belief (bushkoppies) — components/bushkoppies/bushkoppies-belief.tsx
+- Bushkoppies Belief (Bushkoppies) — components/bushkoppies/bushkoppies-belief.tsx
   (01) The belief manifesto with giant condensed headline and flare accents on cream.
-- Bushkoppies Fixtures (bushkoppies) — components/bushkoppies/bushkoppies-fixtures.tsx
+- Bushkoppies Fixtures (Bushkoppies) — components/bushkoppies/bushkoppies-fixtures.tsx
   (02) Highlights fixtures table: No. Client Project Discipline rows with hover preview panel.
-- Bushkoppies Lens (bushkoppies) — components/bushkoppies/bushkoppies-lens.tsx
+- Bushkoppies Lens (Bushkoppies) — components/bushkoppies/bushkoppies-lens.tsx
   (03) The lens: four numbered print-style project cards with Live/Campaign/Design/Film labels.
-- Bushkoppies Lineup (bushkoppies) — components/bushkoppies/bushkoppies-lineup.tsx
+- Bushkoppies Lineup (Bushkoppies) — components/bushkoppies/bushkoppies-lineup.tsx
   (04) Services The line-up: six football positions mapped to agency services, interactive rows.
-- Bushkoppies Clients (bushkoppies) — components/bushkoppies/bushkoppies-clients.tsx
+- Bushkoppies Clients (Bushkoppies) — components/bushkoppies/bushkoppies-clients.tsx
   (05) Played with: giant condensed placeholder brand names grid with flare hover.
-- Bushkoppies Wall (bushkoppies) — components/bushkoppies/bushkoppies-wall.tsx
+- Bushkoppies Wall (Bushkoppies) — components/bushkoppies/bushkoppies-wall.tsx
   (06) The wall closing section: Proof is in the play headline over a draggable tile wall.
-- Autopilot Preloader (autopilot) — components/autopilot/autopilot-preloader.tsx
+- Autopilot Preloader (Autopilot) — components/autopilot/autopilot-preloader.tsx
   Black preloader with circular logo, giant 0 to 100 counter and thin progress bar.
-- Autopilot Navbar (autopilot) — components/autopilot/autopilot-navbar.tsx
+- Autopilot Navbar (Autopilot) — components/autopilot/autopilot-navbar.tsx
   Black bar with circular logo, Menu pill, illustrative note and white Launch a Fund pill; full menu overlay.
-- Autopilot Hero (autopilot) — components/autopilot/autopilot-hero.tsx
+- Autopilot Hero (Autopilot) — components/autopilot/autopilot-hero.tsx
   Black hero: ticker chips and headline left, tilted glass chart cards centre, giant Autopilot wordmark bottom left.
-- Autopilot Steps (autopilot) — components/autopilot/autopilot-steps.tsx
+- Autopilot Steps (Autopilot) — components/autopilot/autopilot-steps.tsx
   Launch steps 01-03 interactive tabs beside a CSS phone mockup with stock allocations.
-- Autopilot Takeoff (autopilot) — components/autopilot/autopilot-takeoff.tsx
+- Autopilot Takeoff (Autopilot) — components/autopilot/autopilot-takeoff.tsx
   It's your time to take off comparison: 10 years $56M versus $1B in under a year, CSS bars.
-- Autopilot Stories (autopilot) — components/autopilot/autopilot-stories.tsx
+- Autopilot Stories (Autopilot) — components/autopilot/autopilot-stories.tsx
   Pilot Stories carousel with AUM, subscribers and piloting-since stats per card.
-- Autopilot Stats (autopilot) — components/autopilot/autopilot-stats.tsx
+- Autopilot Stats (Autopilot) — components/autopilot/autopilot-stats.tsx
   Three giant totals: $12.4B connected, $8.9M payouts, $2B invested.
-- Autopilot Hall of Fame (autopilot) — components/autopilot/autopilot-halloffame.tsx
+- Autopilot Hall of Fame (Autopilot) — components/autopilot/autopilot-halloffame.tsx
   Investing Legends name rows with hover states and Hall of Fame link.
-- Autopilot FAQ (autopilot) — components/autopilot/autopilot-faq.tsx
+- Autopilot FAQ (Autopilot) — components/autopilot/autopilot-faq.tsx
   Most Asked Questions accordion, showing 5 out of 20 items.
-- Autopilot Footer (autopilot) — components/autopilot/autopilot-footer.tsx
+- Autopilot Footer (Autopilot) — components/autopilot/autopilot-footer.tsx
   Tap-to-launch CTA over black footer with link columns, giant wordmark and legal bar.
-- Vibe2Vibe Loader (vibe2vibe) — components/vibe2vibe/vibe2vibe-loader.tsx
+- Vibe2Vibe Loader (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-loader.tsx
   Dark studio loader with Accendo lo studio line, lime progress bar and credit.
-- Vibe2Vibe Navbar (vibe2vibe) — components/vibe2vibe/vibe2vibe-navbar.tsx
+- Vibe2Vibe Navbar (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-navbar.tsx
   OS title bar plus floating glass dock of six colourful room icons with labels.
-- Vibe2Vibe Room (vibe2vibe) — components/vibe2vibe/vibe2vibe-room.tsx
+- Vibe2Vibe Room (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-room.tsx
   OS window framing a poster-collage bedroom: desk with speakers and laptop, bed, CRT and colourful dock.
-- Vibe2Vibe Desk (vibe2vibe) — components/vibe2vibe/vibe2vibe-desk.tsx
+- Vibe2Vibe Desk (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-desk.tsx
   Scrivania sampler: 4x4 glowing pads, waveform bars and Spotify track card.
-- Vibe2Vibe Race (vibe2vibe) — components/vibe2vibe/vibe2vibe-race.tsx
+- Vibe2Vibe Race (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-race.tsx
   CRT race minigame screen with scanlines, perspective road, HUD and leaderboard.
-- Vibe2Vibe OS (vibe2vibe) — components/vibe2vibe/vibe2vibe-os.tsx
+- Vibe2Vibe OS (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-os.tsx
   Desktop OS emulation: blue gradient, icons, open window with traffic lights and taskbar clock.
-- Vibe2Vibe Graffiti (vibe2vibe) — components/vibe2vibe/vibe2vibe-graffiti.tsx
+- Vibe2Vibe Graffiti (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-graffiti.tsx
   Muro poster wall with red graffiti, spray colour picker and clickable tags.
-- Vibe2Vibe Basket (vibe2vibe) — components/vibe2vibe/vibe2vibe-basket.tsx
+- Vibe2Vibe Basket (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-basket.tsx
   Canestro hoop minigame on the poster wall with score and streak.
-- Vibe2Vibe Footer (vibe2vibe) — components/vibe2vibe/vibe2vibe-footer.tsx
+- Vibe2Vibe Footer (Vibe2Vibe) — components/vibe2vibe/vibe2vibe-footer.tsx
   Dark closing block with pixel wordmark, room list, credit and mini dock.
-- Loopsii Loader (loopsii) — components/loopsii/loopsii-loader.tsx
+- Loopsii Loader (Loopsii) — components/loopsii/loopsii-loader.tsx
   Dark intro loader with an animated 000–100% counter, lime progress bar and cycling workflow words.
-- Loopsii Navbar (loopsii) — components/loopsii/loopsii-navbar.tsx
+- Loopsii Navbar (Loopsii) — components/loopsii/loopsii-navbar.tsx
   Floating pill navbar with lime logo tile, Why/Features/Pricing links, lime sign-up pill and mobile menu.
-- Loopsii Hero (loopsii) — components/loopsii/loopsii-hero.tsx
+- Loopsii Hero (Loopsii) — components/loopsii/loopsii-hero.tsx
   Centred hero with rotating lime-highlighted word, CTA, tilted feature chips and a dashboard mockup.
-- Loopsii Intro (loopsii) — components/loopsii/loopsii-intro.tsx
+- Loopsii Intro (Loopsii) — components/loopsii/loopsii-intro.tsx
   "What is Loopsii" split section with clickable project-loop diagram of six pastel step nodes.
-- Loopsii Pain Points (loopsii) — components/loopsii/loopsii-pain.tsx
+- Loopsii Pain Points (Loopsii) — components/loopsii/loopsii-pain.tsx
   Scattered tilted sticky notes of freelancer pain points around an ink centre mark, tap to clear.
-- Loopsii Dashboard (loopsii) — components/loopsii/loopsii-dashboard.tsx
+- Loopsii Dashboard (Loopsii) — components/loopsii/loopsii-dashboard.tsx
   Dark section with a full app-window mockup: sidebar, scope, feedback, money and invoice panels.
-- Loopsii Cost Comparison (loopsii) — components/loopsii/loopsii-cost.tsx
+- Loopsii Cost Comparison (Loopsii) — components/loopsii/loopsii-cost.tsx
   "Your workflow shouldn't cost this much" — six-tool $948/yr stack versus one lime $120/yr card.
-- Loopsii Features Carousel (loopsii) — components/loopsii/loopsii-features.tsx
+- Loopsii Features Carousel (Loopsii) — components/loopsii/loopsii-features.tsx
   Interactive 1/6–6/6 feature carousel, each slide pairing copy and checklist with a mini UI mock.
-- Loopsii What's Included (loopsii) — components/loopsii/loopsii-included.tsx
+- Loopsii What's Included (Loopsii) — components/loopsii/loopsii-included.tsx
   Four project-stage cards (Negotiation, Working, Closure, Planning) with icon feature grids.
-- Loopsii Testimonials (loopsii) — components/loopsii/loopsii-testimonials.tsx
+- Loopsii Testimonials (Loopsii) — components/loopsii/loopsii-testimonials.tsx
   Dark testimonial carousel 1/5 with oversized quote card, star row and numbered selectors.
-- Loopsii Pricing (loopsii) — components/loopsii/loopsii-pricing.tsx
+- Loopsii Pricing (Loopsii) — components/loopsii/loopsii-pricing.tsx
   "One Plan. Everything included." with Monthly/Yearly toggle, $12/$10 pricing and included list.
-- Loopsii Roadmap (loopsii) — components/loopsii/loopsii-roadmap.tsx
+- Loopsii Roadmap (Loopsii) — components/loopsii/loopsii-roadmap.tsx
   "No fake launch dates" LOOP 01–04 roadmap cards, Live in ink, Up Next in paper, with progress track.
-- Loopsii FAQ (loopsii) — components/loopsii/loopsii-faq.tsx
+- Loopsii FAQ (Loopsii) — components/loopsii/loopsii-faq.tsx
   "Good questions, straight answers." numbered accordion with sticky intro column.
-- Loopsii Footer (loopsii) — components/loopsii/loopsii-footer.tsx
+- Loopsii Footer (Loopsii) — components/loopsii/loopsii-footer.tsx
   Closing CTA with email capture, lime "Shipped weekly" strip, link columns and legal row.
-- Norry Navbar (norry) — components/norry/norry-navbar.tsx
+- Norry Navbar (Norry) — components/norry/norry-navbar.tsx
   Cream agency header with dropdown expertise menu, red contact pill and mobile menu.
-- Norry Hero (norry) — components/norry/norry-hero.tsx
+- Norry Hero (Norry) — components/norry/norry-hero.tsx
   Giant grotesk agency headline with serif italic accents, partner badges and gradient showreel panel.
-- Norry Projects (norry) — components/norry/norry-projects.tsx
+- Norry Projects (Norry) — components/norry/norry-projects.tsx
   Client testimonial card grid with gradient headers, engagement stats and carousel controls.
-- Norry Team (norry) — components/norry/norry-team.tsx
+- Norry Team (Norry) — components/norry/norry-team.tsx
   Oxblood rounded band with passionate-team headline, selectable role chips and Think Build Run steps.
-- Norry Services (norry) — components/norry/norry-services.tsx
+- Norry Services (Norry) — components/norry/norry-services.tsx
   Interactive expertise rows paired with a sticky gradient preview card and checklist.
-- Norry FAQ (norry) — components/norry/norry-faq.tsx
+- Norry FAQ (Norry) — components/norry/norry-faq.tsx
   Two-column FAQ accordion with sticky intro, booking card and six pre-project questions.
-- Norry CTA (norry) — components/norry/norry-cta.tsx
+- Norry CTA (Norry) — components/norry/norry-cta.tsx
   Red-to-oxblood closing band aligning brand with growth, with appointment button and proof row.
-- Norry Footer (norry) — components/norry/norry-footer.tsx
+- Norry Footer (Norry) — components/norry/norry-footer.tsx
   Near-black footer with giant wordmark, showreel button, link columns, newsletter and legal bar.
-- Avelion Loader (avelion) — components/avelion/avelion-loader.tsx
+- Avelion Loader (Avelion) — components/avelion/avelion-loader.tsx
   Dark loading screen with gold droplet ring, percentage counter and progress hairline.
-- Avelion Navbar (avelion) — components/avelion/avelion-navbar.tsx
+- Avelion Navbar (Avelion) — components/avelion/avelion-navbar.tsx
   Floating pill navigation with gold logo pill, centre menu pill and gold talk button.
-- Avelion Hero (avelion) — components/avelion/avelion-hero.tsx
+- Avelion Hero (Avelion) — components/avelion/avelion-hero.tsx
   Gold particle droplet with orbit rings beside a giant droplet headline on near-black.
-- Avelion Sequence (avelion) — components/avelion/avelion-sequence.tsx
+- Avelion Sequence (Avelion) — components/avelion/avelion-sequence.tsx
   Chapter 02 science-to-daily-use statement with four selectable process steps.
-- Avelion Format (avelion) — components/avelion/avelion-format.tsx
+- Avelion Format (Avelion) — components/avelion/avelion-format.tsx
   Chapter 03 bottle format with 30 ml, 1 ml and servings stat grid.
-- Avelion Collections (avelion) — components/avelion/avelion-collections.tsx
+- Avelion Collections (Avelion) — components/avelion/avelion-collections.tsx
   Chapter 04 four orbiting collection cards with selectable orbit marks.
-- Avelion Swiss (avelion) — components/avelion/avelion-swiss.tsx
+- Avelion Swiss (Avelion) — components/avelion/avelion-swiss.tsx
   Chapter 05 Swiss-made light statement with oversized serif watermark.
-- Avelion Origin (avelion) — components/avelion/avelion-origin.tsx
+- Avelion Origin (Avelion) — components/avelion/avelion-origin.tsx
   Chapter 06 three-line origin statement with hover emphasis.
-- Avelion Liquid (avelion) — components/avelion/avelion-liquid.tsx
+- Avelion Liquid (Avelion) — components/avelion/avelion-liquid.tsx
   Chapter 07 turns-liquid centrepiece with selectable droplet scale.
-- Avelion Your Drop (avelion) — components/avelion/avelion-your-drop.tsx
+- Avelion Your Drop (Avelion) — components/avelion/avelion-your-drop.tsx
   Chapter 08 closing call with path selector and labelled bottle visual.
-- Avelion Ticker (avelion) — components/avelion/avelion-ticker.tsx
+- Avelion Ticker (Avelion) — components/avelion/avelion-ticker.tsx
   Gold claims marquee band with pause control.
-- Avelion Different (avelion) — components/avelion/avelion-different.tsx
+- Avelion Different (Avelion) — components/avelion/avelion-different.tsx
   Why-different numbered feature grid on paper with dark active cell.
-- Avelion Paths (avelion) — components/avelion/avelion-paths.tsx
+- Avelion Paths (Avelion) — components/avelion/avelion-paths.tsx
   Three daily-system path cards with serif names and product codes.
-- Avelion Story (avelion) — components/avelion/avelion-story.tsx
+- Avelion Story (Avelion) — components/avelion/avelion-story.tsx
   Editorial story column with drop cap, gold visual and proof chips.
-- Avelion Connect (avelion) — components/avelion/avelion-connect.tsx
+- Avelion Connect (Avelion) — components/avelion/avelion-connect.tsx
   Partner conversation closing call with gold email pill.
-- Avelion Footer (avelion) — components/avelion/avelion-footer.tsx
+- Avelion Footer (Avelion) — components/avelion/avelion-footer.tsx
   Dark footer with serif tagline, explore links and find-us column.
-- Rove Navbar (rove) — components/rove/rove-navbar.tsx
+- Rove Navbar (Rove) — components/rove/rove-navbar.tsx
   Violet header with italic wordmark, pill links and cream menu button opening a giant menu.
-- Rove Hero (rove) — components/rove/rove-hero.tsx
+- Rove Hero (Rove) — components/rove/rove-hero.tsx
   Violet hero with giant beyond headline, switchable work/play word and play-reel pill.
-- Rove Work (rove) — components/rove/rove-work.tsx
+- Rove Work (Rove) — components/rove/rove-work.tsx
   Featured work grid of six saturated colour-block project cards.
-- Rove Purpose (rove) — components/rove/rove-purpose.tsx
+- Rove Purpose (Rove) — components/rove/rove-purpose.tsx
   Deep-violet roving-with-purpose statement with belief pills.
-- Rove Services (rove) — components/rove/rove-services.tsx
+- Rove Services (Rove) — components/rove/rove-services.tsx
   Services and capabilities accordion with colour-coded rows and tag chips.
-- Rove Partners (rove) — components/rove/rove-partners.tsx
+- Rove Partners (Rove) — components/rove/rove-partners.tsx
   Partner logo wall and testimonial switcher on violet.
-- Rove People (rove) — components/rove/rove-people.tsx
+- Rove People (Rove) — components/rove/rove-people.tsx
   Pink just-good-people manifesto with playful shape accents.
-- Rove CTA (rove) — components/rove/rove-cta.tsx
+- Rove CTA (Rove) — components/rove/rove-cta.tsx
   Blue ready-to-rove closing call with giant headline and talk button.
-- Rove Footer (rove) — components/rove/rove-footer.tsx
+- Rove Footer (Rove) — components/rove/rove-footer.tsx
   Deep-violet footer with giant italic wordmark and newsletter pill.

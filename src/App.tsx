@@ -35,10 +35,10 @@ type RegistryEntry = {
   previewProps?: Record<string, unknown>;
 };
 
-const ENTRIES = (registry as RegistryEntry[]).map((entry) => ({
-  ...entry,
-  category: entry.category.charAt(0).toUpperCase() + entry.category.slice(1),
-}));
+const ENTRIES = registry as RegistryEntry[];
+
+const collectionOf = (entry: RegistryEntry) => entry.path.split("/")[1];
+const COLLECTIONS = [...new Set(ENTRIES.map(collectionOf))];
 
 const ACCENT = "#D9F24F";
 
@@ -202,8 +202,10 @@ function Catalog() {
         .includes(q);
     }).sort((a, b) => {
       if (order === "A–Z") return a.name.localeCompare(b.name);
-      const difference = a.added.localeCompare(b.added);
-      return order === "Terbaru" ? -difference : difference;
+      if (order === "Terlama") return a.added.localeCompare(b.added);
+      // Collections added on the same day: the later one leads, each keeping its own section order.
+      return b.added.localeCompare(a.added)
+        || COLLECTIONS.indexOf(collectionOf(b)) - COLLECTIONS.indexOf(collectionOf(a));
     });
   }, [query, category, order]);
 
@@ -408,7 +410,7 @@ function Catalog() {
                         />
                         <code
                           title={entry.path}
-                          className="min-w-0 truncate font-mono text-[11px] text-ink/50"
+                          className="min-w-0 truncate font-mono text-[11px] text-ink/65"
                         >
                           {entry.path.split("/").pop()}
                         </code>
@@ -424,12 +426,12 @@ function Catalog() {
             <table className="catalog-table w-full text-left">
               <thead>
                 <tr className="border-b border-hairline">
-                  <th scope="col" className="py-3 pr-4 pl-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">No.</th>
-                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Nama</th>
-                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Kategori</th>
-                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Path</th>
-                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Palet</th>
-                  <th scope="col" className="py-3 pr-5 text-[11px] font-semibold tracking-[0.18em] text-ink/50 uppercase">Ditambahkan</th>
+                  <th scope="col" className="py-3 pr-4 pl-5 text-[11px] font-semibold tracking-[0.18em] text-ink/65 uppercase">No.</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/65 uppercase">Nama</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/65 uppercase">Kategori</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/65 uppercase">Path</th>
+                  <th scope="col" className="py-3 pr-4 text-[11px] font-semibold tracking-[0.18em] text-ink/65 uppercase">Palet</th>
+                  <th scope="col" className="py-3 pr-5 text-[11px] font-semibold tracking-[0.18em] text-ink/65 uppercase">Ditambahkan</th>
                 </tr>
               </thead>
               <tbody>
