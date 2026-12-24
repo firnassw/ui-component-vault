@@ -3889,5 +3889,203 @@
       "#0099FF"
     ],
     "path": "components/rove/rove-footer.tsx"
+  },
+  {
+    "id": "loket-seat-map",
+    "name": "Loket Seat Map",
+    "category": "Loket",
+    "description": "Boat cabin seat picker that turns from upright to sideways with its container, assigns seats per passenger and finds seats together.",
+    "path": "components/loket/loket-seat-map.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#DDE3F5",
+      "#FFE27A",
+      "#F9C3D0",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-seat-map.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #DDE3F5 section, max-width 1080px, white hull with 2px #1B2A7A outline beside a 320px white passenger panel. The hull holds 9 rows of A B, aisle, C D E in 44px seats; below 672px of container width the bow points up, above it the bow points left. Free seats are white, front rows #F9C3D0 with a fee, chosen seats #FFE27A showing the passenger number, taken seats crossed by a diagonal. The panel lists passengers with seat and position, a find-seats-together link, the fee total and a hold button that says how many seats are missing. Arrow keys move by screen position with one tab stop. Props: passengers, taken, initialSeats, frontFee, onConfirm, all optional with sample defaults. State: seats per passenger, active passenger, focused seat, held flag.",
+    "layout": "Denah kapal putih di atas air biru pucat, haluan di kiri (di HP di atas), panel penumpang putih di kanan.",
+    "designWidth": 1080,
+    "detailWidth": 1160
+  },
+  {
+    "id": "loket-fare-calendar",
+    "name": "Loket Fare Calendar",
+    "category": "Loket",
+    "description": "Departure and return calendar with the fare on every day, lowest fare underlined and a cheaper-day suggestion.",
+    "path": "components/loket/loket-fare-calendar.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#FFE27A",
+      "#F9C3D0",
+      "#DDE3F5",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-fare-calendar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: white box, max-width 960px, 2px #1B2A7A border. Two header buttons show the leaving date on #FFE27A and the returning date on #F9C3D0 in clamp 26px to 48px condensed bold. Below, real tables with Monday first and 56px day cells: 26px date, 16px fare in thousands, lowest fare of the month underlined, days without a boat labelled in words. One month in a narrow container, two from 768px. Days between both dates fill with #DDE3F5 and preview on hover. The footer shows nights, a one-click cheaper day within three days, a one-way link and a 60px total. Arrows, Home, End, Page Up and Page Down move between days. Props: today, fareFor, onChange, all optional with sample fares. State: both dates, edited leg, visible month, focused day, hovered day.",
+    "layout": "Kotak tanggal pergi kuning dan pulang merah muda di atas, dua bulan bersisian, total besar di kanan bawah.",
+    "designWidth": 960,
+    "detailWidth": 1040
+  },
+  {
+    "id": "loket-route-picker",
+    "name": "Loket Route Picker",
+    "category": "Loket",
+    "description": "From and to picker with a clickable sea chart that draws the quickest route and names the stops.",
+    "path": "components/loket/loket-route-picker.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#FFE27A",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-route-picker.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1120px. Left, a 320px panel with stacked From and To native selects, the edited one on #FFE27A, a round 44px swap button between them, and the crossing time at 60px with its stops named in a sentence. Right, a 480px tall #FFE27A sea chart with white islands, dotted crossings, round port buttons and white name plates; the two ends become solid #1B2A7A discs reading From and To. The quickest path, found with Dijkstra over crossing minutes, is drawn as an 8px line that fades in leg by leg. In a narrow container the chart moves on top at 340px. Picking the opposite port swaps both. Props: ports, crossings, initialFrom, initialTo, onChange, all optional with invented sample ports. State: the trip and which end is being edited.",
+    "layout": "Panel isian 320px di kiri, peta laut kuning dengan pulau putih di kanan; rute terpilih jadi garis tebal.",
+    "designWidth": 1120,
+    "detailWidth": 1160
+  },
+  {
+    "id": "loket-departures",
+    "name": "Loket Departures",
+    "category": "Loket",
+    "description": "Live sailing board with the next boat as a giant headline, plus late, cancelled, empty, loading and error states.",
+    "path": "components/loket/loket-departures.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#FFE27A",
+      "#F9C3D0",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-departures.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #1B2A7A section, max-width 1180px. Header with the port name and a live clock, then text filters per destination. The next boat you can still catch sits on #FFE27A with its time at clamp 80px to 224px condensed extra bold, destination, vessel, seats left, minutes to go and pier number. Later boats are ruled rows: time, destination, vessel, pier, remark. Late boats show the new time and the old one, cancelled boats are struck through in #F9C3D0 with the reason and the next boat to the same port. Boats that left collapse into a details element. Include loading, error with retry, and no-more-boats states. Props: port, sailings, status, onRetry, all optional; sample sailings are timed from page load. State: current time refreshed every 5 seconds and the destination filter.",
+    "layout": "Papan biru tua: keberangkatan berikutnya raksasa di atas kuning, sisanya baris jam, tujuan, kapal, dermaga, status.",
+    "designWidth": 1180,
+    "detailWidth": 1240
+  },
+  {
+    "id": "loket-baggage",
+    "name": "Loket Baggage",
+    "category": "Loket",
+    "description": "Baggage weigher where a ship sinks as weight is added and the load line meets the water at the free allowance.",
+    "path": "components/loket/loket-baggage.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#FFE27A",
+      "#F9C3D0",
+      "#DDE3F5",
+      "#C4261D",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-baggage.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1040px, split 5 to 6. Left, an SVG ship seen from the front on a #FFE27A sky: #1B2A7A upper hull, #F9C3D0 lower hull, a kilo scale and a round load line, with #DDE3F5 water in front. The hull moves down with the total so the waterline reads the weight and the load line touches water exactly at the allowance, with a small overshoot. Right, the total at 96px, turning #C4261D when over, a sentence giving the cheapest mix of prepaid blocks and single kilos, bag rows with minus, number input, plus and remove, and buttons to add preset bags. Props: allowance, perKilo, blockKilos, blockPrice, onChange, all optional with sample prices. State: the list of bags only; total and price are computed.",
+    "layout": "Kapal tampak depan di laut pada panel kuning kiri, angka total besar dan daftar tas di kanan.",
+    "designWidth": 1040,
+    "detailWidth": 1120
+  },
+  {
+    "id": "loket-boarding-pass",
+    "name": "Loket Boarding Pass",
+    "category": "Loket",
+    "description": "Group boarding pass on coloured sheets with a real Code 39 barcode, enlarge view and calendar file.",
+    "path": "components/loket/loket-boarding-pass.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#DDE3F5",
+      "#FFE27A",
+      "#F9C3D0",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-boarding-pass.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #DDE3F5 section, max-width 1080px. Tabs per passenger stand on the ticket like stacked paper, coloured #FFE27A, #F9C3D0 and white; the open tab gives the whole sheet its colour. The sheet has a 2px #1B2A7A border: both times at clamp 88px to 124px condensed joined by a line between two round ports, port names, and a ruled row with date, vessel, pier and gate closing. A dashed line separates a 300px stub with the seat at 136px and a Code 39 barcode encoded in the file as SVG bars on white with quiet zones. Links below enlarge the barcode in a native dialog, save an .ics file and copy the code. Props: trip, tickets, both optional with sample data. State: open ticket and a status message.",
+    "layout": "Lembar tiket berwarna per penumpang dengan tab di atas, jam besar di kiri, sobekan kursi dan barcode di kanan.",
+    "designWidth": 1080,
+    "detailWidth": 1160
+  },
+  {
+    "id": "loket-passengers",
+    "name": "Loket Passengers",
+    "category": "Loket",
+    "description": "Passenger counter that draws the travelling party, carries infants in arms and explains every limit in words.",
+    "path": "components/loket/loket-passengers.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#F9C3D0",
+      "#C4261D",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-passengers.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1040px. On top a #F9C3D0 quay where SVG figures stand in line towards a ferry: tall adults, smaller children, white wrapped infants in an adult's arms, and scooters. The drawing zooms out as the group grows. Below, four counters for adult, child, infant and motorbike, stacked rows in a narrow container and four columns from 768px, each with hint, fare, 48px minus and plus buttons and a large condensed number. The footer has a plain sentence summary and the total at 60px. Blocked steps stay focusable and print the reason in #C4261D: one infant or motorbike per adult, at least one adult, and a maximum party. Props: initial, fares, max, onChange, all optional with sample fares. State: the four counts and the current reason.",
+    "layout": "Pemandangan dermaga merah muda dengan gambar penumpang menuju kapal, empat penghitung, lalu total besar.",
+    "designWidth": 1040,
+    "detailWidth": 1120
+  },
+  {
+    "id": "loket-payment",
+    "name": "Loket Payment",
+    "category": "Loket",
+    "description": "Virtual account payment slip with live deadline, steps per channel, expired state and an inked PAID stamp.",
+    "path": "components/loket/loket-payment.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#FFE27A",
+      "#F9C3D0",
+      "#DDE3F5",
+      "#C4261D",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-payment.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1000px, split 6 to 5. Left, the amount in large condensed bold with a copy button, a #FFE27A block with the account number grouped in fours and its own copy button, a live countdown with a draining bar on #DDE3F5 that turns #C4261D in the last five minutes, and a check-payment button with checking, not-yet and failed answers. Right, bank radio rows and steps that differ for mobile app, ATM and bank counter. When paid, a tilted #C4261D PAID stamp with worn ink from an SVG turbulence filter lands once. When expired, the amount is struck through and a #F9C3D0 notice offers a new number. Props: amount, payee, accounts, minutes, onCheck, onRenew, all optional with invented banks. State: deadline, clock, bank, channel, phase and message.",
+    "layout": "Nominal besar dan nomor virtual account kuning di kiri, pilihan bank dan langkah bayar di kanan.",
+    "designWidth": 1000,
+    "detailWidth": 1080
+  },
+  {
+    "id": "loket-sea-chart",
+    "name": "Loket Sea Chart",
+    "category": "Loket",
+    "description": "Wave height chart with a vessel limit, a scrubber, and a verdict for every sailing.",
+    "path": "components/loket/loket-sea-chart.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#C4261D",
+      "#FFE27A",
+      "#F9C3D0",
+      "#DDE3F5",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-sea-chart.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1080px. The headline states the finding, such as how many sailings will wait, beside a readout of wave height at 88px, time and verdict. Vessel text buttons change the limit. The chart is 320px tall, 240px when narrow: a smooth Catmull-Rom area filled #1B2A7A like water, clipped to #C4261D above a dashed limit line, on a pale #DDE3F5 sky with metre lines. A transparent range input covers it, so dragging, hovering and arrow keys all move the #FFE27A marker. Below, one button per sailing with time, sails or waits until, and wave height; waiting ones are #F9C3D0, the selected one #FFE27A. Props: startHour, waves, vessels, all optional with an invented forecast. State: selected vessel and selected time; curve, readout and verdicts share one function.",
+    "layout": "Judul berisi kesimpulan, grafik ombak biru yang memerah di atas batas, lalu baris jam keberangkatan.",
+    "designWidth": 1080,
+    "detailWidth": 1160
+  },
+  {
+    "id": "loket-queue",
+    "name": "Loket Queue",
+    "category": "Loket",
+    "description": "Queue ticket with a giant number, a line of paper slips moving to the counter and a spoken call.",
+    "path": "components/loket/loket-queue.tsx",
+    "palette": [
+      "#1B2A7A",
+      "#F9C3D0",
+      "#FFE27A",
+      "#FFFFFF"
+    ],
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-queue.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #F9C3D0 section, max-width 1080px. Your number is set at clamp 100px to 340px condensed extra bold with a light letter prefix. Beside it a sentence gives people ahead and minutes, a toggle that calls your number out loud with a two-tone Web Audio chime and speech synthesis, and a link that lets the next person go first. Along the bottom a 4px #1B2A7A rule carries an #1B2A7A counter box showing the number being served, and white paper slips queueing towards it; yours is taller and #FFE27A. Slips slide forward over 500ms when the line moves and squeeze together so yours always stays visible. Props: letter, yours, line, counter, minutesEach, turnSeconds, onSwap, all optional with a sample line. State: the queue order, sound on or off, and a status message.",
+    "layout": "Bidang merah muda dengan nomor antrean raksasa; di bawahnya slip kertas berbaris menuju kotak loket.",
+    "designWidth": 1080,
+    "detailWidth": 1160
   }
 ]

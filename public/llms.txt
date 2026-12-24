@@ -443,3 +443,23 @@
   Blue ready-to-rove closing call with giant headline and talk button.
 - Rove Footer (Rove) — components/rove/rove-footer.tsx
   Deep-violet footer with giant italic wordmark and newsletter pill.
+- Loket Seat Map (Loket) — components/loket/loket-seat-map.tsx
+  Boat cabin seat picker that turns from upright to sideways with its container, assigns seats per passenger and finds seats together.
+- Loket Fare Calendar (Loket) — components/loket/loket-fare-calendar.tsx
+  Departure and return calendar with the fare on every day, lowest fare underlined and a cheaper-day suggestion.
+- Loket Route Picker (Loket) — components/loket/loket-route-picker.tsx
+  From and to picker with a clickable sea chart that draws the quickest route and names the stops.
+- Loket Departures (Loket) — components/loket/loket-departures.tsx
+  Live sailing board with the next boat as a giant headline, plus late, cancelled, empty, loading and error states.
+- Loket Baggage (Loket) — components/loket/loket-baggage.tsx
+  Baggage weigher where a ship sinks as weight is added and the load line meets the water at the free allowance.
+- Loket Boarding Pass (Loket) — components/loket/loket-boarding-pass.tsx
+  Group boarding pass on coloured sheets with a real Code 39 barcode, enlarge view and calendar file.
+- Loket Passengers (Loket) — components/loket/loket-passengers.tsx
+  Passenger counter that draws the travelling party, carries infants in arms and explains every limit in words.
+- Loket Payment (Loket) — components/loket/loket-payment.tsx
+  Virtual account payment slip with live deadline, steps per channel, expired state and an inked PAID stamp.
+- Loket Sea Chart (Loket) — components/loket/loket-sea-chart.tsx
+  Wave height chart with a vessel limit, a scrubber, and a verdict for every sailing.
+- Loket Queue (Loket) — components/loket/loket-queue.tsx
+  Queue ticket with a giant number, a line of paper slips moving to the counter and a spoken call.

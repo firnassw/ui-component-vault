@@ -16,6 +16,8 @@ const families = [
   "JetBrains+Mono:wght@100..800",
   "Outfit:wght@100..900",
   "Silkscreen:wght@400;700",
+  "Sofia+Sans:wght@400..900",
+  "Sofia+Sans+Extra+Condensed:wght@400..900",
   "Story+Script",
 ];
 

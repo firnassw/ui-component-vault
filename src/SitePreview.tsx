@@ -23,6 +23,7 @@ const examples: Record<string, string[]> = {
   norry: ["components/norry/norry-navbar.tsx", "components/norry/norry-hero.tsx"],
   avelion: ["components/avelion/avelion-navbar.tsx", "components/avelion/avelion-hero.tsx"],
   rove: ["components/rove/rove-navbar.tsx", "components/rove/rove-hero.tsx"],
+  loket: ["components/loket/loket-queue.tsx", "components/loket/loket-departures.tsx"],
 };
 
 export default function SitePreview() {

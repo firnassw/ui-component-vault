@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-208-111110)
+![Components](https://img.shields.io/badge/components-218-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -21,6 +21,8 @@
 
 Most component libraries start from a blank page. This one starts from designs that already exist in the wild — a Dribbble shot, an agency site, a portfolio section — and rebuilds the best parts as **self-contained React + TypeScript + Tailwind components**: one file per component, responsive, with `lucide-react` icons and clean placeholder content. No private assets, no copied code.
 
+The **Loket** collection is the exception: ten original components for a ferry booking flow, from picking a seat to waiting in the queue. They respond to their container instead of the viewport and need nothing beyond React and Tailwind.
+
 Each component ships with its design tokens (palette, typography), a live preview, and an **AI prompt** that can recreate it in v0, ChatGPT, Claude, or Cursor.
 
 ## Features
@@ -30,7 +32,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (20 styles so far, latest: Rove)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (21 styles so far, latest: Loket)
 
 ## Quick start
 
@@ -45,7 +47,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-208 components across 30 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+218 components across 31 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -286,6 +288,16 @@ Requires Node.js 20+ and npm.
 | Rove People | Rove | Pink just-good-people manifesto with playful shape accents. | `components/rove/rove-people.tsx` |
 | Rove CTA | Rove | Blue ready-to-rove closing call with giant headline and talk button. | `components/rove/rove-cta.tsx` |
 | Rove Footer | Rove | Deep-violet footer with giant italic wordmark and newsletter pill. | `components/rove/rove-footer.tsx` |
+| Loket Seat Map | Loket | Boat cabin seat picker that turns from upright to sideways with its container, assigns seats per passenger and finds seats together. | `components/loket/loket-seat-map.tsx` |
+| Loket Fare Calendar | Loket | Departure and return calendar with the fare on every day, lowest fare underlined and a cheaper-day suggestion. | `components/loket/loket-fare-calendar.tsx` |
+| Loket Route Picker | Loket | From and to picker with a clickable sea chart that draws the quickest route and names the stops. | `components/loket/loket-route-picker.tsx` |
+| Loket Departures | Loket | Live sailing board with the next boat as a giant headline, plus late, cancelled, empty, loading and error states. | `components/loket/loket-departures.tsx` |
+| Loket Baggage | Loket | Baggage weigher where a ship sinks as weight is added and the load line meets the water at the free allowance. | `components/loket/loket-baggage.tsx` |
+| Loket Boarding Pass | Loket | Group boarding pass on coloured sheets with a real Code 39 barcode, enlarge view and calendar file. | `components/loket/loket-boarding-pass.tsx` |
+| Loket Passengers | Loket | Passenger counter that draws the travelling party, carries infants in arms and explains every limit in words. | `components/loket/loket-passengers.tsx` |
+| Loket Payment | Loket | Virtual account payment slip with live deadline, steps per channel, expired state and an inked PAID stamp. | `components/loket/loket-payment.tsx` |
+| Loket Sea Chart | Loket | Wave height chart with a vessel limit, a scrubber, and a verdict for every sailing. | `components/loket/loket-sea-chart.tsx` |
+| Loket Queue | Loket | Queue ticket with a giant number, a line of paper slips moving to the counter and a spoken call. | `components/loket/loket-queue.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
