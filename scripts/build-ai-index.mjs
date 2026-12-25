@@ -13,7 +13,7 @@
  * ter-generate ulang dari sumber yang sama — tidak ada yang perlu
  * diedit manual.
  */
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -44,6 +44,10 @@ const entries = registry.map((entry) => {
   }
   if (!source.trim()) {
     console.error(`build-ai-index: file komponen kosong: ${entry.path}`);
+    process.exit(1);
+  }
+  if (entry.still && !existsSync(join(publicDir, entry.still))) {
+    console.error(`build-ai-index: gambar "still" tidak ditemukan: public${entry.still} (entri "${entry.id}")`);
     process.exit(1);
   }
   return {

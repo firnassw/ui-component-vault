@@ -80,7 +80,20 @@ class Dish {
   image = new ImageData(G, G);
   sheet = Object.assign(document.createElement("canvas"), { width: G, height: G }).getContext("2d")!;
   drops = 0;
+  quiet = false; // While true, paint moves but nobody works out its colour.
 
+  /** The opening picture: five drops and a few turns of the brush, so the first thing you see is paint in motion. */
+  open() {
+    this.quiet = true;
+    [0, 3, 0, 1, 0].forEach((pigment) => this.drop(pigment));
+    for (let i = 0; i < 46; i++) {
+      const turn = i * 0.2;
+      const reach = G * (0.1 + i * 0.0042);
+      this.stir(G / 2 + Math.cos(turn) * reach, G / 2 + Math.sin(turn) * reach, -Math.sin(turn) * 6, Math.cos(turn) * 6, [3, 1, 0, 1, 0]);
+    }
+    this.quiet = false;
+    this.color(0, 0, G, G);
+  }
   wash() {
     this.paint.fill(0);
     this.drops = 0;
@@ -93,8 +106,9 @@ class Dish {
     const [cx, cy] = [G / 2 + Math.cos(turn) * reach, G / 2 + Math.sin(turn) * reach];
     const radius = G * 0.135;
     this.drops++;
-    for (let y = 0; y < G; y++)
-      for (let x = 0; x < G; x++) {
+    const span = radius * 1.1 + 1;
+    for (let y = Math.max(0, Math.floor(cy - span)); y < Math.min(G, cy + span); y++)
+      for (let x = Math.max(0, Math.floor(cx - span)); x < Math.min(G, cx + span); x++) {
         const edge = radius * (1 + 0.1 * Math.sin(Math.atan2(y - cy, x - cx) * 5 + turn));
         if (!inDish(x, y) || Math.hypot(x - cx, y - cy) > edge) continue;
         const i = (y * G + x) * PAINTS.length;
@@ -146,6 +160,7 @@ class Dish {
     this.color(0, 0, G, G);
   }
   color(x0: number, y0: number, x1: number, y1: number) {
+    if (this.quiet) return;
     const count = PAINTS.length;
     for (let y = y0; y < y1; y++)
       for (let x = x0; x < x1; x++) {
@@ -189,16 +204,8 @@ export default function SanggarPigment({ targets = TARGETS, onMatch }: SanggarPi
 
   useEffect(() => {
     if (!dish.current) {
-      const fresh = new Dish();
-      fresh.wash();
-      [0, 3, 0, 1, 0].forEach((pigment) => fresh.drop(pigment));
-      // A few turns of the brush, so the first thing you see is paint in motion.
-      for (let i = 0; i < 46; i++) {
-        const turn = i * 0.2;
-        const reach = G * (0.1 + i * 0.0042);
-        fresh.stir(G / 2 + Math.cos(turn) * reach, G / 2 + Math.sin(turn) * reach, -Math.sin(turn) * 6, Math.cos(turn) * 6, [3, 1, 0, 1, 0]);
-      }
-      dish.current = fresh;
+      dish.current = new Dish();
+      dish.current.open();
     }
     show();
     return () => cancelAnimationFrame(frame.current);

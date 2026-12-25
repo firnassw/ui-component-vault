@@ -29,6 +29,8 @@ type RegistryEntry = {
   layout?: string;
   /** Lebar render di kartu katalog, dalam px. Navbar dan kartu kecil butuh lebar lebih sempit supaya tetap terbaca. */
   designWidth?: number;
+  /** Gambar pengganti di kartu, untuk komponen yang terlalu berat dijalankan sambil menggulir. */
+  still?: string;
   /** Lebar maksimum di halaman detail, dalam px. Kosongkan untuk komponen selebar layar. */
   detailWidth?: number;
   /** Props untuk komponen yang tidak punya nilai bawaan. */
@@ -372,7 +374,9 @@ function Catalog() {
                     <div inert className="vault-sample preview-contain relative w-full overflow-hidden border-b border-hairline">
                       <PreviewBoundary>
                         <ScaledPreview designWidth={entry.designWidth}>
-                          <Preview {...entry.previewProps} />
+                          {entry.still
+                            ? <img src={entry.still} alt={"Tampilan " + entry.name} className="w-full" />
+                            : <Preview {...entry.previewProps} />}
                         </ScaledPreview>
                       </PreviewBoundary>
                       <span className="absolute top-3 right-3 z-10 inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold opacity-0 transition duration-200 group-hover:opacity-100"

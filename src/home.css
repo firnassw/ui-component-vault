@@ -137,6 +137,16 @@
 .catalog-search:focus-within { box-shadow:0 0 0 3px color-mix(in srgb,var(--color-ink) 8%,transparent); }
 .vault :focus-visible:not(.vault-sample *,input) { outline:2px solid currentColor; outline-offset:3px; }
 .catalog-grid > li { scroll-margin-block:1.5rem; }
+/* Cards far from the screen skip layout. Otherwise every late font re-measures all of them mid-scroll.
+   The placeholder height is that of a real card (4:3 frame plus text), so the scrollbar stays put. */
+.catalog-grid > .vault-card {
+  --cols:1;
+  --row:min(100vw - var(--bar,0px) - clamp(2rem,9vw,8rem), 1350px);
+  content-visibility:auto;
+  contain-intrinsic-height:auto calc((var(--row) - (var(--cols) - 1) * 1.25rem) / var(--cols) * .75 + 151px);
+}
+@media(min-width:40rem) { .catalog-grid > .vault-card { --cols:2; --bar:15px; } }
+@media(min-width:64rem) { .catalog-grid > .vault-card { --cols:3; } }
 .vault-card, .style-card { border-radius:1rem; }
 .vault-card:focus-within, .style-card:focus-visible { box-shadow:0 0 0 2px var(--color-ink); }
 .vault-screen header { border-color:var(--color-hairline); }

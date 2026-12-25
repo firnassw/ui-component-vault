@@ -24,6 +24,7 @@ class Sky {
   length = 60;
   strength = 110;
   time = 0;
+  gust = 1; // How far the wind is above or below its average right now.
   aloft = 0;
   drift = { x: 0, y: 0 }; // The kite's own speed, smoothed.
   pull = 0;
@@ -45,13 +46,13 @@ class Sky {
     return this.line[NODES - 1];
   }
   windAt(height: number) {
-    const gust = 1 + 0.14 * Math.sin(this.time * 0.8) + 0.09 * Math.sin(this.time * 2.1 + 1.3) + 0.05 * Math.sin(this.time * 4.7);
-    return this.wind * (Math.max(1, height) / 20) ** 0.16 * gust;
+    return this.wind * (Math.max(1, height) / 20) ** 0.16 * this.gust;
   }
   /** Moves everything on by one step and reports whether the line has just snapped. */
   step(dt: number) {
     this.time += dt;
     this.aloft += dt;
+    this.gust = 1 + 0.14 * Math.sin(this.time * 0.8) + 0.09 * Math.sin(this.time * 2.1 + 1.3) + 0.05 * Math.sin(this.time * 4.7);
     const { kite, line, drift } = this;
     const move = (point: Vec, ax: number, ay: number, drag: number) => {
       const [vx, vy] = [(point.x - point.px) * drag, (point.y - point.py) * drag];
@@ -82,9 +83,11 @@ class Sky {
     for (let pass = 0; pass < 34; pass++) {
       Object.assign(line[0], this.hand);
       for (let i = 0; i < NODES - 1 - (this.snapped ? 1 : 0); i++) {
-        const [a, b] = [line[i], line[i + 1]];
-        const [dx, dy] = [b.x - a.x, b.y - a.y];
-        const length = Math.hypot(dx, dy) || 1e-6;
+        const a = line[i];
+        const b = line[i + 1];
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const length = Math.sqrt(dx * dx + dy * dy) || 1e-6;
         if (length <= rest) continue; // A line can pull but it cannot push.
         const heavy = i === NODES - 2 ? 0.08 : 0.5; // The kite outweighs a bit of string.
         const share = (length - rest) / length;
@@ -105,9 +108,12 @@ class Sky {
       for (let i = 1; i < TAIL; i++) move(tail[i], (this.windAt(tail[i].y) - (tail[i].x - tail[i].px) / dt) * 2.6 + 9 * Math.sin(this.time * 6 - i * 0.7 + side), -7, 0.985);
       for (let pass = 0; pass < 8; pass++)
         for (let i = 0; i < TAIL - 1; i++) {
-          const [a, b] = [tail[i], tail[i + 1]];
-          const [dx, dy] = [b.x - a.x, b.y - a.y];
-          const share = (Math.hypot(dx, dy) - 0.95) / (Math.hypot(dx, dy) || 1);
+          const a = tail[i];
+          const b = tail[i + 1];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const length = Math.sqrt(dx * dx + dy * dy);
+          const share = (length - 0.95) / (length || 1);
           if (i) {
             a.x += dx * share * 0.5;
             a.y += dy * share * 0.5;
