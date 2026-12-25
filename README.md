@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-241-111110)
+![Components](https://img.shields.io/badge/components-251-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)

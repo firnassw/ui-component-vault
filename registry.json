@@ -4543,5 +4543,205 @@
     "layout": "Footer hitam tagline serif, cincin vortex, dan UZU raksasa.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "forma-plotter",
+    "name": "Forma Orbit Plotter",
+    "category": "Forma",
+    "description": "Draw a geometric rosette from a ring of rotated elliptical outlines.",
+    "path": "components/forma/forma-plotter.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-plotter.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaPlotter. Draw a geometric rosette from a ring of rotated elliptical outlines. Let two labelled sliders change the count and width of the ellipses. Display current numeric values and provide a working link to download the live vector drawing as SVG. Place a red drawing on the left of a compact instrument panel. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Generator pola geometris dengan ekspor SVG.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-villa",
+    "name": "Forma Villa Reveal",
+    "category": "Forma",
+    "description": "Compare an architectural line drawing with its colored elevation using a draggable vertical divider.",
+    "path": "components/forma/forma-villa.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d",
+      "#eadfc9",
+      "#e95130",
+      "#343f32"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-villa.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaVilla. Compare an architectural line drawing with its colored elevation using a draggable vertical divider. Draw both layers from identical SVG geometry including a red sun, concrete cantilever, glazing, steps and dark cypress trees. Clip the top layer dynamically using a native range input spanning the illustration. Label the two views below. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Geser pembatas untuk melihat sketsa dan hasil akhir vila.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-specimen",
+    "name": "Forma Type Specimen",
+    "category": "Forma",
+    "description": "Build a live typography specimen with an editable word, serif or sans switch, tracking slider and italic toggle.",
+    "path": "components/forma/forma-specimen.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d",
+      "#ec5939"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-specimen.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaSpecimen. Build a live typography specimen with an editable word, serif or sans switch, tracking slider and italic toggle. Fit the word dynamically into the width of an orange red poster using container units and character count. Frame it with two fine horizontal guides and a baseline label displaying the current typeface. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Poster tipografi dengan teks, gaya, dan jarak huruf yang bisa diubah.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-ascent",
+    "name": "Forma Ascent Profile",
+    "category": "Forma",
+    "description": "Create an interactive mountain elevation profile using layered SVG silhouettes, vertical contour lines and a red marker on the trail.",
+    "path": "components/forma/forma-ascent.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d",
+      "#e75834",
+      "#c8c4ad",
+      "#293c33"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-ascent.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaAscent. Create an interactive mountain elevation profile using layered SVG silhouettes, vertical contour lines and a red marker on the trail. Use a range slider to scrub through a twelve kilometer sample route. Interpolate adjacent elevations for an accurate readout. Display distance and height above the chart with Indonesian units and labels. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Profil elevasi rute dengan penanda jarak dan ketinggian.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-meridian",
+    "name": "Forma Meridian Clock",
+    "category": "Forma",
+    "description": "Design a Swiss analog clock with sixty precise ticks, black hour and minute hands, and a fine vermilion second hand.",
+    "path": "components/forma/forma-meridian.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-meridian.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaMeridian. Design a Swiss analog clock with sixty precise ticks, black hour and minute hands, and a fine vermilion second hand. Pair it with an italic city name, digital time and local date in Indonesian. Switch between four cities using airport codes and Intl time zones. Update every second and clear timers on unmount. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Jam analog dan digital dengan empat pilihan zona waktu.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-press",
+    "name": "Forma Overprint Press",
+    "category": "Forma",
+    "description": "Simulate two layers of printed ink using intersecting arrays of diagonal SVG stripes inside circular clipping paths.",
+    "path": "components/forma/forma-press.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d",
+      "#e84d28",
+      "#3854b7",
+      "#719553"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-press.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaPress. Simulate two layers of printed ink using intersecting arrays of diagonal SVG stripes inside circular clipping paths. Use multiply blending and a unique clip identifier for each instance. Offer three ink options, a rotation control and an offset slider. Display the active ink name and angle in a compact side panel. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Simulasi cetak dua tinta dengan pengaturan sudut dan pergeseran.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-cinema",
+    "name": "Forma Cinema Seats",
+    "category": "Forma",
+    "description": "Make a cinema seating selector for a fictional screening with a curved screen and a central aisle.",
+    "path": "components/forma/forma-cinema.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d",
+      "#a09c91",
+      "#802611",
+      "#b6b1a6"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-cinema.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaCinema. Make a cinema seating selector for a fictional screening with a curved screen and a central aisle. Render five rows of eight seats with accessible seat numbers. Distinguish occupied, available and selected seats. Disable occupied seats and update a ticket summary in Indonesian rupiah as visitors select or deselect seats. Include a clear selection action. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Pilih kursi bioskop dan lihat total harga tiket.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-archive",
+    "name": "Forma Poster Archive",
+    "category": "Forma",
+    "description": "Create a miniature exhibition archive of three original travel posters.",
+    "path": "components/forma/forma-archive.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d",
+      "#f7b352",
+      "#e96b49",
+      "#a1b8d2"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-archive.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaArchive. Create a miniature exhibition archive of three original travel posters. Draw a sunrise over waves, mountain ridges and a repeating modernist archway with SVG. Give each poster its own color and city. Show a large selected poster alongside an indexed list of titles with active state and looping previous and next controls. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Galeri poster dengan pratinjau dan navigasi koleksi.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-easing",
+    "name": "Forma Motion Curve",
+    "category": "Forma",
+    "description": "Build a cubic bezier easing editor with four coordinate sliders, a gridded SVG chart and two red control handles connected to the endpoints.",
+    "path": "components/forma/forma-easing.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d",
+      "#d7d0c2"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-easing.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaEasing. Build a cubic bezier easing editor with four coordinate sliders, a gridded SVG chart and two red control handles connected to the endpoints. Compute the CSS timing function from state. Preview a dot moving across a track using the Web Animations API, respecting reduced motion. Provide clipboard copy with success feedback and a manual fallback. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Editor cubic-bezier dengan pratinjau dan salin CSS.",
+    "designWidth": 820,
+    "detailWidth": 1000
+  },
+  {
+    "id": "forma-lume",
+    "name": "Forma Lume Lamp",
+    "category": "Forma",
+    "description": "Draw an articulated desk lamp with a domed metal shade, pivot, base and warm cone of light using inline SVG.",
+    "path": "components/forma/forma-lume.tsx",
+    "palette": [
+      "#f6f2e9",
+      "#191a17",
+      "#bd381d",
+      "#d84724",
+      "#30594b",
+      "#343435"
+    ],
+    "font": "System Sans / Georgia / Monospace",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY the complete contents of forma-lume.tsx as a standalone React TypeScript component using Tailwind CSS v4. Export one default component called FormaLume. Draw an articulated desk lamp with a domed metal shade, pivot, base and warm cone of light using inline SVG. Rotate the arm around its hinge while keeping the shade level. Offer three finishes, an angle slider and a light switch. Update the cone and bulb together and show the current finish in the controls. Use local React state for interactive controls. Frame the composition with a thin ink rule, a small red numbered tab, the Forma wordmark and a right aligned uppercase monospace section label. Pair a large Georgia italic heading with clean sans serif controls. Keep the paper background flat and edges crisp. Preserve the visual hierarchy at narrow widths with container queries. Provide accessible names for inputs and buttons, keyboard interaction and visible focus indicators. Keep all graphics and data inside this file without remote assets or external stylesheets.",
+    "layout": "Konfigurator lampu meja dengan lengan putar, pilihan warna dan sakelar.",
+    "designWidth": 820,
+    "detailWidth": 1000
   }
 ]

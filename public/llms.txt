@@ -509,3 +509,23 @@
   Production-strength switcher with giant titles and bilingual detail.
 - UZU Footer (UZU) — components/uzu/uzu-footer.tsx
   Black footer with index nav, serif tagline, vortex ring and giant UZU.
+- Forma Orbit Plotter (Forma) — components/forma/forma-plotter.tsx
+  Draw a geometric rosette from a ring of rotated elliptical outlines.
+- Forma Villa Reveal (Forma) — components/forma/forma-villa.tsx
+  Compare an architectural line drawing with its colored elevation using a draggable vertical divider.
+- Forma Type Specimen (Forma) — components/forma/forma-specimen.tsx
+  Build a live typography specimen with an editable word, serif or sans switch, tracking slider and italic toggle.
+- Forma Ascent Profile (Forma) — components/forma/forma-ascent.tsx
+  Create an interactive mountain elevation profile using layered SVG silhouettes, vertical contour lines and a red marker on the trail.
+- Forma Meridian Clock (Forma) — components/forma/forma-meridian.tsx
+  Design a Swiss analog clock with sixty precise ticks, black hour and minute hands, and a fine vermilion second hand.
+- Forma Overprint Press (Forma) — components/forma/forma-press.tsx
+  Simulate two layers of printed ink using intersecting arrays of diagonal SVG stripes inside circular clipping paths.
+- Forma Cinema Seats (Forma) — components/forma/forma-cinema.tsx
+  Make a cinema seating selector for a fictional screening with a curved screen and a central aisle.
+- Forma Poster Archive (Forma) — components/forma/forma-archive.tsx
+  Create a miniature exhibition archive of three original travel posters.
+- Forma Motion Curve (Forma) — components/forma/forma-easing.tsx
+  Build a cubic bezier easing editor with four coordinate sliders, a gridded SVG chart and two red control handles connected to the endpoints.
+- Forma Lume Lamp (Forma) — components/forma/forma-lume.tsx
+  Draw an articulated desk lamp with a domed metal shade, pivot, base and warm cone of light using inline SVG.
