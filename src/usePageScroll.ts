@@ -4,8 +4,10 @@ import "lenis/dist/lenis.css";
 
 let scroller: Lenis | undefined;
 
-export function usePageScroll() {
+/** Lenis scrolls from the main thread, so leave it off on pages whose live previews keep that thread busy. */
+export function usePageScroll(smooth: boolean) {
   useEffect(() => {
+    if (!smooth) return;
     const motion = matchMedia("(prefers-reduced-motion: no-preference) and (any-pointer: fine)");
     function sync() {
       scroller?.destroy();
@@ -24,7 +26,7 @@ export function usePageScroll() {
       scroller?.destroy();
       scroller = undefined;
     };
-  }, []);
+  }, [smooth]);
 }
 
 // Reposition only when a control changed while the toolbar was pinned.

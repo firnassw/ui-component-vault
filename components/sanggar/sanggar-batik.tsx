@@ -34,8 +34,10 @@ function images([x, y]: Point, symmetry: Symmetry): Point[] {
   return symmetry === "Turn 4" ? turns : [...turns, [far, y], [y, x], [x, low], [low, far]];
 }
 
-/** Hairline cracks: the borders between random cells, wrapped so the tile still repeats. */
+let cracks: Float32Array | undefined;
+/** Hairline cracks: the borders between random cells, wrapped so the tile still repeats. Worked out once. */
 function crackle() {
+  if (cracks) return cracks;
   const random = (i: number, salt: number) => {
     const n = Math.sin(i * salt) * 43758.5453;
     return (n - Math.floor(n)) * SIZE;
@@ -45,14 +47,25 @@ function crackle() {
   const leak = new Float32Array(SIZE * SIZE);
   for (let y = 0; y < SIZE; y++) {
     for (let x = 0; x < SIZE; x++) {
-      const near = seeds.map(([sx, sy]) => [wrap(sx - x), wrap(sy - y)]).toSorted((p, q) => Math.hypot(...p) - Math.hypot(...q));
-      const [[ax, ay], [bx, by]] = near;
+      // The two nearest seeds, a then b.
+      let ax = 0, ay = 0, a = Infinity, bx = 0, by = 0, b = Infinity;
+      for (let i = 0; i < seeds.length; i++) {
+        const dx = wrap(seeds[i][0] - x);
+        const dy = wrap(seeds[i][1] - y);
+        const d = dx * dx + dy * dy;
+        if (d < a) {
+          bx = ax; by = ay; b = a;
+          ax = dx; ay = dy; a = d;
+        } else if (d < b) {
+          bx = dx; by = dy; b = d;
+        }
+      }
       const border = (bx * bx + by * by - ax * ax - ay * ay) / (2 * Math.hypot(bx - ax, by - ay));
       const fades = 0.5 + 0.5 * Math.sin((x * 6 * Math.PI) / SIZE + 2 * Math.sin((y * 4 * Math.PI) / SIZE));
       leak[y * SIZE + x] = Math.max(0, 1 - border / 0.95) * 0.75 * fades;
     }
   }
-  return leak;
+  return (cracks = leak);
 }
 const STAMPS: Record<string, (wax: CanvasRenderingContext2D) => void> = {
   Kawung: (wax) => {

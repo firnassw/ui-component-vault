@@ -4,11 +4,11 @@ import { ArrowUp, ArrowUpRight, Moon, Sun } from "lucide-react";
 import "./home.css";
 
 export default function SiteShell({ children }: { children: ReactNode }) {
-  usePageScroll();
   const [dark, setDark] = useState(() => localStorage.getItem("vault-theme") === "dark");
   const path = location.pathname.replace(/\/$/, "");
   const library = path === "/library";
   const styles = path === "/styles" || path === "/extract";
+  usePageScroll(!library && !styles);
   return (
     <div id="top" className="vault home min-h-screen bg-paper text-ink" data-theme={dark ? "dark" : "light"}>
       <header className="site-header sticky top-0 z-40 border-b border-hairline bg-paper">

@@ -36,6 +36,9 @@ const filters = ["Semua", ...new Set(collection.map(item => item.category))];
 
 function Specimen({ item }: { item: Style }) {
   const {ref, visible} = useNearViewport();
+  // Each preview is a whole page: load it once, then hide it off screen so its animations stop.
+  const [loaded, setLoaded] = useState(false);
+  if (visible && !loaded) setLoaded(true);
   const printRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(0);
   useEffect(() => {
@@ -50,11 +53,11 @@ function Specimen({ item }: { item: Style }) {
   return (
     <div ref={ref} inert aria-hidden="true">
       <div ref={printRef} className="style-print" style={{ backgroundColor: item.colors[0] }}>
-        {visible && scale > 0 && <iframe
+        {loaded && scale > 0 && <iframe
           src={"/styles?specimen=" + item.site}
           title={"Pratinjau web " + item.name}
           tabIndex={-1}
-          style={{ transform: `scale(${scale})` }}
+          style={{ transform: `scale(${scale})`, display: visible ? undefined : "none" }}
         />}
       </div>
       <div className="flex h-8 border-t border-black/10">
