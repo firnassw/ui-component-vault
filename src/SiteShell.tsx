@@ -17,9 +17,10 @@ export default function SiteShell({ children }: { children: ReactNode }) {
             <img src="/favicon.svg" alt="" width="29" height="29"/>VAULT<sup className="text-[10px]">®</sup>
           </a>
           <nav className="flex items-center gap-4 text-sm font-semibold sm:gap-7" aria-label="Navigasi utama">
-            <a href="/library" aria-current={library ? "page" : undefined}>UI Component</a>
-            <a href="/styles" aria-current={styles ? "page" : undefined}>Style Library</a>
-            <a href="/panduan-ai" aria-current={path === "/panduan-ai" ? "page" : undefined}>Panduan AI</a>
+            <a href="/library" aria-current={library ? "page" : undefined}><span className="nav-extra">UI </span>Component</a>
+            <a href="/styles" aria-current={styles ? "page" : undefined}>Style<span className="nav-extra"> Library</span></a>
+            <a href="/ui-ux" aria-current={path === "/ui-ux" ? "page" : undefined}>UI/UX</a>
+            <a href="/panduan-ai" aria-current={path === "/panduan-ai" ? "page" : undefined}>Panduan<span className="nav-extra"> AI</span></a>
             <a className="hidden items-center gap-1 md:flex" href="https://github.com/firnassw/ui-component-vault" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={15}/></a>
             <button className="vault-tool" aria-label={dark ? "Mode terang" : "Mode gelap"} onClick={() => {
               localStorage.setItem("vault-theme", dark ? "light" : "dark");

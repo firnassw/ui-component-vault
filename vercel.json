@@ -4,6 +4,7 @@
     { "source": "/panduan-ai", "destination": "/index.html" },
     { "source": "/library", "destination": "/index.html" },
     { "source": "/styles", "destination": "/index.html" },
+    { "source": "/ui-ux", "destination": "/index.html" },
     { "source": "/extract", "destination": "/index.html" }
   ]
 }

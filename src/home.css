@@ -242,7 +242,12 @@ html:has(.vault[data-theme]) { scrollbar-color:#8f9089 transparent; }
   .site-header .vault-tool { min-height:34px; padding:7px; }
   .site-header .home-wrap { gap:.45rem; width:calc(100% - 1.5rem); }
 }
+/* Four menu items only fit a phone with shorter labels. */
+@media(max-width:430px) {
+  .site-header nav { font-size:.85rem; }
+  .nav-extra { display:none; }
+}
 @media(max-width:359px) {
-  .site-header nav { font-size:.64rem; gap:.4rem; }
+  .site-header nav { font-size:.75rem; gap:.4rem; }
   .site-header img { width:24px; height:24px; }
 }
