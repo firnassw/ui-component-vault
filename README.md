@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-234-111110)
+![Components](https://img.shields.io/badge/components-241-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -32,7 +32,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (23 styles so far, latest: Surya Aditya)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (24 styles so far, latest: UZU)
 
 ## Quick start
 
@@ -314,6 +314,13 @@ Requires Node.js 20+ and npm.
 | Surya Awards | Surya | Recognition panel with giant counts, award rows and availability date. | `components/surya/surya-awards.tsx` |
 | Surya Projects | Surya | White project index with giant heading and fifteen hoverable rows. | `components/surya/surya-projects.tsx` |
 | Surya Footer | Surya | Acid-green footer with nav, socials, copy-email and giant name. | `components/surya/surya-footer.tsx` |
+| UZU Navbar | UZU | Pale header with black UZU block, INDEX pill and giant index menu. | `components/uzu/uzu-navbar.tsx` |
+| UZU Hero | UZU | Vortex-ring hero with INDEX pill, date rail, work list and serif statement. | `components/uzu/uzu-hero.tsx` |
+| UZU Intro | UZU | Archive intro with giant serif statement and bilingual columns. | `components/uzu/uzu-intro.tsx` |
+| UZU Services | UZU | Black discipline index with eight expandable service groups. | `components/uzu/uzu-services.tsx` |
+| UZU Company | UZU | Company profile table with giant name and copy-email row. | `components/uzu/uzu-company.tsx` |
+| UZU Strength | UZU | Production-strength switcher with giant titles and bilingual detail. | `components/uzu/uzu-strength.tsx` |
+| UZU Footer | UZU | Black footer with index nav, serif tagline, vortex ring and giant UZU. | `components/uzu/uzu-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
