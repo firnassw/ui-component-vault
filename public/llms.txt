@@ -483,3 +483,15 @@
   Indonesian mancala with 98 shells and an opponent that searches several turns ahead.
 - Sanggar Wrap (Sanggar) — components/sanggar/sanggar-wrap.tsx
   Article text that reflows around an object while you drag it, justified across one to three columns.
+- Surya Loader (Surya) — components/surya/surya-loader.tsx
+  Black loader with giant SA monogram, status line and acid-green progress bar.
+- Surya Navbar (Surya) — components/surya/surya-navbar.tsx
+  Black header with wordmark, info sentence, nav labels and giant mobile menu.
+- Surya Hero (Surya) — components/surya/surya-hero.tsx
+  Black hero with full-width giant name, info/nav row and centred portrait statement.
+- Surya Awards (Surya) — components/surya/surya-awards.tsx
+  Recognition panel with giant counts, award rows and availability date.
+- Surya Projects (Surya) — components/surya/surya-projects.tsx
+  White project index with giant heading and fifteen hoverable rows.
+- Surya Footer (Surya) — components/surya/surya-footer.tsx
+  Acid-green footer with nav, socials, copy-email and giant name.

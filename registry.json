@@ -130,12 +130,12 @@
     ],
     "path": "components/catalog/ecommerce-product-card.tsx",
     "previewProps": {
-      "name": "Daily Body Cream",
       "format": "Cream",
-      "scent": "Fragrance-free",
-      "size": "200 ml",
+      "inStock": true,
+      "name": "Daily Body Cream",
       "price": 28,
-      "inStock": true
+      "scent": "Fragrance-free",
+      "size": "200 ml"
     }
   },
   {
@@ -3891,169 +3891,174 @@
     "path": "components/rove/rove-footer.tsx"
   },
   {
-    "id": "loket-seat-map",
-    "name": "Loket Seat Map",
-    "category": "Loket",
-    "description": "Boat cabin seat picker that turns from upright to sideways with its container, assigns seats per passenger and finds seats together.",
-    "path": "components/loket/loket-seat-map.tsx",
-    "palette": [
-      "#1B2A7A",
-      "#DDE3F5",
-      "#FFE27A",
-      "#F9C3D0",
-      "#FFFFFF"
-    ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
     "added": "2026-12-24",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-seat-map.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #DDE3F5 section, max-width 1080px, white hull with 2px #1B2A7A outline beside a 320px white passenger panel. The hull holds 9 rows of A B, aisle, C D E in 44px seats; below 672px of container width the bow points up, above it the bow points left. Free seats are white, front rows #F9C3D0 with a fee, chosen seats #FFE27A showing the passenger number, taken seats crossed by a diagonal. The panel lists passengers with seat and position, a find-seats-together link, the fee total and a hold button that says how many seats are missing. Arrow keys move by screen position with one tab stop. Props: passengers, taken, initialSeats, frontFee, onConfirm, all optional with sample defaults. State: seats per passenger, active passenger, focused seat, held flag.",
-    "layout": "Denah kapal putih di atas air biru pucat, haluan di kiri (di HP di atas), panel penumpang putih di kanan.",
-    "designWidth": 1080,
-    "detailWidth": 1160
-  },
-  {
-    "id": "loket-fare-calendar",
-    "name": "Loket Fare Calendar",
     "category": "Loket",
-    "description": "Departure and return calendar with the fare on every day, lowest fare underlined and a cheaper-day suggestion.",
-    "path": "components/loket/loket-fare-calendar.tsx",
+    "description": "Boat cabin seat picker that turns from upright to sideways with its container, assigns seats per passenger and finds seats together.",
+    "designWidth": 1080,
+    "detailWidth": 1160,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-seat-map",
+    "layout": "Denah kapal putih di atas air biru pucat, haluan di kiri (di HP di atas), panel penumpang putih di kanan.",
+    "name": "Loket Seat Map",
     "palette": [
       "#1B2A7A",
+      "#DDE3F5",
       "#FFE27A",
       "#F9C3D0",
-      "#DDE3F5",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "path": "components/loket/loket-seat-map.tsx"
+  },
+  {
     "added": "2026-12-24",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-fare-calendar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: white box, max-width 960px, 2px #1B2A7A border. Two header buttons show the leaving date on #FFE27A and the returning date on #F9C3D0 in clamp 26px to 48px condensed bold. Below, real tables with Monday first and 56px day cells: 26px date, 16px fare in thousands, lowest fare of the month underlined, days without a boat labelled in words. One month in a narrow container, two from 768px. Days between both dates fill with #DDE3F5 and preview on hover. The footer shows nights, a one-click cheaper day within three days, a one-way link and a 60px total. Arrows, Home, End, Page Up and Page Down move between days. Props: today, fareFor, onChange, all optional with sample fares. State: both dates, edited leg, visible month, focused day, hovered day.",
-    "layout": "Kotak tanggal pergi kuning dan pulang merah muda di atas, dua bulan bersisian, total besar di kanan bawah.",
-    "designWidth": 960,
-    "detailWidth": 1040
-  },
-  {
-    "id": "loket-route-picker",
-    "name": "Loket Route Picker",
     "category": "Loket",
-    "description": "From and to picker with a clickable sea chart that draws the quickest route and names the stops.",
-    "path": "components/loket/loket-route-picker.tsx",
+    "description": "Departure and return calendar with the fare on every day, lowest fare underlined and a cheaper-day suggestion.",
+    "designWidth": 960,
+    "detailWidth": 1040,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-fare-calendar",
+    "layout": "Kotak tanggal pergi kuning dan pulang merah muda di atas, dua bulan bersisian, total besar di kanan bawah.",
+    "name": "Loket Fare Calendar",
     "palette": [
       "#1B2A7A",
       "#FFE27A",
+      "#F9C3D0",
+      "#DDE3F5",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "path": "components/loket/loket-fare-calendar.tsx"
+  },
+  {
     "added": "2026-12-24",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-route-picker.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1120px. Left, a 320px panel with stacked From and To native selects, the edited one on #FFE27A, a round 44px swap button between them, and the crossing time at 60px with its stops named in a sentence. Right, a 480px tall #FFE27A sea chart with white islands, dotted crossings, round port buttons and white name plates; the two ends become solid #1B2A7A discs reading From and To. The quickest path, found with Dijkstra over crossing minutes, is drawn as an 8px line that fades in leg by leg. In a narrow container the chart moves on top at 340px. Picking the opposite port swaps both. Props: ports, crossings, initialFrom, initialTo, onChange, all optional with invented sample ports. State: the trip and which end is being edited.",
-    "layout": "Panel isian 320px di kiri, peta laut kuning dengan pulau putih di kanan; rute terpilih jadi garis tebal.",
-    "designWidth": 1120,
-    "detailWidth": 1160
-  },
-  {
-    "id": "loket-departures",
-    "name": "Loket Departures",
     "category": "Loket",
-    "description": "Live sailing board with the next boat as a giant headline, plus late, cancelled, empty, loading and error states.",
-    "path": "components/loket/loket-departures.tsx",
+    "description": "From and to picker with a clickable sea chart that draws the quickest route and names the stops.",
+    "designWidth": 1120,
+    "detailWidth": 1160,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-route-picker",
+    "layout": "Panel isian 320px di kiri, peta laut kuning dengan pulau putih di kanan; rute terpilih jadi garis tebal.",
+    "name": "Loket Route Picker",
     "palette": [
       "#1B2A7A",
       "#FFE27A",
-      "#F9C3D0",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "path": "components/loket/loket-route-picker.tsx"
+  },
+  {
     "added": "2026-12-24",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-departures.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #1B2A7A section, max-width 1180px. Header with the port name and a live clock, then text filters per destination. The next boat you can still catch sits on #FFE27A with its time at clamp 80px to 224px condensed extra bold, destination, vessel, seats left, minutes to go and pier number. Later boats are ruled rows: time, destination, vessel, pier, remark. Late boats show the new time and the old one, cancelled boats are struck through in #F9C3D0 with the reason and the next boat to the same port. Boats that left collapse into a details element. Include loading, error with retry, and no-more-boats states. Props: port, sailings, status, onRetry, all optional; sample sailings are timed from page load. State: current time refreshed every 5 seconds and the destination filter.",
-    "layout": "Papan biru tua: keberangkatan berikutnya raksasa di atas kuning, sisanya baris jam, tujuan, kapal, dermaga, status.",
-    "designWidth": 1180,
-    "detailWidth": 1240
-  },
-  {
-    "id": "loket-baggage",
-    "name": "Loket Baggage",
     "category": "Loket",
-    "description": "Baggage weigher where a ship sinks as weight is added and the load line meets the water at the free allowance.",
-    "path": "components/loket/loket-baggage.tsx",
+    "description": "Live sailing board with the next boat as a giant headline, plus late, cancelled, empty, loading and error states.",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-departures",
+    "layout": "Papan biru tua: keberangkatan berikutnya raksasa di atas kuning, sisanya baris jam, tujuan, kapal, dermaga, status.",
+    "name": "Loket Departures",
     "palette": [
       "#1B2A7A",
       "#FFE27A",
       "#F9C3D0",
-      "#DDE3F5",
-      "#C4261D",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "path": "components/loket/loket-departures.tsx"
+  },
+  {
     "added": "2026-12-24",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-baggage.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1040px, split 5 to 6. Left, an SVG ship seen from the front on a #FFE27A sky: #1B2A7A upper hull, #F9C3D0 lower hull, a kilo scale and a round load line, with #DDE3F5 water in front. The hull moves down with the total so the waterline reads the weight and the load line touches water exactly at the allowance, with a small overshoot. Right, the total at 96px, turning #C4261D when over, a sentence giving the cheapest mix of prepaid blocks and single kilos, bag rows with minus, number input, plus and remove, and buttons to add preset bags. Props: allowance, perKilo, blockKilos, blockPrice, onChange, all optional with sample prices. State: the list of bags only; total and price are computed.",
-    "layout": "Kapal tampak depan di laut pada panel kuning kiri, angka total besar dan daftar tas di kanan.",
-    "designWidth": 1040,
-    "detailWidth": 1120
-  },
-  {
-    "id": "loket-boarding-pass",
-    "name": "Loket Boarding Pass",
     "category": "Loket",
-    "description": "Group boarding pass on coloured sheets with a real Code 39 barcode, enlarge view and calendar file.",
-    "path": "components/loket/loket-boarding-pass.tsx",
+    "description": "Baggage weigher where a ship sinks as weight is added and the load line meets the water at the free allowance.",
+    "designWidth": 1040,
+    "detailWidth": 1120,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-baggage",
+    "layout": "Kapal tampak depan di laut pada panel kuning kiri, angka total besar dan daftar tas di kanan.",
+    "name": "Loket Baggage",
     "palette": [
       "#1B2A7A",
-      "#DDE3F5",
       "#FFE27A",
       "#F9C3D0",
+      "#DDE3F5",
+      "#C4261D",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "path": "components/loket/loket-baggage.tsx"
+  },
+  {
     "added": "2026-12-24",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-boarding-pass.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #DDE3F5 section, max-width 1080px. Tabs per passenger stand on the ticket like stacked paper, coloured #FFE27A, #F9C3D0 and white; the open tab gives the whole sheet its colour. The sheet has a 2px #1B2A7A border: both times at clamp 88px to 124px condensed joined by a line between two round ports, port names, and a ruled row with date, vessel, pier and gate closing. A dashed line separates a 300px stub with the seat at 136px and a Code 39 barcode encoded in the file as SVG bars on white with quiet zones. Links below enlarge the barcode in a native dialog, save an .ics file and copy the code. Props: trip, tickets, both optional with sample data. State: open ticket and a status message.",
-    "layout": "Lembar tiket berwarna per penumpang dengan tab di atas, jam besar di kiri, sobekan kursi dan barcode di kanan.",
-    "designWidth": 1080,
-    "detailWidth": 1160
-  },
-  {
-    "id": "loket-passengers",
-    "name": "Loket Passengers",
     "category": "Loket",
-    "description": "Passenger counter that draws the travelling party, carries infants in arms and explains every limit in words.",
-    "path": "components/loket/loket-passengers.tsx",
+    "description": "Group boarding pass on coloured sheets with a real Code 39 barcode, enlarge view and calendar file.",
+    "designWidth": 1080,
+    "detailWidth": 1160,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-boarding-pass",
+    "layout": "Lembar tiket berwarna per penumpang dengan tab di atas, jam besar di kiri, sobekan kursi dan barcode di kanan.",
+    "name": "Loket Boarding Pass",
     "palette": [
       "#1B2A7A",
+      "#DDE3F5",
+      "#FFE27A",
       "#F9C3D0",
-      "#C4261D",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "path": "components/loket/loket-boarding-pass.tsx"
+  },
+  {
     "added": "2026-12-24",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-passengers.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1040px. On top a #F9C3D0 quay where SVG figures stand in line towards a ferry: tall adults, smaller children, white wrapped infants in an adult's arms, and scooters. The drawing zooms out as the group grows. Below, four counters for adult, child, infant and motorbike, stacked rows in a narrow container and four columns from 768px, each with hint, fare, 48px minus and plus buttons and a large condensed number. The footer has a plain sentence summary and the total at 60px. Blocked steps stay focusable and print the reason in #C4261D: one infant or motorbike per adult, at least one adult, and a maximum party. Props: initial, fares, max, onChange, all optional with sample fares. State: the four counts and the current reason.",
-    "layout": "Pemandangan dermaga merah muda dengan gambar penumpang menuju kapal, empat penghitung, lalu total besar.",
-    "designWidth": 1040,
-    "detailWidth": 1120
-  },
-  {
-    "id": "loket-payment",
-    "name": "Loket Payment",
     "category": "Loket",
-    "description": "Virtual account payment slip with live deadline, steps per channel, expired state and an inked PAID stamp.",
-    "path": "components/loket/loket-payment.tsx",
+    "description": "Passenger counter that draws the travelling party, carries infants in arms and explains every limit in words.",
+    "designWidth": 1040,
+    "detailWidth": 1120,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-passengers",
+    "layout": "Pemandangan dermaga merah muda dengan gambar penumpang menuju kapal, empat penghitung, lalu total besar.",
+    "name": "Loket Passengers",
     "palette": [
       "#1B2A7A",
-      "#FFE27A",
       "#F9C3D0",
-      "#DDE3F5",
       "#C4261D",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "path": "components/loket/loket-passengers.tsx"
+  },
+  {
     "added": "2026-12-24",
     "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-payment.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1000px, split 6 to 5. Left, the amount in large condensed bold with a copy button, a #FFE27A block with the account number grouped in fours and its own copy button, a live countdown with a draining bar on #DDE3F5 that turns #C4261D in the last five minutes, and a check-payment button with checking, not-yet and failed answers. Right, bank radio rows and steps that differ for mobile app, ATM and bank counter. When paid, a tilted #C4261D PAID stamp with worn ink from an SVG turbulence filter lands once. When expired, the amount is struck through and a #F9C3D0 notice offers a new number. Props: amount, payee, accounts, minutes, onCheck, onRenew, all optional with invented banks. State: deadline, clock, bank, channel, phase and message.",
-    "layout": "Nominal besar dan nomor virtual account kuning di kiri, pilihan bank dan langkah bayar di kanan.",
+    "category": "Loket",
+    "description": "Virtual account payment slip with live deadline, steps per channel, expired state and an inked PAID stamp.",
     "designWidth": 1000,
-    "detailWidth": 1080
+    "detailWidth": 1080,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-payment",
+    "layout": "Nominal besar dan nomor virtual account kuning di kiri, pilihan bank dan langkah bayar di kanan.",
+    "name": "Loket Payment",
+    "palette": [
+      "#1B2A7A",
+      "#FFE27A",
+      "#F9C3D0",
+      "#DDE3F5",
+      "#C4261D",
+      "#FFFFFF"
+    ],
+    "path": "components/loket/loket-payment.tsx"
   },
   {
-    "id": "loket-sea-chart",
-    "name": "Loket Sea Chart",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-sea-chart.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1080px. The headline states the finding, such as how many sailings will wait, beside a readout of wave height at 88px, time and verdict. Vessel text buttons change the limit. The chart is 320px tall, 240px when narrow: a smooth Catmull-Rom area filled #1B2A7A like water, clipped to #C4261D above a dashed limit line, on a pale #DDE3F5 sky with metre lines. A transparent range input covers it, so dragging, hovering and arrow keys all move the #FFE27A marker. Below, one button per sailing with time, sails or waits until, and wave height; waiting ones are #F9C3D0, the selected one #FFE27A. Props: startHour, waves, vessels, all optional with an invented forecast. State: selected vessel and selected time; curve, readout and verdicts share one function.",
     "category": "Loket",
     "description": "Wave height chart with a vessel limit, a scrubber, and a verdict for every sailing.",
-    "path": "components/loket/loket-sea-chart.tsx",
+    "designWidth": 1080,
+    "detailWidth": 1160,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-sea-chart",
+    "layout": "Judul berisi kesimpulan, grafik ombak biru yang memerah di atas batas, lalu baris jam keberangkatan.",
+    "name": "Loket Sea Chart",
     "palette": [
       "#1B2A7A",
       "#C4261D",
@@ -4062,57 +4067,57 @@
       "#DDE3F5",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
-    "added": "2026-12-24",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-sea-chart.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: 2px #1B2A7A box, max-width 1080px. The headline states the finding, such as how many sailings will wait, beside a readout of wave height at 88px, time and verdict. Vessel text buttons change the limit. The chart is 320px tall, 240px when narrow: a smooth Catmull-Rom area filled #1B2A7A like water, clipped to #C4261D above a dashed limit line, on a pale #DDE3F5 sky with metre lines. A transparent range input covers it, so dragging, hovering and arrow keys all move the #FFE27A marker. Below, one button per sailing with time, sails or waits until, and wave height; waiting ones are #F9C3D0, the selected one #FFE27A. Props: startHour, waves, vessels, all optional with an invented forecast. State: selected vessel and selected time; curve, readout and verdicts share one function.",
-    "layout": "Judul berisi kesimpulan, grafik ombak biru yang memerah di atas batas, lalu baris jam keberangkatan.",
-    "designWidth": 1080,
-    "detailWidth": 1160
+    "path": "components/loket/loket-sea-chart.tsx"
   },
   {
-    "id": "loket-queue",
-    "name": "Loket Queue",
+    "added": "2026-12-24",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-queue.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #F9C3D0 section, max-width 1080px. Your number is set at clamp 100px to 340px condensed extra bold with a light letter prefix. Beside it a sentence gives people ahead and minutes, a toggle that calls your number out loud with a two-tone Web Audio chime and speech synthesis, and a link that lets the next person go first. Along the bottom a 4px #1B2A7A rule carries an #1B2A7A counter box showing the number being served, and white paper slips queueing towards it; yours is taller and #FFE27A. Slips slide forward over 500ms when the line moves and squeeze together so yours always stays visible. Props: letter, yours, line, counter, minutesEach, turnSeconds, onSwap, all optional with a sample line. State: the queue order, sound on or off, and a status message.",
     "category": "Loket",
     "description": "Queue ticket with a giant number, a line of paper slips moving to the counter and a spoken call.",
-    "path": "components/loket/loket-queue.tsx",
+    "designWidth": 1080,
+    "detailWidth": 1160,
+    "font": "Sofia Sans / Sofia Sans Extra Condensed",
+    "id": "loket-queue",
+    "layout": "Bidang merah muda dengan nomor antrean raksasa; di bawahnya slip kertas berbaris menuju kotak loket.",
+    "name": "Loket Queue",
     "palette": [
       "#1B2A7A",
       "#F9C3D0",
       "#FFE27A",
       "#FFFFFF"
     ],
-    "font": "Sofia Sans / Sofia Sans Extra Condensed",
-    "added": "2026-12-24",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (loket-queue.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no icon library or images; Sofia Sans text and Sofia Sans Extra Condensed figures via inline fontFamily with Arial fallbacks. Layout: #F9C3D0 section, max-width 1080px. Your number is set at clamp 100px to 340px condensed extra bold with a light letter prefix. Beside it a sentence gives people ahead and minutes, a toggle that calls your number out loud with a two-tone Web Audio chime and speech synthesis, and a link that lets the next person go first. Along the bottom a 4px #1B2A7A rule carries an #1B2A7A counter box showing the number being served, and white paper slips queueing towards it; yours is taller and #FFE27A. Slips slide forward over 500ms when the line moves and squeeze together so yours always stays visible. Props: letter, yours, line, counter, minutesEach, turnSeconds, onSwap, all optional with a sample line. State: the queue order, sound on or off, and a status message.",
-    "layout": "Bidang merah muda dengan nomor antrean raksasa; di bawahnya slip kertas berbaris menuju kotak loket.",
-    "designWidth": 1080,
-    "detailWidth": 1160
+    "path": "components/loket/loket-queue.tsx"
   },
   {
-    "id": "sanggar-cloth",
-    "name": "Sanggar Cloth",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-cloth.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 wall, 600px tall, with an #2A140C rail and six #F4A91F clip buttons; below, an #2A140C bar with motif names, a wind slider and a drop button. Simulate a 38 by 28 grid with Verlet steps, neighbour, diagonal and two-apart threads, six passes and gravity; clips sit closer than the cloth is wide so it folds. Render with WebGL 2: per-vertex normals, soft two-sided light, and the same mesh projected flat as a wall shadow. Paint kawung, parang, lurik and plain #B8281F motifs on canvas textures. Dragging pulls the nearest point, each clip opens and closes, and a fully dropped cloth heaps on the floor. Stop the loop when it settles, is off screen, or reduced motion is on. Props: motif, wind, imageUrl, all optional. State: motif, wind and open clips.",
     "category": "Sanggar",
     "description": "Hanging cloth simulated thread by thread in WebGL: grab it, open a clip, turn up the wind.",
-    "path": "components/sanggar/sanggar-cloth.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-cloth",
+    "layout": "Kain bermotif tergantung di rel dengan enam penjepit, bayangan jatuh ke dinding putih, bilah kontrol cokelat di bawah.",
+    "name": "Sanggar Cloth",
     "palette": [
       "#F7FBF8",
       "#2A140C",
       "#F4A91F",
       "#B8281F"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-cloth.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 wall, 600px tall, with an #2A140C rail and six #F4A91F clip buttons; below, an #2A140C bar with motif names, a wind slider and a drop button. Simulate a 38 by 28 grid with Verlet steps, neighbour, diagonal and two-apart threads, six passes and gravity; clips sit closer than the cloth is wide so it folds. Render with WebGL 2: per-vertex normals, soft two-sided light, and the same mesh projected flat as a wall shadow. Paint kawung, parang, lurik and plain #B8281F motifs on canvas textures. Dragging pulls the nearest point, each clip opens and closes, and a fully dropped cloth heaps on the floor. Stop the loop when it settles, is off screen, or reduced motion is on. Props: motif, wind, imageUrl, all optional. State: motif, wind and open clips.",
-    "layout": "Kain bermotif tergantung di rel dengan enam penjepit, bayangan jatuh ke dinding putih, bilah kontrol cokelat di bawah.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-cloth.tsx"
   },
   {
-    "id": "sanggar-batik",
-    "name": "Sanggar Batik",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-batik.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1180px: cloth canvas 620px tall on the left, a 340px panel with a status heading, advice and four round dye vats, and a #F4A91F toolbar for stamps, pen, symmetry and white cloth. Work on one repeating 256px tile. Wax is an alpha layer; dipping multiplies dye only into bare pixels plus a little through hairline cracks from a Voronoi border; boiling clears the wax. Strokes are mirrored eight ways, turned four ways or just repeated. Dyes: indigo #2C4A86, soga #8A4A18, morinda #B8281F, turmeric #F4A91F. Open on a finished kawung cloth. Stamps lay kawung, dots or lattice; undo steps back twelve stages with its status text. Props: dyes, onDip, both optional. State: symmetry, pen width, baths so far, waxed flag, undo depth.",
     "category": "Sanggar",
     "description": "Real wax-resist batik: draw with wax, dip in dye, watch it crackle, then boil to reveal.",
-    "path": "components/sanggar/sanggar-batik.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-batik",
+    "layout": "Kain kawung memenuhi kiri, empat bak pewarna bundar di panel putih kanan, bilah alat kuning di bawah.",
+    "name": "Sanggar Batik",
     "palette": [
       "#F7FBF8",
       "#2A140C",
@@ -4121,19 +4126,19 @@
       "#2C4A86",
       "#B8281F"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-batik.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1180px: cloth canvas 620px tall on the left, a 340px panel with a status heading, advice and four round dye vats, and a #F4A91F toolbar for stamps, pen, symmetry and white cloth. Work on one repeating 256px tile. Wax is an alpha layer; dipping multiplies dye only into bare pixels plus a little through hairline cracks from a Voronoi border; boiling clears the wax. Strokes are mirrored eight ways, turned four ways or just repeated. Dyes: indigo #2C4A86, soga #8A4A18, morinda #B8281F, turmeric #F4A91F. Open on a finished kawung cloth. Stamps lay kawung, dots or lattice; undo steps back twelve stages with its status text. Props: dyes, onDip, both optional. State: symmetry, pen width, baths so far, waxed flag, undo depth.",
-    "layout": "Kain kawung memenuhi kiri, empat bak pewarna bundar di panel putih kanan, bilah alat kuning di bawah.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-batik.tsx"
   },
   {
-    "id": "sanggar-clay",
-    "name": "Sanggar Clay",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-clay.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F4A91F section, max-width 1180px, canvas 620px tall beside a 360px panel. A pot is 48 radii joined by a Catmull-Rom curve and drawn in WebGL 2 as a lathe with outer and inner walls, throwing rings, glaze that drips over raw #A4502C clay, and a turning wheel. Dragging the side pushes the wall with a Gaussian touch and smooths it; the clay keeps its weight, so a wider pot gets shorter. The panel shows litres at 72px from integrating the inside, height and width, four starting shapes that morph, sliders for rim, neck, shoulder, belly, foot and wheel speed, glaze swatches including #2F9C8C, and an OBJ download. Pause off screen. Props: initialShape, onChange, both optional. State: radii and height, glaze, wheel speed.",
     "category": "Sanggar",
     "description": "Pottery wheel in WebGL: drag the wall, keep the weight, read the volume, save a 3D model.",
-    "path": "components/sanggar/sanggar-clay.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-clay",
+    "layout": "Pot berputar di roda kayu pada latar kuning, di kanan isi dalam liter besar, penggeser bentuk, dan glasir.",
+    "name": "Sanggar Clay",
     "palette": [
       "#F4A91F",
       "#2A140C",
@@ -4141,19 +4146,19 @@
       "#A4502C",
       "#F7FBF8"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-clay.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F4A91F section, max-width 1180px, canvas 620px tall beside a 360px panel. A pot is 48 radii joined by a Catmull-Rom curve and drawn in WebGL 2 as a lathe with outer and inner walls, throwing rings, glaze that drips over raw #A4502C clay, and a turning wheel. Dragging the side pushes the wall with a Gaussian touch and smooths it; the clay keeps its weight, so a wider pot gets shorter. The panel shows litres at 72px from integrating the inside, height and width, four starting shapes that morph, sliders for rim, neck, shoulder, belly, foot and wheel speed, glaze swatches including #2F9C8C, and an OBJ download. Pause off screen. Props: initialShape, onChange, both optional. State: radii and height, glaze, wheel speed.",
-    "layout": "Pot berputar di roda kayu pada latar kuning, di kanan isi dalam liter besar, penggeser bentuk, dan glasir.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-clay.tsx"
   },
   {
-    "id": "sanggar-loom",
-    "name": "Sanggar Loom",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-loom.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #8FCFC0 half with a weaving draft and a cloth half with an #2A140C footer, max-width 1180px. The draft is one grid of square pegs up to 40px: eight warps on four shafts, a four by four tie-up, eight wefts on four treadles, and round dye pegs that cycle five dyes. A thread is on top when its shaft is tied to the pressed treadle. Paint one 8 by 8 repeat per pixel with rounded yarn shading and dips where threads go under, show it enlarged and aligned with the pegs, and tile it on the big cloth. A #F4A91F shuttle weaves it on demand. The footer rates the longest float and saves a PNG. Arrow keys move between pegs. Props: drafts, onChange, both optional. State: the draft and the focused peg.",
     "category": "Sanggar",
     "description": "Working weaving draft that computes the cloth from threading, tie-up and treadling, and warns about loose threads.",
-    "path": "components/sanggar/sanggar-loom.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-loom",
+    "layout": "Papan rancangan tenun di latar tosca kiri dengan satu ulangan diperbesar, kain jadi memenuhi kanan.",
+    "name": "Sanggar Loom",
     "palette": [
       "#8FCFC0",
       "#2A140C",
@@ -4162,19 +4167,19 @@
       "#F4A91F",
       "#2F7F73"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-loom.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #8FCFC0 half with a weaving draft and a cloth half with an #2A140C footer, max-width 1180px. The draft is one grid of square pegs up to 40px: eight warps on four shafts, a four by four tie-up, eight wefts on four treadles, and round dye pegs that cycle five dyes. A thread is on top when its shaft is tied to the pressed treadle. Paint one 8 by 8 repeat per pixel with rounded yarn shading and dips where threads go under, show it enlarged and aligned with the pegs, and tile it on the big cloth. A #F4A91F shuttle weaves it on demand. The footer rates the longest float and saves a PNG. Arrow keys move between pegs. Props: drafts, onChange, both optional. State: the draft and the focused peg.",
-    "layout": "Papan rancangan tenun di latar tosca kiri dengan satu ulangan diperbesar, kain jadi memenuhi kanan.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-loom.tsx"
   },
   {
-    "id": "sanggar-kite",
-    "name": "Sanggar Kite",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-kite.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: 620px canvas sky in #8FCFC0 with a white sun, layered hills down to #2F7F73 rice terraces and a small flyer; height in metres at clamp 56px to 120px top right; #2A140C control bar with wind, line length, a pull meter and pause. Simulate at 120 steps a second: wind rises with height and gusts, lift and drag act on a 0.3 kg kite, the line is 26 points that can pull but not push, and two ribbon tails follow. A slack line makes the kite flutter and fall. Too much pull for 0.35 seconds snaps the line. Drag or use arrow keys to move the hand. Stop off screen, paused, or under reduced motion. Props: wind, line, strength, onSnap, all optional. State: wind, line, flying flag and the current reading.",
     "category": "Sanggar",
     "description": "Kite on a physical line with wind, lift, drag and tension; too much wind snaps it.",
-    "path": "components/sanggar/sanggar-kite.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-kite",
+    "layout": "Langit tosca dengan sawah berundak, layangan merah kuning di ujung tali, tinggi dalam meter besar di kanan atas.",
+    "name": "Sanggar Kite",
     "palette": [
       "#8FCFC0",
       "#2A140C",
@@ -4183,19 +4188,19 @@
       "#2F7F73",
       "#F7FBF8"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-kite.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: 620px canvas sky in #8FCFC0 with a white sun, layered hills down to #2F7F73 rice terraces and a small flyer; height in metres at clamp 56px to 120px top right; #2A140C control bar with wind, line length, a pull meter and pause. Simulate at 120 steps a second: wind rises with height and gusts, lift and drag act on a 0.3 kg kite, the line is 26 points that can pull but not push, and two ribbon tails follow. A slack line makes the kite flutter and fall. Too much pull for 0.35 seconds snaps the line. Drag or use arrow keys to move the hand. Stop off screen, paused, or under reduced motion. Props: wind, line, strength, onSnap, all optional. State: wind, line, flying flag and the current reading.",
-    "layout": "Langit tosca dengan sawah berundak, layangan merah kuning di ujung tali, tinggi dalam meter besar di kanan atas.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-kite.tsx"
   },
   {
-    "id": "sanggar-print",
-    "name": "Sanggar Print",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-print.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1120px, a 4:5 print beside a panel with a 48px heading. A WebGL 2 fragment shader separates any picture into four plates, tosca #1B9A89 at 15 degrees, red #D5332A at 75, yellow #F9BE2C at 0 and dark #2A140C at 45, screens each with a cosine dot, multiplies the inks on grainy paper and magnifies four times inside a round loupe. The default picture is a papaya on a banana leaf painted with canvas gradients. Dragging the print slides the selected plate, the loupe drags or moves with arrow keys, plates switch off, dot size is a slider, buttons line plates up or turn all screens to 45 degrees for moiré, print a local photo and save PNG. Props: imageUrl, dotSize, both optional. State: offsets, plates, dot size, loupe, note.",
     "category": "Sanggar",
     "description": "Four-plate halftone press on the GPU with plates you can misalign, a loupe and your own photo.",
-    "path": "components/sanggar/sanggar-print.tsx",
+    "designWidth": 1120,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-print",
+    "layout": "Cetakan pepaya bertitik di kiri dengan kaca pembesar, daftar empat pelat dan ukuran titik di kanan.",
+    "name": "Sanggar Print",
     "palette": [
       "#F7FBF8",
       "#2A140C",
@@ -4204,19 +4209,19 @@
       "#F9BE2C",
       "#8FCFC0"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-print.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1120px, a 4:5 print beside a panel with a 48px heading. A WebGL 2 fragment shader separates any picture into four plates, tosca #1B9A89 at 15 degrees, red #D5332A at 75, yellow #F9BE2C at 0 and dark #2A140C at 45, screens each with a cosine dot, multiplies the inks on grainy paper and magnifies four times inside a round loupe. The default picture is a papaya on a banana leaf painted with canvas gradients. Dragging the print slides the selected plate, the loupe drags or moves with arrow keys, plates switch off, dot size is a slider, buttons line plates up or turn all screens to 45 degrees for moiré, print a local photo and save PNG. Props: imageUrl, dotSize, both optional. State: offsets, plates, dot size, loupe, note.",
-    "layout": "Cetakan pepaya bertitik di kiri dengan kaca pembesar, daftar empat pelat dan ukuran titik di kanan.",
-    "designWidth": 1120,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-print.tsx"
   },
   {
-    "id": "sanggar-gamelan",
-    "name": "Sanggar Gamelan",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-gamelan.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #B8281F section, max-width 1180px. A 560px ring on #8E1B14 holds sixteen beats: #F4A91F rays show pitch by length, gongs on the rim show who marks time, great gong on sixteen, kenong every fourth, kempul and kethuk between; Play sits in the centre. Beside it a 42px heading, tempo, a doubling switch and gong buttons. Below, seven bronze bars in an #2A140C trough, shorter towards the right, with cipher numbers. Build sound with Web Audio only: stacks of inharmonic partials, two detuned tones for the gong's slow wave, generated room reverb, and notes booked ahead on the audio clock. Choose a beat and strike a bar, or press 1 to 7, to write the melody. Props: melody, tempo, onChange, all optional. State: melody, tempo, doubling, playing, current beat, beat being written.",
     "category": "Sanggar",
     "description": "Playable gong cycle with modelled bronze, a sixteen-beat melody ring and seven bars to strike.",
-    "path": "components/sanggar/sanggar-gamelan.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-gamelan",
+    "layout": "Lingkaran enam belas ketukan di latar merah dengan tombol Play di tengah, tujuh bilah perunggu berjajar di bawah.",
+    "name": "Sanggar Gamelan",
     "palette": [
       "#B8281F",
       "#8E1B14",
@@ -4224,38 +4229,38 @@
       "#2A140C",
       "#F7FBF8"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-gamelan.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #B8281F section, max-width 1180px. A 560px ring on #8E1B14 holds sixteen beats: #F4A91F rays show pitch by length, gongs on the rim show who marks time, great gong on sixteen, kenong every fourth, kempul and kethuk between; Play sits in the centre. Beside it a 42px heading, tempo, a doubling switch and gong buttons. Below, seven bronze bars in an #2A140C trough, shorter towards the right, with cipher numbers. Build sound with Web Audio only: stacks of inharmonic partials, two detuned tones for the gong's slow wave, generated room reverb, and notes booked ahead on the audio clock. Choose a beat and strike a bar, or press 1 to 7, to write the melody. Props: melody, tempo, onChange, all optional. State: melody, tempo, doubling, playing, current beat, beat being written.",
-    "layout": "Lingkaran enam belas ketukan di latar merah dengan tombol Play di tengah, tujuh bilah perunggu berjajar di bawah.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-gamelan.tsx"
   },
   {
-    "id": "sanggar-pigment",
-    "name": "Sanggar Pigment",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-pigment.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #2A140C section, max-width 1180px. A round dish up to 560px with a white rim, five paint buttons that count parts, and a 380px column where the target colour touches your mix with no gap. Describe white, yellow, red, blue and black as reflectance at sixteen wavelengths, combine absorption with Kubelka-Munk, and convert through CIE observer curves and D65 light, so blue and yellow make green. The dish is a 132 by 132 grid of paint amounts; dragging carries paint with the pointer and folds it towards the final mix. Show the Lab distance at 36px in #F4A91F, or #8FCFC0 when under 2.3, with a plain verdict. Buttons stir everything, wash the dish and give the next colour. Props: targets, onMatch, both optional. State: parts of each paint and the target round.",
     "category": "Sanggar",
     "description": "Paint that mixes like paint: Kubelka-Munk spectra, a dish you stir, and a colour to match.",
-    "path": "components/sanggar/sanggar-pigment.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-pigment",
+    "layout": "Piring adukan cat bundar besar di latar cokelat tua, lima cat di sampingnya, dua warna bersentuhan di kanan.",
+    "name": "Sanggar Pigment",
     "palette": [
       "#2A140C",
       "#F7FBF8",
       "#F4A91F",
       "#8FCFC0"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-pigment.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #2A140C section, max-width 1180px. A round dish up to 560px with a white rim, five paint buttons that count parts, and a 380px column where the target colour touches your mix with no gap. Describe white, yellow, red, blue and black as reflectance at sixteen wavelengths, combine absorption with Kubelka-Munk, and convert through CIE observer curves and D65 light, so blue and yellow make green. The dish is a 132 by 132 grid of paint amounts; dragging carries paint with the pointer and folds it towards the final mix. Show the Lab distance at 36px in #F4A91F, or #8FCFC0 when under 2.3, with a plain verdict. Buttons stir everything, wash the dish and give the next colour. Props: targets, onMatch, both optional. State: parts of each paint and the target round.",
-    "layout": "Piring adukan cat bundar besar di latar cokelat tua, lima cat di sampingnya, dua warna bersentuhan di kanan.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-pigment.tsx"
   },
   {
-    "id": "sanggar-congklak",
-    "name": "Sanggar Congklak",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-congklak.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #8FCFC0 section, max-width 1180px, a 36px message and both scores above a rounded #B8281F board with a #F4A91F rim. Seven dark #5F100B holes a side and two stores hold 98 small cowrie shells, each its own element that glides when sown. The board lies flat from 672px of container width and stands upright below that. Rules: sow one by one past your store but not theirs, keep going when the last shell lands in a filled hole, go again from your store, capture across the board from your own empty hole. The opponent uses alpha-beta search. Hovering or focusing a hole previews where it ends. Include faster sowing and new game. Props: level, seedsPerHole, onEnd, all optional. State: shells per hole, whose turn, moving, aimed hole, message, speed.",
     "category": "Sanggar",
     "description": "Indonesian mancala with 98 shells and an opponent that searches several turns ahead.",
-    "path": "components/sanggar/sanggar-congklak.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-congklak",
+    "layout": "Papan merah berbingkai kuning di latar tosca dengan 14 lubang berisi cangkang, skor dan pesan besar di atas.",
+    "name": "Sanggar Congklak",
     "palette": [
       "#8FCFC0",
       "#B8281F",
@@ -4264,19 +4269,19 @@
       "#2A140C",
       "#F7FBF8"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
-    "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-congklak.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #8FCFC0 section, max-width 1180px, a 36px message and both scores above a rounded #B8281F board with a #F4A91F rim. Seven dark #5F100B holes a side and two stores hold 98 small cowrie shells, each its own element that glides when sown. The board lies flat from 672px of container width and stands upright below that. Rules: sow one by one past your store but not theirs, keep going when the last shell lands in a filled hole, go again from your store, capture across the board from your own empty hole. The opponent uses alpha-beta search. Hovering or focusing a hole previews where it ends. Include faster sowing and new game. Props: level, seedsPerHole, onEnd, all optional. State: shells per hole, whose turn, moving, aimed hole, message, speed.",
-    "layout": "Papan merah berbingkai kuning di latar tosca dengan 14 lubang berisi cangkang, skor dan pesan besar di atas.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "path": "components/sanggar/sanggar-congklak.tsx"
   },
   {
-    "id": "sanggar-wrap",
-    "name": "Sanggar Wrap",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-wrap.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1180px, a clamp 38px to 84px heading beside object and size controls, then 17px text on 28px lines in three columns from 900px, two from 580px, otherwise one, with 40px gutters. Measure every word on a canvas, and for each line find where the object's outline crosses it, split the line into the free stretches of at least 96px, fill them greedily and justify with word spacing. Balance the columns, but keep the page as tall as the worst position needs so it never jumps. Objects are SVG: a #F4A91F gong with #8A4A18 rings, a #B8281F jar and a #2F7F73 leaf. Drag with a short glide or use arrow keys. Keep the plain text for screen readers. Props: title, paragraphs, object, size, all optional. State: object, size, position, width.",
     "category": "Sanggar",
     "description": "Article text that reflows around an object while you drag it, justified across one to three columns.",
-    "path": "components/sanggar/sanggar-wrap.tsx",
+    "designWidth": 1180,
+    "detailWidth": 1240,
+    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "id": "sanggar-wrap",
+    "layout": "Judul raksasa di atas tiga kolom teks yang mengalir mengelilingi gong kuning yang bisa digeser.",
+    "name": "Sanggar Wrap",
     "palette": [
       "#F7FBF8",
       "#2A140C",
@@ -4285,11 +4290,113 @@
       "#B8281F",
       "#2F7F73"
     ],
-    "font": "Dela Gothic One / Atkinson Hyperlegible Next",
+    "path": "components/sanggar/sanggar-wrap.tsx"
+  },
+  {
     "added": "2026-12-25",
-    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (sanggar-wrap.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) with container queries; no libraries, icons or images; Dela Gothic One display and Atkinson Hyperlegible Next text via inline fontFamily with Arial fallbacks. Layout: #F7FBF8 section, max-width 1180px, a clamp 38px to 84px heading beside object and size controls, then 17px text on 28px lines in three columns from 900px, two from 580px, otherwise one, with 40px gutters. Measure every word on a canvas, and for each line find where the object's outline crosses it, split the line into the free stretches of at least 96px, fill them greedily and justify with word spacing. Balance the columns, but keep the page as tall as the worst position needs so it never jumps. Objects are SVG: a #F4A91F gong with #8A4A18 rings, a #B8281F jar and a #2F7F73 leaf. Drag with a short glide or use arrow keys. Keep the plain text for screen readers. Props: title, paragraphs, object, size, all optional. State: object, size, position, width.",
-    "layout": "Judul raksasa di atas tiga kolom teks yang mengalir mengelilingi gong kuning yang bisa digeser.",
-    "designWidth": 1180,
-    "detailWidth": 1240
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-loader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Section on #000000, min-height 560px, padding 24px vertical and 20px horizontal rising to 32px. Top row has 11px bold uppercase portfolio and #75FE4F copyright labels. Centre clamp 120px to 320px bold SA monogram at 0.78 line-height above a 12px uppercase status with #75FE4F arrow. Bottom entering label and percent above a 6px white track filled with #75FE4F progress. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: name, status, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "Surya",
+    "description": "Black loader with giant SA monogram, status line and acid-green progress bar.",
+    "designWidth": 1200,
+    "detailWidth": 1240,
+    "font": "Plakat Grotesk",
+    "id": "surya-loader",
+    "layout": "Loader hitam monogram SA raksasa dan bar progres hijau asam.",
+    "name": "Surya Loader",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#75FE4F"
+    ],
+    "path": "components/surya/surya-loader.tsx"
+  },
+  {
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Header on #000000, max-width 1440px, padding 20px vertical and 20px horizontal rising to 32px. Left 15px bold uppercase wordmark with #75FE4F full stop, centre 340px 11px uppercase info sentence, right 12px bold uppercase nav with #75FE4F active link and copyright. Mobile menu button opens stacked 34px uppercase links with #75FE4F arrows under a white hairline. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, links, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "Surya",
+    "description": "Black header with wordmark, info sentence, nav labels and giant mobile menu.",
+    "designWidth": 1200,
+    "detailWidth": 1240,
+    "font": "Plakat Grotesk",
+    "id": "surya-navbar",
+    "layout": "Header hitam wordmark, kalimat info, dan menu mobile raksasa.",
+    "name": "Surya Navbar",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#75FE4F"
+    ],
+    "path": "components/surya/surya-navbar.tsx"
+  },
+  {
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Section on #000000, padding 16px top, 40px bottom, 20px horizontal rising to 32px. Centred nowrap clamp 52px to 196px bold uppercase name at 0.82 line-height. Twelve-column 11px uppercase row holds info, centred nav with #75FE4F projects link, and copyright. Below, a 980px three-column statement in clamp 18px to 30px bold uppercase flanks a 150px SA portrait block, white turning #75FE4F on hover, with black silhouette. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: name, role, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "Surya",
+    "description": "Black hero with full-width giant name, info/nav row and centred portrait statement.",
+    "designWidth": 1200,
+    "detailWidth": 1240,
+    "font": "Plakat Grotesk",
+    "id": "surya-hero",
+    "layout": "Hero hitam nama raksasa selebar layar dan pernyataan potret di tengah.",
+    "name": "Surya Hero",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#75FE4F"
+    ],
+    "path": "components/surya/surya-hero.tsx"
+  },
+  {
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-awards.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Section on #000000, max-width 1440px, padding 80px vertical and 20px horizontal rising to 32px. Twelve-column grid: five-column clamp 42px to 88px uppercase heading, 15px uppercase copy, availability date at 56px in #75FE4F. Seven-column award list with hairline rows, 72px count column at clamp 34px to 58px, clamp 18px to 30px titles, small notes and award icons; active row turns #75FE4F. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, available, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "Surya",
+    "description": "Recognition panel with giant counts, award rows and availability date.",
+    "designWidth": 1200,
+    "detailWidth": 1240,
+    "font": "Plakat Grotesk",
+    "id": "surya-awards",
+    "layout": "Panel pengakuan dengan hitungan raksasa dan tanggal ketersediaan.",
+    "name": "Surya Awards",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#75FE4F"
+    ],
+    "path": "components/surya/surya-awards.tsx"
+  },
+  {
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-projects.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Section on #FFFFFF, max-width 1440px, padding 64px vertical and 20px horizontal rising to 32px. Clamp 64px to 190px bold uppercase projects heading beside clamp 24px to 54px count. Fifteen rows separated by 2px #000000 rules: 12px project number, 38px monogram, clamp 22px to 44px bold uppercase name, collaborator, year and arrow; hovered row fills #75FE4F. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, count, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "Surya",
+    "description": "White project index with giant heading and fifteen hoverable rows.",
+    "designWidth": 1200,
+    "detailWidth": 1240,
+    "font": "Plakat Grotesk",
+    "id": "surya-projects",
+    "layout": "Indeks proyek putih lima belas baris dengan hover hijau asam.",
+    "name": "Surya Projects",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#75FE4F"
+    ],
+    "path": "components/surya/surya-projects.tsx"
+  },
+  {
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Footer on #75FE4F, min-height 720px, padding 32px top, 24px bottom, 20px horizontal rising to 32px. Twelve-column 12px bold uppercase grid holds nav, socials, copy-email button at clamp 20px to 36px with underline and copy icon, design credit and back-to-top. Bottom centred nowrap clamp 54px to 200px bold uppercase name at 0.78 line-height in #000000. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: email, brand, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "category": "Surya",
+    "description": "Acid-green footer with nav, socials, copy-email and giant name.",
+    "designWidth": 1200,
+    "detailWidth": 1240,
+    "font": "Plakat Grotesk",
+    "id": "surya-footer",
+    "layout": "Footer hijau asam dengan salin email dan nama raksasa.",
+    "name": "Surya Footer",
+    "palette": [
+      "#75FE4F",
+      "#000000"
+    ],
+    "path": "components/surya/surya-footer.tsx"
   }
 ]
