@@ -4291,5 +4291,254 @@
     "layout": "Judul raksasa di atas tiga kolom teks yang mengalir mengelilingi gong kuning yang bisa digeser.",
     "designWidth": 1180,
     "detailWidth": 1240
+  },
+  {
+    "id": "surya-loader",
+    "name": "Surya Loader",
+    "category": "Surya",
+    "description": "Black loader with giant SA monogram, status line and acid-green progress bar.",
+    "path": "components/surya/surya-loader.tsx",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#75FE4F"
+    ],
+    "font": "Plakat Grotesk",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-loader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Section on #000000, min-height 560px, padding 24px vertical and 20px horizontal rising to 32px. Top row has 11px bold uppercase portfolio and #75FE4F copyright labels. Centre clamp 120px to 320px bold SA monogram at 0.78 line-height above a 12px uppercase status with #75FE4F arrow. Bottom entering label and percent above a 6px white track filled with #75FE4F progress. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: name, status, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Loader hitam monogram SA raksasa dan bar progres hijau asam.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "surya-navbar",
+    "name": "Surya Navbar",
+    "category": "Surya",
+    "description": "Black header with wordmark, info sentence, nav labels and giant mobile menu.",
+    "path": "components/surya/surya-navbar.tsx",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#75FE4F"
+    ],
+    "font": "Plakat Grotesk",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Header on #000000, max-width 1440px, padding 20px vertical and 20px horizontal rising to 32px. Left 15px bold uppercase wordmark with #75FE4F full stop, centre 340px 11px uppercase info sentence, right 12px bold uppercase nav with #75FE4F active link and copyright. Mobile menu button opens stacked 34px uppercase links with #75FE4F arrows under a white hairline. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, links, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Header hitam wordmark, kalimat info, dan menu mobile raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "surya-hero",
+    "name": "Surya Hero",
+    "category": "Surya",
+    "description": "Black hero with full-width giant name, info/nav row and centred portrait statement.",
+    "path": "components/surya/surya-hero.tsx",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#75FE4F"
+    ],
+    "font": "Plakat Grotesk",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Section on #000000, padding 16px top, 40px bottom, 20px horizontal rising to 32px. Centred nowrap clamp 52px to 196px bold uppercase name at 0.82 line-height. Twelve-column 11px uppercase row holds info, centred nav with #75FE4F projects link, and copyright. Below, a 980px three-column statement in clamp 18px to 30px bold uppercase flanks a 150px SA portrait block, white turning #75FE4F on hover, with black silhouette. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: name, role, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Hero hitam nama raksasa selebar layar dan pernyataan potret di tengah.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "surya-awards",
+    "name": "Surya Awards",
+    "category": "Surya",
+    "description": "Recognition panel with giant counts, award rows and availability date.",
+    "path": "components/surya/surya-awards.tsx",
+    "palette": [
+      "#000000",
+      "#FFFFFF",
+      "#75FE4F"
+    ],
+    "font": "Plakat Grotesk",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-awards.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Section on #000000, max-width 1440px, padding 80px vertical and 20px horizontal rising to 32px. Twelve-column grid: five-column clamp 42px to 88px uppercase heading, 15px uppercase copy, availability date at 56px in #75FE4F. Seven-column award list with hairline rows, 72px count column at clamp 34px to 58px, clamp 18px to 30px titles, small notes and award icons; active row turns #75FE4F. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, available, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Panel pengakuan dengan hitungan raksasa dan tanggal ketersediaan.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "surya-projects",
+    "name": "Surya Projects",
+    "category": "Surya",
+    "description": "White project index with giant heading and fifteen hoverable rows.",
+    "path": "components/surya/surya-projects.tsx",
+    "palette": [
+      "#FFFFFF",
+      "#000000",
+      "#75FE4F"
+    ],
+    "font": "Plakat Grotesk",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-projects.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Section on #FFFFFF, max-width 1440px, padding 64px vertical and 20px horizontal rising to 32px. Clamp 64px to 190px bold uppercase projects heading beside clamp 24px to 54px count. Fifteen rows separated by 2px #000000 rules: 12px project number, 38px monogram, clamp 22px to 44px bold uppercase name, collaborator, year and arrow; hovered row fills #75FE4F. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, count, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Indeks proyek putih lima belas baris dengan hover hijau asam.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "surya-footer",
+    "name": "Surya Footer",
+    "category": "Surya",
+    "description": "Acid-green footer with nav, socials, copy-email and giant name.",
+    "path": "components/surya/surya-footer.tsx",
+    "palette": [
+      "#75FE4F",
+      "#000000"
+    ],
+    "font": "Plakat Grotesk",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (surya-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Plakat Grotesk bold uppercase type via inline fontFamily with Arial Narrow and Arial fallbacks. Layout: Footer on #75FE4F, min-height 720px, padding 32px top, 24px bottom, 20px horizontal rising to 32px. Twelve-column 12px bold uppercase grid holds nav, socials, copy-email button at clamp 20px to 36px with underline and copy icon, design credit and back-to-top. Bottom centred nowrap clamp 54px to 200px bold uppercase name at 0.78 line-height in #000000. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: email, brand, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Footer hijau asam dengan salin email dan nama raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "uzu-navbar",
+    "name": "UZU Navbar",
+    "category": "UZU",
+    "description": "Pale header with black UZU block, INDEX pill and giant index menu.",
+    "path": "components/uzu/uzu-navbar.tsx",
+    "palette": [
+      "#F2F2F2",
+      "#020305",
+      "#6A6A6A",
+      "#D1D1D1",
+      "#FF3C64"
+    ],
+    "font": "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (uzu-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, PP Eiko serif display, Neue Haas Grotesk Display sans and Noto Sans JP via inline fontFamily with Georgia, Helvetica and sans-serif fallbacks. Layout: Header on #F2F2F2, max-width 1440px, padding 20px vertical and 20px horizontal rising to 32px. Left black #020305 block with 13px bold uppercase letterspaced brand, centre 11px uppercase Tokyo label in #6A6A6A, right black INDEX pill with arrows. Open state lists six links with #FF3C64 numbers and clamp 34px to 72px medium uppercase names over #D1D1D1 hairlines. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, links, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Header pucat blok UZU hitam, pil INDEX, dan menu indeks raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "uzu-hero",
+    "name": "UZU Hero",
+    "category": "UZU",
+    "description": "Vortex-ring hero with INDEX pill, date rail, work list and serif statement.",
+    "path": "components/uzu/uzu-hero.tsx",
+    "palette": [
+      "#F2F2F2",
+      "#020305",
+      "#FF3C64",
+      "#D1D1D1",
+      "#6A6A6A",
+      "#3C3C3C"
+    ],
+    "font": "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (uzu-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, PP Eiko serif display, Neue Haas Grotesk Display sans and Noto Sans JP via inline fontFamily with Georgia, Helvetica and sans-serif fallbacks. Layout: Section on #F2F2F2, padding 20px top, 56px bottom, 20px horizontal rising to 32px. Top black brand block and INDEX pill. Behind, six concentric rotated rings in #FF3C64, #020305 and #D1D1D1 form a vortex. Twelve-column centre: staggered 11px date rail, 280px three-block card with black 24 centre, clamp 34px to 68px serif statement, right uppercase work list Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, brand, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Hero cincin vortex dengan rel tanggal, daftar karya, dan pernyataan serif.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "uzu-intro",
+    "name": "UZU Intro",
+    "category": "UZU",
+    "description": "Archive intro with giant serif statement and bilingual columns.",
+    "path": "components/uzu/uzu-intro.tsx",
+    "palette": [
+      "#F2F2F2",
+      "#020305",
+      "#FF3C64",
+      "#6A6A6A",
+      "#3C3C3C"
+    ],
+    "font": "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (uzu-intro.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, PP Eiko serif display, Neue Haas Grotesk Display sans and Noto Sans JP via inline fontFamily with Georgia, Helvetica and sans-serif fallbacks. Layout: Section on #F2F2F2, max-width 1440px, padding 80px vertical and 20px horizontal rising to 32px. Top 2px #020305 rule with #FF3C64 archive label and JP EN switch. Clamp 40px to 92px serif statement at 1.02 line-height, then two columns: 17px English copy in #3C3C3C and 15px Japanese copy in #6A6A6A at double line-height, closing underlined vortex link. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, archiveLabel, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Intro arsip pernyataan serif raksasa dan dua kolom dwibahasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "uzu-services",
+    "name": "UZU Services",
+    "category": "UZU",
+    "description": "Black discipline index with eight expandable service groups.",
+    "path": "components/uzu/uzu-services.tsx",
+    "palette": [
+      "#020305",
+      "#F2F2F2",
+      "#D1D1D1",
+      "#3C3C3C",
+      "#FF3C64",
+      "#6A6A6A"
+    ],
+    "font": "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (uzu-services.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, PP Eiko serif display, Neue Haas Grotesk Display sans and Noto Sans JP via inline fontFamily with Georgia, Helvetica and sans-serif fallbacks. Layout: Section on #020305, max-width 1440px, padding 80px vertical and 20px horizontal rising to 32px. Clamp 42px to 84px serif heading beside 11px uppercase note in #D1D1D1. Two-column index of eight groups separated by #3C3C3C hairlines, each with #FF3C64 number, clamp 22px to 38px uppercase name and rotating plus icon; open group shows pill chips with #6A6A6A borders. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Indeks disiplin hitam delapan grup layanan yang bisa dibuka.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "uzu-company",
+    "name": "UZU Company",
+    "category": "UZU",
+    "description": "Company profile table with giant name and copy-email row.",
+    "path": "components/uzu/uzu-company.tsx",
+    "palette": [
+      "#F2F2F2",
+      "#020305",
+      "#FF3C64",
+      "#6A6A6A"
+    ],
+    "font": "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (uzu-company.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, PP Eiko serif display, Neue Haas Grotesk Display sans and Noto Sans JP via inline fontFamily with Georgia, Helvetica and sans-serif fallbacks. Layout: Section on #F2F2F2, max-width 1440px, padding 80px vertical and 20px horizontal rising to 32px. Twelve-column grid: five-column #FF3C64 company label and clamp 52px to 104px serif name, seven-column definition table with #020305 hairlines, 180px uppercase labels in #6A6A6A and clamp 19px to 32px values; email row underlined in #FF3C64 with copy icon. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: email, founded, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Tabel profil perusahaan nama raksasa dan baris salin email.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "uzu-strength",
+    "name": "UZU Strength",
+    "category": "UZU",
+    "description": "Production-strength switcher with giant titles and bilingual detail.",
+    "path": "components/uzu/uzu-strength.tsx",
+    "palette": [
+      "#F2F2F2",
+      "#020305",
+      "#FF3C64",
+      "#D1D1D1",
+      "#6A6A6A"
+    ],
+    "font": "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (uzu-strength.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, PP Eiko serif display, Neue Haas Grotesk Display sans and Noto Sans JP via inline fontFamily with Georgia, Helvetica and sans-serif fallbacks. Layout: Section on #F2F2F2, max-width 1440px, padding 80px vertical and 20px horizontal rising to 32px. #FF3C64 uppercase heading above three clamp 28px to 64px titles, inactive in #D1D1D1. Below a 2px #020305 rule: 64px #FF3C64 number, clamp 30px to 54px serif statement, Japanese copy in #6A6A6A, and black next button with #FF3C64 arrow. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Pengalih kekuatan produksi judul raksasa dan detail dwibahasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "uzu-footer",
+    "name": "UZU Footer",
+    "category": "UZU",
+    "description": "Black footer with index nav, serif tagline, vortex ring and giant UZU.",
+    "path": "components/uzu/uzu-footer.tsx",
+    "palette": [
+      "#020305",
+      "#F2F2F2",
+      "#FF3C64",
+      "#D1D1D1",
+      "#3C3C3C",
+      "#6A6A6A"
+    ],
+    "font": "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP",
+    "added": "2026-12-25",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (uzu-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, PP Eiko serif display, Neue Haas Grotesk Display sans and Noto Sans JP via inline fontFamily with Georgia, Helvetica and sans-serif fallbacks. Layout: Footer on #020305, max-width 1440px, padding 64px top, 32px bottom, 20px horizontal rising to 32px. Twelve-column grid: uppercase index nav, clamp 28px to 52px serif tagline with copy-address button, JP EN and privacy links in #D1D1D1. Bottom clamp 90px to 300px bold UZU wordmark with #FF3C64 full stop beside a 120px concentric vortex ring, hairline Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: email, tagline, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Footer hitam tagline serif, cincin vortex, dan UZU raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]
