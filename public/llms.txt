@@ -543,3 +543,21 @@
   Two studio city cards that invert on hover with local-time labels.
 - Oui Will Footer (Oui Will) — components/ouiwill/ouiwill-footer.tsx
   Black footer with giant CTA headline, copy-email row and wordmark.
+- Niice Navbar (Niice) — components/niice/niice-navbar.tsx
+  Dark header with wordmark, stacked specialty links, contact and menu block.
+- Niice Hero (Niice) — components/niice/niice-hero.tsx
+  Dark hero with giant Dare to evolve headline and specialty colour rail.
+- Niice Intro (Niice) — components/niice/niice-intro.tsx
+  Pale specialty-agency statement with coffee label and evolution link.
+- Niice Cases (Niice) — components/niice/niice-cases.tsx
+  Two pixel-edged case cards with giant names and case links.
+- Niice Specialties (Niice) — components/niice/niice-specialties.tsx
+  Five expandable specialty rows that flood with their pastel colour.
+- Niice About (Niice) — components/niice/niice-about.tsx
+  Dark about statement with four inverting stat cells.
+- Niice CTA (Niice) — components/niice/niice-cta.tsx
+  Coral pixel-edged call to action with giant headline and dark button.
+- Niice Newsletter (Niice) — components/niice/niice-newsletter.tsx
+  Pale newsletter signup with underlined email field and subscribe action.
+- Niice Footer (Niice) — components/niice/niice-footer.tsx
+  Dark footer with contact columns, specialty colour squares and giant wordmark.

@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-258-111110)
+![Components](https://img.shields.io/badge/components-267-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -32,7 +32,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (25 styles so far, latest: Oui Will)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (26 styles so far, latest: Niice)
 
 ## Quick start
 
@@ -328,6 +328,15 @@ Requires Node.js 20+ and npm.
 | Oui Will Testimonials | Oui Will | Centred serif quote carousel with counter, dots and round arrows. | `components/ouiwill/ouiwill-testimonials.tsx` |
 | Oui Will Locations | Oui Will | Two studio city cards that invert on hover with local-time labels. | `components/ouiwill/ouiwill-locations.tsx` |
 | Oui Will Footer | Oui Will | Black footer with giant CTA headline, copy-email row and wordmark. | `components/ouiwill/ouiwill-footer.tsx` |
+| Niice Navbar | Niice | Dark header with wordmark, stacked specialty links, contact and menu block. | `components/niice/niice-navbar.tsx` |
+| Niice Hero | Niice | Dark hero with giant Dare to evolve headline and specialty colour rail. | `components/niice/niice-hero.tsx` |
+| Niice Intro | Niice | Pale specialty-agency statement with coffee label and evolution link. | `components/niice/niice-intro.tsx` |
+| Niice Cases | Niice | Two pixel-edged case cards with giant names and case links. | `components/niice/niice-cases.tsx` |
+| Niice Specialties | Niice | Five expandable specialty rows that flood with their pastel colour. | `components/niice/niice-specialties.tsx` |
+| Niice About | Niice | Dark about statement with four inverting stat cells. | `components/niice/niice-about.tsx` |
+| Niice CTA | Niice | Coral pixel-edged call to action with giant headline and dark button. | `components/niice/niice-cta.tsx` |
+| Niice Newsletter | Niice | Pale newsletter signup with underlined email field and subscribe action. | `components/niice/niice-newsletter.tsx` |
+| Niice Footer | Niice | Dark footer with contact columns, specialty colour squares and giant wordmark. | `components/niice/niice-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

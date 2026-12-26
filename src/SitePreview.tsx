@@ -28,6 +28,7 @@ const examples: Record<string, string[]> = {
   surya: ["components/surya/surya-hero.tsx"],
   uzu: ["components/uzu/uzu-hero.tsx"],
   ouiwill: ["components/ouiwill/ouiwill-hero.tsx"],
+  niice: ["components/niice/niice-hero.tsx"],
 };
 
 export default function SitePreview() {

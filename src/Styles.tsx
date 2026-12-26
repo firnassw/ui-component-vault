@@ -32,6 +32,7 @@ const collection = [
   { name: "Surya Aditya", category: "Editorial", font: "Plakat Grotesk", site: "surya", colors: ["#000000", "#FFFFFF", "#75FE4F"] },
   { name: "UZU", category: "Editorial", font: "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP", site: "uzu", colors: ["#F2F2F2", "#020305", "#FF3C64", "#3C3C3C", "#D1D1D1", "#6A6A6A", "#2A2A2A"] },
   { name: "Oui Will", category: "Minimal", font: "Neue Montreal / Riccione Serial / PP Neue Montreal Mono", site: "ouiwill", colors: ["#060606", "#ECECEC", "#D9D9D9", "#878787", "#6B6C68", "#E94560", "#33FF96"] },
+  { name: "Niice", category: "Editorial", font: "Suisse Intl / Suisse Intl Mono", site: "niice", colors: ["#353027", "#FCF9F5", "#E8E5E0", "#989084", "#F09490", "#DCC58C", "#E6D3FE", "#B8C4A6", "#C4CBDE"] },
 ];
 
 type Style = typeof collection[number];

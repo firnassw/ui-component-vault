@@ -4886,5 +4886,193 @@
     "layout": "Footer hitam headline CTA raksasa, baris salin email, wordmark besar.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "niice-navbar",
+    "name": "Niice Navbar",
+    "category": "Niice",
+    "description": "Dark header with wordmark, stacked specialty links, contact and menu block.",
+    "path": "components/niice/niice-navbar.tsx",
+    "palette": [
+      "#F09490",
+      "#DCC58C",
+      "#E6D3FE",
+      "#B8C4A6",
+      "#C4CBDE",
+      "#353027",
+      "#FCF9F5",
+      "#413C32"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Header on #353027, max-width 1440px, padding 20px vertical and 20px horizontal rising to 40px. Twelve-column grid: four-column 26px medium wordmark in #FCF9F5, five-column stacked 14px specialty links at 1.35 line-height, right Contact link and 40px menu block on #413C32. Open menu lists 36px specialties with 16px colour squares in #F09490, #DCC58C, #E6D3FE, #B8C4A6 and #C4CBDE over a #4D473D hairline. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, cta, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Header gelap wordmark, tautan spesialisasi bertumpuk, kontak, blok menu.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "niice-hero",
+    "name": "Niice Hero",
+    "category": "Niice",
+    "description": "Dark hero with giant Dare to evolve headline and specialty colour rail.",
+    "path": "components/niice/niice-hero.tsx",
+    "palette": [
+      "#F09490",
+      "#DCC58C",
+      "#E6D3FE",
+      "#B8C4A6",
+      "#C4CBDE",
+      "#353027",
+      "#FCF9F5",
+      "#413C32"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Section on #353027, padding 20px top, 64px bottom, 20px horizontal rising to 40px. Top bar with 26px wordmark, stacked 14px specialty links and Contact plus 40px #413C32 menu block. Nine-column offset content: clamp 52px to 118px medium headline in #FCF9F5 at 0.98 line-height, clamp 20px to 32px subtitle in #BAB5AD, right rail of five 36px colour blocks, and an 11px mono Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, subtitle, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Hero gelap headline Dare to evolve raksasa dan rel warna spesialisasi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "niice-intro",
+    "name": "Niice Intro",
+    "category": "Niice",
+    "description": "Pale specialty-agency statement with coffee label and evolution link.",
+    "path": "components/niice/niice-intro.tsx",
+    "palette": [
+      "#FCF9F5",
+      "#353027",
+      "#6C665B",
+      "#E8E5E0"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-intro.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Section on #FCF9F5, max-width 1440px, padding 80px vertical rising to 112px, 20px horizontal rising to 40px. Twelve-column grid: three-column 11px uppercase mono label in #6C665B with coffee icon, nine-column clamp 34px to 66px medium statement in #353027. Below an #E8E5E0 hairline, 18px body copy in #6C665B beside a 15px medium evolution link with arrow icon. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: statement, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Pernyataan specialty agency pucat, label kopi, tautan evolusi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "niice-cases",
+    "name": "Niice Cases",
+    "category": "Niice",
+    "description": "Two pixel-edged case cards with giant names and case links.",
+    "path": "components/niice/niice-cases.tsx",
+    "palette": [
+      "#F09490",
+      "#B8C4A6",
+      "#E8E5E0",
+      "#FCF9F5",
+      "#353027",
+      "#6C665B"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-cases.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Section on #FCF9F5 with #E8E5E0 top and bottom borders, max-width 1440px, padding 80px vertical rising to 112px, 20px horizontal rising to 40px. Nine-column clamp 32px to 62px heading beside a see-more-work link. Two-column cards: 380px minimum-height rounded panels in #F09490 and #B8C4A6 with 34px #FCF9F5 pixel squares along the bottom, 11px mono label, clamp 40px to 68px case name, 17px copy in Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Dua kartu case tepi piksel, nama raksasa, tautan case.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "niice-specialties",
+    "name": "Niice Specialties",
+    "category": "Niice",
+    "description": "Five expandable specialty rows that flood with their pastel colour.",
+    "path": "components/niice/niice-specialties.tsx",
+    "palette": [
+      "#F09490",
+      "#6B2028",
+      "#DCC58C",
+      "#67501E",
+      "#E6D3FE",
+      "#3C2E50",
+      "#B8C4A6",
+      "#3E4433"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-specialties.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Section on #FCF9F5, max-width 1440px, padding 80px vertical rising to 112px, 20px horizontal rising to 40px. Eleven-pixel mono label in #6C665B and clamp 36px to 76px heading in #353027. Five accordion rows over #E8E5E0 hairlines with 12px mono numbers, clamp 30px to 60px names and rotating plus icons; open row floods #F09490, #DCC58C, #E6D3FE, #B8C4A6 or #C4CBDE with 18px copy and specialty link. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Lima baris spesialisasi yang terbuka dengan banjir warna pastelnya.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "niice-about",
+    "name": "Niice About",
+    "category": "Niice",
+    "description": "Dark about statement with four inverting stat cells.",
+    "path": "components/niice/niice-about.tsx",
+    "palette": [
+      "#353027",
+      "#FCF9F5",
+      "#4D473D"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-about.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Section on #353027, max-width 1440px, padding 80px vertical rising to 112px, 20px horizontal rising to 40px. Nine-column clamp 32px to 62px statement in #FCF9F5 beside a more-about link. Four-column stat grid with 1px #4D473D gutters, each cell 28px padding rising to 36px, clamp 44px to 84px number and 11px uppercase mono label; hovered cell inverts to #FCF9F5 with #353027 text. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Pernyataan about gelap dengan empat sel statistik terbalik.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "niice-cta",
+    "name": "Niice CTA",
+    "category": "Niice",
+    "description": "Coral pixel-edged call to action with giant headline and dark button.",
+    "path": "components/niice/niice-cta.tsx",
+    "palette": [
+      "#F09490",
+      "#353027",
+      "#FCF9F5"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-cta.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Section on #F09490, padding 96px vertical rising to 128px, 20px horizontal rising to 40px, with 38px #FCF9F5 pixel squares scattered along the bottom edge. Nine-column offset content: clamp 56px to 132px medium headline in #353027 at 0.95 line-height, clamp 20px to 30px body copy, and a dark #353027 button with 28px horizontal and 16px vertical padding, 16px medium #FCF9F5 label and arrow icon. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, body, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "CTA koral tepi piksel, headline raksasa, tombol gelap.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "niice-newsletter",
+    "name": "Niice Newsletter",
+    "category": "Niice",
+    "description": "Pale newsletter signup with underlined email field and subscribe action.",
+    "path": "components/niice/niice-newsletter.tsx",
+    "palette": [
+      "#FCF9F5",
+      "#353027",
+      "#6C665B",
+      "#989084",
+      "#3E4433"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-newsletter.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Section on #FCF9F5, max-width 1440px, padding 80px vertical, 20px horizontal rising to 40px. Twelve-column grid: six-column clamp 30px to 52px heading in #353027, six-column form with 11px uppercase mono label in #6C665B, 20px email input over a 2px #353027 underline, 16px medium subscribe button with arrow, and 14px privacy note in #6C665B below. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, placeholder, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Pendaftaran newsletter pucat, kolom email bergaris bawah, tombol subscribe.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "niice-footer",
+    "name": "Niice Footer",
+    "category": "Niice",
+    "description": "Dark footer with contact columns, specialty colour squares and giant wordmark.",
+    "path": "components/niice/niice-footer.tsx",
+    "palette": [
+      "#F09490",
+      "#DCC58C",
+      "#E6D3FE",
+      "#B8C4A6",
+      "#C4CBDE",
+      "#353027",
+      "#FCF9F5",
+      "#989084"
+    ],
+    "font": "Suisse Intl / Suisse Intl Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (niice-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Suisse Intl sans and Suisse Intl Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: Footer on #353027, max-width 1440px, padding 64px top rising to 80px, 32px bottom, 20px horizontal rising to 40px. Twelve-column grid: address and contact columns with 11px mono labels in #989084 and 18px values in #FCF9F5, specialty links at 22px with 12px squares in #F09490, #DCC58C, #E6D3FE, #B8C4A6 and #C4CBDE, work and social navs, clamp 80px to 230px wordmark, and a #4D473D legal hairline. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, email, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Footer gelap kolom kontak, kotak warna spesialisasi, wordmark raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]
