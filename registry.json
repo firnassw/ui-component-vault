@@ -4743,5 +4743,148 @@
     "layout": "Konfigurator lampu meja dengan lengan putar, pilihan warna dan sakelar.",
     "designWidth": 820,
     "detailWidth": 1000
+  },
+  {
+    "id": "ouiwill-navbar",
+    "name": "Oui Will Navbar",
+    "category": "Oui Will",
+    "description": "Black header with lowercase wordmark, centred links and Start Something CTA.",
+    "path": "components/ouiwill/ouiwill-navbar.tsx",
+    "palette": [
+      "#060606",
+      "#ECECEC",
+      "#D9D9D9",
+      "#FFFFFF",
+      "#6B6C68",
+      "#878787"
+    ],
+    "font": "Neue Montreal / Riccione Serial / PP Neue Montreal Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ouiwill-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Neue Montreal sans, Riccione Serial serif and PP Neue Montreal Mono via inline fontFamily with Helvetica, Georgia and monospace fallbacks. Layout: Header on #060606, max-width 1440px, padding 20px vertical and 20px horizontal rising to 40px. Three-column grid: 19px medium lowercase wordmark in #ECECEC, centred 14px links in #D9D9D9, right 14px Start Something link with 15px arrow icon. Mobile menu opens 34px links over a #6B6C68 hairline with a #878787 CTA row below. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: brand, cta, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Header hitam wordmark lowercase, tautan tengah, CTA Start Something.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "ouiwill-hero",
+    "name": "Oui Will Hero",
+    "category": "Oui Will",
+    "description": "Arched tunnel hero with floating ring, centred headline and showreel button.",
+    "path": "components/ouiwill/ouiwill-hero.tsx",
+    "palette": [
+      "#060606",
+      "#FFFFFF",
+      "#5E86A8",
+      "#9FC2DC",
+      "#33546F",
+      "#D9EAF4",
+      "#ECECEC"
+    ],
+    "font": "Neue Montreal / Riccione Serial / PP Neue Montreal Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ouiwill-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Neue Montreal sans, Riccione Serial serif and PP Neue Montreal Mono via inline fontFamily with Helvetica, Georgia and monospace fallbacks. Layout: Section on #060606, padding 20px top, 32px bottom, 20px horizontal rising to 40px. Top bar with 19px wordmark, centred 14px links and Start Something arrow. Below, 620px minimum-height panel on #5E86A8 with six concentric arch rings in #D9EAF4, a 240px ring with 34px #ECECEC border rotated minus 18 degrees, centred clamp 38px to 72px medium headline in Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, brand, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Hero terowongan melengkung, cincin melayang, headline tengah, tombol showreel.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "ouiwill-intro",
+    "name": "Oui Will Intro",
+    "category": "Oui Will",
+    "description": "Pale about statement with mono label, awards note and three big stats.",
+    "path": "components/ouiwill/ouiwill-intro.tsx",
+    "palette": [
+      "#ECECEC",
+      "#060606",
+      "#878787",
+      "#6B6C68"
+    ],
+    "font": "Neue Montreal / Riccione Serial / PP Neue Montreal Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ouiwill-intro.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Neue Montreal sans, Riccione Serial serif and PP Neue Montreal Mono via inline fontFamily with Helvetica, Georgia and monospace fallbacks. Layout: Section on #ECECEC, max-width 1440px, padding 80px vertical rising to 112px, 20px horizontal rising to 40px. Twelve-column grid: three-column 11px uppercase mono label in #878787, nine-column clamp 32px to 60px medium statement in #060606. Below a black hairline, 17px note in #6B6C68 beside a studio link, then three clamp 40px to 84px stats with 11px mono labels. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: statement, note, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Pernyataan about pucat, label mono, catatan penghargaan, tiga statistik besar.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "ouiwill-work",
+    "name": "Oui Will Work",
+    "category": "Oui Will",
+    "description": "Selected-work index with sticky colour panel and hoverable project rows.",
+    "path": "components/ouiwill/ouiwill-work.tsx",
+    "palette": [
+      "#5E86A8",
+      "#060606",
+      "#D9D9D9",
+      "#E94560",
+      "#33FF96",
+      "#ECECEC",
+      "#6B6C68",
+      "#FFFFFF"
+    ],
+    "font": "Neue Montreal / Riccione Serial / PP Neue Montreal Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ouiwill-work.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Neue Montreal sans, Riccione Serial serif and PP Neue Montreal Mono via inline fontFamily with Helvetica, Georgia and monospace fallbacks. Layout: Section on #060606, max-width 1440px, padding 80px vertical rising to 112px, 20px horizontal rising to 40px. Clamp 36px to 68px heading over a #6B6C68 hairline with View all link. Twelve-column grid: seven-column 420px colour panel in #5E86A8 with a 260px white ring, five-column project rows with 11px mono numbers in #878787, clamp 26px to 40px names and Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, count, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Indeks karya terpilih panel warna dan baris proyek hover.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "ouiwill-testimonials",
+    "name": "Oui Will Testimonials",
+    "category": "Oui Will",
+    "description": "Centred serif quote carousel with counter, dots and round arrows.",
+    "path": "components/ouiwill/ouiwill-testimonials.tsx",
+    "palette": [
+      "#ECECEC",
+      "#060606",
+      "#878787",
+      "#D9D9D9"
+    ],
+    "font": "Neue Montreal / Riccione Serial / PP Neue Montreal Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ouiwill-testimonials.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Neue Montreal sans, Riccione Serial serif and PP Neue Montreal Mono via inline fontFamily with Helvetica, Georgia and monospace fallbacks. Layout: Section on #ECECEC, max-width 1440px, padding 80px vertical rising to 112px, 20px horizontal rising to 40px. Top row with 11px uppercase mono label and 01 / 04 counter in #878787. Centred clamp 30px to 62px light serif quote in #060606 at 1.14 line-height, 15px attribution below, then 48px round arrow buttons with black borders and pill dots, active dot Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Carousel kutipan serif tengah dengan penghitung, titik, panah bulat.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "ouiwill-locations",
+    "name": "Oui Will Locations",
+    "category": "Oui Will",
+    "description": "Two studio city cards that invert on hover with local-time labels.",
+    "path": "components/ouiwill/ouiwill-locations.tsx",
+    "palette": [
+      "#060606",
+      "#ECECEC",
+      "#6B6C68"
+    ],
+    "font": "Neue Montreal / Riccione Serial / PP Neue Montreal Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ouiwill-locations.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Neue Montreal sans, Riccione Serial serif and PP Neue Montreal Mono via inline fontFamily with Helvetica, Georgia and monospace fallbacks. Layout: Section on #060606, max-width 1440px, padding 80px vertical rising to 112px, 20px horizontal rising to 40px. Clamp 36px to 68px Locations heading, then a two-column grid with 1px #6B6C68 gutters. Each card has 32px padding rising to 48px, pin icon, 11px mono local-time label, clamp 40px to 72px city name, 16px address and visit link; hovered card inverts to Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: heading, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Dua kartu kota studio yang terbalik saat hover, label waktu lokal.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "ouiwill-footer",
+    "name": "Oui Will Footer",
+    "category": "Oui Will",
+    "description": "Black footer with giant CTA headline, copy-email row and wordmark.",
+    "path": "components/ouiwill/ouiwill-footer.tsx",
+    "palette": [
+      "#060606",
+      "#ECECEC",
+      "#878787",
+      "#33FF96",
+      "#6B6C68",
+      "#FFFFFF"
+    ],
+    "font": "Neue Montreal / Riccione Serial / PP Neue Montreal Mono",
+    "added": "2026-12-26",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (ouiwill-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Neue Montreal sans, Riccione Serial serif and PP Neue Montreal Mono via inline fontFamily with Helvetica, Georgia and monospace fallbacks. Layout: Footer on #060606, max-width 1440px, padding 80px top rising to 112px, 32px bottom, 20px horizontal rising to 40px. Eleven-pixel uppercase mono label in #878787, clamp 40px to 92px medium headline in #ECECEC, underlined copy-email row at clamp 20px to 34px with copy icon turning #33FF96 check. Four-column link grid over a #6B6C68 hairline, closing clamp 64px to 190px lowercase wordmark. Keep every measurement, colour and breakpoint exactly as specified, make it fully responsive from mobile to desktop, and use clean placeholder text instead of any real brand assets or photography. Props: title, email, all optional with the placeholder defaults described above. State: only the small local interactive state described in the layout, nothing global.",
+    "layout": "Footer hitam headline CTA raksasa, baris salin email, wordmark besar.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]

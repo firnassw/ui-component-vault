@@ -529,3 +529,17 @@
   Build a cubic bezier easing editor with four coordinate sliders, a gridded SVG chart and two red control handles connected to the endpoints.
 - Forma Lume Lamp (Forma) — components/forma/forma-lume.tsx
   Draw an articulated desk lamp with a domed metal shade, pivot, base and warm cone of light using inline SVG.
+- Oui Will Navbar (Oui Will) — components/ouiwill/ouiwill-navbar.tsx
+  Black header with lowercase wordmark, centred links and Start Something CTA.
+- Oui Will Hero (Oui Will) — components/ouiwill/ouiwill-hero.tsx
+  Arched tunnel hero with floating ring, centred headline and showreel button.
+- Oui Will Intro (Oui Will) — components/ouiwill/ouiwill-intro.tsx
+  Pale about statement with mono label, awards note and three big stats.
+- Oui Will Work (Oui Will) — components/ouiwill/ouiwill-work.tsx
+  Selected-work index with sticky colour panel and hoverable project rows.
+- Oui Will Testimonials (Oui Will) — components/ouiwill/ouiwill-testimonials.tsx
+  Centred serif quote carousel with counter, dots and round arrows.
+- Oui Will Locations (Oui Will) — components/ouiwill/ouiwill-locations.tsx
+  Two studio city cards that invert on hover with local-time labels.
+- Oui Will Footer (Oui Will) — components/ouiwill/ouiwill-footer.tsx
+  Black footer with giant CTA headline, copy-email row and wordmark.

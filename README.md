@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-251-111110)
+![Components](https://img.shields.io/badge/components-258-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -32,7 +32,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (24 styles so far, latest: UZU)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (25 styles so far, latest: Oui Will)
 
 ## Quick start
 
@@ -321,6 +321,13 @@ Requires Node.js 20+ and npm.
 | UZU Company | UZU | Company profile table with giant name and copy-email row. | `components/uzu/uzu-company.tsx` |
 | UZU Strength | UZU | Production-strength switcher with giant titles and bilingual detail. | `components/uzu/uzu-strength.tsx` |
 | UZU Footer | UZU | Black footer with index nav, serif tagline, vortex ring and giant UZU. | `components/uzu/uzu-footer.tsx` |
+| Oui Will Navbar | Oui Will | Black header with lowercase wordmark, centred links and Start Something CTA. | `components/ouiwill/ouiwill-navbar.tsx` |
+| Oui Will Hero | Oui Will | Arched tunnel hero with floating ring, centred headline and showreel button. | `components/ouiwill/ouiwill-hero.tsx` |
+| Oui Will Intro | Oui Will | Pale about statement with mono label, awards note and three big stats. | `components/ouiwill/ouiwill-intro.tsx` |
+| Oui Will Work | Oui Will | Selected-work index with sticky colour panel and hoverable project rows. | `components/ouiwill/ouiwill-work.tsx` |
+| Oui Will Testimonials | Oui Will | Centred serif quote carousel with counter, dots and round arrows. | `components/ouiwill/ouiwill-testimonials.tsx` |
+| Oui Will Locations | Oui Will | Two studio city cards that invert on hover with local-time labels. | `components/ouiwill/ouiwill-locations.tsx` |
+| Oui Will Footer | Oui Will | Black footer with giant CTA headline, copy-email row and wordmark. | `components/ouiwill/ouiwill-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
