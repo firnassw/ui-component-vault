@@ -8,7 +8,7 @@
 
 [🔗 Live demo](https://ui-component-vault.vercel.app/) · [📦 Browse the catalog](https://ui-component-vault.vercel.app/registry.json) · [🤖 For AI: llms.txt](https://ui-component-vault.vercel.app/llms.txt)
 
-![Components](https://img.shields.io/badge/components-267-111110)
+![Components](https://img.shields.io/badge/components-287-111110)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6)
@@ -21,7 +21,7 @@
 
 Most component libraries start from a blank page. This one starts from designs that already exist in the wild — a Dribbble shot, an agency site, a portfolio section — and rebuilds the best parts as **self-contained React + TypeScript + Tailwind components**: one file per component, responsive, with `lucide-react` icons and clean placeholder content. No private assets, no copied code.
 
-Two collections are original instead of dissected. **Loket** is a ferry booking flow, from picking a seat to waiting in the queue. **Sanggar** is a craft workshop where every component runs a real engine: a cloth simulation, a loom, wax-resist batik, a pottery wheel, modelled gamelan bronze. Both respond to their container instead of the viewport and need nothing beyond React and Tailwind.
+Three collections are original instead of dissected. **Loket** is a ferry booking flow, from picking a seat to waiting in the queue. **Sanggar** is a craft workshop where every component runs a real engine: a cloth simulation, a loom, wax-resist batik, a pottery wheel, modelled gamelan bronze. **Tegel** is the everyday set: twenty controls every app needs, such as a button, dialog, table and date field, each fixing what usually annoys people about them. All three respond to their container instead of the viewport and need nothing beyond React and Tailwind.
 
 Each component ships with its design tokens (palette, typography), a live preview, and an **AI prompt** that can recreate it in v0, ChatGPT, Claude, or Cursor.
 
@@ -47,7 +47,7 @@ Requires Node.js 20+ and npm.
 
 ## Catalog
 
-228 components across 32 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
+287 components across 38 categories. The dashboard reads `registry.json` as its single source of truth, so this table always mirrors it.
 
 | Component | Category | Description | Path |
 | --- | --- | --- | --- |
@@ -337,6 +337,26 @@ Requires Node.js 20+ and npm.
 | Niice CTA | Niice | Coral pixel-edged call to action with giant headline and dark button. | `components/niice/niice-cta.tsx` |
 | Niice Newsletter | Niice | Pale newsletter signup with underlined email field and subscribe action. | `components/niice/niice-newsletter.tsx` |
 | Niice Footer | Niice | Dark footer with contact columns, specialty colour squares and giant wordmark. | `components/niice/niice-footer.tsx` |
+| Tegel Button | Tegel | Button that lays tiles as real progress comes in, explains a failure, can be undone, and must be held for anything destructive. | `components/tegel/tegel-button.tsx` |
+| Tegel Amount | Tegel | Money field that understands 2,5jt, 750rb and sums with percentages, writes the amount in words, and steps the digit beside the caret. | `components/tegel/tegel-amount.tsx` |
+| Tegel Password | Tegel | Password field that splits what you type into weak and strong pieces and estimates how long guessing takes. | `components/tegel/tegel-password.tsx` |
+| Tegel One-time Code | Tegel | One-time code field on a single real input: paste a whole message, tap one digit to replace it, watch the tiles turn. | `components/tegel/tegel-code.tsx` |
+| Tegel Combobox | Tegel | Multi-select that forgives typos, searches by meaning, and opens in the top layer so nothing can clip it. | `components/tegel/tegel-combobox.tsx` |
+| Tegel Date Range | Tegel | Date range field that reads plain words in English and Indonesian and stays in step with a calendar you can drag. | `components/tegel/tegel-date.tsx` |
+| Tegel Price Range | Tegel | Price slider where every square is one real product, so you see the result before applying it. | `components/tegel/tegel-range.tsx` |
+| Tegel Switch | Tegel | Switch you can tap, drag or flick, whose sliding tile completes a flower when on and slides back if saving fails. | `components/tegel/tegel-switch.tsx` |
+| Tegel Photo Upload | Tegel | Photo upload that shrinks pictures in the browser first, recognises duplicates, and shows the weight saved. | `components/tegel/tegel-upload.tsx` |
+| Tegel Dialog | Tegel | Dialog that grows out of the row you pressed, returns into it, and names your unsaved changes before closing. | `components/tegel/tegel-dialog.tsx` |
+| Tegel Bottom Sheet | Tegel | Bottom sheet with three resting heights that keeps the speed of a flick and hands over between scrolling and dragging. | `components/tegel/tegel-sheet.tsx` |
+| Tegel Toast | Tegel | Messages that stack, wait while you read, count repeats, and follow one job from sending to sent or failed. | `components/tegel/tegel-toast.tsx` |
+| Tegel Dropdown Menu | Tegel | Dropdown and right-click menu with submenus that forgive diagonal mouse moves and turn into drill-down panels on phones. | `components/tegel/tegel-menu.tsx` |
+| Tegel Tooltip Toolbar | Tegel | Toolbar with one shared tooltip that waits once, then glides between tools and shows what each one does. | `components/tegel/tegel-tooltip.tsx` |
+| Tegel Tabs | Tegel | Tabs that measure themselves, fold the rest into a menu, can be reordered, and keep each panel as you left it. | `components/tegel/tegel-tabs.tsx` |
+| Tegel Accordion | Tegel | Accordion you can search: matching answers open and are marked, and the browser finds text in closed ones too. | `components/tegel/tegel-accordion.tsx` |
+| Tegel Command Bar | Tegel | Command bar that finds orders, asks follow-up questions, counts tiles from a room size, and works on the board behind it. | `components/tegel/tegel-command.tsx` |
+| Tegel Data Table | Tegel | Table with ten thousand rows that draws only the visible ones, with multi-column sorting, drag selection and typed conditions. | `components/tegel/tegel-table.tsx` |
+| Tegel Pagination | Tegel | Pagination with a ruler you drag, steps that get finer as you pull away, and buttons that speed up while held. | `components/tegel/tegel-pagination.tsx` |
+| Tegel Skeleton | Tegel | Loading placeholder measured from the real component, so nothing moves when the content arrives. | `components/tegel/tegel-skeleton.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
@@ -391,7 +411,7 @@ Send the vault's link to any AI (v0, ChatGPT, Claude, Cursor) and it can pick an
 ## Add a component
 
 1. **Add the file** at `components/<category>/<name>.tsx` — one self-contained React + TypeScript + Tailwind file, responsive, `lucide-react` icons, clean placeholder content.
-2. **Add one entry to `registry.json`** — `id`, `name`, `category`, `description`, `path`, `palette` (hex array), `font`, `added` (`YYYY-MM-DD`), and `aiPrompt` (English, 120–180 words, for recreating the component with AI). The prompt must follow the strict format: start with an output contract (`Output ONLY one self-contained React + TypeScript file (<file>.tsx, default export). No other files, ...`), state `Tailwind CSS v4 (no tailwind.config, no CDN)` + `lucide-react`, describe the layout with exact numbers taken from the source file (hex colors, padding, gaps, sizes, breakpoints), and end with props (names + defaults) and state. Never invent a number that isn't in the source — describe behavior instead. Every prompt is checked by `npm run validate:prompts` (runs automatically as the first step of `npm run build`): it verifies word count, the `Output ONLY` opening, the Tailwind v4 mention, the file name, and that every hex color and prop name in the prompt actually exists in the source file. Optional fields control how the dashboard shows it: `layout` (short layout note on the detail page), `designWidth` (render width in the card, in px, default 1280; use about 768 for navbars and 480 for small cards), `detailWidth` (maximum width on the detail page, in px; leave out for full width), `previewProps` (props for a component without defaults), and `still` (path of an image in `public/` that the card shows instead of the running component; use it for WebGL components, which stall the scroll when they start, and take the picture again when the component changes). Nothing needs registering in `src/`: the dashboard finds the file through `path` and downloads it when its card is about to scroll into view.
+2. **Add one entry to `registry.json`** — `id`, `name`, `category`, `description`, `path`, `palette` (hex array), `font`, `added` (`YYYY-MM-DD`), and `aiPrompt` (English, 120–180 words, for recreating the component with AI). The prompt must follow the strict format: start with an output contract (`Output ONLY one self-contained React + TypeScript file (<file>.tsx, default export). No other files, ...`), state `Tailwind CSS v4 (no tailwind.config, no CDN)` + `lucide-react`, describe the layout with exact numbers taken from the source file (hex colors, padding, gaps, sizes, breakpoints), and end with props (names + defaults) and state. Never invent a number that isn't in the source — describe behavior instead. Every prompt is checked by `npm run validate:prompts` (runs automatically as the first step of `npm run build`): it verifies word count, the `Output ONLY` opening, the Tailwind v4 mention, the file name, and that every hex color and prop name in the prompt actually exists in the source file. Optional fields control how the dashboard shows it: `layout` (short layout note on the detail page), `designWidth` (render width in the card, in px, default 1280; use about 768 for navbars and 480 for small cards), `detailWidth` (maximum width on the detail page, in px; leave out for full width), `previewProps` (props for a component without defaults), and `still` (path of an image in `public/` that the card shows instead of the running component; use it for WebGL components, which stall the scroll when they start, and for menus, dialogs and the like, which show nothing until they are opened; take the picture again when the component changes). Nothing needs registering in `src/`: the dashboard finds the file through `path` and downloads it when its card is about to scroll into view.
 3. **Add one row to the table above** and run `npm run build` to verify. Search, filters, stats, and detail pages update automatically from `registry.json`.
 
 The AI index regenerates automatically during `npm run build` (or manually with `npm run build:ai-index`).

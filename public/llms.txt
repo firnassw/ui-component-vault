@@ -561,3 +561,43 @@
   Pale newsletter signup with underlined email field and subscribe action.
 - Niice Footer (Niice) — components/niice/niice-footer.tsx
   Dark footer with contact columns, specialty colour squares and giant wordmark.
+- Tegel Button (Tegel) — components/tegel/tegel-button.tsx
+  Button that lays tiles as real progress comes in, explains a failure, can be undone, and must be held for anything destructive.
+- Tegel Amount (Tegel) — components/tegel/tegel-amount.tsx
+  Money field that understands 2,5jt, 750rb and sums with percentages, writes the amount in words, and steps the digit beside the caret.
+- Tegel Password (Tegel) — components/tegel/tegel-password.tsx
+  Password field that splits what you type into weak and strong pieces and estimates how long guessing takes.
+- Tegel One-time Code (Tegel) — components/tegel/tegel-code.tsx
+  One-time code field on a single real input: paste a whole message, tap one digit to replace it, watch the tiles turn.
+- Tegel Combobox (Tegel) — components/tegel/tegel-combobox.tsx
+  Multi-select that forgives typos, searches by meaning, and opens in the top layer so nothing can clip it.
+- Tegel Date Range (Tegel) — components/tegel/tegel-date.tsx
+  Date range field that reads plain words in English and Indonesian and stays in step with a calendar you can drag.
+- Tegel Price Range (Tegel) — components/tegel/tegel-range.tsx
+  Price slider where every square is one real product, so you see the result before applying it.
+- Tegel Switch (Tegel) — components/tegel/tegel-switch.tsx
+  Switch you can tap, drag or flick, whose sliding tile completes a flower when on and slides back if saving fails.
+- Tegel Photo Upload (Tegel) — components/tegel/tegel-upload.tsx
+  Photo upload that shrinks pictures in the browser first, recognises duplicates, and shows the weight saved.
+- Tegel Dialog (Tegel) — components/tegel/tegel-dialog.tsx
+  Dialog that grows out of the row you pressed, returns into it, and names your unsaved changes before closing.
+- Tegel Bottom Sheet (Tegel) — components/tegel/tegel-sheet.tsx
+  Bottom sheet with three resting heights that keeps the speed of a flick and hands over between scrolling and dragging.
+- Tegel Toast (Tegel) — components/tegel/tegel-toast.tsx
+  Messages that stack, wait while you read, count repeats, and follow one job from sending to sent or failed.
+- Tegel Dropdown Menu (Tegel) — components/tegel/tegel-menu.tsx
+  Dropdown and right-click menu with submenus that forgive diagonal mouse moves and turn into drill-down panels on phones.
+- Tegel Tooltip Toolbar (Tegel) — components/tegel/tegel-tooltip.tsx
+  Toolbar with one shared tooltip that waits once, then glides between tools and shows what each one does.
+- Tegel Tabs (Tegel) — components/tegel/tegel-tabs.tsx
+  Tabs that measure themselves, fold the rest into a menu, can be reordered, and keep each panel as you left it.
+- Tegel Accordion (Tegel) — components/tegel/tegel-accordion.tsx
+  Accordion you can search: matching answers open and are marked, and the browser finds text in closed ones too.
+- Tegel Command Bar (Tegel) — components/tegel/tegel-command.tsx
+  Command bar that finds orders, asks follow-up questions, counts tiles from a room size, and works on the board behind it.
+- Tegel Data Table (Tegel) — components/tegel/tegel-table.tsx
+  Table with ten thousand rows that draws only the visible ones, with multi-column sorting, drag selection and typed conditions.
+- Tegel Pagination (Tegel) — components/tegel/tegel-pagination.tsx
+  Pagination with a ruler you drag, steps that get finer as you pull away, and buttons that speed up while held.
+- Tegel Skeleton (Tegel) — components/tegel/tegel-skeleton.tsx
+  Loading placeholder measured from the real component, so nothing moves when the content arrives.

@@ -3,6 +3,7 @@
 // Overused Grotesk and RoveOrbitGallant are not on Google Fonts, so those previews
 // keep their fallback.
 const families = [
+  "Anek+Latin:wdth,wght@75..125,400..800",
   "Atkinson+Hyperlegible+Next:wght@400..800",
   "Bricolage+Grotesque:wght@200..800",
   "Caveat:wght@400..700",
