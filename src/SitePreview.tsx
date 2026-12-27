@@ -1,4 +1,4 @@
-import "./previewFonts";
+import { lazy, type ComponentType } from "react";
 import PreviewBoundary from "./PreviewBoundary";
 import { previews } from "./previews";
 
@@ -31,8 +31,14 @@ const examples: Record<string, string[]> = {
   niice: ["components/niice/niice-hero.tsx"],
 };
 
+// Styles that are not taken from a component have a page of their own, which brings its own fonts.
+const pages = import.meta.glob<{ default: ComponentType }>("./specimens/*.tsx");
+const site = new URLSearchParams(location.search).get("specimen") ?? "";
+const load = pages[`./specimens/${site}.tsx`];
+const Page = load && lazy(load);
+if (!Page) void import("./previewFonts");
+
 export default function SitePreview() {
-  const site = new URLSearchParams(location.search).get("specimen") ?? "";
   return (
     <>
       <style>{`
@@ -50,6 +56,7 @@ export default function SitePreview() {
            card scaling and pushed heroes into the top-left corner once the
            iframe is scaled to fill the preview (Styles.tsx). */
       `}</style>
+      {Page && <PreviewBoundary><Page/></PreviewBoundary>}
       {Object.hasOwn(examples, site) && (
         <PreviewBoundary>
           <div className={"site-" + site}>

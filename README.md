@@ -32,7 +32,7 @@ Each component ships with its design tokens (palette, typography), a live previe
 - **Search & filter** — by name, category, or path
 - **AI-ready by design** — a public `registry.json` (every component with full source) and `llms.txt`, regenerated automatically on every build
 - **Zero setup to reuse** — copy one file, paste it into your project, import it
-- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (26 styles so far, latest: Niice)
+- **Style Library** — every dissected site also lands as a style entry at [/styles](https://ui-component-vault.vercel.app/styles): category, typography, and a copyable HEX/RGB color palette (36 styles so far). Ten of them are original, not dissected: Strata, Rasi, Kuning, Trayek, Teleteks, Radas, Tangga, Mistar, Gunting and Kristik. Their pages live in `src/specimens/`, and each card shows a picture of its page from `public/stills/style-*.webp`, so take that picture again when a page changes
 
 ## Quick start
 

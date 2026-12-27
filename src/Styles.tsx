@@ -33,12 +33,25 @@ const collection = [
   { name: "UZU", category: "Editorial", font: "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP", site: "uzu", colors: ["#F2F2F2", "#020305", "#FF3C64", "#3C3C3C", "#D1D1D1", "#6A6A6A", "#2A2A2A"] },
   { name: "Oui Will", category: "Minimal", font: "Neue Montreal / Riccione Serial / PP Neue Montreal Mono", site: "ouiwill", colors: ["#060606", "#ECECEC", "#D9D9D9", "#878787", "#6B6C68", "#E94560", "#33FF96"] },
   { name: "Niice", category: "Editorial", font: "Suisse Intl / Suisse Intl Mono", site: "niice", colors: ["#353027", "#FCF9F5", "#E8E5E0", "#989084", "#F09490", "#DCC58C", "#E6D3FE", "#B8C4A6", "#C4CBDE"] },
+  // Original styles. Each has its own page in src/specimens instead of borrowing one from a component.
+  // The card shows a picture of that page (still), because loading a whole page per card makes scrolling stutter.
+  { name: "Strata", category: "Editorial", font: "Besley / National Park", site: "strata", still: "/stills/style-strata.webp", colors: ["#EBC565", "#2B1712", "#C4502A", "#1C7485", "#2B1C33", "#C3DCD6", "#FFE3A0"] },
+  { name: "Rasi", category: "Editorial", font: "Ysabeau", site: "rasi", still: "/stills/style-rasi.webp", colors: ["#0C2340", "#F6E7B0", "#FF8D6B", "#123055", "#7C9BBD", "#081A31"] },
+  { name: "Kuning", category: "Editorial", font: "Libre Franklin", site: "kuning", still: "/stills/style-kuning.webp", colors: ["#FFD21F", "#121212", "#FFFFFF"] },
+  { name: "Trayek", category: "Tech", font: "Hammersmith One / Overpass", site: "trayek", still: "/stills/style-trayek.webp", colors: ["#FFFFFF", "#16181D", "#D23522", "#1565D8", "#0B8049", "#B5179E", "#CFE7F7"] },
+  { name: "Teleteks", category: "Tech", font: "Sixtyfour", site: "teleteks", still: "/stills/style-teleteks.webp", colors: ["#000000", "#0000FF", "#FFFF00", "#00FF00", "#00FFFF", "#FF0000", "#FF00FF", "#FFFFFF"] },
+  { name: "Radas", category: "Tech", font: "B612", site: "radas", still: "/stills/style-radas.webp", colors: ["#C4D0C8", "#15201B", "#F2511B", "#0B2B1D", "#8FF3B2", "#EDF3EE"] },
+  { name: "Tangga", category: "Minimal", font: "Josefin Sans", site: "tangga", still: "/stills/style-tangga.webp", colors: ["#8ED0EE", "#EF6F58", "#FFB8A0", "#BE3B4C", "#2F82C9", "#5B1631", "#FFF3EA"] },
+  { name: "Mistar", category: "Minimal", font: "Zen Kaku Gothic New", site: "mistar", still: "/stills/style-mistar.webp", colors: ["#F1F3F3", "#26292C", "#D8342B", "#5E666C", "#C6CDD0", "#FFFFFF"] },
+  { name: "Gunting", category: "Playful", font: "Londrina Solid / Andika", site: "gunting", still: "/stills/style-gunting.webp", colors: ["#D3C2FA", "#1D36C4", "#F0408A", "#FF7B1C", "#0F8F57", "#16113A", "#FBF7FF"] },
+  { name: "Kristik", category: "Playful", font: "Averia Serif Libre", site: "kristik", still: "/stills/style-kristik.webp", colors: ["#3B1632", "#F9C6D3", "#F0729A", "#D2264F", "#8F1440", "#6DB36B", "#2F7F55", "#F2C14E"] },
 ];
 
 type Style = typeof collection[number];
 const filters = ["Semua", ...new Set(collection.map(item => item.category))];
 
-function Specimen({ item }: { item: Style }) {
+function Specimen({ item, live }: { item: Style; live?: boolean }) {
+  const still = live ? undefined : item.still;
   const {ref, visible} = useNearViewport();
   // Each preview is a whole page: load it once, then hide it off screen so its animations stop.
   const [loaded, setLoaded] = useState(false);
@@ -57,7 +70,8 @@ function Specimen({ item }: { item: Style }) {
   return (
     <div ref={ref} inert aria-hidden="true">
       <div ref={printRef} className="style-print" style={{ backgroundColor: item.colors[0] }}>
-        {loaded && scale > 0 && <iframe
+        {still && <img src={still} alt="" width={900} height={563} loading="lazy" decoding="async" className="size-full"/>}
+        {!still && loaded && scale > 0 && <iframe
           src={"/styles?specimen=" + item.site}
           title={"Pratinjau web " + item.name}
           tabIndex={-1}
@@ -95,7 +109,7 @@ function Detail({ item, close }: { item: Style; close: () => void }) {
         <h2 className="text-xl font-bold">{item.name}</h2>
         <button className="vault-tool" aria-label="Tutup detail" onClick={close}><X size={19}/></button>
       </div>
-      <Specimen item={item}/>
+      <Specimen item={item} live/>
       <div className="p-5">
         <h3 className="text-sm text-ink/65">Tipografi</h3>
         <p className="mt-1 text-lg font-semibold">{item.font}</p>
