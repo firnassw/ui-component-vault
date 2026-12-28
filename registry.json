@@ -5748,5 +5748,201 @@
     "layout": "Footer © 2026, tautan Privacy, dan perintah terminal yang bisa disalin.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "light-navbar",
+    "name": "LightOrigins Navbar",
+    "category": "LightOrigins",
+    "description": "Pale header with red plus mark, language toggle and dark numbered menu overlay.",
+    "path": "components/lightorigins/light-navbar.tsx",
+    "palette": [
+      "#E3E2E0",
+      "#101214",
+      "#F13426",
+      "#C9C3C8",
+      "#596375",
+      "#151415",
+      "#B8A5B8",
+      "#FF9F37"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: 64px header on #E3E2E0 with #C9C3C8 bottom hairline, max-width 1440px, 16px horizontal padding rising to 24px at md. Left: 24px #F13426 circle with #E3E2E0 plus cutout beside an 18px medium wordmark. Right: 12px mono En and Chinese toggle in #596375, #101214 pill contact button hidden below sm, 40px round menu button. Open state drops a #151415 overlay with mono close-menu label in #B8A5B8, #FF9F37 index numbers and five links at clamp 32px to 64px. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: brand, contactLabel, all optional with the placeholder defaults described above. State: open menu and selected language.",
+    "layout": "Header pucat, toggle En/中文, overlay menu gelap bernomor.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "light-hero",
+    "name": "LightOrigins Hero",
+    "category": "LightOrigins",
+    "description": "Giant Mind To Matter headline over twin red circles, wireframe linework and coordinate markers.",
+    "path": "components/lightorigins/light-hero.tsx",
+    "palette": [
+      "#E3E2E0",
+      "#101214",
+      "#F13426",
+      "#FF9F37",
+      "#596375",
+      "#C9C3C8"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: #E3E2E0 section, 16px padding rising to 24px at md, max-width 1440px, 11px mono eyebrow row in #596375, headline clamp 52px to 168px at 11vw with #F13426 full stop. Centre stage 420px tall rising to 600px at lg: two touching #F13426 circles, 46vw capped at 440px, left with scalloped #E3E2E0 cutout, right with plus cutout, both revealing #101214 wireframe SVG. Dotted arcs, corner brackets, 16px #FF9F37 square markers with 11px mono coordinates, bottom copy split over a #C9C3C8 hairline. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: title, subtitle, all optional with the placeholder defaults described above. State: active coordinate marker.",
+    "layout": "Headline raksasa, dua lingkaran merah cutout, wireframe SVG, marker koordinat.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "light-scaling",
+    "name": "LightOrigins Scaling",
+    "category": "LightOrigins",
+    "description": "Action-token explainer with mono APT label, token chips and three-step diagram cards.",
+    "path": "components/lightorigins/light-scaling.tsx",
+    "palette": [
+      "#E6DFE4",
+      "#101214",
+      "#F13426",
+      "#596375",
+      "#C9C3C8",
+      "#E3E2E0",
+      "#DED4E6",
+      "#B8A5B8"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-scaling.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: #E6DFE4 section, 80px vertical padding rising to 112px at md, 16px horizontal rising to 24px, max-width 1440px. 11px mono APT eyebrow in #596375 with #F13426 dot, headline clamp 40px to 96px, then a twelve-column split: 18px body copy in #596375 across five columns, interactive mono token chips across seven, active chip filled #F13426, arrows in #B8A5B8. Below, three diagram cards divided by 1px #C9C3C8 gaps, middle card #DED4E6, others #E3E2E0, plus an 11px mono token readout. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: title, body, all optional with the placeholder defaults described above. State: active action token.",
+    "layout": "Label mono APT, chip token aksi, kartu diagram tiga langkah.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "light-forms",
+    "name": "LightOrigins Forms",
+    "category": "LightOrigins",
+    "description": "Dark carousel of robot forms with wireframe panels, counter, dots and arrows.",
+    "path": "components/lightorigins/light-forms.tsx",
+    "palette": [
+      "#151415",
+      "#E3E2E0",
+      "#101214",
+      "#F13426",
+      "#FF9F37",
+      "#B8A5B8",
+      "#596375"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-forms.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: #151415 section, 80px vertical padding rising to 112px at md, 16px horizontal rising to 24px, max-width 1440px, #E3E2E0 text. 11px mono eyebrow in #B8A5B8 with a 1-of-3 counter, headline clamp 40px to 96px. Rounded 24px #101214 panel with #596375 border holding a 380px to 460px wireframe SVG per form, #FF9F37 square coordinate marker, #F13426 circle badge, form name at clamp 28px to 52px, #B8A5B8 note, progress dots and two 48px round arrow buttons. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: title, all optional with the placeholder defaults described above. State: active form index.",
+    "layout": "Carousel gelap 1 dari 3 bentuk robot, panel wireframe, panah dan dot.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "light-vision",
+    "name": "LightOrigins Vision",
+    "category": "LightOrigins",
+    "description": "Lilac vision statement with red Life accent, orbit rings and pill About link.",
+    "path": "components/lightorigins/light-vision.tsx",
+    "palette": [
+      "#DED4E6",
+      "#101214",
+      "#F13426",
+      "#596375",
+      "#B8A5B8",
+      "#FF9F37",
+      "#E3E2E0"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-vision.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: #DED4E6 section, 80px vertical padding rising to 112px at md, 16px horizontal rising to 24px, max-width 1440px, overflow hidden. 11px mono eyebrow in #596375 with #F13426 dot, headline clamp 44px to 120px over two lines with Life in #F13426, body copy clamp 18px to 24px capped at 620px in #596375. Pill About button in #101214 with #E3E2E0 text turning #F13426 on hover. Decorative 520px and 360px orbit rings in #B8A5B8 bleed off the right edge with a 16px #FF9F37 square marker. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: body, linkLabel, all optional with the placeholder defaults described above. State: link hover.",
+    "layout": "Pernyataan visi lilac, aksen merah, cincin orbit, tombol About.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "light-principles",
+    "name": "LightOrigins Principles",
+    "category": "LightOrigins",
+    "description": "Three numbered principle rows with hairlines, red active dot and expanding emphasis.",
+    "path": "components/lightorigins/light-principles.tsx",
+    "palette": [
+      "#E3E2E0",
+      "#101214",
+      "#F13426",
+      "#596375",
+      "#C9C3C8"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-principles.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: #E3E2E0 section, 80px vertical padding rising to 112px at md, 16px horizontal rising to 24px, max-width 1440px. 11px mono eyebrow in #596375, headline clamp 40px to 96px. Three full-width rows split by #C9C3C8 hairlines, each a twelve-column grid at md: mono index with status dot across two columns, principle title clamp 28px to 60px across six, 16px explanation in #596375 across four with a plus icon. Active row shifts 8px right, dot and index turn #F13426, inactive titles stay #596375. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: heading, all optional with the placeholder defaults described above. State: active principle row.",
+    "layout": "Tiga baris prinsip bernomor, hairline, titik merah aktif.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "light-people",
+    "name": "LightOrigins People",
+    "category": "LightOrigins",
+    "description": "Team section with giant headline and four founder role cards with initial discs.",
+    "path": "components/lightorigins/light-people.tsx",
+    "palette": [
+      "#E6DFE4",
+      "#101214",
+      "#F13426",
+      "#596375",
+      "#C9C3C8",
+      "#E3E2E0",
+      "#DED4E6",
+      "#B8A5B8"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-people.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: #E6DFE4 section, 80px vertical padding rising to 112px at md, 16px horizontal rising to 24px, max-width 1440px. 11px mono eyebrow in #596375 with #F13426 dot, headline clamp 40px to 96px across eight of twelve columns, 18px intro in #596375 across four. Below, four role cards in a rounded 24px grid divided by 1px #C9C3C8 gaps, two columns at sm and four at lg, each #E3E2E0 turning #DED4E6 on hover with an 80px initial disc in #DED4E6, #B8A5B8 or #E6DFE4 and a #F13426 active badge. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: title, body, all optional with the placeholder defaults described above. State: active person card.",
+    "layout": "Judul tim raksasa, empat kartu peran pendiri berinisial.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "light-cta",
+    "name": "LightOrigins CTA",
+    "category": "LightOrigins",
+    "description": "Dark closing call with twin red marks, dotted arcs and contact or join buttons.",
+    "path": "components/lightorigins/light-cta.tsx",
+    "palette": [
+      "#151415",
+      "#E3E2E0",
+      "#F13426",
+      "#FF9F37",
+      "#B8A5B8",
+      "#596375",
+      "#101214"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-cta.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: #151415 centred section, 96px vertical padding rising to 144px at md, 16px horizontal rising to 24px, max-width 1440px, overflow hidden. Dotted #596375 arcs sweep behind the content, 16px #FF9F37 square marker with 11px mono coordinate top-left. Twin touching #F13426 circles, 64px rising to 80px, one with #151415 plus cutout, one with star cutout. Headline clamp 52px to 168px at 11vw in #E3E2E0, subtitle clamp 18px to 26px in #B8A5B8, red Contact pill and #596375 outlined Join pill. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: title, subtitle, all optional with the placeholder defaults described above. State: hovered call-to-action button.",
+    "layout": "Penutup gelap, dua mark merah, busur dotted, tombol Contact/Join.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "light-footer",
+    "name": "LightOrigins Footer",
+    "category": "LightOrigins",
+    "description": "Dark footer with hello and hr emails, link columns, language toggle and giant wordmark.",
+    "path": "components/lightorigins/light-footer.tsx",
+    "palette": [
+      "#151415",
+      "#E3E2E0",
+      "#F13426",
+      "#B8A5B8",
+      "#596375"
+    ],
+    "font": "Geist / Geist Mono",
+    "added": "2026-12-28",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (light-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Geist sans and Geist Mono via inline fontFamily with Helvetica, Arial and monospace fallbacks. Layout: #151415 footer, 64px top padding rising to 80px at md, 32px bottom, 16px horizontal rising to 24px, max-width 1440px, #E3E2E0 text. Twelve-column grid over a #596375 hairline: hello and hr email links at clamp 22px to 36px across five columns, second in #B8A5B8, both turning #F13426 on hover; two link columns with 11px mono labels across four; En and Chinese toggle plus 48px round back-to-top button across three. Giant wordmark clamp 56px to 190px with #F13426 full stop, mono legal row beneath. Keep measurements, colours and breakpoints exact, fully responsive mobile to desktop, clean placeholder text only, no real brand assets. Props: brand, email, all optional with the placeholder defaults described above. State: selected language.",
+    "layout": "Footer gelap, email hello/hr, kolom tautan, wordmark raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]

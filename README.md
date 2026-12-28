@@ -368,6 +368,15 @@ Requires Node.js 20+ and npm.
 | Adam Explore | Adam Perlis | Four explore cards with meta, contents list and arrows. | `components/adamperlis/adam-explore.tsx` |
 | Adam CTA | Adam Perlis | Centred closing call to build your app on a wash panel. | `components/adamperlis/adam-cta.tsx` |
 | Adam Footer | Adam Perlis | Footer with copyright, links and copyable terminal command. | `components/adamperlis/adam-footer.tsx` |
+| LightOrigins Navbar | LightOrigins | Pale header with red plus mark, language toggle and dark numbered menu overlay. | `components/lightorigins/light-navbar.tsx` |
+| LightOrigins Hero | LightOrigins | Giant Mind To Matter headline over twin red circles, wireframe linework and coordinate markers. | `components/lightorigins/light-hero.tsx` |
+| LightOrigins Scaling | LightOrigins | Action-token explainer with mono APT label, token chips and three-step diagram cards. | `components/lightorigins/light-scaling.tsx` |
+| LightOrigins Forms | LightOrigins | Dark carousel of robot forms with wireframe panels, counter, dots and arrows. | `components/lightorigins/light-forms.tsx` |
+| LightOrigins Vision | LightOrigins | Lilac vision statement with red Life accent, orbit rings and pill About link. | `components/lightorigins/light-vision.tsx` |
+| LightOrigins Principles | LightOrigins | Three numbered principle rows with hairlines, red active dot and expanding emphasis. | `components/lightorigins/light-principles.tsx` |
+| LightOrigins People | LightOrigins | Team section with giant headline and four founder role cards with initial discs. | `components/lightorigins/light-people.tsx` |
+| LightOrigins CTA | LightOrigins | Dark closing call with twin red marks, dotted arcs and contact or join buttons. | `components/lightorigins/light-cta.tsx` |
+| LightOrigins Footer | LightOrigins | Dark footer with hello and hr emails, link columns, language toggle and giant wordmark. | `components/lightorigins/light-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

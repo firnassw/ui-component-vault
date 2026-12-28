@@ -623,3 +623,21 @@
   Centred closing call to build your app on a wash panel.
 - Adam Footer (Adam Perlis) — components/adamperlis/adam-footer.tsx
   Footer with copyright, links and copyable terminal command.
+- LightOrigins Navbar (LightOrigins) — components/lightorigins/light-navbar.tsx
+  Pale header with red plus mark, language toggle and dark numbered menu overlay.
+- LightOrigins Hero (LightOrigins) — components/lightorigins/light-hero.tsx
+  Giant Mind To Matter headline over twin red circles, wireframe linework and coordinate markers.
+- LightOrigins Scaling (LightOrigins) — components/lightorigins/light-scaling.tsx
+  Action-token explainer with mono APT label, token chips and three-step diagram cards.
+- LightOrigins Forms (LightOrigins) — components/lightorigins/light-forms.tsx
+  Dark carousel of robot forms with wireframe panels, counter, dots and arrows.
+- LightOrigins Vision (LightOrigins) — components/lightorigins/light-vision.tsx
+  Lilac vision statement with red Life accent, orbit rings and pill About link.
+- LightOrigins Principles (LightOrigins) — components/lightorigins/light-principles.tsx
+  Three numbered principle rows with hairlines, red active dot and expanding emphasis.
+- LightOrigins People (LightOrigins) — components/lightorigins/light-people.tsx
+  Team section with giant headline and four founder role cards with initial discs.
+- LightOrigins CTA (LightOrigins) — components/lightorigins/light-cta.tsx
+  Dark closing call with twin red marks, dotted arcs and contact or join buttons.
+- LightOrigins Footer (LightOrigins) — components/lightorigins/light-footer.tsx
+  Dark footer with hello and hr emails, link columns, language toggle and giant wordmark.
