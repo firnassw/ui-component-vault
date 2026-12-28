@@ -357,6 +357,17 @@ Requires Node.js 20+ and npm.
 | Tegel Data Table | Tegel | Table with ten thousand rows that draws only the visible ones, with multi-column sorting, drag selection and typed conditions. | `components/tegel/tegel-table.tsx` |
 | Tegel Pagination | Tegel | Pagination with a ruler you drag, steps that get finer as you pull away, and buttons that speed up while held. | `components/tegel/tegel-pagination.tsx` |
 | Tegel Skeleton | Tegel | Loading placeholder measured from the real component, so nothing moves when the content arrives. | `components/tegel/tegel-skeleton.tsx` |
+| Adam Navbar | Adam Perlis | Centered glass pill header with numbered overlay menu and social chips. | `components/adamperlis/adam-navbar.tsx` |
+| Adam Hero | Adam Perlis | Intro headline beside a dominant dark iridescent terminal card with stats. | `components/adamperlis/adam-hero.tsx` |
+| Adam Products | Adam Perlis | Numbered product carousel with ten launched and building apps. | `components/adamperlis/adam-products.tsx` |
+| Adam Manifesto | Adam Perlis | Full-screen centred statement on personal software with essay link. | `components/adamperlis/adam-manifesto.tsx` |
+| Adam Reel | Adam Perlis | Scrolling strip of tinted app panels with mono labels. | `components/adamperlis/adam-reel.tsx` |
+| Adam Clients | Adam Perlis | Large hoverable list of select client names with role label. | `components/adamperlis/adam-clients.tsx` |
+| Adam Logos | Adam Perlis | Marquee train of client wordmarks between hairlines. | `components/adamperlis/adam-logos.tsx` |
+| Adam Testimonials | Adam Perlis | Three selectable quote cards on wash and lilac. | `components/adamperlis/adam-testimonials.tsx` |
+| Adam Explore | Adam Perlis | Four explore cards with meta, contents list and arrows. | `components/adamperlis/adam-explore.tsx` |
+| Adam CTA | Adam Perlis | Centred closing call to build your app on a wash panel. | `components/adamperlis/adam-cta.tsx` |
+| Adam Footer | Adam Perlis | Footer with copyright, links and copyable terminal command. | `components/adamperlis/adam-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

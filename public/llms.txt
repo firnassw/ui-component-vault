@@ -601,3 +601,25 @@
   Pagination with a ruler you drag, steps that get finer as you pull away, and buttons that speed up while held.
 - Tegel Skeleton (Tegel) — components/tegel/tegel-skeleton.tsx
   Loading placeholder measured from the real component, so nothing moves when the content arrives.
+- Adam Navbar (Adam Perlis) — components/adamperlis/adam-navbar.tsx
+  Centered glass pill header with numbered overlay menu and social chips.
+- Adam Hero (Adam Perlis) — components/adamperlis/adam-hero.tsx
+  Intro headline beside a dominant dark iridescent terminal card with stats.
+- Adam Products (Adam Perlis) — components/adamperlis/adam-products.tsx
+  Numbered product carousel with ten launched and building apps.
+- Adam Manifesto (Adam Perlis) — components/adamperlis/adam-manifesto.tsx
+  Full-screen centred statement on personal software with essay link.
+- Adam Reel (Adam Perlis) — components/adamperlis/adam-reel.tsx
+  Scrolling strip of tinted app panels with mono labels.
+- Adam Clients (Adam Perlis) — components/adamperlis/adam-clients.tsx
+  Large hoverable list of select client names with role label.
+- Adam Logos (Adam Perlis) — components/adamperlis/adam-logos.tsx
+  Marquee train of client wordmarks between hairlines.
+- Adam Testimonials (Adam Perlis) — components/adamperlis/adam-testimonials.tsx
+  Three selectable quote cards on wash and lilac.
+- Adam Explore (Adam Perlis) — components/adamperlis/adam-explore.tsx
+  Four explore cards with meta, contents list and arrows.
+- Adam CTA (Adam Perlis) — components/adamperlis/adam-cta.tsx
+  Centred closing call to build your app on a wash panel.
+- Adam Footer (Adam Perlis) — components/adamperlis/adam-footer.tsx
+  Footer with copyright, links and copyable terminal command.

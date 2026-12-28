@@ -33,6 +33,7 @@ const collection = [
   { name: "UZU", category: "Editorial", font: "PP Eiko / Neue Haas Grotesk Display / Noto Sans JP", site: "uzu", colors: ["#F2F2F2", "#020305", "#FF3C64", "#3C3C3C", "#D1D1D1", "#6A6A6A", "#2A2A2A"] },
   { name: "Oui Will", category: "Minimal", font: "Neue Montreal / Riccione Serial / PP Neue Montreal Mono", site: "ouiwill", colors: ["#060606", "#ECECEC", "#D9D9D9", "#878787", "#6B6C68", "#E94560", "#33FF96"] },
   { name: "Niice", category: "Editorial", font: "Suisse Intl / Suisse Intl Mono", site: "niice", colors: ["#353027", "#FCF9F5", "#E8E5E0", "#989084", "#F09490", "#DCC58C", "#E6D3FE", "#B8C4A6", "#C4CBDE"] },
+  { name: "Adam Perlis", category: "Minimal", font: "Inter Variable / Geist Mono Variable", site: "adamperlis", colors: ["#FFFFFF", "#F5F5F2", "#161615", "#8A8A85", "#F2E97C", "#F2E6FC", "#9B4BDB", "#009DFF"] },
   // Original styles. Each has its own page in src/specimens instead of borrowing one from a component.
   // The card shows a picture of that page (still), because loading a whole page per card makes scrolling stutter.
   { name: "Strata", category: "Editorial", font: "Besley / National Park", site: "strata", still: "/stills/style-strata.webp", colors: ["#EBC565", "#2B1712", "#C4502A", "#1C7485", "#2B1C33", "#C3DCD6", "#FFE3A0"] },

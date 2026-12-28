@@ -29,6 +29,7 @@ const examples: Record<string, string[]> = {
   uzu: ["components/uzu/uzu-hero.tsx"],
   ouiwill: ["components/ouiwill/ouiwill-hero.tsx"],
   niice: ["components/niice/niice-hero.tsx"],
+  adamperlis: ["components/adamperlis/adam-navbar.tsx", "components/adamperlis/adam-hero.tsx"],
 };
 
 // Styles that are not taken from a component have a page of their own, which brings its own fonts.
