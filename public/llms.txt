@@ -667,3 +667,25 @@
   Prescription made simple five clickable steps with progress bar.
 - Vonder Footer (Vonder) — components/vonder/vonder-footer.tsx
   Dark newsletter footer with link columns and giant cropped wordmark.
+- Fitosauna Navbar (Fitosauna) — components/fitosauna/fito-navbar.tsx
+  Dark header with expandable menu, language switch, centred brand and consultation CTA.
+- Fitosauna Hero (Fitosauna) — components/fitosauna/fito-hero.tsx
+  Warm dark hero with wooden barrel sauna, relief headline and showreel card.
+- Fitosauna Recovery (Fitosauna) — components/fitosauna/fito-recovery.tsx
+  Recovery statement with health line, consultation CTA and key stats.
+- Fitosauna Benefits (Fitosauna) — components/fitosauna/fito-benefits.tsx
+  Seven selectable steam benefits with counter, arrows and progress bar.
+- Fitosauna Therapy (Fitosauna) — components/fitosauna/fito-therapy.tsx
+  Safe therapy section with adjustable heat slider and breath-easy design.
+- Fitosauna Homes (Fitosauna) — components/fitosauna/fito-homes.tsx
+  Designed for European homes five selectable feature rows with wood panel.
+- Fitosauna Comparison (Fitosauna) — components/fitosauna/fito-comparison.tsx
+  Comparison table against regular and infrared saunas across five measures.
+- Fitosauna Standards (Fitosauna) — components/fitosauna/fito-standards.tsx
+  Long-term use standards with thermo aspen panel and three numbered rows.
+- Fitosauna Testimonials (Fitosauna) — components/fitosauna/fito-testimonials.tsx
+  Verified customer carousel with counter, next control and Google rating.
+- Fitosauna Choose (Fitosauna) — components/fitosauna/fito-choose.tsx
+  Choose your sauna models with thirty-day risk-free guarantee panel.
+- Fitosauna Footer (Fitosauna) — components/fitosauna/fito-footer.tsx
+  Email signup footer with link columns and giant brand wordmark.

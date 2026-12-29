@@ -6183,5 +6183,224 @@
     "layout": "Footer gelap newsletter wordmark raksasa.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "fito-navbar",
+    "name": "Fitosauna Navbar",
+    "category": "Fitosauna",
+    "description": "Dark header with expandable menu, language switch, centred brand and consultation CTA.",
+    "path": "components/fitosauna/fito-navbar.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Dark header with expandable menu, language switch, centred brand and consultation CTA. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: brand, cartCount, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Header gelap, menu, bahasa, CTA konsultasi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-hero",
+    "name": "Fitosauna Hero",
+    "category": "Fitosauna",
+    "description": "Warm dark hero with wooden barrel sauna, relief headline and showreel card.",
+    "path": "components/fitosauna/fito-hero.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Warm dark hero with wooden barrel sauna, relief headline and showreel card. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: headline, brand, showreelLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Hero gelap hangat, sauna kayu barrel.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-recovery",
+    "name": "Fitosauna Recovery",
+    "category": "Fitosauna",
+    "description": "Recovery statement with health line, consultation CTA and key stats.",
+    "path": "components/fitosauna/fito-recovery.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-recovery.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Recovery statement with health line, consultation CTA and key stats. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, headline, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Pernyataan recovery dan statistik kunci.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-benefits",
+    "name": "Fitosauna Benefits",
+    "category": "Fitosauna",
+    "description": "Seven selectable steam benefits with counter, arrows and progress bar.",
+    "path": "components/fitosauna/fito-benefits.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-benefits.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Seven selectable steam benefits with counter, arrows and progress bar. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, headline, initialIndex, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Tujuh manfaat uap terpilih bernomor.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-therapy",
+    "name": "Fitosauna Therapy",
+    "category": "Fitosauna",
+    "description": "Safe therapy section with adjustable heat slider and breath-easy design.",
+    "path": "components/fitosauna/fito-therapy.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-therapy.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Safe therapy section with adjustable heat slider and breath-easy design. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, headline, defaultTemp, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Terapi aman, slider suhu, napas lega.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-homes",
+    "name": "Fitosauna Homes",
+    "category": "Fitosauna",
+    "description": "Designed for European homes five selectable feature rows with wood panel.",
+    "path": "components/fitosauna/fito-homes.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-homes.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Designed for European homes five selectable feature rows with wood panel. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, headline, initialIndex, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Lima fitur rumah Eropa terpilih.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-comparison",
+    "name": "Fitosauna Comparison",
+    "category": "Fitosauna",
+    "description": "Comparison table against regular and infrared saunas across five measures.",
+    "path": "components/fitosauna/fito-comparison.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-comparison.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Comparison table against regular and infrared saunas across five measures. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, headline, highlightLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Tabel banding sauna reguler infrared.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-standards",
+    "name": "Fitosauna Standards",
+    "category": "Fitosauna",
+    "description": "Long-term use standards with thermo aspen panel and three numbered rows.",
+    "path": "components/fitosauna/fito-standards.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-standards.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Long-term use standards with thermo aspen panel and three numbered rows. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, headline, originLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Standar jangka panjang kayu aspen.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-testimonials",
+    "name": "Fitosauna Testimonials",
+    "category": "Fitosauna",
+    "description": "Verified customer carousel with counter, next control and Google rating.",
+    "path": "components/fitosauna/fito-testimonials.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-testimonials.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Verified customer carousel with counter, next control and Google rating. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, rating, reviewsLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Karusel testimoni pelanggan terverifikasi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-choose",
+    "name": "Fitosauna Choose",
+    "category": "Fitosauna",
+    "description": "Choose your sauna models with thirty-day risk-free guarantee panel.",
+    "path": "components/fitosauna/fito-choose.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-choose.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Choose your sauna models with thirty-day risk-free guarantee panel. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, headline, trialDays, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Pilih model, garansi tiga puluh hari.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "fito-footer",
+    "name": "Fitosauna Footer",
+    "category": "Fitosauna",
+    "description": "Email signup footer with link columns and giant brand wordmark.",
+    "path": "components/fitosauna/fito-footer.tsx",
+    "palette": [
+      "#27221A",
+      "#FCF6EC",
+      "#B98A63",
+      "#D7AF96",
+      "#736A61"
+    ],
+    "font": "Archivo / Archivo Narrow",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (fito-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Archivo with Helvetica Arial fallbacks for body text and Archivo Narrow for compact uppercase labels. Layout: Email signup footer with link columns and giant brand wordmark. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #27221A #FCF6EC #B98A63 #D7AF96 #736A61 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: brand, signupHeadline, year, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Footer signup email wordmark raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]

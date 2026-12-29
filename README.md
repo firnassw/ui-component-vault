@@ -390,6 +390,17 @@ Requires Node.js 20+ and npm.
 | Vonder Details | Vonder | Product detail spec grid: acetate, 30g, stereo sound and 16h battery. | `components/vonder/vonder-details.tsx` |
 | Vonder Prescription | Vonder | Prescription made simple five clickable steps with progress bar. | `components/vonder/vonder-prescription.tsx` |
 | Vonder Footer | Vonder | Dark newsletter footer with link columns and giant cropped wordmark. | `components/vonder/vonder-footer.tsx` |
+| Fitosauna Navbar | Fitosauna | Dark header with expandable menu, language switch, centred brand and consultation CTA. | `components/fitosauna/fito-navbar.tsx` |
+| Fitosauna Hero | Fitosauna | Warm dark hero with wooden barrel sauna, relief headline and showreel card. | `components/fitosauna/fito-hero.tsx` |
+| Fitosauna Recovery | Fitosauna | Recovery statement with health line, consultation CTA and key stats. | `components/fitosauna/fito-recovery.tsx` |
+| Fitosauna Benefits | Fitosauna | Seven selectable steam benefits with counter, arrows and progress bar. | `components/fitosauna/fito-benefits.tsx` |
+| Fitosauna Therapy | Fitosauna | Safe therapy section with adjustable heat slider and breath-easy design. | `components/fitosauna/fito-therapy.tsx` |
+| Fitosauna Homes | Fitosauna | Designed for European homes five selectable feature rows with wood panel. | `components/fitosauna/fito-homes.tsx` |
+| Fitosauna Comparison | Fitosauna | Comparison table against regular and infrared saunas across five measures. | `components/fitosauna/fito-comparison.tsx` |
+| Fitosauna Standards | Fitosauna | Long-term use standards with thermo aspen panel and three numbered rows. | `components/fitosauna/fito-standards.tsx` |
+| Fitosauna Testimonials | Fitosauna | Verified customer carousel with counter, next control and Google rating. | `components/fitosauna/fito-testimonials.tsx` |
+| Fitosauna Choose | Fitosauna | Choose your sauna models with thirty-day risk-free guarantee panel. | `components/fitosauna/fito-choose.tsx` |
+| Fitosauna Footer | Fitosauna | Email signup footer with link columns and giant brand wordmark. | `components/fitosauna/fito-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
