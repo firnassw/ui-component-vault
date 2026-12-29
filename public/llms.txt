@@ -641,3 +641,29 @@
   Dark closing call with twin red marks, dotted arcs and contact or join buttons.
 - LightOrigins Footer (LightOrigins) — components/lightorigins/light-footer.tsx
   Dark footer with hello and hr emails, link columns, language toggle and giant wordmark.
+- Vonder Navbar (Vonder) — components/vonder/vonder-navbar.tsx
+  Cream header with menu, centred wordmark, shop account cart and dark overlay menu.
+- Vonder Hero (Vonder) — components/vonder/vonder-hero.tsx
+  Slate hero with giant cream serif wordmark cropped by profile silhouette and sunglasses.
+- Vonder Intro (Vonder) — components/vonder/vonder-intro.tsx
+  Serif manifesto with six models statement and dark watch-the-film panel.
+- Vonder Day (Vonder) — components/vonder/vonder-day.tsx
+  Numbered day timeline with selectable voice moments and answer cards.
+- Vonder Configurator (Vonder) — components/vonder/vonder-configurator.tsx
+  Frame colour and lens configurator with live glasses tint and add to cart.
+- Vonder Models (Vonder) — components/vonder/vonder-models.tsx
+  Timeless design model cards with eyeglasses and sunglasses toggle.
+- Vonder Memory (Vonder) — components/vonder/vonder-memory.tsx
+  Dark personal memory graph with clickable nodes and privacy line.
+- Vonder Features (Vonder) — components/vonder/vonder-features.tsx
+  What you will love accordion covering AI, notes, music and privacy.
+- Vonder Presence (Vonder) — components/vonder/vonder-presence.tsx
+  Less phone presence cards, personal feed timeline and just-ask chat mock.
+- Vonder Testimonials (Vonder) — components/vonder/vonder-testimonials.tsx
+  Look ahead testimonial switcher between Antwerp and Oslo models.
+- Vonder Details (Vonder) — components/vonder/vonder-details.tsx
+  Product detail spec grid: acetate, 30g, stereo sound and 16h battery.
+- Vonder Prescription (Vonder) — components/vonder/vonder-prescription.tsx
+  Prescription made simple five clickable steps with progress bar.
+- Vonder Footer (Vonder) — components/vonder/vonder-footer.tsx
+  Dark newsletter footer with link columns and giant cropped wordmark.

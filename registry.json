@@ -5944,5 +5944,244 @@
     "layout": "Footer gelap, email hello/hr, kolom tautan, wordmark raksasa.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "vonder-navbar",
+    "name": "Vonder Navbar",
+    "category": "Vonder",
+    "description": "Cream header with menu, centred wordmark, shop account cart and dark overlay menu.",
+    "path": "components/vonder/vonder-navbar.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Cream header with menu, centred wordmark, shop account cart and dark overlay menu. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: brand, cartCount, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Header krem, menu overlay gelap bernomor.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-hero",
+    "name": "Vonder Hero",
+    "category": "Vonder",
+    "description": "Slate hero with giant cream serif wordmark cropped by profile silhouette and sunglasses.",
+    "path": "components/vonder/vonder-hero.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#8A939B",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Slate hero with giant cream serif wordmark cropped by profile silhouette and sunglasses. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #8A939B #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: brand, tagline, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Hero slate, wordmark serif raksasa, siluet profil.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-intro",
+    "name": "Vonder Intro",
+    "category": "Vonder",
+    "description": "Serif manifesto with six models statement and dark watch-the-film panel.",
+    "path": "components/vonder/vonder-intro.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-intro.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Serif manifesto with six models statement and dark watch-the-film panel. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: eyebrow, headline, filmLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Manifesto serif dan panel film gelap.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-day",
+    "name": "Vonder Day",
+    "category": "Vonder",
+    "description": "Numbered day timeline with selectable voice moments and answer cards.",
+    "path": "components/vonder/vonder-day.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-day.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Numbered day timeline with selectable voice moments and answer cards. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: title, subtitle, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Linimasa sehari, momen suara terpilih.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-configurator",
+    "name": "Vonder Configurator",
+    "category": "Vonder",
+    "description": "Frame colour and lens configurator with live glasses tint and add to cart.",
+    "path": "components/vonder/vonder-configurator.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#8A939B",
+      "#0034DE",
+      "#B16F31"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-configurator.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Frame colour and lens configurator with live glasses tint and add to cart. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #8A939B #0034DE #B16F31 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: frameName, price, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Konfigurator frame dan lensa interaktif.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-models",
+    "name": "Vonder Models",
+    "category": "Vonder",
+    "description": "Timeless design model cards with eyeglasses and sunglasses toggle.",
+    "path": "components/vonder/vonder-models.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE",
+      "#B16F31"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-models.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Timeless design model cards with eyeglasses and sunglasses toggle. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE #B16F31 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: title, subtitle, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Kartu model kacamata dengan toggle.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-memory",
+    "name": "Vonder Memory",
+    "category": "Vonder",
+    "description": "Dark personal memory graph with clickable nodes and privacy line.",
+    "path": "components/vonder/vonder-memory.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-memory.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Dark personal memory graph with clickable nodes and privacy line. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: title, privacyLine, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Graf memori gelap dengan node klik.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-features",
+    "name": "Vonder Features",
+    "category": "Vonder",
+    "description": "What you will love accordion covering AI, notes, music and privacy.",
+    "path": "components/vonder/vonder-features.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-features.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: What you will love accordion covering AI, notes, music and privacy. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: title, subtitle, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Akordion fitur AI, catatan, musik, privasi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-presence",
+    "name": "Vonder Presence",
+    "category": "Vonder",
+    "description": "Less phone presence cards, personal feed timeline and just-ask chat mock.",
+    "path": "components/vonder/vonder-presence.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-presence.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Less phone presence cards, personal feed timeline and just-ask chat mock. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: title, promptPlaceholder, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Kartu presence, feed personal, chat tanya.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-testimonials",
+    "name": "Vonder Testimonials",
+    "category": "Vonder",
+    "description": "Look ahead testimonial switcher between Antwerp and Oslo models.",
+    "path": "components/vonder/vonder-testimonials.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#8A939B",
+      "#0034DE",
+      "#B16F31"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-testimonials.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Look ahead testimonial switcher between Antwerp and Oslo models. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #8A939B #0034DE #B16F31 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: title, eyebrow, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Testimoni berganti model Antwerp Oslo.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-details",
+    "name": "Vonder Details",
+    "category": "Vonder",
+    "description": "Product detail spec grid: acetate, 30g, stereo sound and 16h battery.",
+    "path": "components/vonder/vonder-details.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-details.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Product detail spec grid: acetate, 30g, stereo sound and 16h battery. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: title, weight, battery, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Grid spesifikasi produk kacamata.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-prescription",
+    "name": "Vonder Prescription",
+    "category": "Vonder",
+    "description": "Prescription made simple five clickable steps with progress bar.",
+    "path": "components/vonder/vonder-prescription.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-prescription.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Prescription made simple five clickable steps with progress bar. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: title, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Lima langkah resep dengan progres.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "vonder-footer",
+    "name": "Vonder Footer",
+    "category": "Vonder",
+    "description": "Dark newsletter footer with link columns and giant cropped wordmark.",
+    "path": "components/vonder/vonder-footer.tsx",
+    "palette": [
+      "#0F0F0F",
+      "#EFEEE9",
+      "#0034DE"
+    ],
+    "font": "GT Canon / Zalando Sans",
+    "added": "2026-12-29",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (vonder-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, GT Canon serif with Georgia fallback for display and Zalando Sans with Helvetica Arial fallbacks for body text. Layout: Dark newsletter footer with link columns and giant cropped wordmark. Build inside a 1440px maximum width container with 16px horizontal padding rising to 24px at the md breakpoint, generous section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0F0F0F #EFEEE9 #0034DE with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes. Props: brand, headline, copyright, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Footer gelap newsletter wordmark raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]

@@ -377,6 +377,19 @@ Requires Node.js 20+ and npm.
 | LightOrigins People | LightOrigins | Team section with giant headline and four founder role cards with initial discs. | `components/lightorigins/light-people.tsx` |
 | LightOrigins CTA | LightOrigins | Dark closing call with twin red marks, dotted arcs and contact or join buttons. | `components/lightorigins/light-cta.tsx` |
 | LightOrigins Footer | LightOrigins | Dark footer with hello and hr emails, link columns, language toggle and giant wordmark. | `components/lightorigins/light-footer.tsx` |
+| Vonder Navbar | Vonder | Cream header with menu, centred wordmark, shop account cart and dark overlay menu. | `components/vonder/vonder-navbar.tsx` |
+| Vonder Hero | Vonder | Slate hero with giant cream serif wordmark cropped by profile silhouette and sunglasses. | `components/vonder/vonder-hero.tsx` |
+| Vonder Intro | Vonder | Serif manifesto with six models statement and dark watch-the-film panel. | `components/vonder/vonder-intro.tsx` |
+| Vonder Day | Vonder | Numbered day timeline with selectable voice moments and answer cards. | `components/vonder/vonder-day.tsx` |
+| Vonder Configurator | Vonder | Frame colour and lens configurator with live glasses tint and add to cart. | `components/vonder/vonder-configurator.tsx` |
+| Vonder Models | Vonder | Timeless design model cards with eyeglasses and sunglasses toggle. | `components/vonder/vonder-models.tsx` |
+| Vonder Memory | Vonder | Dark personal memory graph with clickable nodes and privacy line. | `components/vonder/vonder-memory.tsx` |
+| Vonder Features | Vonder | What you will love accordion covering AI, notes, music and privacy. | `components/vonder/vonder-features.tsx` |
+| Vonder Presence | Vonder | Less phone presence cards, personal feed timeline and just-ask chat mock. | `components/vonder/vonder-presence.tsx` |
+| Vonder Testimonials | Vonder | Look ahead testimonial switcher between Antwerp and Oslo models. | `components/vonder/vonder-testimonials.tsx` |
+| Vonder Details | Vonder | Product detail spec grid: acetate, 30g, stereo sound and 16h battery. | `components/vonder/vonder-details.tsx` |
+| Vonder Prescription | Vonder | Prescription made simple five clickable steps with progress bar. | `components/vonder/vonder-prescription.tsx` |
+| Vonder Footer | Vonder | Dark newsletter footer with link columns and giant cropped wordmark. | `components/vonder/vonder-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
