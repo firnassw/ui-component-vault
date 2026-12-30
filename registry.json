@@ -6584,5 +6584,218 @@
     "layout": "Footer gelap, signup, wordmark raksasa.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-navbar",
+    "name": "Pryzm Navbar",
+    "category": "Pryzm",
+    "description": "Black header with serif wordmark, three links and dark pill studio and sign-in actions.",
+    "path": "components/pryzm/pryzm-navbar.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#E5E5E5"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Black header with serif wordmark, three links and dark pill studio and sign-in actions. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #262626 #FAFAFA #A1A1A1 #E5E5E5 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: brand, items, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Header hitam, wordmark serif, pil aksi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-hero",
+    "name": "Pryzm Hero",
+    "category": "Pryzm",
+    "description": "Black hero scattered with labelled gradient look tiles above a bottom-left headline and CTAs.",
+    "path": "components/pryzm/pryzm-hero.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#171717",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#E5E5E5",
+      "#FE6E00"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Black hero scattered with labelled gradient look tiles above a bottom-left headline and CTAs. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #171717 #262626 #FAFAFA #A1A1A1 #E5E5E5 #FE6E00 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, badge, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Hero hitam, ubin gradasi tersebar berlabel.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-flow",
+    "name": "Pryzm Flow",
+    "category": "Pryzm",
+    "description": "Node-graph studio section wiring gradient and effects into a live resolving preview.",
+    "path": "components/pryzm/pryzm-flow.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#171717",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#FE6E00",
+      "#00A5EF"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-flow.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Node-graph studio section wiring gradient and effects into a live resolving preview. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #171717 #262626 #FAFAFA #A1A1A1 #FE6E00 #00A5EF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, eyebrow, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Graf node studio, pratinjau hidup.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-remix",
+    "name": "Pryzm Remix",
+    "category": "Pryzm",
+    "description": "Inspiration gallery of eight gradient look cards with effect tags and Pro badges.",
+    "path": "components/pryzm/pryzm-remix.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#171717",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#00A5EF"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-remix.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Inspiration gallery of eight gradient look cards with effect tags and Pro badges. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #171717 #262626 #FAFAFA #A1A1A1 #00A5EF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, eyebrow, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Galeri delapan kartu look gradasi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-embed",
+    "name": "Pryzm Embed",
+    "category": "Pryzm",
+    "description": "Ship-as-code section with live gradient preview beside a copyable component snippet.",
+    "path": "components/pryzm/pryzm-embed.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#E5E5E5",
+      "#FE6E00"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-embed.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Ship-as-code section with live gradient preview beside a copyable component snippet. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #262626 #FAFAFA #A1A1A1 #E5E5E5 #FE6E00 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, eyebrow, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Section kode embed, pratinjau gradasi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-pricing",
+    "name": "Pryzm Pricing",
+    "category": "Pryzm",
+    "description": "Monthly yearly toggle with Free and Pro export pricing cards and feature lists.",
+    "path": "components/pryzm/pryzm-pricing.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#171717",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#E5E5E5",
+      "#FE6E00"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-pricing.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Monthly yearly toggle with Free and Pro export pricing cards and feature lists. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #171717 #262626 #FAFAFA #A1A1A1 #E5E5E5 #FE6E00 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, proMonthly, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Toggle bulanan tahunan, kartu Free Pro.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-faq",
+    "name": "Pryzm FAQ",
+    "category": "Pryzm",
+    "description": "Good-questions accordion covering free limits, commercial use, sharing and formats.",
+    "path": "components/pryzm/pryzm-faq.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#E5E5E5"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-faq.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Good-questions accordion covering free limits, commercial use, sharing and formats. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #FAFAFA #A1A1A1 #E5E5E5 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, eyebrow, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Akordion tanya jawab produk.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-newsletter",
+    "name": "Pryzm Newsletter",
+    "category": "Pryzm",
+    "description": "Stay-in-the-loop email capture panel with gradient strip and unsubscribe note.",
+    "path": "components/pryzm/pryzm-newsletter.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#E5E5E5",
+      "#FE6E00",
+      "#00A5EF"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-newsletter.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Stay-in-the-loop email capture panel with gradient strip and unsubscribe note. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #262626 #FAFAFA #A1A1A1 #E5E5E5 #FE6E00 #00A5EF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, placeholder, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Panel tangkap email newsletter.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-cta",
+    "name": "Pryzm CTA",
+    "category": "Pryzm",
+    "description": "Closing call with giant headline, gradient look tile and studio pricing actions.",
+    "path": "components/pryzm/pryzm-cta.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#171717",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#E5E5E5",
+      "#FE6E00"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-cta.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Closing call with giant headline, gradient look tile and studio pricing actions. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #171717 #262626 #FAFAFA #A1A1A1 #E5E5E5 #FE6E00 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Penutup headline raksasa dan CTA.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "pryzm-footer",
+    "name": "Pryzm Footer",
+    "category": "Pryzm",
+    "description": "Black footer with serif wordmark, product columns and original-backgrounds line.",
+    "path": "components/pryzm/pryzm-footer.tsx",
+    "palette": [
+      "#0A0A0A",
+      "#262626",
+      "#FAFAFA",
+      "#A1A1A1",
+      "#E5E5E5",
+      "#FE6E00",
+      "#00A5EF"
+    ],
+    "font": "Poppins / Inter / Geist Mono",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (pryzm-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Poppins with Helvetica Arial fallbacks for display headings, Inter for body text and Geist Mono for captions. Layout: Black footer with serif wordmark, product columns and original-backgrounds line. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #0A0A0A #262626 #FAFAFA #A1A1A1 #E5E5E5 #FE6E00 #00A5EF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: brand, tagline, year, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Footer hitam, kolom produk.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]

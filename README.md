@@ -410,6 +410,16 @@ Requires Node.js 20+ and npm.
 | Michelangelus Metrics | Michelangelus | Weight selector beside giant Rg with dashed ascender cap x-height baseline descender guides. | `components/michelangelus/michel-metrics.tsx` |
 | Michelangelus Download | Michelangelus | Blue halftone download panel with giant italic M, licence note and download button. | `components/michelangelus/michel-download.tsx` |
 | Michelangelus Footer | Michelangelus | Dark footer with type news signup, link columns and giant cropped wordmark. | `components/michelangelus/michel-footer.tsx` |
+| Pryzm Navbar | Pryzm | Black header with serif wordmark, three links and dark pill studio and sign-in actions. | `components/pryzm/pryzm-navbar.tsx` |
+| Pryzm Hero | Pryzm | Black hero scattered with labelled gradient look tiles above a bottom-left headline and CTAs. | `components/pryzm/pryzm-hero.tsx` |
+| Pryzm Flow | Pryzm | Node-graph studio section wiring gradient and effects into a live resolving preview. | `components/pryzm/pryzm-flow.tsx` |
+| Pryzm Remix | Pryzm | Inspiration gallery of eight gradient look cards with effect tags and Pro badges. | `components/pryzm/pryzm-remix.tsx` |
+| Pryzm Embed | Pryzm | Ship-as-code section with live gradient preview beside a copyable component snippet. | `components/pryzm/pryzm-embed.tsx` |
+| Pryzm Pricing | Pryzm | Monthly yearly toggle with Free and Pro export pricing cards and feature lists. | `components/pryzm/pryzm-pricing.tsx` |
+| Pryzm FAQ | Pryzm | Good-questions accordion covering free limits, commercial use, sharing and formats. | `components/pryzm/pryzm-faq.tsx` |
+| Pryzm Newsletter | Pryzm | Stay-in-the-loop email capture panel with gradient strip and unsubscribe note. | `components/pryzm/pryzm-newsletter.tsx` |
+| Pryzm CTA | Pryzm | Closing call with giant headline, gradient look tile and studio pricing actions. | `components/pryzm/pryzm-cta.tsx` |
+| Pryzm Footer | Pryzm | Black footer with serif wordmark, product columns and original-backgrounds line. | `components/pryzm/pryzm-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
