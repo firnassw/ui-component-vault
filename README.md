@@ -401,6 +401,15 @@ Requires Node.js 20+ and npm.
 | Fitosauna Testimonials | Fitosauna | Verified customer carousel with counter, next control and Google rating. | `components/fitosauna/fito-testimonials.tsx` |
 | Fitosauna Choose | Fitosauna | Choose your sauna models with thirty-day risk-free guarantee panel. | `components/fitosauna/fito-choose.tsx` |
 | Fitosauna Footer | Fitosauna | Email signup footer with link columns and giant brand wordmark. | `components/fitosauna/fito-footer.tsx` |
+| Michelangelus Navbar | Michelangelus | Pale top bar with pink serif wordmark, italic typeface credit and bordered section pills with plus marks. | `components/michelangelus/michel-navbar.tsx` |
+| Michelangelus Hero | Michelangelus | Blue halftone hero with giant pink serif letters, statue silhouette and white timeless-serif headline. | `components/michelangelus/michel-hero.tsx` |
+| Michelangelus Ink | Michelangelus | Cream foundation section with construction-grid Rg specimen, glyph count and style count. | `components/michelangelus/michel-ink.tsx` |
+| Michelangelus Voice | Michelangelus | Dark research section toggling handwritten lowercase voice against monumental uppercase inscription. | `components/michelangelus/michel-voice.tsx` |
+| Michelangelus Styles | Michelangelus | Pink polyphony section with four selectable style cards and giant live specimen word. | `components/michelangelus/michel-styles.tsx` |
+| Michelangelus Glyphset | Michelangelus | Glyph category tabs with selectable character grid and dark selected-glyph panel. | `components/michelangelus/michel-glyphset.tsx` |
+| Michelangelus Metrics | Michelangelus | Weight selector beside giant Rg with dashed ascender cap x-height baseline descender guides. | `components/michelangelus/michel-metrics.tsx` |
+| Michelangelus Download | Michelangelus | Blue halftone download panel with giant italic M, licence note and download button. | `components/michelangelus/michel-download.tsx` |
+| Michelangelus Footer | Michelangelus | Dark footer with type news signup, link columns and giant cropped wordmark. | `components/michelangelus/michel-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

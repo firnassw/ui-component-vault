@@ -6402,5 +6402,187 @@
     "layout": "Footer signup email wordmark raksasa.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "michel-navbar",
+    "name": "Michelangelus Navbar",
+    "category": "Michelangelus",
+    "description": "Pale top bar with pink serif wordmark, italic typeface credit and bordered section pills with plus marks.",
+    "path": "components/michelangelus/michel-navbar.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF9CEF",
+      "#FF80EB",
+      "#EDEDE9",
+      "#171717"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Pale top bar with pink serif wordmark, italic typeface credit and bordered section pills with plus marks. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF9CEF #FF80EB #EDEDE9 #171717 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: brand, items, active, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Bar terang, wordmark serif merah muda, pil section.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "michel-hero",
+    "name": "Michelangelus Hero",
+    "category": "Michelangelus",
+    "description": "Blue halftone hero with giant pink serif letters, statue silhouette and white timeless-serif headline.",
+    "path": "components/michelangelus/michel-hero.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF9CEF",
+      "#FDD9FF",
+      "#171717"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Blue halftone hero with giant pink serif letters, statue silhouette and white timeless-serif headline. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF9CEF #FDD9FF #171717 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, eyebrow, body, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Hero halftone biru, huruf raksasa merah muda.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "michel-ink",
+    "name": "Michelangelus Ink",
+    "category": "Michelangelus",
+    "description": "Cream foundation section with construction-grid Rg specimen, glyph count and style count.",
+    "path": "components/michelangelus/michel-ink.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF80EB",
+      "#FDD9FF",
+      "#EDEDE9",
+      "#171717",
+      "#B2FFD0"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-ink.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Cream foundation section with construction-grid Rg specimen, glyph count and style count. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF80EB #FDD9FF #EDEDE9 #171717 #B2FFD0 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, glyphCount, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Section krem, specimen Rg grid konstruksi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "michel-voice",
+    "name": "Michelangelus Voice",
+    "category": "Michelangelus",
+    "description": "Dark research section toggling handwritten lowercase voice against monumental uppercase inscription.",
+    "path": "components/michelangelus/michel-voice.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF9CEF",
+      "#FDD9FF",
+      "#EDEDE9",
+      "#171717"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-voice.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Dark research section toggling handwritten lowercase voice against monumental uppercase inscription. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF9CEF #FDD9FF #EDEDE9 #171717 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, manuscripts, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Section gelap, toggle suara tangan vs monumen.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "michel-styles",
+    "name": "Michelangelus Styles",
+    "category": "Michelangelus",
+    "description": "Pink polyphony section with four selectable style cards and giant live specimen word.",
+    "path": "components/michelangelus/michel-styles.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF9CEF",
+      "#FDD9FF",
+      "#171717"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-styles.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Pink polyphony section with four selectable style cards and giant live specimen word. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF9CEF #FDD9FF #171717 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, specimen, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Section merah muda, empat kartu gaya terpilih.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "michel-glyphset",
+    "name": "Michelangelus Glyphset",
+    "category": "Michelangelus",
+    "description": "Glyph category tabs with selectable character grid and dark selected-glyph panel.",
+    "path": "components/michelangelus/michel-glyphset.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF9CEF",
+      "#FF80EB",
+      "#FDD9FF",
+      "#EDEDE9",
+      "#171717",
+      "#B2FFD0"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-glyphset.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Glyph category tabs with selectable character grid and dark selected-glyph panel. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF9CEF #FF80EB #FDD9FF #EDEDE9 #171717 #B2FFD0 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Tab kategori glif, grid karakter, panel terpilih.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "michel-metrics",
+    "name": "Michelangelus Metrics",
+    "category": "Michelangelus",
+    "description": "Weight selector beside giant Rg with dashed ascender cap x-height baseline descender guides.",
+    "path": "components/michelangelus/michel-metrics.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF80EB",
+      "#FDD9FF",
+      "#EDEDE9",
+      "#171717"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-metrics.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Weight selector beside giant Rg with dashed ascender cap x-height baseline descender guides. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF80EB #FDD9FF #EDEDE9 #171717 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, specimen, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Pemilih bobot, Rg raksasa garis metrik.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "michel-download",
+    "name": "Michelangelus Download",
+    "category": "Michelangelus",
+    "description": "Blue halftone download panel with giant italic M, licence note and download button.",
+    "path": "components/michelangelus/michel-download.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF9CEF",
+      "#FDD9FF",
+      "#171717",
+      "#B2FFD0"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-download.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Blue halftone download panel with giant italic M, licence note and download button. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF9CEF #FDD9FF #171717 #B2FFD0 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: headline, body, ctaLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Panel unduh halftone biru, M italic raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "michel-footer",
+    "name": "Michelangelus Footer",
+    "category": "Michelangelus",
+    "description": "Dark footer with type news signup, link columns and giant cropped wordmark.",
+    "path": "components/michelangelus/michel-footer.tsx",
+    "palette": [
+      "#5B74EB",
+      "#FF9CEF",
+      "#FDD9FF",
+      "#EDEDE9",
+      "#171717",
+      "#B2FFD0"
+    ],
+    "font": "Michelangelus / Georgia",
+    "added": "2026-12-30",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (michel-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Michelangelus serif with Georgia and Times New Roman fallbacks for every text element. Layout: Dark footer with type news signup, link columns and giant cropped wordmark. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #5B74EB #FF9CEF #FDD9FF #EDEDE9 #171717 #B2FFD0 with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: brand, credit, year, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Footer gelap, signup, wordmark raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]

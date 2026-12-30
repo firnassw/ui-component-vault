@@ -689,3 +689,21 @@
   Choose your sauna models with thirty-day risk-free guarantee panel.
 - Fitosauna Footer (Fitosauna) — components/fitosauna/fito-footer.tsx
   Email signup footer with link columns and giant brand wordmark.
+- Michelangelus Navbar (Michelangelus) — components/michelangelus/michel-navbar.tsx
+  Pale top bar with pink serif wordmark, italic typeface credit and bordered section pills with plus marks.
+- Michelangelus Hero (Michelangelus) — components/michelangelus/michel-hero.tsx
+  Blue halftone hero with giant pink serif letters, statue silhouette and white timeless-serif headline.
+- Michelangelus Ink (Michelangelus) — components/michelangelus/michel-ink.tsx
+  Cream foundation section with construction-grid Rg specimen, glyph count and style count.
+- Michelangelus Voice (Michelangelus) — components/michelangelus/michel-voice.tsx
+  Dark research section toggling handwritten lowercase voice against monumental uppercase inscription.
+- Michelangelus Styles (Michelangelus) — components/michelangelus/michel-styles.tsx
+  Pink polyphony section with four selectable style cards and giant live specimen word.
+- Michelangelus Glyphset (Michelangelus) — components/michelangelus/michel-glyphset.tsx
+  Glyph category tabs with selectable character grid and dark selected-glyph panel.
+- Michelangelus Metrics (Michelangelus) — components/michelangelus/michel-metrics.tsx
+  Weight selector beside giant Rg with dashed ascender cap x-height baseline descender guides.
+- Michelangelus Download (Michelangelus) — components/michelangelus/michel-download.tsx
+  Blue halftone download panel with giant italic M, licence note and download button.
+- Michelangelus Footer (Michelangelus) — components/michelangelus/michel-footer.tsx
+  Dark footer with type news signup, link columns and giant cropped wordmark.

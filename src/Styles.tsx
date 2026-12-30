@@ -37,6 +37,7 @@ const collection = [
   { name: "LightOrigins", category: "Tech", font: "Geist / Geist Mono", site: "lightorigins", colors: ["#E3E2E0", "#101214", "#F13426", "#FF9F37", "#DED4E6", "#B8A5B8", "#596375"] },
   { name: "Vonder", category: "Minimal", font: "GT Canon / Zalando Sans", site: "vonder", colors: ["#8A939B", "#EFEEE9", "#0F0F0F", "#161616", "#0034DE", "#B16F31", "#F3F3F3"] },
   { name: "Fitosauna", category: "Editorial", font: "Archivo / Archivo Narrow", site: "fitosauna", colors: ["#27221A", "#FCF6EC", "#B98A63", "#D7AF96", "#736A61", "#161310"] },
+  { name: "Michelangelus", category: "Editorial", font: "Michelangelus / Georgia", site: "michelangelus", colors: ["#5B74EB", "#FF9CEF", "#FF80EB", "#FDD9FF", "#EDEDE9", "#171717", "#B2FFD0"] },
   // Original styles. Each has its own page in src/specimens instead of borrowing one from a component.
   // The card shows a picture of that page (still), because loading a whole page per card makes scrolling stutter.
   { name: "Strata", category: "Editorial", font: "Besley / National Park", site: "strata", still: "/stills/style-strata.webp", colors: ["#EBC565", "#2B1712", "#C4502A", "#1C7485", "#2B1C33", "#C3DCD6", "#FFE3A0"] },
