@@ -727,3 +727,17 @@
   Closing call with giant headline, gradient look tile and studio pricing actions.
 - Pryzm Footer (Pryzm) — components/pryzm/pryzm-footer.tsx
   Black footer with serif wordmark, product columns and original-backgrounds line.
+- Napolitano Loader (Napolitano) — components/napolitano/nap-loader.tsx
+  Black loading screen with giant percentage counter, mint progress bar and name role footer.
+- Napolitano Navbar (Napolitano) — components/napolitano/nap-navbar.tsx
+  Light welcome pill bar with round menu button, mono location note and contact pill.
+- Napolitano Menu (Napolitano) — components/napolitano/nap-menu.tsx
+  Black full menu with numbered giant links, project invitation and mint contact action.
+- Napolitano Hero (Napolitano) — components/napolitano/nap-hero.tsx
+  Dot-grid light hero with giant two-line name, floating monochrome tiles and contact pill.
+- Napolitano Slider (Napolitano) — components/napolitano/nap-slider.tsx
+  Selected-work slider with counter, giant project name over gradient panel and arrows.
+- Napolitano Widgets (Napolitano) — components/napolitano/nap-widgets.tsx
+  Weather, local-time and sound widget tiles in white and black rounded cards.
+- Napolitano Contact (Napolitano) — components/napolitano/nap-contact.tsx
+  Black closing contact block with giant invitation, mint action and copy-email pill.

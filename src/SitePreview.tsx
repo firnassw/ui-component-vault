@@ -35,6 +35,7 @@ const examples: Record<string, string[]> = {
   fitosauna: ["components/fitosauna/fito-hero.tsx"],
   michelangelus: ["components/michelangelus/michel-navbar.tsx", "components/michelangelus/michel-hero.tsx"],
   pryzm: ["components/pryzm/pryzm-navbar.tsx", "components/pryzm/pryzm-hero.tsx"],
+  napolitano: ["components/napolitano/nap-navbar.tsx", "components/napolitano/nap-hero.tsx"],
 };
 
 // Styles that are not taken from a component have a page of their own, which brings its own fonts.

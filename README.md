@@ -420,6 +420,13 @@ Requires Node.js 20+ and npm.
 | Pryzm Newsletter | Pryzm | Stay-in-the-loop email capture panel with gradient strip and unsubscribe note. | `components/pryzm/pryzm-newsletter.tsx` |
 | Pryzm CTA | Pryzm | Closing call with giant headline, gradient look tile and studio pricing actions. | `components/pryzm/pryzm-cta.tsx` |
 | Pryzm Footer | Pryzm | Black footer with serif wordmark, product columns and original-backgrounds line. | `components/pryzm/pryzm-footer.tsx` |
+| Napolitano Loader | Napolitano | Black loading screen with giant percentage counter, mint progress bar and name role footer. | `components/napolitano/nap-loader.tsx` |
+| Napolitano Navbar | Napolitano | Light welcome pill bar with round menu button, mono location note and contact pill. | `components/napolitano/nap-navbar.tsx` |
+| Napolitano Menu | Napolitano | Black full menu with numbered giant links, project invitation and mint contact action. | `components/napolitano/nap-menu.tsx` |
+| Napolitano Hero | Napolitano | Dot-grid light hero with giant two-line name, floating monochrome tiles and contact pill. | `components/napolitano/nap-hero.tsx` |
+| Napolitano Slider | Napolitano | Selected-work slider with counter, giant project name over gradient panel and arrows. | `components/napolitano/nap-slider.tsx` |
+| Napolitano Widgets | Napolitano | Weather, local-time and sound widget tiles in white and black rounded cards. | `components/napolitano/nap-widgets.tsx` |
+| Napolitano Contact | Napolitano | Black closing contact block with giant invitation, mint action and copy-email pill. | `components/napolitano/nap-contact.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

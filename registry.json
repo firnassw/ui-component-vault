@@ -6797,5 +6797,161 @@
     "layout": "Footer hitam, kolom produk.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "nap-loader",
+    "name": "Napolitano Loader",
+    "category": "Napolitano",
+    "description": "Black loading screen with giant percentage counter, mint progress bar and name role footer.",
+    "path": "components/napolitano/nap-loader.tsx",
+    "palette": [
+      "#000000",
+      "#1F1F1F",
+      "#4F4D4D",
+      "#9F9C9C",
+      "#EEEEEE",
+      "#D2FFCF"
+    ],
+    "font": "Futurist / Grotesk / Grotesk Mono",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (nap-loader.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Futurist with Grotesk Helvetica Arial fallbacks for display type, Grotesk for body text and Grotesk Mono for captions. Layout: Black loading screen with giant percentage counter, mint progress bar and name role footer. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #000000 #1F1F1F #4F4D4D #9F9C9C #EEEEEE #D2FFCF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: label, name, role, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Layar muat hitam, persen raksasa, bar mint.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "nap-navbar",
+    "name": "Napolitano Navbar",
+    "category": "Napolitano",
+    "description": "Light welcome pill bar with round menu button, mono location note and contact pill.",
+    "path": "components/napolitano/nap-navbar.tsx",
+    "palette": [
+      "#000000",
+      "#1F1F1F",
+      "#4F4D4D",
+      "#9F9C9C",
+      "#D9D9D9",
+      "#EEEEEE",
+      "#FFFFFF",
+      "#D2FFCF"
+    ],
+    "font": "Futurist / Grotesk / Grotesk Mono",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (nap-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Futurist with Grotesk Helvetica Arial fallbacks for display type, Grotesk for body text and Grotesk Mono for captions. Layout: Light welcome pill bar with round menu button, mono location note and contact pill. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #000000 #1F1F1F #4F4D4D #9F9C9C #D9D9D9 #EEEEEE #FFFFFF #D2FFCF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: greeting, cta, email, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Bar pil terang, tombol menu bulat, pil kontak.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "nap-menu",
+    "name": "Napolitano Menu",
+    "category": "Napolitano",
+    "description": "Black full menu with numbered giant links, project invitation and mint contact action.",
+    "path": "components/napolitano/nap-menu.tsx",
+    "palette": [
+      "#000000",
+      "#1F1F1F",
+      "#4F4D4D",
+      "#9F9C9C",
+      "#EEEEEE",
+      "#FFFFFF",
+      "#D2FFCF"
+    ],
+    "font": "Futurist / Grotesk / Grotesk Mono",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (nap-menu.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Futurist with Grotesk Helvetica Arial fallbacks for display type, Grotesk for body text and Grotesk Mono for captions. Layout: Black full menu with numbered giant links, project invitation and mint contact action. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #000000 #1F1F1F #4F4D4D #9F9C9C #EEEEEE #FFFFFF #D2FFCF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, email, legal, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Menu hitam, tautan raksasa bernomor, ajakan proyek.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "nap-hero",
+    "name": "Napolitano Hero",
+    "category": "Napolitano",
+    "description": "Dot-grid light hero with giant two-line name, floating monochrome tiles and contact pill.",
+    "path": "components/napolitano/nap-hero.tsx",
+    "palette": [
+      "#000000",
+      "#1F1F1F",
+      "#4F4D4D",
+      "#9F9C9C",
+      "#D9D9D9",
+      "#EEEEEE",
+      "#FFFFFF",
+      "#D2FFCF"
+    ],
+    "font": "Futurist / Grotesk / Grotesk Mono",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (nap-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Futurist with Grotesk Helvetica Arial fallbacks for display type, Grotesk for body text and Grotesk Mono for captions. Layout: Dot-grid light hero with giant two-line name, floating monochrome tiles and contact pill. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #000000 #1F1F1F #4F4D4D #9F9C9C #D9D9D9 #EEEEEE #FFFFFF #D2FFCF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: firstName, lastName, role, place, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Hero terang grid titik, nama raksasa, ubin monokrom.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "nap-slider",
+    "name": "Napolitano Slider",
+    "category": "Napolitano",
+    "description": "Selected-work slider with counter, giant project name over gradient panel and arrows.",
+    "path": "components/napolitano/nap-slider.tsx",
+    "palette": [
+      "#000000",
+      "#1F1F1F",
+      "#4F4D4D",
+      "#9F9C9C",
+      "#D9D9D9",
+      "#EEEEEE",
+      "#FFFFFF",
+      "#D2FFCF"
+    ],
+    "font": "Futurist / Grotesk / Grotesk Mono",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (nap-slider.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Futurist with Grotesk Helvetica Arial fallbacks for display type, Grotesk for body text and Grotesk Mono for captions. Layout: Selected-work slider with counter, giant project name over gradient panel and arrows. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #000000 #1F1F1F #4F4D4D #9F9C9C #D9D9D9 #EEEEEE #FFFFFF #D2FFCF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: label, cta, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Slider karya terpilih, penghitung, nama proyek raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "nap-widgets",
+    "name": "Napolitano Widgets",
+    "category": "Napolitano",
+    "description": "Weather, local-time and sound widget tiles in white and black rounded cards.",
+    "path": "components/napolitano/nap-widgets.tsx",
+    "palette": [
+      "#1F1F1F",
+      "#4F4D4D",
+      "#9F9C9C",
+      "#D9D9D9",
+      "#EEEEEE",
+      "#FFFFFF",
+      "#D2FFCF"
+    ],
+    "font": "Futurist / Grotesk / Grotesk Mono",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (nap-widgets.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Futurist with Grotesk Helvetica Arial fallbacks for display type, Grotesk for body text and Grotesk Mono for captions. Layout: Weather, local-time and sound widget tiles in white and black rounded cards. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #1F1F1F #4F4D4D #9F9C9C #D9D9D9 #EEEEEE #FFFFFF #D2FFCF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: city, temp, localLabel, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Ubin widget cuaca, waktu lokal, dan suara.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "nap-contact",
+    "name": "Napolitano Contact",
+    "category": "Napolitano",
+    "description": "Black closing contact block with giant invitation, mint action and copy-email pill.",
+    "path": "components/napolitano/nap-contact.tsx",
+    "palette": [
+      "#000000",
+      "#1F1F1F",
+      "#4F4D4D",
+      "#9F9C9C",
+      "#EEEEEE",
+      "#FFFFFF",
+      "#D2FFCF"
+    ],
+    "font": "Futurist / Grotesk / Grotesk Mono",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (nap-contact.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, Futurist with Grotesk Helvetica Arial fallbacks for display type, Grotesk for body text and Grotesk Mono for captions. Layout: Black closing contact block with giant invitation, mint action and copy-email pill. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #000000 #1F1F1F #4F4D4D #9F9C9C #EEEEEE #FFFFFF #D2FFCF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, email, note, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Penutup kontak hitam, ajakan raksasa, pil salin email.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]
