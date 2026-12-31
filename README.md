@@ -427,6 +427,14 @@ Requires Node.js 20+ and npm.
 | Napolitano Slider | Napolitano | Selected-work slider with counter, giant project name over gradient panel and arrows. | `components/napolitano/nap-slider.tsx` |
 | Napolitano Widgets | Napolitano | Weather, local-time and sound widget tiles in white and black rounded cards. | `components/napolitano/nap-widgets.tsx` |
 | Napolitano Contact | Napolitano | Black closing contact block with giant invitation, mint action and copy-email pill. | `components/napolitano/nap-contact.tsx` |
+| A Call for Help Hero | A Call for Help | Watercolour winter hero with giant brown condensed title over a pale pine and snowfall. | `components/acallforhelp/cold-hero.tsx` |
+| A Call for Help Signs | A Call for Help | Notice section with three selectable warning-sign cards on warm paper. | `components/acallforhelp/cold-signs.tsx` |
+| A Call for Help Question | A Call for Help | Navy ask-first section with serif prompt card and respect-the-answer toggle. | `components/acallforhelp/cold-question.tsx` |
+| A Call for Help Call | A Call for Help | Region list for the cold-night phone beside a brown call panel with giant number. | `components/acallforhelp/cold-call.tsx` |
+| A Call for Help Donate | A Call for Help | Three donation tiers for meal, warming bundle and shelter with selectable cards. | `components/acallforhelp/cold-donate.tsx` |
+| A Call for Help Share | A Call for Help | Sky-gradient share section with giant condensed invitation and copy-link action. | `components/acallforhelp/cold-share.tsx` |
+| A Call for Help About | A Call for Help | About the painting experiment with serif story text and typeface credits. | `components/acallforhelp/cold-about.tsx` |
+| A Call for Help Footer | A Call for Help | Brown footer with giant title, helpline call action and donate button. | `components/acallforhelp/cold-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

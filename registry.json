@@ -6953,5 +6953,165 @@
     "layout": "Penutup kontak hitam, ajakan raksasa, pil salin email.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "cold-hero",
+    "name": "A Call for Help Hero",
+    "category": "A Call for Help",
+    "description": "Watercolour winter hero with giant brown condensed title over a pale pine and snowfall.",
+    "path": "components/acallforhelp/cold-hero.tsx",
+    "palette": [
+      "#471700",
+      "#F5F0E3",
+      "#F5F3F0",
+      "#B8433A",
+      "#FFFFFF"
+    ],
+    "font": "TeX Gyre Heros Condensed / EMS Felix",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (cold-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, TeX Gyre Heros Condensed with Helvetica Neue Arial fallbacks for condensed uppercase display type and EMS Felix Georgia serif for body text. Layout: Watercolour winter hero with giant brown condensed title over a pale pine and snowfall. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #471700 #F5F0E3 #F5F3F0 #B8433A #FFFFFF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, body, cta, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Hero musim dingin cat air, judul cokelat raksasa, pinus pucat.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "cold-signs",
+    "name": "A Call for Help Signs",
+    "category": "A Call for Help",
+    "description": "Notice section with three selectable warning-sign cards on warm paper.",
+    "path": "components/acallforhelp/cold-signs.tsx",
+    "palette": [
+      "#471700",
+      "#F5F0E3",
+      "#F5F3F0",
+      "#B8433A",
+      "#E5484D"
+    ],
+    "font": "TeX Gyre Heros Condensed / EMS Felix",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (cold-signs.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, TeX Gyre Heros Condensed with Helvetica Neue Arial fallbacks for condensed uppercase display type and EMS Felix Georgia serif for body text. Layout: Notice section with three selectable warning-sign cards on warm paper. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #471700 #F5F0E3 #F5F3F0 #B8433A #E5484D with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, body, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Section tanda peringatan, tiga kartu terpilih.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "cold-question",
+    "name": "A Call for Help Question",
+    "category": "A Call for Help",
+    "description": "Navy ask-first section with serif prompt card and respect-the-answer toggle.",
+    "path": "components/acallforhelp/cold-question.tsx",
+    "palette": [
+      "#471700",
+      "#F5F0E3",
+      "#1F2A44",
+      "#B8433A",
+      "#E5484D",
+      "#FFFFFF"
+    ],
+    "font": "TeX Gyre Heros Condensed / EMS Felix",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (cold-question.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, TeX Gyre Heros Condensed with Helvetica Neue Arial fallbacks for condensed uppercase display type and EMS Felix Georgia serif for body text. Layout: Navy ask-first section with serif prompt card and respect-the-answer toggle. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #471700 #F5F0E3 #1F2A44 #B8433A #E5484D #FFFFFF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, body, prompt, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Section biru tua tanya dulu, kartu prompt serif.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "cold-call",
+    "name": "A Call for Help Call",
+    "category": "A Call for Help",
+    "description": "Region list for the cold-night phone beside a brown call panel with giant number.",
+    "path": "components/acallforhelp/cold-call.tsx",
+    "palette": [
+      "#471700",
+      "#F5F0E3",
+      "#B8433A",
+      "#E5484D",
+      "#FFFFFF"
+    ],
+    "font": "TeX Gyre Heros Condensed / EMS Felix",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (cold-call.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, TeX Gyre Heros Condensed with Helvetica Neue Arial fallbacks for condensed uppercase display type and EMS Felix Georgia serif for body text. Layout: Region list for the cold-night phone beside a brown call panel with giant number. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #471700 #F5F0E3 #B8433A #E5484D #FFFFFF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, body, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Daftar wilayah telepon malam dingin, panel nomor raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "cold-donate",
+    "name": "A Call for Help Donate",
+    "category": "A Call for Help",
+    "description": "Three donation tiers for meal, warming bundle and shelter with selectable cards.",
+    "path": "components/acallforhelp/cold-donate.tsx",
+    "palette": [
+      "#471700",
+      "#F5F0E3",
+      "#F5F3F0",
+      "#B8433A",
+      "#E5484D",
+      "#FFFFFF"
+    ],
+    "font": "TeX Gyre Heros Condensed / EMS Felix",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (cold-donate.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, TeX Gyre Heros Condensed with Helvetica Neue Arial fallbacks for condensed uppercase display type and EMS Felix Georgia serif for body text. Layout: Three donation tiers for meal, warming bundle and shelter with selectable cards. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #471700 #F5F0E3 #F5F3F0 #B8433A #E5484D #FFFFFF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, cta, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Tiga tingkat donasi makan, penghangat, tempat tinggal.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "cold-share",
+    "name": "A Call for Help Share",
+    "category": "A Call for Help",
+    "description": "Sky-gradient share section with giant condensed invitation and copy-link action.",
+    "path": "components/acallforhelp/cold-share.tsx",
+    "palette": [
+      "#471700",
+      "#F5F0E3",
+      "#F5F3F0",
+      "#B8433A",
+      "#FFFFFF"
+    ],
+    "font": "TeX Gyre Heros Condensed / EMS Felix",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (cold-share.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, TeX Gyre Heros Condensed with Helvetica Neue Arial fallbacks for condensed uppercase display type and EMS Felix Georgia serif for body text. Layout: Sky-gradient share section with giant condensed invitation and copy-link action. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #471700 #F5F0E3 #F5F3F0 #B8433A #FFFFFF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, body, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Section bagikan gradasi langit, ajakan raksasa.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "cold-about",
+    "name": "A Call for Help About",
+    "category": "A Call for Help",
+    "description": "About the painting experiment with serif story text and typeface credits.",
+    "path": "components/acallforhelp/cold-about.tsx",
+    "palette": [
+      "#471700",
+      "#F5F3F0",
+      "#B8433A"
+    ],
+    "font": "TeX Gyre Heros Condensed / EMS Felix",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (cold-about.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, TeX Gyre Heros Condensed with Helvetica Neue Arial fallbacks for condensed uppercase display type and EMS Felix Georgia serif for body text. Layout: About the painting experiment with serif story text and typeface credits. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #471700 #F5F3F0 #B8433A with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, body, credit, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Tentang eksperimen lukisan, teks serif, kredit huruf.",
+    "designWidth": 1200,
+    "detailWidth": 1240
+  },
+  {
+    "id": "cold-footer",
+    "name": "A Call for Help Footer",
+    "category": "A Call for Help",
+    "description": "Brown footer with giant title, helpline call action and donate button.",
+    "path": "components/acallforhelp/cold-footer.tsx",
+    "palette": [
+      "#471700",
+      "#F5F0E3",
+      "#B8433A",
+      "#E5484D",
+      "#FFFFFF"
+    ],
+    "font": "TeX Gyre Heros Condensed / EMS Felix",
+    "added": "2026-12-31",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (cold-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images or fonts, TeX Gyre Heros Condensed with Helvetica Neue Arial fallbacks for condensed uppercase display type and EMS Felix Georgia serif for body text. Layout: Brown footer with giant title, helpline call action and donate button. Build inside a 1440px maximum width container with 16px horizontal padding rising to 40px at the md breakpoint, generous 80px to 120px section spacing, hairline dividers, clamp-scaled display type, and the exact palette #471700 #F5F0E3 #B8433A #E5484D #FFFFFF with no invented brand colours. Keep every measurement, colour and breakpoint exact, fully responsive from mobile to desktop, stacking columns on small screens, clean placeholder text only and no real photographic assets, recreating imagery with inline SVG shapes and CSS gradients. Props: title, body, phone, all optional with the placeholder defaults described above. State: the selected or open item where the section is interactive, otherwise hover only.",
+    "layout": "Footer cokelat, judul raksasa, aksi telepon dan donasi.",
+    "designWidth": 1200,
+    "detailWidth": 1240
   }
 ]

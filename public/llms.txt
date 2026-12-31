@@ -741,3 +741,19 @@
   Weather, local-time and sound widget tiles in white and black rounded cards.
 - Napolitano Contact (Napolitano) — components/napolitano/nap-contact.tsx
   Black closing contact block with giant invitation, mint action and copy-email pill.
+- A Call for Help Hero (A Call for Help) — components/acallforhelp/cold-hero.tsx
+  Watercolour winter hero with giant brown condensed title over a pale pine and snowfall.
+- A Call for Help Signs (A Call for Help) — components/acallforhelp/cold-signs.tsx
+  Notice section with three selectable warning-sign cards on warm paper.
+- A Call for Help Question (A Call for Help) — components/acallforhelp/cold-question.tsx
+  Navy ask-first section with serif prompt card and respect-the-answer toggle.
+- A Call for Help Call (A Call for Help) — components/acallforhelp/cold-call.tsx
+  Region list for the cold-night phone beside a brown call panel with giant number.
+- A Call for Help Donate (A Call for Help) — components/acallforhelp/cold-donate.tsx
+  Three donation tiers for meal, warming bundle and shelter with selectable cards.
+- A Call for Help Share (A Call for Help) — components/acallforhelp/cold-share.tsx
+  Sky-gradient share section with giant condensed invitation and copy-link action.
+- A Call for Help About (A Call for Help) — components/acallforhelp/cold-about.tsx
+  About the painting experiment with serif story text and typeface credits.
+- A Call for Help Footer (A Call for Help) — components/acallforhelp/cold-footer.tsx
+  Brown footer with giant title, helpline call action and donate button.
