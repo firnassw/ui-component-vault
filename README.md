@@ -443,6 +443,10 @@ Requires Node.js 20+ and npm.
 | Andreas Portfolio Writing | Andreas Portfolio | Article index rows with titles, excerpts and hover arrow discs. | `components/andreas/andreas-writing.tsx` |
 | Andreas Portfolio Footer | Andreas Portfolio | Black contact footer with giant invitation, copy-email pill and socials. | `components/andreas/andreas-footer.tsx` |
 | Andreas Portfolio Menu | Andreas Portfolio | Full menu panel with giant section links, notes and social row. | `components/andreas/andreas-menu.tsx` |
+| Oveay Intro | Oveay | Centered name intro that rises into the header over a dark fullscreen frame. | `components/oveay/oveay-intro.tsx` |
+| Oveay Navbar | Oveay | Transparent-over-film header with centered name and right uppercase links. | `components/oveay/oveay-navbar.tsx` |
+| Oveay Hero | Oveay | Fullscreen cinematic project frame with rotating titles and indicators. | `components/oveay/oveay-hero.tsx` |
+| Oveay Footer | Oveay | Minimal 10px uppercase copyright bar over black. | `components/oveay/oveay-footer.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 

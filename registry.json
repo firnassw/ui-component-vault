@@ -7319,5 +7319,77 @@
     "layout": "Panel menu penuh, tautan raksasa, catatan section.",
     "designWidth": 1200,
     "detailWidth": 1240
+  },
+  {
+    "id": "oveay-intro",
+    "name": "Oveay Intro",
+    "category": "Oveay",
+    "description": "Centered name intro that rises into the header over a dark fullscreen frame.",
+    "path": "components/oveay/oveay-intro.tsx",
+    "palette": [
+      "#000000",
+      "#0A0A0A",
+      "#FFFFFF"
+    ],
+    "font": "Inter / Suisse Intl",
+    "added": "2027-01-01",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (oveay-intro.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images, videos or fonts, Inter with Suisse Intl fallback. Layout: min-height 100dvh black frame, radial white glow, faint SVG ridge along bottom 46 percent; brand starts dead center, after 800ms transitions top/transform 1s ease to 7px top, still centered; project name top-left, Works About Contact top-right (5px mobile, 10px desktop gaps), 10px copyright fade in 300ms at 1900ms; outlined replay pill 28px above bottom center. Exact palette #000000 #0A0A0A #FFFFFF plus white-opacity cinematic gradients; 7px edge insets (measured 5pt), uppercase semibold clamp(9px,2.2vw,26px) type, line-height 0.9, letter-spacing -0.05em unless stated. Fully responsive, placeholder text only, media recreated with CSS gradients and inline SVG. Props: brand default Mara Voss, projectName default Neon District, all optional with the placeholder defaults described above. State: phase 0 to 2 driven by 800ms and 1900ms timers, plus a run counter that replays the intro.",
+    "layout": "Logo tengah naik ke header, label lain memudar masuk.",
+    "designWidth": 1440,
+    "detailWidth": 1440
+  },
+  {
+    "id": "oveay-navbar",
+    "name": "Oveay Navbar",
+    "category": "Oveay",
+    "description": "Transparent-over-film header with centered name and right uppercase links.",
+    "path": "components/oveay/oveay-navbar.tsx",
+    "palette": [
+      "#000000",
+      "#0A0A0A",
+      "#FFFFFF"
+    ],
+    "font": "Inter / Suisse Intl",
+    "added": "2027-01-01",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (oveay-navbar.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images, videos or fonts, Inter with Suisse Intl fallback. Layout: full-width black header, 7px padding, radial white glow fading from top center into #0A0A0A; brand absolute left on mobile, exactly centered from md; Works About Contact pushed right, 5px mobile and 10px desktop gaps, each revealing a small ArrowUpRight on hover and dimming to 60 percent over 200ms; no menu button at any width. Exact palette #000000 #0A0A0A #FFFFFF plus white-opacity cinematic gradients; 7px edge insets (measured 5pt), uppercase semibold clamp(9px,2.2vw,26px) type, line-height 0.9, letter-spacing -0.05em unless stated. Fully responsive, placeholder text only, media recreated with CSS gradients and inline SVG. Props: brand default Mara Voss, links default Works About Contact, all optional with the placeholder defaults described above. State: active link index, full opacity for the active link and 70 percent for the rest.",
+    "layout": "Nama tengah desktop, tautan kanan, tanpa tombol menu.",
+    "designWidth": 1440,
+    "detailWidth": 1440
+  },
+  {
+    "id": "oveay-hero",
+    "name": "Oveay Hero",
+    "category": "Oveay",
+    "description": "Fullscreen cinematic project frame with rotating titles and indicators.",
+    "path": "components/oveay/oveay-hero.tsx",
+    "palette": [
+      "#000000",
+      "#0A0A0A",
+      "#FFFFFF"
+    ],
+    "font": "Inter / Suisse Intl",
+    "added": "2027-01-01",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (oveay-hero.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images, videos or fonts, Inter with Suisse Intl fallback. Layout: min-height 100dvh black cinematic frame, per-project radial white glows over #0A0A0A to #000000 gradient, faint SVG ridge across bottom 52 percent, black vignettes; project name 7px left, bottom on mobile, top from md, 10px meta line with Play icon 6px below; bottom-right 01 / 03 counter, 3px bars widening 14px to 28px when active, 28px circular prev/next buttons; clicking anywhere advances. Exact palette #000000 #0A0A0A #FFFFFF plus white-opacity cinematic gradients; 7px edge insets (measured 5pt), uppercase semibold clamp(9px,2.2vw,26px) type, line-height 0.9, letter-spacing -0.05em unless stated. Fully responsive, placeholder text only, media recreated with CSS gradients and inline SVG. Props: projects default three placeholder films with name meta glow, autoPlayMs default 5000, all optional with the placeholder defaults described above. State: active project index auto-advancing every autoPlayMs, paused while hovered.",
+    "layout": "Media layar penuh, nama proyek, indikator dan panah.",
+    "designWidth": 1440,
+    "detailWidth": 1440
+  },
+  {
+    "id": "oveay-footer",
+    "name": "Oveay Footer",
+    "category": "Oveay",
+    "description": "Minimal 10px uppercase copyright bar over black.",
+    "path": "components/oveay/oveay-footer.tsx",
+    "palette": [
+      "#000000",
+      "#0A0A0A",
+      "#FFFFFF"
+    ],
+    "font": "Inter / Suisse Intl",
+    "added": "2027-01-01",
+    "aiPrompt": "Output ONLY one self-contained React + TypeScript file (oveay-footer.tsx, default export). No other files, no explanations. Use Tailwind CSS v4 (no tailwind.config, no CDN) and lucide-react icons only; no external images, videos or fonts, Inter with Suisse Intl fallback. Layout: full-width black bar, 7px padding, 15 percent white top border, #0A0A0A to #000000 gradient; single 10px uppercase semibold copyright line, line-height 0.9, letter-spacing -0.05em, right-aligned on mobile, exactly centered from md; 24px circular outlined ArrowUp button on the opposite edge (left mobile, right desktop), lifting 2px on hover, smooth-scrolling to top; nothing else. Exact palette #000000 #0A0A0A #FFFFFF plus white-opacity cinematic gradients; 7px edge insets (measured 5pt), uppercase semibold clamp(9px,2.2vw,26px) type, line-height 0.9, letter-spacing -0.05em unless stated. Fully responsive, placeholder text only, media recreated with CSS gradients and inline SVG. Props: text default All Rights Reserved, all optional with the placeholder defaults described above. State: hovered flag that lifts the back-to-top button.",
+    "layout": "Bar copyright 10px, tengah desktop kanan mobile.",
+    "designWidth": 1440,
+    "detailWidth": 1440
   }
 ]

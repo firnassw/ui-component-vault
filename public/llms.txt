@@ -773,3 +773,11 @@
   Black contact footer with giant invitation, copy-email pill and socials.
 - Andreas Portfolio Menu (Andreas Portfolio) — components/andreas/andreas-menu.tsx
   Full menu panel with giant section links, notes and social row.
+- Oveay Intro (Oveay) — components/oveay/oveay-intro.tsx
+  Centered name intro that rises into the header over a dark fullscreen frame.
+- Oveay Navbar (Oveay) — components/oveay/oveay-navbar.tsx
+  Transparent-over-film header with centered name and right uppercase links.
+- Oveay Hero (Oveay) — components/oveay/oveay-hero.tsx
+  Fullscreen cinematic project frame with rotating titles and indicators.
+- Oveay Footer (Oveay) — components/oveay/oveay-footer.tsx
+  Minimal 10px uppercase copyright bar over black.
