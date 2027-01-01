@@ -757,3 +757,19 @@
   About the painting experiment with serif story text and typeface credits.
 - A Call for Help Footer (A Call for Help) — components/acallforhelp/cold-footer.tsx
   Brown footer with giant title, helpline call action and donate button.
+- Andreas Portfolio Navbar (Andreas Portfolio) — components/andreas/andreas-navbar.tsx
+  Pill navigation bar with brand mark, section links and book-a-call action.
+- Andreas Portfolio Hero (Andreas Portfolio) — components/andreas/andreas-hero.tsx
+  Oversized headline with serif italic accent, intro and pastel tag pills.
+- Andreas Portfolio Work (Andreas Portfolio) — components/andreas/andreas-work.tsx
+  Three case-study cards with recreated inbox, search and energy dashboard mocks.
+- Andreas Portfolio Play (Andreas Portfolio) — components/andreas/andreas-play.tsx
+  Experiment tile grid with pastel grounds, icons and category labels.
+- Andreas Portfolio About (Andreas Portfolio) — components/andreas/andreas-about.tsx
+  Statement headline, story paragraph and four selectable value cards.
+- Andreas Portfolio Writing (Andreas Portfolio) — components/andreas/andreas-writing.tsx
+  Article index rows with titles, excerpts and hover arrow discs.
+- Andreas Portfolio Footer (Andreas Portfolio) — components/andreas/andreas-footer.tsx
+  Black contact footer with giant invitation, copy-email pill and socials.
+- Andreas Portfolio Menu (Andreas Portfolio) — components/andreas/andreas-menu.tsx
+  Full menu panel with giant section links, notes and social row.

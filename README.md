@@ -435,6 +435,14 @@ Requires Node.js 20+ and npm.
 | A Call for Help Share | A Call for Help | Sky-gradient share section with giant condensed invitation and copy-link action. | `components/acallforhelp/cold-share.tsx` |
 | A Call for Help About | A Call for Help | About the painting experiment with serif story text and typeface credits. | `components/acallforhelp/cold-about.tsx` |
 | A Call for Help Footer | A Call for Help | Brown footer with giant title, helpline call action and donate button. | `components/acallforhelp/cold-footer.tsx` |
+| Andreas Portfolio Navbar | Andreas Portfolio | Pill navigation bar with brand mark, section links and book-a-call action. | `components/andreas/andreas-navbar.tsx` |
+| Andreas Portfolio Hero | Andreas Portfolio | Oversized headline with serif italic accent, intro and pastel tag pills. | `components/andreas/andreas-hero.tsx` |
+| Andreas Portfolio Work | Andreas Portfolio | Three case-study cards with recreated inbox, search and energy dashboard mocks. | `components/andreas/andreas-work.tsx` |
+| Andreas Portfolio Play | Andreas Portfolio | Experiment tile grid with pastel grounds, icons and category labels. | `components/andreas/andreas-play.tsx` |
+| Andreas Portfolio About | Andreas Portfolio | Statement headline, story paragraph and four selectable value cards. | `components/andreas/andreas-about.tsx` |
+| Andreas Portfolio Writing | Andreas Portfolio | Article index rows with titles, excerpts and hover arrow discs. | `components/andreas/andreas-writing.tsx` |
+| Andreas Portfolio Footer | Andreas Portfolio | Black contact footer with giant invitation, copy-email pill and socials. | `components/andreas/andreas-footer.tsx` |
+| Andreas Portfolio Menu | Andreas Portfolio | Full menu panel with giant section links, notes and social row. | `components/andreas/andreas-menu.tsx` |
 
 | BooleanSequence Loader | BooleanSequence | Black loading screen with a dim binary sign field and a giant counting percent. | `components/booleansequence/booleansequence-loader.tsx` |
 
